@@ -1,154 +1,116 @@
-# Para Ne Diyor? – 28 Kasım 2026 Cumartesi Sabah Bülteni
-Hazırlanma: 28 Kasım 2026 08.55 TSİ
+# Para Ne Diyor? – 28 Kasım 2026 Cumartesi Öğleden Sonra Bülteni
+Hazırlanma: 28 Kasım 2026 16.04 TSİ
 
-Not: Hafta sonu; piyasa verilerinde son işlem günü 27 Kasım Cuma. ABD borsaları cuma günü yarım gün açıktı.
+Not: Hafta sonu; piyasa verilerinde son işlem günü 27 Kasım Cuma. Sabah bülteninin ana konuları (1 Aralık akaryakıt ÖTV zammı, kasım enflasyonu beklentisi, Wall Street / BES, IMF bildirisi, İkitelli) burada tekrar edilmedi; bu konularda gün içinde yeni resmî gelişme bulunamadı.
 
-## Benzin ve motorine 1 Aralık ÖTV zammına 3 gün kaldı (süren hikâye)
-- Kategori: ana konu (süren hikâye: Akaryakıtta kademeli ÖTV)
-- Puan: 12/13 (isim 3, cep 3, tazelik 3, boşluk 1, açı 2)
-- Tarih / yer: 27-28 Kasım 2026, Türkiye; zam 1 Aralık Salı
-- Ne oldu: Sektör kaynakları 1 Aralık Salı günü ÖTV artışı nedeniyle benzine yaklaşık 4,15 TL, motorine yaklaşık 3,60 TL zam bekliyor. 28 Kasım Cumartesi gece yarısı için yeni zam ya da indirim açıklanmadı. Brent dört haftalık düşüşün ardından haftayı artıyla kapattı; OPEC+ yarın toplanıyor.
+## Bulls, A1 Capital ve Pardus'un 26 fonu pazartesi yeniden açılıyor (süren hikâye)
+- Kategori: ana konu (süren hikâye: Tasfiye edilen fonlar, ara ödemeler ve Tera)
+- Puan: 10/13 (isim 2, cep 2, tazelik 3, boşluk 2, açı 1)
+- Tarih / yer: SPK'nın 27 Kasım 2026 tarihli bülteni (haberler 28 Kasım 00.18 ve sonrası), Türkiye; fonlar 30 Kasım Pazartesi açılıyor
+- Ne oldu: SPK, 17 Eylül 2026'da alım satıma kapattığı 26 yatırım fonunun 30 Kasım'da yeniden işleme açılmasına izin verdi. Fonlar TEFAS'ta ve TEFAS dışı dağıtım kanallarında eş zamanlı açılabilecek. Bunlar tasfiye edilen 131 fonun dışında kalan, yalnız işleme kapatılmış fonlar.
 - Detaylar ve rakamlar:
-  - Beklenen zam: benzin ~4,15 TL, motorin ~3,60 TL (doğrulandı, Cumhuriyet 27 Kasım 13.03; sektör beklentisi, resmî duyuru değil).
-  - Benzin ÖTV'si 1 Aralık'ta litrede 11,36 TL'den 14,8277 TL'ye çıkıyor; dayanak 1 Ekim 2026 tarihli Resmî Gazete'deki 11822 sayılı Cumhurbaşkanı Kararı (yalnız arama özeti, birden çok kaynak; önceki arşivde doğrulandı). Motorin ÖTV'si aralıkta litrede 12 TL (yalnız arama özeti).
-  - Bugünkü pompa: İstanbul Avrupa benzin 68,40, motorin 84,60, LPG 50,70 TL; Anadolu 68,30 / 84,50 / 50,10 TL (yalnız arama özeti; Dünya, Ekonomim, Genç Gazete aynı rakamı veriyor).
-  - (hesap) 1 Aralık sonrası İstanbul Avrupa: benzin 68,40 + 4,15 = 72,55 TL; motorin 84,60 + 3,60 = 88,20 TL.
-  - (hesap) 50 litrelik depo: benzinde 50 × 4,15 = 207,5 TL, motorinde 50 × 3,60 = 180 TL daha pahalı.
-  - Motorin kasımda 101,70 TL ile tüm zamanların en yükseğini gördü; 20 Kasım'da 6,58 TL, 26 Kasım'da 4,32 TL indirim geldi (toplam 10,90 TL). Cumhuriyet güncel fiyatı ~85,80 TL verip zam sonrası ~89,40 TL diyor (il farkı).
-  - (hesap) 26 Kasım'daki 4,32 TL'lik motorin indiriminin 3,60 TL'si (yüzde 83) 1 Aralık'ta geri gidiyor.
-  - Brent: 27 Kasım 18.30'da 95,04 dolar (doğrulandı, Bloomberg HT piyasa özeti). Haftalık artış kaynaklarda yüzde 1,95 ile yüzde 4 arasında (çelişkili; yalnız arama özeti); kasım başından beri hâlâ ~yüzde 17,6 aşağıda (yalnız arama özeti, Dünya). Aposto'nun 90,80 dolar rakamı diğer kaynaklarla çelişiyor, kullanılmadı.
-  - OPEC+ 29 Kasım Pazar çevrim içi toplanıyor; 2027 üretim politikası görüşülecek, mevcut hedeflerin en az 2027'nin ilk çeyreğinde korunması bekleniyor (yalnız arama özeti, Bloomberg HT / Reuters kaynaklı).
-  - Cevdet Yılmaz (26 Kasım): 2027'de eşel mobil sürdürülmeyecek (arşiv, doğrulandı).
-  - Benzine beklenen 1,53-1,70 TL'lik indirim bugüne kadar gelmedi.
-- Kimsenin anlatmadığı taraf: Haberler "zam geliyor" diyor ama zammın petrolden değil, takvime bağlı vergi adımından geldiğini ve benzindeki ÖTV'nin bir gecede yüzde 30,5 arttığını (hesap: 14,8277 / 11,36) söylemiyor. Motorinde kasım indirimlerinin son adımının yüzde 83'ü vergiyle geri alınıyor.
-- Kim kazanıyor / kim kaybediyor: Hazine ÖTV gelirini artırıyor; depo dolduran sürücü, nakliyeci ve çiftçi kaybediyor. Pazartesi akşamına kadar depo dolduran eski fiyattan alır.
-- İzleyicinin sorusu: Petrol kasımda düştü, benzin salı günü neden 4 lira zamlanıyor?
-- Kaynaklar: https://www.cumhuriyet.com.tr/ekonomi/benzin-ve-motorine-dev-zam-yolda-tabelalar-1-aralik-ta-degisecek-2559899 · https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-28-kasim-2026-haberi-849150 · https://www.bloomberght.com/piyasa-ozeti-27-kasim-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3795975
+  - 26 fonun 9'u Bulls Portföy, 7'si A1 Capital Portföy, 10'u Pardus Portföy'e ait (doğrulandı, Bloomberg HT 28 Kasım 00.18; Cumhuriyet 11.46).
+  - Bulls Portföy: BBS (Birinci Serbest TL), BLT (Altın), BAG (Atak Değişken), BCO (Çoklu Varlık Katılım), BHA (Hisse Senedi), BUB (Birinci Fon Sepeti), BFS (Emtia Fon Sepeti), BUV (Voltran Serbest), BVK (Voltran Katılım Serbest) (doğrulandı).
+  - A1 Capital Portföy: DNF (Dinamik Fon Sepeti), CVL (Çoklu Varlık Katılım), HFR (Hisse Senedi), BON (Borçlanma Araçları), DGF (Değişken), AU1 (Altın), DA1 (Serbest Döviz) (doğrulandı).
+  - Pardus Portföy: PKV ve PIS (Kısa Vadeli Serbest), ICH (İkinci Değişken), AC1 (Kısa Vadeli Katılım Serbest), PAF (Altın), PTO (Temettü Ödeyen Şirketler), BBF (Borçlanma Araçları), BDS (BIST 30 Dışı), SRL (Sürdürülebilirlik), PPH (BIST 100 Dışı) (doğrulandı).
+  - (hesap) 17 Eylül'den 30 Kasım'a 74 gün: eylülde 13 + ekimde 31 + kasımda 30 gün.
+  - Kapatma kararları: 17 Eylül tarihli 57/1707 (TEFAS) ve 57/1708 (TEFAS dışı) sayılı kararlar (yalnız arama özeti, ekonomipolitikasi.com.tr).
+  - Haberlerde bu 26 fonda kaç yatırımcı ve kaç lira olduğu, kapanış nedeni ve açılışta hangi fiyatın esas alınacağı yok (doğrulandı: iki haberde de yok).
+  - Bağlam (arşiv): Bulls Yatırım 13 Kasım'da 982 milyon TL'lik bonosunu ödeyemedi; SPK 25 Kasım bülteninde Pasifik GYO paylarındaki işlemler nedeniyle Bulls Yatırım, Bulls Portföy ve Pardus Portföy'e idari para cezası verdi; Pardus Portföy'e SVGYO'da 2 yıl kendi hesabına işlem yasağı; Bulls Yatırım Başkanı Kemal Akkaya üç kez gözaltına alınıp serbest bırakıldı.
+  - Aynı bültende: SKYLP, PASEU, BIGEN, PEKGY ve TERA paylarındaki işlemler için suç duyurusu ve iki yıl işlem yasağı; etkin pişmanlıktan yararlanmak isteyen, menfaatin iki katını (en az 500 bin TL) 15 gün içinde Hazine'ye ödeyecek (doğrulandı).
+- Kimsenin anlatmadığı taraf: Haberler fon kodlarını sıralıyor ama bu fonlardaki yatırımcının 74 gündür ne alım ne satım yapabildiğini, aralarında altın fonu ve kısa vadeli serbest fon gibi "güvenli" sayılan fonların da olduğunu söylemiyor (Bloomberg HT listesi). Pazartesi ilk gün satış talebinin ne olacağı bilinmiyor.
+- Kim kazanıyor / kim kaybediyor: Parası 74 gün kilitli kalan yatırımcı pazartesi çıkış imkânına kavuşuyor; fon kurucuları ilk gün toplu çıkış talebiyle karşılaşabilir.
+- İzleyicinin sorusu: Fonum 74 gün neden kapalıydı, pazartesi paramı çekebilecek miyim?
+- Kaynaklar: https://www.bloomberght.com/spk-dan-26-yatirim-fonuna-yeniden-islem-izni-3795989 · https://www.cumhuriyet.com.tr/ekonomi/tarih-belli-oldu-spk-den-26-yatirim-fonuna-yeniden-islem-izni-2560143
 
-## Kasım enflasyonu beklentisi: emekliye yüzde 10,57, memura yüzde 8,50
+## Sabancı, Teknosa'ya 4,5 milyar lira koyuyor
 - Kategori: ana konu
-- Puan: 11/13 (isim 3, cep 3, tazelik 3, boşluk 1, açı 1)
-- Tarih / yer: 27 Kasım 2026 (AA Finans anketi), Türkiye; veri 3 Aralık Perşembe 10.00
-- Ne oldu: AA Finans Enflasyon Beklenti Anketi'ne katılan 20 ekonomist kasım ayı enflasyonunu ortalama yüzde 1,13 bekliyor. Bu rakam tutarsa ocak zammı memur ve memur emeklisinde yüzde 8,50, SSK ve Bağ-Kur emeklisinde yüzde 10,57 çıkıyor. Emekliye ek zam (refah payı) için 27 Kasım'daki Beştepe toplantısından resmî sonuç açıklanmadı.
+- Puan: 10/13 (isim 3, cep 1, tazelik 3, boşluk 2, açı 1)
+- Tarih / yer: 27 Kasım 2026 akşamı (KAP; haber 21.55), İstanbul
+- Ne oldu: Teknosa yönetim kurulu tahsisli (yalnız belirli alıcıya) bedelli sermaye artırımı kararı aldı. 201 milyon TL'lik çıkarılmış sermaye nakden ve primli artırılacak, toplam 4,5 milyar TL satış hasılatı hedefleniyor; yeni payların tamamı Sabancı Holding'e satılacak. Sabancı Holding yönetim kurulu da katılma kararı aldı.
 - Detaylar ve rakamlar:
-  - Kasım aylık beklenti yüzde 1,13; en düşük tahmin yüzde 0,80, en yüksek yüzde 1,80 (doğrulandı, memurlar.net 27 Kasım 16.30).
-  - Yıllık enflasyonun yüzde 29,77'den yüzde 30,10'a çıkması bekleniyor; yıl sonu beklentisi ortalaması yüzde 29,94 (doğrulandı).
-  - Ekim: aylık yüzde 2,58 (beklenti 2,20 idi; 0,38 puan üstünde geldi) (doğrulandı).
-  - Temmuz-kasım beş aylık enflasyon bu tahminle yüzde 9,51 (doğrulandı).
-  - Memur: enflasyon farkı yüzde 3,34 + toplu sözleşme yüzde 5 = yüzde 8,50. SSK / Bağ-Kur: altı aylık enflasyon yüzde 10,57; aralık için TCMB Piyasa Katılımcıları Anketi'ndeki yüzde 0,97 varsayıldı (doğrulandı).
-  - Başka anket: Finansal Kurumlar Birliği kasım tahmini yüzde 1,88 (yalnız arama özeti); JPMorgan kasım yıllık tahmini yüzde 30,1 (arşiv, 27 Kasım).
-  - Geçen yıl kasım (2025) aylık enflasyon yüzde 0,87 idi (arşiv; yalnız arama özeti): bu ayın 1,13'ü ondan yüksek olduğu için yıllık oran artıyor.
-  - (hesap) En düşük emekli aylığı 23.552 TL × 1,1057 = 26.041 TL (ek zam hariç; 23.552 TL arşivdeki 23 Kasım rakamı).
-  - Emekliye ek zam: 27 Kasım'da Beştepe'de Cevdet Yılmaz başkanlığında toplantı; basına yansıyan üç formül: taban aylığı ~30 bin TL, herkese refah payı, prim gününe göre kademeli zam; bütçede 700-800 milyar TL; resmî sonuç yok (yalnız arama özeti, kulis).
-  - Mevcut net asgari ücret 28.075 TL; Asgari Ücret Tespit Komisyonu'nun ilk toplantı tarihi açıklanmadı, tahmin 7-11 Aralık (yalnız arama özeti).
-- Kimsenin anlatmadığı taraf: Aylık enflasyon ekimdeki 2,58'in yarısından aza iniyor ama yıllık enflasyon yeniden 30'un üstüne çıkıyor; neden geçen yılın kasımındaki düşük rakamın (0,87) hesaptan çıkması. Yani "enflasyon düştü" başlığı ile "yıllık enflasyon arttı" başlığı aynı gün atılabilecek.
-- Kim kazanıyor / kim kaybediyor: Zam oranı kasım ve aralık rakamına bağlı; her 0,1 puanlık sapma 17 milyon emeklinin ve memurun ocak maaşını değiştirir.
-- İzleyicinin sorusu: Aylık enflasyon düşerken yıllık enflasyon neden artıyor, ocakta maaşım ne olacak?
-- Kaynaklar: https://www.memurlar.net/haber/1185411/kasim-enflasyon-beklentisi-aciklandi-memura-ocakta-yuzde-8-50-zam.html · https://www.memurlar.net/haber/1185368/emekliye-ek-zam-zirvesi-bugun-30-bin-tl-maas-ve-kademeli-zam-masada.html
+  - Hedeflenen hasılat 4.500.000.000 TL; mevcut çıkarılmış sermaye 201.000.000 TL; kayıtlı sermaye tavanı 2.000.000.000 TL; pay nominal değeri 1 kuruş (doğrulandı, borsagundem 27 Kasım 21.55).
+  - Mevcut ortakların yeni pay alma hakları tamamen kısıtlanacak; satışa Ak Yatırım aracılık edecek; pay fiyatı Borsa İstanbul'dan alınacak baz fiyat ve SPK kararına göre belirlenecek, henüz belli değil (doğrulandı).
+  - Gerekçe: "özkaynak yapısının güçlendirilmesi" (doğrulandı).
+  - Sabancı Holding yükümlülüğünü sermaye avansı vererek yerine getirecek (yalnız arama özeti).
+  - Teknosa'nın piyasa değeri kaynaklarda ~2,1-2,3 milyar TL, hisse 10,5-10,8 TL (yalnız arama özeti; tarih net değil). (hesap) 4,5 milyar / ~2,2 milyar = şirketin borsa değerinin yaklaşık iki katı para; çekimden önce 27 Kasım kapanışıyla doğrulanmalı.
+  - 3. çeyrek 2026 net zararı ~998 milyon TL (3Ç25: 300 milyon TL); dokuz aylık net zarar ~2,577 milyar TL (2025 aynı dönem 1,667 milyar TL); dokuz aylık ciro 73,7 milyar TL; net finansman gideri / satışlar yüzde 8,2 (yalnız arama özeti; İş Yatırım, YatırımX, Investing).
+  - Özkaynak ekside: 2. çeyrek sonunda −648 milyon TL (yalnız arama özeti). Karar gazetesi başlığı: "Teknosa 11 çeyrektir peş peşe zarar açıkladı" (yalnız başlık).
+  - Halka açıklık oranı yüzde 49,97 (yalnız arama özeti); Sabancı'nın tam payı doğrulanamadı.
+  - Ulaşılamadı: paramedya.com, borsatek.com, karar.com, yatirimx.com.tr, uzmanpara.milliyet.com.tr, arastirma.isyatirim.com.tr (ağ izni yok).
+- Kimsenin anlatmadığı taraf: Haberler "Sabancı'dan can suyu" diyor; küçük yatırımcı için asıl ayrıntı, mevcut ortakların yeni pay alma hakkının tamamen kısıtlanması. Yani borsadan Teknosa hissesi tutan kişi artırıma katılamıyor ve şirketteki payı küçülüyor (borsagundem; KAP açıklaması).
+- Kim kazanıyor / kim kaybediyor: Şirket borç ve faiz yükünü hafifletecek nakde kavuşuyor; küçük ortağın pay oranı sulanıyor; Sabancı zarar eden iştirakine 4,5 milyar TL bağlıyor.
+- İzleyicinin sorusu: Sabancı, zarar eden Teknosa'ya neden 4,5 milyar lira koyuyor, hisse sahibine ne olacak?
+- Kaynaklar: https://www.borsagundem.com.tr/holding-bagli-ortakligindan-tahsisli-artirim-karari · https://www.hisse.net/haber/borsada-gecen-haftanin-onemli-kap-bildirimleri-milyonluk-anlasmalar-109300
 
-## Wall Street bir haftada yüzde 6,7 toparlandı, Borsa İstanbul düştü
+## OpenAI, Apple'a karşı dava açtı
 - Kategori: dünya
-- Puan: 10/13 (isim 3, cep 2, tazelik 3, boşluk 1, açı 1)
-- Tarih / yer: 27 Kasım 2026 Cuma kapanışı, New York / İstanbul
-- Ne oldu: ABD borsaları Şükran Günü sonrasındaki yarım günlük seansı yükselişle kapattı; Nasdaq haftalık yüzde 6,68, S&P 500 yüzde 5,60, Dow Jones yüzde 5,46 arttı. BIST 100 cuma günü yüzde 2,18 yükselmesine rağmen haftayı yüzde 1,39 kayıpla bitirdi.
+- Puan: 9/13 (isim 3, cep 1, tazelik 3, boşluk 1, açı 1)
+- Tarih / yer: 27 Kasım 2026 (Türkiye'de haberler 28 Kasım), California Kuzey Bölge Mahkemesi, ABD
+- Ne oldu: OpenAI, Apple'ın temmuzda açtığı ticari sır davasına yanıt verirken karşı dava açtı. Apple'ı ticari sırlarını ele geçirmekle, ortak tedarikçileri OpenAI ile çalışmamaya yönlendirmekle ve geniş istihdam kısıtlamalarıyla mühendislere erişimini engellemekle suçluyor.
 - Detaylar ve rakamlar:
-  - Kapanışlar: S&P 500 7.297,49 (günlük +yüzde 1,60, haftalık +5,60, kasım −3,73); Nasdaq Bileşik 24.129,50 (+2,31 / +6,68 / −5,14); Dow Jones 50.774,94 (+1,18 / +5,46 / −1,92). Günlük değişim 25 Kasım kapanışına, kasım değişimi 30 Ekim kapanışına göre (doğrulandı, Endeks24 27 Kasım 21.27).
-  - Önceki hafta (20 Kasım) Nasdaq yüzde 10 düşmüş, 2020'den beri en kötü haftasını yaşamıştı (arşiv, 21 Kasım).
-  - Nvidia cuma +yüzde 0,80; hâlâ zirvesinin yaklaşık yüzde 40 altında; üç büyük endeks kasımda düzeltme bölgesine girmişti (yalnız arama özeti, Investing).
-  - BIST 100: 10.977,01 (+yüzde 2,18); gün içi 10.615,74 - 11.046,28; en çok işlem ASELS 13,43, AKBNK 13,42, YKBNK 11,01 milyar TL (doğrulandı, Bloomberg HT). Haftalık −yüzde 1,39; hafta içi en düşük 10.615,74, en yüksek 11.289,25 (doğrulandı, memurlar.net / AA 27 Kasım 18.47).
-  - Haftanın getirileri (Türkiye): gram altın +yüzde 2,37 (Kapalıçarşı satış 5.950 TL), çeyrek 10.123 TL (+1,08), cumhuriyet 40.191 TL (+0,78), dolar 50,7830 TL (+0,40), euro 55,6690 TL (+0,02); yatırım fonları −yüzde 1,93, emeklilik fonları −yüzde 2,32; kazandıran tek fon türü para piyasası fonları (+yüzde 0,4) (doğrulandı).
-  - Ons altın 3.630-3.662 dolar (kaynaklarda çelişkili); Bitcoin 59.547 dolar (doğrulandı, Bloomberg HT).
-  - Fed 8-9 Aralık'ta toplanıyor; piyasa faiz artırımını fiyatlıyor (arşiv: olasılık yüzde 98, 26 Kasım).
-- Kimsenin anlatmadığı taraf: Dünya borsaları haftayı güçlü toparlanmayla bitirirken Borsa İstanbul aynı haftayı ekside kapattı ve BES'te parası olan milyonlarca kişinin fonları bir haftada ortalama yüzde 2,32 eridi. ABD tarafında da toparlanma kasım kaybını silmedi: Nasdaq ay başına göre yüzde 5,14 aşağıda.
-- Kim kazanıyor / kim kaybediyor: Bu hafta altın ve para piyasası fonu tutan kazandı; hisse ağırlıklı fon ve BES tutan kaybetti.
-- İzleyicinin sorusu: Dünya borsaları toparlanırken Borsa İstanbul ve BES fonum neden düşüyor?
-- Kaynaklar: https://www.endeks24.com/wall-street-yarim-gunde-yukseldi-nasdaq-haftada-yuzde-6-68-artti · https://www.memurlar.net/haber/1185423/haftanin-en-cok-kazandiran-yatirim-araci-belli-oldu.html · https://www.bloomberght.com/piyasa-ozeti-27-kasim-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3795975
-
-## IMF: Türkiye'de faiz piyasanın beklediğinden yüksek kalmalı
-- Kategori: ana konu
-- Puan: 9/13 (isim 2, cep 2, tazelik 3, boşluk 1, açı 1)
-- Tarih / yer: 27 Kasım 2026 (IMF Madde IV heyeti sonuç bildirisi), Türkiye
-- Ne oldu: IMF heyeti, enflasyonu düşürmek için politika faizinin piyasa beklentilerinden daha sıkı olması gerektiğini, faiz indirimlerinin enflasyondaki kalıcı ilerlemeye bağlanmasını söyledi. 2027-2029 için milli gelirin yaklaşık yüzde 2'si kadar ek mali sıkılaştırma önerdi.
-- Detaylar ve rakamlar:
-  - Merkez Bankası rezervi 20 Kasım'da 142 milyar dolar; IMF'ye göre 2025 sonunun 42 milyar dolar altında (Endeks24 hesabı: 184 milyar dolardan yüzde 22,8 düşüş) (doğrulandı, Endeks24 28 Kasım 04.11).
-  - IMF tahminleri (Ekim 2026 Dünya Ekonomik Görünümü): büyüme 2026 yüzde 2,7, 2027 yüzde 3,6; yıl sonu enflasyon 2026 yüzde 29,9, 2027 yüzde 23,7 (doğrulandı).
-  - Enflasyon beklentileri ara hedeflerin üstündeyken yapılacak faiz indirimi enflasyon ataletini kalıcılaştırabilir uyarısı (yalnız arama özeti).
-  - Kredi büyüme sınırları nominal kredi talebi yavaşladıkça kademeli kaldırılabilir; daha esnek kur ancak dezenflasyonda net ilerlemeyle (doğrulandı).
-  - Fon krizi: 5 Ekim itibarıyla TEFAS'taki 1.036 fonun 585'inin bir aylık getirisi eksi; IMF daha güçlü gözetim istedi (doğrulandı).
-  - Bildiri 2026'yı "Orta Doğu çatışması kaynaklı dış ticaret şoku ve eylüldeki fon stresi" nedeniyle zor yıl sayıyor, bankacılık sistemini dayanıklı buluyor (yalnız arama özeti).
-  - Bağlam (arşiv): politika faizi yüzde 36; TCMB repo ihalelerine ara verdi, fonlama maliyeti yüzde 39; JPMorgan ilk indirimi marta erteledi; ihtiyaç kredisi faizi yüzde 60,01. TCMB kararı 10 Aralık.
-  - Bildiride asgari ücret ya da vergi önerisi haberde yok.
-- Kimsenin anlatmadığı taraf: Haberler "IMF faiz uyarısı" diyor; asıl cebe dokunan kısım mali tarafta: milli gelirin yüzde 2'si kadar ek sıkılaştırma, 2027-2029'da ya daha çok vergi ya daha az harcama demek. Aynı hafta hükûmet emekliye 700-800 milyar TL'lik ek zam paketini tartışıyor.
-- Kim kazanıyor / kim kaybediyor: Faiz yüksek kalırsa mevduat sahibi kazanır, kredi kullanan ve ev almak isteyen kaybeder.
-- İzleyicinin sorusu: Faiz ne zaman inecek, kredi ve mevduat faizi ne olacak?
-- Kaynaklar: https://www.endeks24.com/imf-heyeti-turkiye-de-faiz-yolu-piyasanin-beklediginden-daha-siki-olmali
-
-## İkitelli sanayisinde dükkânların yarısı boş, kiralar yüzde 20-30 düştü
-- Kategori: küçük detay
-- Puan: 8/13 (isim 2, cep 2, tazelik 2, boşluk 1, açı 1)
-- Tarih / yer: 27 Kasım 2026, İstanbul İkitelli OSB
-- Ne oldu: İkitelli OSB Yönetim Kurulu Başkanvekili Kazım Özeren'e göre bazı sanayi sitelerinde doluluk neredeyse yarı yarıya düştü, kiralar yüzde 20-30 geriledi.
-- Detaylar ve rakamlar:
-  - Kiralar iki yıl önce 30-40 bin TL iken 400-500 bin TL bandına çıkmıştı; şimdi yüzde 20-30 düşüş (doğrulandı, memurlar.net / Ekonomim 27 Kasım 20.06).
-  - Bir firmada çalışan sayısı son 2,5 yılda 70'ten 14'e indi (doğrulandı).
-  - En çok etkilenenler emek yoğun sektörler: ayakkabı ve tekstil; bölgede makine ve mobilya da var.
-  - Özeren: pandemi dönemindeki talep kalıcı başarıya dönüşmedi; firmalar marka ve Ar-Ge yerine fiziki büyümeye yatırım yaptı; istihdam ve prim desteği istiyor.
-  - Ulusal bağlam (arşiv / arama özeti): İSO imalat PMI ekimde 47,3, 31 aydır 50'nin altında; üç ayda 1.373 imalat işletmesi kapandı; 3. çeyrekte sanayide 133 bin iş kaybı. Kasım PMI 1 Aralık'ta.
-  - Tek bölge, tek yetkili beyanı; resmî istatistik değil.
-- Kimsenin anlatmadığı taraf: Sanayi dükkânı kirası iki yılda 10 kattan fazla artıp şimdi geri çekiliyor; kira düşüşü ucuzlama değil, kiracı kalmamasının sonucu.
-- Kim kazanıyor / kim kaybediyor: Dükkân sahibi boş kalan yer ve düşen kirayla, işçi kapanan atölyeyle kaybediyor.
-- İzleyicinin sorusu: Sanayi siteleri neden boşalıyor?
-- Kaynaklar: https://www.memurlar.net/haber/1185359/sanayide-daralma-istihdami-vurdu-bos-dukkan-sayisi-artiyor.html · https://www.ekonomigazetesi.com/sehirler/durgunluk-ikitellide-kiralari-yuzde-30-asagi-cekti-93207
+  - Apple 10 Temmuz 2026'da OpenAI'a, iştiraki io Products'a ve eski çalışanları Chang Liu ile Tang Yew Tan'a dava açmıştı; iddia: Apple'ın ürün tasarımı, üretim süreci ve tedarik zinciri sırlarının OpenAI'ın tüketici donanımı çalışmalarında kullanılması. Apple'a göre OpenAI'ın donanım stratejisi "baştan aşağı çalıntı ticari sırlara dayanıyor" (doğrulandı, AA 28 Kasım).
+  - OpenAI'ın iddiası: Aralık 2025'te OpenAI'da işe başlayan eski bir Apple çalışanı, ayrılmadan önce çok sayıda gizli belgeyi kişisel e-postasına ve telefonuna gönderdi, haziranda Apple'a döndü, temmuzda Apple'ın Asya-Pasifik operasyonlarındaki üst düzey yöneticilere OpenAI'ın gizli donanım çalışmalarını ve piyasaya çıkmamış ürün planlarını sundu (doğrulandı, AA; iddia).
+  - Yanıt on iki karşı talep içeriyor (yalnız arama özeti).
+  - Apple, Reuters'a suçlamaları reddetti; karşı davanın temmuzdaki davadan dikkat dağıtmayı amaçladığını söyledi. OpenAI iç soruşturmada Apple'a ait gizli bilgiye rastlamadığını açıklamıştı (yalnız arama özeti).
+  - Tang Tan Apple'da 24 yıl çalıştı, iPhone ve Apple Watch tasarımında üst düzey yöneticiydi; sonra OpenAI'ın satın aldığı io girişiminin kuruluşunda yer aldı (yalnız arama özeti).
+  - Apple hissesi cuma günü yüzde 0,83 artışla 358,54 dolar (yalnız arama özeti); piyasa tepkisi sınırlı.
+  - Aynı gün başka dünya başlıkları (Telegram'a girmedi): Tesla hissesi cuma günü ~yüzde 4,9 artışla ~398,7 dolar; Alman Kartel Ofisi Tesla'nın robot tahrik parçaları üreten EMAG'ı satın alma başvurusunu yayımladı, AB üyeleri 15 Aralık'ta Tesla'nın destekli sürüş sistemini oylayabilir (yalnız arama özeti). ABD'de Black Friday çevrim içi satışları 18.30'a kadar 9,7 milyar dolar (+yüzde 12,8), gün sonu beklentisi 13,0-13,4 milyar dolar; 2025 rekoru 11,8 milyar dolar (yalnız arama özeti, Adobe; kesin gün sonu rakamı bulunamadı).
+- Kimsenin anlatmadığı taraf: Haberler "ticari sır davası" diyor; kavganın konusu yapay zekâ yazılımı değil, cihaz. iPhone'un içinde ChatGPT'yi sunan iki ortak, OpenAI'ın kendi tüketici cihazı yüzünden mahkemelik oldu; iPhone'u tasarlayan ekipten Tang Tan şimdi karşı tarafta (AA; arama özeti).
+- Kim kazanıyor / kim kaybediyor: Dava sonuçlanana kadar OpenAI'ın cihazı için Apple'ın da kullandığı tedarikçilere erişimi tartışmalı; kazanan henüz yok.
+- İzleyicinin sorusu: iPhone'da ChatGPT kullanan Apple ile OpenAI neden mahkemelik oldu, OpenAI telefon mu yapıyor?
+- Kaynaklar: https://www.aa.com.tr/tr/ekonomi/openai-ticari-sirlarini-ele-gecirmekle-sucladigi-applea-karsi-dava-acti/4140988 · https://www.cumhuriyet.com.tr/bilim-teknoloji/openai-harekete-gecti-apple-a-ticari-sir-davasi-2560107
 
 ## Telegram'a girmeyen notlar
-- Rekabet Kurumu otomotiv sektör incelemesi ön raporu (27 Kasım): inceleme 19 Ocak 2022'de başladı; sıfır ve ikinci el satış, çevrim içi satış ve açık artırma platformları, bayilik / acente modeli, yetkili ve bağımsız servis ilişkisi, garanti, araç verisine erişim, yedek parça, elektrikli araç ve şarj ağı başlıkları var; görüşler 27 Aralık'a kadar, ocakta çalıştay. Haberlerde rakam ya da somut bulgu yok (doğrulandı, memurlar.net 18.38). Raporun kendisi açılıp somut bulgu (ör. yetkili servis - bağımsız servis fiyat farkı) çıkarılırsa güçlü aday olur – https://www.memurlar.net/haber/1185422/otomotiv-sektorunde-rekabet-mercek-altinda-on-rapor-erisime-acildi.html
-- Batum boykotu: Batum'daki Beşiktaş maçında taraftara polis müdahalesi iddiasının ardından Gözdem Burak Turizm tüm Gürcistan turlarını iptal etti, Gezi Trabzon Turizm Batum turlarını durdurdu, Anadolu PSM Batum konserlerini sonlandırdı, Viyana merkezli Rota Travel turları iptal etti; Rize TSO Başkanı Ahmet Arif Mete 4-6 Aralık'taki Batum fuarına katılmayacaklarını açıkladı. Gürcistan İçişleri: taraftarlar uyarılara uymadı. İptal edilen tur sayısı ve turist rakamı yok (doğrulandı, memurlar.net / Yeni Şafak 28 Kasım 08.12). Spor kökenli; para etkisi şimdilik küçük – https://www.memurlar.net/haber/1185469/batum-da-turizm-boykotu-buyuyor-turlar-iptal-edildi.html
-- Resmî Gazete (28 Kasım, sayı 33444): konaklama vergisinde yüzde 1'lik oran 2027 sonuna kadar uzatıldı (12059 sayılı karar; yalnız arama özeti, Endeks24); Fintlix Elektronik Para ve Ödeme Hizmetleri'nin faaliyet izni iptal edildi (doğrulandı, Bloomberg HT listesi; ayrıntı yok); EPDK'nın 26 Kasım tarihli 15074 ve 15075 sayılı kararları (konusu açılamadı); kamu kadro değişiklikleri; Türk Kızılay Kanunu – https://www.bloomberght.com/resmi-gazete-de-bugun-28112026-3795990
-- Aralıkta elektrik ve doğal gaz konut tarifesinde zam beklenmiyor; EPDK kasımdaki son toplantısında tarife değiştirmedi (yalnız arama özeti, yerel siteler).
-- 2027 bütçesi TBMM Plan ve Bütçe Komisyonu'nda kabul edildi (27 Kasım 21.22); Genel Kurul görüşmeleri 7-20 Aralık (arşiv).
-- TÜİK ekonomik güven endeksi kasımda 98,4 (ekim 97,3); tüketici güveni 86,8; inşaat −yüzde 3,8 (arşiv, dün).
-- BİK resmî ilan fiyatlarına zam, 1 Ocak 2027'de yürürlükte; üç ilde tefecilik soruşturmasında 16 tutuklama; 3 ilde 1,75 milyar TL'lik yasa dışı bahis operasyonu; "ömür boyu garanti" vaadini kanıtlayamayan firmaya ceza (yalnız memurlar.net başlıkları).
-- AYM, Sermaye Piyasası Kanunu'ndaki iki disiplin yetkisini iptal etti (yalnız başlık, 27 Kasım 17.07).
-- X'te nedeni bulunamayanlar: "ING Bank", "TurkHalki Fakirlestiriliyor", "Bütçe Var Hizmet Yok", "Mehmet Şimşek" (15,1 bin gönderi). Gece #Vodafone, #Turkcell, #turktelekom etiketleri Bolu Yedigöller'de kaybolan çocuklarla aynı saatlerde listedeydi; para haberi bulunamadı.
-- Ulaşılamayan siteler (ağ izni yok): collector.com.tr, tgrthaber.com, istanbulticaretgazetesi.com, tr.investing.com. YouTube RSS ilk denemede 503 verdi, ikinci denemede çalıştı.
+- Altın: gram altın haftayı kaynaklara göre yüzde 4-4,16 artışla kapattı (sabah bülteninde Kapalıçarşı bazlı +yüzde 2,37 yazılmıştı; çelişkili). Ons hafta içinde 3.426 dolara kadar düşüp cuma ~3.654 dolar; serbest piyasada gram ~5.964 TL, Kapalıçarşı fiziki 6.143 TL (yalnız arama özeti). Cuma toparlanmasının gerekçesi: ABD tatili nedeniyle düşük hacim ve teknoloji hisselerindeki satışın hız kesmesi.
+- Asgari ücret: Komisyonun ilk toplantı tarihi hâlâ açıklanmadı; Türk-İş'in katılıp katılmayacağı belirsiz; geçen yıl 2026 ücreti 23 Aralık'ta yüzde 27 zamla açıklanmıştı (yalnız arama özeti).
+- Emekliye ek zam: bugün yeni resmî açıklama yok; Yılmaz seyyanen zam ile refah payının birlikte mi ayrı mı olacağının teknik olarak incelendiğini söyledi (yalnız arama özeti, tarih net değil).
+- Akaryakıt: pompada değişiklik yok; 1 Aralık beklentisi aynı (benzin ~+4,15, motorin ~+3,60 TL). OPEC+ yarın (29 Kasım Pazar) toplanıyor.
+- Resmî Gazete (28 Kasım): konaklama vergisinde yüzde 1 oranı 31 Aralık 2027'ye uzatıldı (12059 sayılı karar; oran 1 Mayıs 2026'da yüzde 2'den 1'e inmişti); Özelleştirme İdaresi'nin 12070-12074 sayılı beş kararı; Fintlix Elektronik Para'nın izni iptal (yalnız arama özeti).
+- KAP (27 Kasım): Sekuro Plastik'te yüzde 27,18'lik payın Bulls Girişim Sermayesi'ne devri sözleşmesi fesih protokolüyle sona erdi; Tümosan 2025 için kâr payı dağıtmayacak (yalnız arama özeti).
+- Batum boykotu büyüyor: Trabzon, Rize, Zonguldak, Kayseri, Karabük'ten tur şirketleri iptal etti; X'te "Batum Havalimanı" trend, havalimanıyla ilgili para haberi bulunamadı.
+- X'te nedeni bulunamayanlar: #EmekliyiBölüpÇarpmayın, #5000KısmiParamparça, #StajyerçıraküretimdeTerDöktü (staj ve çıraklık sigortası mağdurlarının süregelen etiketi). #UsameErdoganArastirilsin ve #HasanDoganArastirilsin: fon tartışmasının siyasi uzantısı (Üsame Erdoğan'ın 1000 Yatırımlar Holding'de yüzde 18,37 payı ve Bulls Yatırım'ın halka arz ettiği BinBin iddiası ekimden; Fatih Altaylı'nın 24 Kasım tarihli "Fon üzerinden iç hesaplaşma" yazısı); bugüne ait resmî gelişme yok, parti tartışması olduğu için Telegram'a alınmadı.
 
 ## Süren hikâye gelişmeleri (bugün)
-- Akaryakıtta kademeli ÖTV – 12/13 (isim 3, cep 3, tazelik 3, boşluk 1, açı 2): yukarıda ana konu olarak yazıldı.
-- Tasfiye edilen fonlar, ara ödemeler ve Tera – 9/13 (isim 2, cep 2, tazelik 3, boşluk 1, açı 1): İletişim Başkanlığı / Fon Koordinasyon Kurulu 27 Kasım 20.30 sularında ara ödeme sürecinin tamamlandığını açıkladı. 131 fonun 122'sinde 455.758 yatırımcıya toplam 199,55 milyar TL ödendi (26 Kasım'da hedef 199,25 milyar denmişti). Olağan tasfiye: 64.506 yatırımcıya 78,4 milyar TL (65,8 nakdi + 12,6 ayni), 97 fonda alacakların tamamı karşılandı. Olağanüstü tasfiye: 415.955 yatırımcıya 121,15 milyar TL (117,55 nakdi + 3,6 ayni), 34 fonun 25'inde ödemeler bitti, 369.837 yatırımcı net tutarının tamamını aldı. Kaynak: tasfiye edilen şirketlerin varlıkları ve TMSF iade hesaplarındaki ~47,3 milyar TL; kamu kaynağı yok. Kalan 9 fonda varlıklar nakde çevrildikçe pay oranında ödeme (doğrulandı, Endeks24 20.34). Not: iki alt toplamın yatırımcı sayısı (480.461) genel toplamdan (455.758) büyük; iki grupta da yer alanlar olabilir, açıklama yok. X'te #AsrinSoygunuVatanHainligidir (skor 437, 9 saat), #AsrinSoygunuVatanHainligi (372, 9 saat), #DoesMSCIseeHeistVictims (284), #PPFGundemdenDusmeyecek (283, 6 saat), #TurkeyFundVictimsCallForMSCI (7 saat), "FonStopajlari Hemeniade" (25,5 bin gönderi), "1Aralikta TBMMye Gidiyoruz" (34,7 bin), "FonMagdurlari 1AraliktaTBMMde" (27,8 bin). Kaynaklar: https://www.endeks24.com/fon-kurulu-olagan-tasfiyede-64-506-yatirimciya-78-4-milyar-lira-odendi · https://www.ntv.com.tr/turkiye/fonda-ara-odeme-sureci-tamamlandi-1752900 · https://getdaytrends.com/turkey/
-- Fon soruşturması – 8/13 (isim 2, cep 1, tazelik 3, boşluk 1, açı 1): SPK'nın 27 Kasım bülteni: 106 gerçek kişi hakkında suç duyurusu, 107 gerçek ve 9 tüzel kişiye işlem yasağı, 49 kişinin lisansı iptal, bir bankanın sermaye piyasası faaliyetleri durduruldu (adı haberde yok), 3 gerçek ve 7 tüzel kişiye toplam 55.345.053 TL idari para cezası (doğrulandı, memurlar.net 28 Kasım 07.10). Dağılım (yalnız arama özeti): Skyalp Finansal Teknolojiler 14, Pasifik Eurasia Lojistik 20, Birleşim Grup Enerji 58, PEKGY 26, Tera Yatırım 49 kişi; Paribu Yatırım'a geniş yetkili aracı kurum onayı. TMSF iki finans şirketine daha kayyum atandı (memurlar.net başlığı 27 Kasım 20.52; arama özetinde yalnız Ak Faktoring adı geçiyor). Yeni gözaltı / tutuklama haberi bulunamadı. Kaynaklar: https://www.memurlar.net/haber/1185460/spk-den-106-kisi-hakkinda-suc-duyurusu-karari.html
+- Tasfiye edilen fonlar, ara ödemeler ve Tera – 10/13 (isim 2, cep 2, tazelik 3, boşluk 2, açı 1): 26 fonun 30 Kasım'da yeniden açılması yukarıda ana konu olarak yazıldı. X'te #PPFHemenEksiksizTasfiye ve #FonStopajlariKanunlaVerilsin 15.00 sularında anlık 1. ve 2. sırada; FatmaBetulAnaParaFaiziyleAldi 16,8 bin gönderi; 24 saatlik listede #AsrinSoygunuVatanHainligidir skor 418 (9 saat), #AsrinSoygunuVatanHainligi 372 (9 saat), #TurkeyFundVictimsCallForMSCI 266 (7 saat). Talepler: fonlardan kesilen stopajın yasayla iadesi, olağanüstü tasfiyedeki kalan fonların eksiksiz tasfiyesi. "FatmaBetul" etiketinin dayanağı: eski bakanın anaparasını ve mevduat faizini aldığı iddiası (Şamil Tayyar: 163 milyon TL anaparaya 147 milyon TL faiz; Sayan Kaya: anapara dışındaki 2 milyar TL'den fazlasını iade ettim, faiz almadım; iddia, yalnız arama özeti). Kaynaklar: https://www.bloomberght.com/spk-dan-26-yatirim-fonuna-yeniden-islem-izni-3795989 · https://getdaytrends.com/turkey/ · https://trends24.in/turkey/
+- Fon soruşturması – 9/13 (isim 2, cep 1, tazelik 3, boşluk 1, açı 2): Tutuklu Pusula Holding Yönetim Kurulu Başkanı Serdar Turhan, İngiltere'de dondurulan 29,2 milyon sterlinin Türkiye'ye getirilmesi için savcılığa başvurdu, avukatına vekâlet verdi; kabul edilirse yaklaşık 2 milyar TL tasfiye fonuna devredilecek. MASAK'a göre Turhan 10 Temmuz-17 Ağustos 2026 arasında beş işlemle, "Capital Injection" açıklamasıyla toplam 2,55 milyar TL'yi Londra merkezli PSL Asset Management Limited'e aktarmıştı. Dondurulan hesaplar: PSL Asset Management (Barclays) 9 milyon sterlin, PSL Capital Limited 20.236.285 sterlin; ikisinin de tek ortağı Pusula Finans Holding (doğrulandı, Cumhuriyet 28 Kasım 15.48; haber Yeni Şafak'a dayanıyor). (hesap) Giden 2,55 milyar TL'ye karşı dönmesi beklenen ~2 milyar TL; fark ~550 milyon TL. Toplam bilanço değişmedi: 638 şüpheli, 138 tutuklu, 300 adli kontrol, 49 yakalama kararı; yurt dışında 13 milyar TL donduruldu. Kaynak: https://www.cumhuriyet.com.tr/turkiye/fon-sorusturmasinda-kritik-hamle-ingiltere-de-dondurulan-29-2-milyon-sterlin-icin-basvuru-yapildi-2560193
+- Akaryakıtta kademeli ÖTV: sabahtan bu yana yeni gelişme yok.
 
 ## Video adayları (yalnız arşivde, Telegram'a gitmez)
-1) Benzin ÖTV'si (12/13)
+1) Benzin ÖTV'si (12/13; sabah adayı, değişmedi)
 - Başlık taslağı: Petrol düştü, benzin salı günü neden zamlanıyor?
 - İlk cümle taslağı: Salı sabahı benzinin litresi 4 lira 15 kuruş, motorinin litresi 3 lira 60 kuruş pahalanacak; ama bu zammı petrol değil, takvim yapıyor.
-- Neden bugün: Zam 1 Aralık Salı; video pazar ya da pazartesi çıkarsa "depoyu ne zaman doldurayım" sorusuna da cevap verir. Hafta sonu bülteninde "yürürlüğe giren" kuralına uyuyor.
-- Takip değeri: Yüksek; izleyiciye pompadaki fiyatın ne kadarının vergi olduğunu ve kademeli ÖTV takvimini öğretiyor, yalnız merak değil. Kanalın akaryakıt videosu son 30 günde yok (RSS'teki son 15 videoda yok).
-2) Kasım enflasyonu ve ocak zammı (11/13)
+- Neden bugün: Zam 1 Aralık Salı; pazar ya da pazartesi çıkarsa "depoyu ne zaman doldurayım" sorusuna cevap verir. Yarınki OPEC+ kararı videoya son dakika cümlesi olarak eklenebilir.
+- Takip değeri: Yüksek; pompadaki fiyatın ne kadarının vergi olduğunu ve kademeli ÖTV takvimini öğretiyor.
+2) Kasım enflasyonu ve ocak zammı (11/13; sabah adayı, değişmedi)
 - Başlık taslağı: Enflasyon düşüyor, yıllık enflasyon neden artıyor?
 - İlk cümle taslağı: Perşembe günü açıklanacak kasım enflasyonu için beklenti yüzde 1,13; ekimin yarısından az, ama yıllık enflasyon yine 30'un üstüne çıkacak.
-- Neden bugün: Veri 3 Aralık Perşembe 10.00'da; video çarşamba akşamı ya da perşembe sabahı hazır olursa en sıcak anında çıkar. Emekli ve memur zammı doğrudan buna bağlı.
-- Takip değeri: Yüksek; "baz etkisi"ni tek örnekle öğretiyor ve izleyici kendi ocak maaşını hesaplayabiliyor. Rakip Melda Yücel Kocaalp aynı konuyu 27 Kasım'da "kim ne kadar zam alacak" açısıyla işledi (34 bin); "aylık düşerken yıllık neden artıyor" açısı boş.
-3) Dünya borsaları ve BES (dünya, 10/13)
-- Başlık taslağı: Wall Street toparlandı, BES fonun neden eridi?
-- İlk cümle taslağı: Amerikan borsası bu hafta yüzde 6,7 yükseldi; aynı hafta Türkiye'de emeklilik fonları yüzde 2,3 kaybetti.
-- Neden bugün: Haftalık kapanış rakamları dün akşam çıktı; 8-9 Aralık Fed ve 10 Aralık TCMB kararları önümüzdeki haftanın gündemi.
-- Takip değeri: Orta; BES'te parası olan izleyiciye fonunun neye bağlı olduğunu öğretirse işe yarar, yalnız "borsa şöyle oldu" derse merakta kalır.
-- Yedek: haber şart değil – "İkitelli'de dükkân kirası 30 binden 500 bine çıktı, şimdi neden boş?" (İstanbul'un en bilinen sanayi bölgesi; iki yılda 10 kattan fazla artan kira ve boşalan dükkânlar; bizim kanalda son 30 günde işlenmedi). Alternatif yedek: "Türkiye neden bu kadar çok zeytinyağı üretip az kazanıyor" rakipte 1,31 milyon izlendi; aynı kalıpla "Türkiye fındığın yüzde 70'ini üretiyor, fiyatı neden başkası belirliyor?" denenebilir (rakamlar çekimden önce doğrulanmalı).
+- Neden bugün: Veri 3 Aralık Perşembe 10.00'da; çarşamba akşamı hazır olursa en sıcak anında çıkar.
+- Takip değeri: Yüksek; baz etkisini tek örnekle öğretiyor, izleyici ocak maaşını hesaplayabiliyor.
+3) Teknosa (10/13; yeni)
+- Başlık taslağı: Sabancı, Teknosa'ya neden 4,5 milyar koyuyor?
+- İlk cümle taslağı: Borsadaki değeri 2 milyar lira dolayında olan Teknosa'ya, sahibi Sabancı tek seferde 4,5 milyar lira koyuyor. (piyasa değeri çekimden önce doğrulanmalı)
+- Neden bugün: Karar cuma akşamı açıklandı; pazartesi hisse ilk kez bu haberle işlem görecek. Herkesin girdiği bir mağaza, yüksek faizin perakendeciye ne yaptığının somut örneği.
+- Takip değeri: Yüksek; "tahsisli sermaye artırımı küçük ortağa ne yapar" sorusunu tanıdık bir markayla öğretiyor. Rakiplerde yok.
+4) Dünya adayı – OpenAI ile Apple (9/13; yeni)
+- Başlık taslağı: Apple ile ChatGPT neden mahkemelik oldu?
+- İlk cümle taslağı: iPhone'un içine ChatGPT'yi koyan Apple ile ChatGPT'nin sahibi OpenAI artık birbirini hırsızlıkla suçluyor; çünkü OpenAI kendi cihazını yapıyor.
+- Neden bugün: Karşı dava 27 Kasım'da açıldı, Türkiye'de bugün haber oldu.
+- Takip değeri: Orta; merak yüksek ama izleyicinin cebine doğrudan bir şey öğretmiyor. "Telefonundaki yapay zekâ kimin?" köprüsü kurulursa güçlenir. Alternatif dünya adayı sabahki "Wall Street toparlandı, BES fonun neden eridi?" (10/13) hâlâ geçerli ve cebe daha yakın.
+- Not: 26 fonun yeniden açılması (10/13) pazartesi günü ilk işlem verisi (çıkış tutarı, fiyatlar) gelince aday olur; bugün rakam yok.
+- Yedek: haber şart değil – "Türkiye fındığın yüzde 70'ini üretiyor, fiyatı neden başkası belirliyor?" (rakipte "Türkiye neden daha çok zeytinyağı üretip az kazanıyor" 1,47 milyon izlendi; fındık bizim kanalda son 30 günde işlenmedi; rakamlar çekimden önce doğrulanmalı).
 
 ## Rakip radarı
-Son 48 saat (26 Kasım 08.45 TSİ sonrası; saatler TSİ):
-- Abdulkadir Genç: 26 Kasım 20.50 ve 21.06 – "Türkiye neden daha çok zeytinyağı üretip Yunanistan'dan daha az kazanıyor?" – 1.312.737 izlenme (x2 yükleme; diğeri 46.773)
-- Yatırım 101: 26 Kasım 11.01 – "Her Geçen Gün Fakirleşiyoruz!" – 20.290
-- Melda Yücel Kocaalp: 27 Kasım 12.42 – "Dolar hangi ay 60 TL olabilir? Alman CommerzBank raporladı" – 16.131; 27 Kasım 14.38 – "Yüksek prime yüksek zam mı? Vatandaşlık maaşı? 2027'de kim ne kadar zam alacak?" – 34.223; 27 Kasım 21.14 – "Enflasyon karşısında zam beklentisi geride mi kaldı?" – 4.352
-- BİZ: 26 Kasım 17.15 – "1982'de en büyük banker bir sabah kayboldu" – 1.067; 27 Kasım 12.00 – "Maaş açlık sınırının altında, kafeler neden dolu? Üç gizli cüzdan" – 2.692; 27 Kasım 17.15 – "Faizi indirdik, artırdık… (Ağa ile maraba)" – 1.005
-Rakipler emekli zammını ve dolar tahminini işledi; haber kancası olmayan "Türkiye neden… az kazanıyor" kalıbı yine en çok izlenen oldu (1,31 milyon). 1 Aralık akaryakıt ÖTV zammını, IMF bildirisini ve fon ödemelerinin kapanışını kimse işlemedi. Bizim son üç video (tarih hikâyesi, kavram, benzetme) 1-2,7 bin bandında kaldı; son 10 günün en iyisi isimli kişi videosu (Kavcıoğlu, 19 bin).
+Bugün (28 Kasım; saatler TSİ):
+- Yatırım 101: 15.06 – "Güney Kore Türkiye'yi Nasıl Geçti?" – 770 (yeni yüklendi)
+- BİZ: 11.30 – "Bankaları denetleyecek başkanın özgeçmişinde neden banka denetimi yok? #shorts" – 914; 12.00 – "Erzincan'dan Amerika'ya: Yoğurtla gelen milyar dolarlık servet" – 601
+- Abdulkadir Genç ve Melda Yücel Kocaalp: bugün yeni video yok.
+Sabahki videoların güncel izlenmesi:
+- Abdulkadir Genç: 26 Kasım – "Türkiye neden daha çok zeytinyağı üretip Yunanistan'dan daha az kazanıyor?" – 1.474.989 (sabah 1.312.737; x2 yükleme, diğeri 50.004)
+- Yatırım 101: 26 Kasım – "Her Geçen Gün Fakirleşiyoruz!" – 21.180
+- Melda Yücel Kocaalp: 27 Kasım – "Yüksek prime yüksek zam mı?…" – 38.487; "Dolar hangi ay 60 TL olabilir?" – 18.993; "Enflasyon karşısında zam beklentisi geride mi kaldı?" – 6.066
+- BİZ: 27 Kasım – "Maaş açlık sınırının altında, kafeler neden dolu?" – 3.411; "Faizi indirdik, artırdık… (Ağa ile maraba)" – 1.089
+Bugün rakiplerden yalnız Yatırım 101 yükledi ve haber değil, ülke karşılaştırması işledi. Teknosa'ya 4,5 milyar liralık sermaye, 26 fonun yeniden açılması, 1 Aralık ÖTV zammı ve OpenAI-Apple davası rakiplerde yok.
 
-## Takvim
-- 29 Kasım Pazar – OPEC+ toplantısı (2027 üretim politikası; kotaların korunması bekleniyor)
-- 30 Kasım Pazartesi – Emlak vergisi ikinci taksitinde son gün; 1 Aralık ÖTV rakamlarının kesinleşmesi bekleniyor; Ford Otosan temettü ödemesi
-- 1 Aralık Salı 10.00 – TÜİK üçüncü çeyrek büyüme (beklenti yıllık yüzde 2,7, çeyreklik yüzde 0,5; ikinci çeyrek yıllık 2,3, çeyreklik 1,1; yalnız arama özeti, AA Finans / Matriks / CNBC-e anketleri); akaryakıtta ÖTV artışı (benzin ~+4,15, motorin ~+3,60 TL); kredi kartı azami faizinde indirim (referans oran yüzde 3,11 → 2,94, arşiv); İSO imalat PMI ve İTO İstanbul enflasyonu (olağan takvim); fon mağdurlarının TBMM önü çağrısı
-- 3 Aralık Perşembe 10.00 – Kasım enflasyonu
-- 4-6 Aralık – Batum'daki ticaret fuarı (Rize TSO katılmıyor)
-- 7 günün dışında: 7-20 Aralık bütçe Genel Kurul görüşmeleri · 8-9 Aralık Fed · 10 Aralık TCMB faiz kararı (politika faizi yüzde 36) · aralık içinde Asgari Ücret Tespit Komisyonu (tarih açıklanmadı; tahmin 7-11 Aralık) · 27 Aralık Rekabet Kurumu otomotiv raporuna görüş için son gün
-- Açıklanınca bakılacak rakamlar (3 Aralık, kasım enflasyonu): ekim aylık yüzde 2,58, yıllık yüzde 29,77; geçen yılın kasımı aylık yüzde 0,87; beklenti AA Finans aylık yüzde 1,13 (0,80-1,80), yıllık yüzde 30,10, yıl sonu yüzde 29,94; Matriks aylık 1,10; FKB 1,88. Bu rakama bağlı ödemeler: aralık kira artış tavanı (12 aylık ortalama TÜFE; kasım tavanı yüzde 31,23), memur ve emekli ocak zammının beş aylık birikimi (beklentiyle yüzde 9,51; memur 8,50, SSK / Bağ-Kur 10,57), 2027 asgari ücret pazarlığı, 10 Aralık faiz kararı.
-- Açıklanınca bakılacak rakamlar (1 Aralık, büyüme): beklenti yıllık yüzde 2,7; ikinci çeyrek 2,3; IMF 2026 tahmini 2,7; sanayi 31 aydır daralıyor (PMI), 3. çeyrekte sanayide 133 bin iş kaybı (arşiv).
+## Bu akşam
+Para ile ilgili, saati belli bir karar ya da veri yok. (Erdoğan 16.00'da Dolmabahçe'de Yunanistan Cumhurbaşkanı Tasulas ile görüşüyor; ekonomi başlığı açıklanmadı.) Yarın: 29 Kasım Pazar OPEC+ toplantısı. Pazartesi: 26 fon yeniden açılıyor, emlak vergisi ikinci taksitinde son gün. Salı: akaryakıt ÖTV zammı, üçüncü çeyrek büyüme.
