@@ -1,181 +1,139 @@
-# Para Ne Diyor? – 30 Kasım 2026 Pazartesi Sabah Bülteni
-Hazırlanma: 30 Kasım 2026 08.51 TSİ
+# Para Ne Diyor? – 30 Kasım 2026 Pazartesi Öğleden Sonra Bülteni
+Hazırlanma: 30 Kasım 2026 16.10 TSİ
 
-Not: Bu oturumda sondakika.com, yeniasir.com.tr, cumhuriyet.com.tr, finimize.com, ekoturk.com, nefes.com.tr, numedya24.tv ve ensonhaber.com açılamadı (ağ izni yok); ekonomim.com, dunya.com ve gazeteoksijen.com 403 verdi. Bu sitelerden gelen rakamlar "(yalnız arama özeti)" diye işaretlendi. Bülten saatinde TÜİK'in 10.00 verileri ve 14.00'teki yayın ihalesi henüz gerçekleşmemişti; bu dosyada sonuçları YOK. Metin yazılmadan önce ikisine de bakılmalı.
+Not: Bu oturumda hurriyet.com.tr, fanatik.com.tr, haberler.com, ekonomist.com.tr, takvim.com.tr, capital.com.tr ve enerjigunlugu.net açılamadı (ağ izni yok). Bu sitelerden gelen rakamlar "(yalnız arama özeti)" diye işaretlendi. Süper Lig yayın ihalesi bülten saatinde SONUÇLANMAMIŞTI; bu dosyada kazanan ve bedel YOK. Metin yazılmadan önce sonuca mutlaka bakılmalı.
 
-## Benzin ve motorine zam bu gece yarısı (süren hikâye)
-- Kategori: ana konu (süren hikâye: Akaryakıtta kademeli ÖTV)
-- Puan: 12/13 (isim 3, cep 3, tazelik 3, boşluk 1, açı 2)
-- Tarih / yer: 30 Kasım 2026; zam 1 Aralık 2026 Salı 00.01, Türkiye geneli
-- Ne oldu: Sektör kaynaklarına göre 1 Aralık'ta ÖTV artışı nedeniyle benzine yaklaşık 4,15, motorine yaklaşık 3,60 TL zam bekleniyor. Resmî düzenleme ve dağıtıcı fiyat listeleri bülten saatinde yayımlanmamıştı. Hafta sonu pompa fiyatları değişmedi.
+## GÜNCELLEME: Süper Lig yayın ihalesinde altı adaydan üçü kaldı, sonuç yok
+- Kategori: güncelleme
+- Puan: 11/13 (isim 3, cep 2, tazelik 3, boşluk 1, açı 2)
+- Tarih / yer: 30 Kasım 2026 Pazartesi 14.00'ten itibaren, Riva (İstanbul), TFF Hasan Doğan Milli Takımlar Kamp ve Eğitim Tesisleri
+- Ne oldu: Süper Lig ve 1. Lig'in 2027-2028'den başlayan beş sezonluk yayın hakları için ihale 14.00'te başladı. Şartname alan altı kuruluştan yalnız üçü katıldı: Digiturk (beIN Sports), Turkcell (TV+) ve Türk Telekom (Tivibu). İlk teklifler kapalı zarfla verildi; TFF Başkanı İbrahim Hacıosmanoğlu önce 15 dakika, sonra 30 dakika ara verdi, ara 1 saat 40 dakikayı aştı ve komisyon 16.00'da salona döndü. Sözcü'nün canlı sayfasının 16.03 güncellemesinde kazanan, bedel ve teklif tutarları yoktu.
 - Detaylar ve rakamlar:
-  - Beklenen zam: benzin +4,15 TL, motorin +3,60 TL (doğrulandı, Habertürk 30 Kasım 00.56). Bir kaynakta benzin +4,11 TL (Cahit Saraçoğlu; yalnız arama özeti).
-  - Güncel fiyatlar (29 Kasım): İstanbul Avrupa benzin 68,40, motorin 84,60, LPG 50,70; İstanbul Anadolu 68,30 / 84,50 / 50,10; Ankara 69,40 / 85,70 / 50,79; İzmir 69,70 / 86,00 / 50,70 TL (doğrulandı, Habertürk).
-  - (hesap) İstanbul Avrupa: 68,40 + 4,15 = 72,55 TL benzin; 84,60 + 3,60 = 88,20 TL motorin. 50 litrelik depo benzinde 207,5 TL, motorinde 180 TL pahalanır (50 × zam).
-  - Çarşamba (2 Aralık) motorine 1,92 TL'lik ikinci bir zam iddiası ve otogazda 3 Aralık'ta 8-9 TL indirim beklentisi var (ikisi de yalnız arama özeti; Habertürk haberinde yok). Kullanılacaksa önce doğrulanmalı.
-  - TCMB Başkanı Karahan'ın 29 Kasım'da Londra'da sunduğu "Türkiye'de Makroekonomik Görünüm ve Para Politikası" belgesi: Mart-Ekim 2026 birikimli artış akaryakıtta yüzde 51,6 (eşel mobil olmasaydı 64,2), motorinde yüzde 64,0 (olmasaydı 80,2), benzinde yüzde 43,8 (olmasaydı 58,3). Sistem genel artışı 12,6 puan sınırladı (doğrulandı, endeks24 29 Kasım 18.26).
-  - Cevdet Yılmaz (26 Kasım): 2027 planlamasında eşel mobil sürdürülmeyecek (arşiv 27 Kasım, doğrulandı).
-  - Motorin kasımda 101,70 TL ile rekor kırmış, indirimlerle 85 TL'ye gerilemişti (yalnız arama özeti; arşivde İstanbul'da 100 TL'nin aşıldığı 1 Kasım'da kayıtlı).
-  - Brent 27 Kasım Cuma kapanışı 95,44 dolar (doğrulandı, endeks24).
-  - Aralıkta elektrik ve doğal gaz konut tarifesinde değişiklik beklenmiyor; EPDK 26 Kasım'da yeni karar almadı (yalnız arama özeti).
-- Kimsenin anlatmadığı taraf: Merkez Bankası'nın kendi sunumuna göre eşel mobil olmasaydı benzin mart-ekim arasında yüzde 43,8 değil yüzde 58,3 artacaktı; hükümet bu sistemi 2027'de sürdürmeyeceğini açıkladı (endeks24 + arşiv 27 Kasım).
-- Kim kazanıyor / kim kaybediyor: Hazine litre başına daha fazla vergi alıyor; araç sahibi, nakliyeci ve taşımayla gelen her ürünün alıcısı kaybediyor.
-- İzleyicinin sorusu: Devlet bugüne kadar zammın ne kadarını üstlendi, 2027'de üstlenmezse benzin ne olacak?
-- Kaynaklar: https://www.haberturk.com/bilgi/foto/benzin-ve-motorine-cifte-zam-geliyor-1-aralik-ta-tabelalar-degisiyor-benzin-ve-mazota-ne-kadar-zam-gelecek-3930695 · https://www.endeks24.com/tcmb-nin-londra-sunumu-swap-haric-net-rezerv-11-8-milyar-dolara-indi
+  - Katılanlar: Digiturk (beIN), Turkcell, Türk Telekom. Üçünden ikisi tüm paketleri kapsayan "E paketi"ne teklif verdi; hangi ikisi olduğu yazılmadı (doğrulandı, Sözcü canlı anlatım, son güncelleme 16.03).
+  - Sabah aday sayılan Saran Holding (S Sport) + Amazon ortaklığı ve TRT ihaleye katılmadı (doğrulandı: Sözcü yalnız üç katılımcı sayıyor). Bir kaynakta Türk Telekom'un teklif vermediği iddiası var (yalnız arama özeti, çelişkili).
+  - Teklif tutarları, taban fiyat, paketlerin içeriği: açıklanmadı.
+  - Hedef: TFF ve Kulüpler Birliği yaklaşık 500 milyon dolar (doğrulandı, Sözcü ve Habertürk 13.03).
+  - Mevcut sözleşme: beIN, 2 Mart 2024 ihalesi, sezon başına 182 milyon dolar + KDV (KDV dahil 218,4 milyon dolar) (doğrulandı).
+  - Tarihçe (Habertürk 30 Kasım 13.03, doğrulandı; haberin kendi içinde bazı tutarsızlıklar var): 1996-1999 Cine 5 yıllık 40 / 45 / 55 milyon dolar; 1999-2001 Teleon yıllık 60 milyon dolar; 2004-2008 Digiturk yıllık 135,8 milyon dolar; 2008-2010 yıllık 140 milyon dolar; 2010-2014 Digiturk ana paket yıllık 321 milyon dolar (TRT ve Telekom paketleriyle toplam 374,71 milyon dolar); 2017-2022 yıllık 500 milyon dolar + KDV (Habertürk bir yerde beş sezon toplamı gibi yazıyor, bir yerde yıllık tutarın yaklaşık 215 milyon dolara indiğini söylüyor; Sözcü "yıllık 500 milyon dolar + KDV, sonraki revizyonlarla 80 milyon dolara kadar indi" diyor); 2022-2024 iki yıllık uzatma 2,2 milyar TL, 2022/23 haklarının değeri 80 milyon dolar.
+  - (hesap) 182 / 500 = 0,364: bugünkü bedel 2017'de imzalanan rakamın yaklaşık yüzde 36'sı. 500 / 80 = 6,25 kat.
+  - X'te Bein (10,8 bin gönderi), Saran (10,6 bin), turkcell, Türk Telekom, İhale ve Super Lig aynı anda listede (getdaytrends, 15.20-16.00 TSİ).
+  - Eksik: beIN / Digiturk abonelik fiyatı ve abone sayısı; 2017 sözleşmesinin neden ve hangi tarihlerde revize edildiği (kur sabitleme, pandemi) metin aşamasında doğrulanmalı.
+- Kimsenin anlatmadığı taraf: Bugün "rekor hedef" denen 500 milyon dolar yeni değil; 2017 ihalesinde yıllık 500 milyon dolar + KDV yazılmış, sonraki revizyonlarla yıllık bedel 80 milyon dolara kadar inmişti (Sözcü, Habertürk). Bugünkü 182 milyon dolar o rakamın yaklaşık üçte biri.
+- Kim kazanıyor / kim kaybediyor: Bedel yükselirse kulüpler kazanır; altı adaydan üçünün çekilmesi rekabeti azalttı. İzleyiciye yansıması sonuca bağlı.
+- İzleyicinin sorusu: 2017'de 500 milyon dolar yazılan yayın bedeli neden 80 milyona düştü, bu kez ne olacak?
+- Kaynaklar: https://sozcu.com.tr/canli-veya-turk-futbolunda-tarihi-yayin-ihalesi-rekor-bekleniyor-p385580 · https://www.haberturk.com/spor/super-lig-de-yayin-gelirleri-yillar-icinde-nasil-degisti-3931201
 
-## Süper Lig yayın ihalesi bugün 14.00'te: beIN, Amazon, Turkcell, Türk Telekom, TRT
+## Asgari ücret açlık sınırının yüzde 71'inde, komisyonun tarihi hâlâ yok
 - Kategori: ana konu
+- Puan: 11/13 (isim 3, cep 3, tazelik 3, boşluk 1, açı 1)
+- Tarih / yer: 30 Kasım 2026, Ankara (Türk-İş kasım araştırması); 28 Kasım Ankara (HAK-İŞ açıklaması)
+- Ne oldu: Türk-İş'in kasım araştırmasına göre dört kişilik ailenin açlık sınırı 39.507,96 TL'ye, yoksulluk sınırı 128.690,42 TL'ye çıktı. Net asgari ücret 28.075,50 TL; açlık sınırının yüzde 71,1'i. 2027 asgari ücretini belirleyecek komisyonun ilk toplantı tarihi hâlâ açıklanmadı; Türk-İş yapı değişmezse katılmayacağını söylüyor.
+- Detaylar ve rakamlar:
+  - Açlık sınırı: ağustos 37.388, eylül 37.800,93, ekim 38.024,03, kasım 39.507,96 TL; bir ayda +1.483,93 TL (doğrulandı, endeks24 30 Kasım 11.52).
+  - Yoksulluk sınırı: ekim 123.856,80 → kasım 128.690,42 TL (+4.833,62). Bekâr çalışanın yaşama maliyeti: 49.124,30 → 50.998,76 TL (doğrulandı).
+  - Mutfak enflasyonu (Türk-İş): aylık ekim yüzde 0,59, kasım yüzde 3,90; on iki aylık yüzde 32,45; yıllık ortalama yüzde 38,21; Aralık 2025'ten beri yüzde 31,07 (doğrulandı).
+  - Kalemler (ekime göre): şeker yaklaşık yüzde 10, süt ve yoğurt yaklaşık yüzde 5, tavuk eti yaklaşık yüzde 5, peynir yüzde 2 arttı; ayçiçek yağı, zeytinyağı ve balık geriledi; ekmek sabit (doğrulandı).
+  - Net asgari ücret 2026: 28.075,50 TL (brüt 33.030; işverene maliyet SGK indirimi öncesi 40.874,63 TL); 2025'e göre artış yüzde 27,01. Açlık sınırıyla fark 11.432,46 TL; açlık sınırı asgari ücretin 1,41 katı, bekâr yaşama maliyeti 1,82 katı, yoksulluk sınırı 4,58 katı (endeks24 hesabı, doğrulandı).
+  - Komisyon: Bakanlık 3 Kasım'da "aralıkta toplanacak" dedi; ilk toplantı tarihi ve başkan açıklanmadı. Türk-İş Başkanı Atalay (11 Kasım): "Değiştirmiyorsanız katılmayacağız." Türk-İş geçen yıl da toplantılara katılmamıştı. HAK-İŞ Başkanı Arslan (28 Kasım): Türk-İş'in tavrı "haklı"; Türk-İş ve DİSK'e ortak komisyon modeli hazırlayıp Bakan'a birlikte gitme çağrısı. DİSK Başkanı Çerkezoğlu (26 Kasım): 28 bin TL kabul edilemez, talep aralıkta açıklanacak. DİSK, KESK, TMMOB ve TTB 12 Aralık Cumartesi Ankara'da miting yapacak (doğrulandı, endeks24 30 Kasım 13.51).
+  - Kasım enflasyonu 3 Aralık 10.00'da: aylık beklenti TCMB anketi yüzde 1,09, AA Finans yüzde 1,13, FKB yüzde 1,88 (arşiv, sabah bülteni).
+  - (hesap) 3,90 / 1,88 = 2,07; 3,90 / 1,09 = 3,58: Türk-İş'in mutfak ölçümü genel enflasyon beklentilerinin 2-3,6 katı. Dikkat: biri yalnız gıda (Ankara fiyatları), diğeri genel TÜFE; birebir karşılaştırma değil.
+  - Bir haberde 2027 net asgari ücret için 37.536 TL tahmini geçiyor (yalnız arama özeti; resmî değil, kullanılmamalı).
+  - Yöntem notu: Açlık ve yoksulluk sınırı resmî veri değil, sendika konfederasyonunun Ankara'daki çarşı, pazar ve market fiyatlarıyla yaptığı araştırma; ücreti değil haneye girmesi gereken toplam geliri gösteriyor.
+- Kimsenin anlatmadığı taraf: Türk-İş'in mutfak enflasyonu bir ayda yüzde 0,59'dan yüzde 3,90'a çıktı; perşembe açıklanacak resmî kasım enflasyonu için beklentiler yüzde 1,09-1,88 (endeks24 + arşiv). Ayrıca asgari ücreti belirleyecek masada işçi tarafının en büyük konfederasyonu geçen yıl yoktu, bu yıl da "yapı değişmezse yokuz" diyor.
+- Kim kazanıyor / kim kaybediyor: Asgari ücretli gıda fiyatı karşısında kaybediyor; komisyonda kimin oturacağı belli değil.
+- İzleyicinin sorusu: Asgari ücreti kim belirliyor ve işçi masada yoksa rakam nasıl çıkıyor?
+- Kaynaklar: https://www.endeks24.com/turk-is-dort-kisilik-ailenin-aclik-siniri-kasimda-39-508-liraya-cikti · https://www.endeks24.com/hak-is-baskani-arslan-asgari-ucret-komisyonu-icin-ortak-model-istedi
+
+## Quick Sigorta'ya trafik poliçeleri için 680,5 milyon TL ceza
+- Kategori: ana konu
+- Puan: 10/13 (isim 2, cep 2, tazelik 3, boşluk 2, açı 1)
+- Tarih / yer: Karar 25 Kasım 2026 (SEDDK, sayı 2082); KAP açıklaması 30 Kasım 2026
+- Ne oldu: Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu (SEDDK), Quick Sigorta'ya 2025'te düzenlenen trafik poliçeleriyle ilgili "Yazım ve Fiyatlama Politikası" denetimi sonucunda 680.478.379 TL idari para cezası verdi. Şirket bunu 30 Kasım'da KAP'a bildirdi.
+- Detaylar ve rakamlar:
+  - Cezanın dökümü: 680.265.533 TL ihtiyari mali mesuliyet (İMM) teminatlarının fiyatlaması; 212.846 TL trafik branşındaki diğer ek teminatların fiyatlaması. Dayanak: 5684 sayılı Sigortacılık Kanunu madde 34/2-(j) (doğrulandı, endeks24 30 Kasım 10.59).
+  - Yasal sürede ödenirse yüzde 25 indirimle 510.358.784,25 TL; indirim yaklaşık 170,1 milyon TL (doğrulandı).
+  - Ceza, şirketin 30 Eylül 2026 solo özkaynağının yaklaşık yüzde 2,6'sı (endeks24 hesabı).
+  - Aynı denetim türünden önceki ceza: 30 Eylül 2026 mali tablo dipnotunda 439,5 milyon TL; yeni ceza bunun yaklaşık 1,55 katı. 2024 yılına ilişkin benzer bir ceza halka arz izahnamesinde de (bölüm 6.1.4) yer alıyordu (doğrulandı).
+  - Şirket: Maher Holding grubu; Mahmut Erdemoğlu yüzde 52,76, Maher Yatırım Holding yüzde 4,51. Ocak-eylül 2026 brüt prim 22,19 milyar TL; yüzde 78,0'ı kara araçları sorumluluk (trafik) branşından (doğrulandı).
+  - Hisse: 6 Ağustos 2026'da 76,60 TL'den halka arz edildi; 27 Kasım kapanışı 45,92 TL; 30 Kasım 10.17'de 45,22 TL (doğrulandı). (hesap) 45,92 / 76,60 − 1 = −yüzde 40,1.
+  - Şirket açıklaması: önemli gelişmeler mevzuat gereği kamuoyuyla paylaşılacak; itiraz edilip edilmeyeceği yazılmadı.
+  - Eksik: Cezanın somut gerekçesi (ek teminatın zorunlu trafik poliçesine nasıl eklendiği, sürücünün ne ödediği) haberlerde yok; metin aşamasında SEDDK kararı ya da izahnameden doğrulanmalı. Arşiv bağlantısı: 12 Kasım'da "alışverişte sigorta dayatması yasak" yönetmeliği işlenmişti.
+- Kimsenin anlatmadığı taraf: Bu, aynı denetim türünden ilk ceza değil: dipnotlarda 439,5 milyon TL'lik önceki ceza var; şirket ağustosta 76,60 TL'den halka açıldı, hisse cuma günü 45,92 TL'den kapandı (endeks24).
+- Kim kazanıyor / kim kaybediyor: Cezayı şirket ve ağustosta halka arza katılan yatırımcı taşıyor; 2025'te bu poliçeleri alan sürücülere iade olup olmayacağı bilinmiyor.
+- İzleyicinin sorusu: Trafik sigortası yaptırırken fark etmeden ek bir teminata da para ödedin mi?
+- Kaynaklar: https://www.endeks24.com/seddk-dan-quick-sigorta-ya-trafik-policeleri-icin-680-5-milyon-liralik-ceza
+
+## GÜNCELLEME: Irak, OPEC üyeliğini askıya almayı değerlendiriyor iddiası
+- Kategori: dünya (güncelleme; sabahki "OPEC+ 2027 için rakam veremedi" konusunun devamı)
 - Puan: 10/13 (isim 3, cep 2, tazelik 3, boşluk 1, açı 1)
-- Tarih / yer: 30 Kasım 2026 Pazartesi 14.00, Riva (İstanbul), TFF Hasan Doğan Milli Takımlar Kamp ve Eğitim Tesisleri
-- Ne oldu: Süper Lig ve 1. Lig'in 2027-2028 sezonundan 2031-2032 sezonu sonuna kadar beş sezonluk yayın hakları bugün noter huzurunda, kapalı teklif ve açık artırmayla satılıyor. Bülten saatinde ihale yapılmamıştı; kazanan ve bedel YOK.
+- Tarih / yer: 30 Kasım 2026, Bağdat / Viyana
+- Ne oldu: Irak Başbakan Yardımcısı Muhsin Mendelavi, OPEC ile görüştüklerini ve üretim kotasını günde 5,9 milyon varile çıkarmak istediklerini söyledi. Üç kaynağa dayanan habere göre Irak, OPEC üyeliğini askıya almayı ya da örgütten ayrılmayı değerlendiriyor; askıya alma ilk kez dile getiriliyor. Resmî doğrulama yok; Suudi Arabistan ve OPEC sekreterliği yorum taleplerini yanıtlamadı.
 - Detaylar ve rakamlar:
-  - Şartnameyi 750 bin TL'ye alan ve katılması beklenen adaylar: beIN Media Group (Digiturk), Saran Holding (S Sport) + Amazon (Prime Video) ortaklığı, Turkcell (TV+), Türk Telekom (Tivibu), TRT (doğrulandı, CNBC-e 29 Kasım). Adı açıklanmayan altıncı bir kuruluş olduğu da yazıldı (yalnız arama özeti). Şartname almak teklif vermek anlamına gelmiyor.
-  - Mevcut sözleşme: beIN ile üç yıllık, sezon başına 182 milyon dolar + KDV; KDV dahil 218,4 milyon dolar (doğrulandı, CNBC-e).
-  - Hedef: Yayın İhale Komisyonu üyesi Göksel Gümüşdağ, sağlıklı rekabette yıllık yayın gelirinin 500 milyon dolara ulaşabileceğini söyledi (doğrulandı). (hesap) 500 / 182 ≈ 2,7 kat.
-  - Taban (minimum teklif) 330 milyon dolar ve hakların 5 paket halinde satılacağı bilgisi (yalnız arama özeti; CNBC-e haberinde yok).
-  - Teklifler 14.00-14.10 arasında teslim edilecek; ihale canlı yayımlanacak (yalnız arama özeti).
-  - Şartname yenilikleri: kamera sayısı, çözünürlük ve ses için yeni teknik standartlar; belirli ticari koşullarda maçların farklı dijital platformlarda yayımlanabilmesi; kulüplerin kendi dijital mecralarında içerik kullanma hakkının genişlemesi (doğrulandı).
-  - Arşiv bağlantısı: 12 Kasım'da Şampiyonlar Ligi'nin 2027-28'den itibaren Exxen ve Tivibu'ya yılda 82 milyon euroya geçtiği kaydedilmişti.
-  - Eksik: beIN / Digiturk'ün bugünkü abonelik fiyatı ve abone sayısı; metin aşamasında doğrulanmalı.
-- Kimsenin anlatmadığı taraf: Komisyonun dile getirdiği 500 milyon dolarlık hedef, bugünkü 182 milyon dolarlık bedelin yaklaşık 2,7 katı (CNBC-e, kendi hesabımız).
-- Kim kazanıyor / kim kaybediyor: Bedel yükselirse kulüpler kazanır; faturanın izleyiciye nasıl yansıyacağı ihale sonucuna bağlı.
-- İzleyicinin sorusu: Yayın bedeli üçe katlanırsa maç izlemenin aylık ücreti ne olacak?
-- Zayıflık: Sonuç 14.00'ten sonra belli olacak; konu spor sayfası haberi gibi görünebilir, para açısı (kim ödüyor, kulüplere ne kalıyor) öne alınmalı.
-- Kaynaklar: https://www.cnbce.com/spor-ekonomisi/turk-futbolunda-500-milyon-dolarlik-yayin-ihalesi-heyecani-tffden-kritik-aciklama-h42876 · https://www.memurlar.net/haber/1185630/30-kasim-2026-dan-onemli-gundem-basliklari.html
-
-## Petrol: OPEC+ 2027 için rakam veremedi, Hürmüz'de bir günde üç tanker
-- Kategori: dünya
-- Puan: 10/13 (isim 3, cep 2, tazelik 3, boşluk 1, açı 1)
-- Tarih / yer: 29 Kasım 2026, video konferans (OPEC+) ve Hürmüz Boğazı
-- Ne oldu: Suudi Arabistan, Rusya, Irak, Kuveyt, Kazakistan, Cezayir ve Umman'ın 29 Kasım toplantısından sonra yayımlanan bildiride 2027 için üretim hedefi ya da kota yer almadı; ilk çeyrek hedeflerine de değinilmedi. Aynı gün İran Devrim Muhafızları üç tankerin mayına çarptığını açıkladı; iddialar bağımsız kaynaklarca doğrulanmadı.
-- Detaylar ve rakamlar:
-  - Bildiride üretim kararı ve sonraki toplantı tarihi yok; istişareler İzleme Komitesi (JMMC) üzerinden sürecek. Grubun mevcut kotaları 2026 sonunda bitiyor. Dün öğleden sonra bültenindeki "ilk çeyrek hedefleri sabit kalacak" beklentisi bildiriyle doğrulanmadı (doğrulandı, endeks24 29 Kasım 18.13).
-  - Başka haberlere göre tam OPEC+ bakanlar toplantısı yeni üretim seviyeleri kararını 6 Haziran 2027'ye bıraktı, koşullar uygunsa daha erken alınabilecek (yalnız arama özeti; CNBC-e, Foreks). Endeks24 haberi yazılırken OPEC sitesinde bu toplantının ayrı bildirisi yoktu.
-  - Bildirinin odağı deniz yolları: nakliye ve sigorta maliyetleri emtia değerinin üçte birinden fazlasına denk gelecek kadar yükseldi (doğrulandı).
-  - Irak, kapasitesini günde 4,9 milyon varil gören ön değerlendirmeye itiraz ediyor; Petrol Bakanı 27 Kasım'da Irak için üretim tavanının kaldırılmasını istedi. Novak: kapasite incelemesi yıl sonuna kadar bitecek (doğrulandı).
-  - Hürmüz, 29 Kasım: sabah iki tanker (biri 2 milyon varilden fazla ham petrol taşıyan süper tanker, Khasab Limanı'nın kuzeyinde), öğleden sonra Ghanam Adası'nın yaklaşık 2 km açığında üçüncü tanker; açıklama yalnızca Devrim Muhafızları'na ait. JMIC'in 29 Kasım güncellemesi mayın iddialarının resmî bir makamca doğrulanmadığını, son 72 saatte doğrulanmış saldırı kaydedilmediğini bildirdi (doğrulandı, endeks24 30 Kasım 04.14).
-  - JMIC: 1 Kasım'dan beri Hürmüz'de 17 tanker vuruldu; tehdit seviyesi beş kademenin dördüncüsü ("şiddetli"); boğazın doğusunda yaklaşık 217 ticari gemi bekliyor. Günlük geçiş: 2025 ortalaması 138 gemi; 26-28 Kasım'da ABD destekli geçiş 36 (ölçütler farklı) (doğrulandı).
-  - İran Dışişleri Bakanı Erakçi (29 Kasım): ABD ile görüşmelerde kayda değer gelişme yok; talepler karşılanırsa Hürmüz açılabilir. "İki günlük plan": birinci gün ABD adım atar, ikinci gün boğaz açılır. Talepler: deniz ablukasının ve tek taraflı yaptırımların kalkması, petrol ihracatı muafiyeti, dondurulmuş varlıklar, savaşın bitmesi (doğrulandı, endeks24 29 Kasım 20.12).
-  - Brent ocak vadeli 27 Kasım kapanışı 95,44 dolar (günlük −yüzde 1,2) (doğrulandı). MUFG 2027 Brent tahmini 88,75 dolar (yalnız arama özeti).
-  - Rusya: Novak akaryakıt ithalatını artırmayı planladıklarını söyledi; Ukrayna istihbaratına göre temmuz ortası-ekim arasında Rusya'ya denizden gelen 989 bin ton ürünün 104,5 bin tonu (yüzde 10,6) Türkiye'den yüklendi (doğrulandı, endeks24 29 Kasım 20.25).
-- Kimsenin anlatmadığı taraf: Petrol üreticilerinin kendi bildirisi üretim rakamı yerine nakliye ve sigorta maliyetinden söz ediyor: yükün değerinin üçte birinden fazla; JMIC'e göre bir ayda 17 tanker vuruldu, 217 gemi boğazın dışında bekliyor (endeks24).
-- Kim kazanıyor / kim kaybediyor: Sigortacılar ve boğaz dışından satış yapan üreticiler kazanıyor; petrol ithal eden Türkiye gibi ülkeler ve pompadaki sürücü kaybediyor.
-- İzleyicinin sorusu: Hürmüz kapalı kaldıkça benzin fiyatının ne kadarı petrolün kendisinden, ne kadarı yolundan geliyor?
-- Kaynaklar: https://www.endeks24.com/opec-yedi-uyesinin-bildirisinde-2027-petrol-uretim-hedefi-yer-almadi · https://www.endeks24.com/devrim-muhafizlari-gunun-ucuncu-tankerinin-mayina-carptigini-acikladi · https://www.endeks24.com/erakci-iran-in-talepleri-karsilanirsa-hurmuz-bogazi-acilabilir
-
-## Nvidia'nın patronu Jensen Huang bu hafta iki kez Kongre'de
-- Kategori: dünya
-- Puan: 9/13 (isim 3, cep 1, tazelik 3, boşluk 1, açı 1)
-- Tarih / yer: 1-3 Aralık 2026, Washington (haber 27 Kasım; bugün Asya piyasalarının gündeminde)
-- Ne oldu: Jensen Huang 1 Aralık'ta Temsilciler Meclisi'nin Dış İlişkiler, İstihbarat ve Çin Özel Komitelerinin ortak kapalı oturumunda, 3 Aralık'ta Senato Bankacılık Komitesi'nin ihracat kontrolleriyle ilgili halka açık ve canlı yayımlanacak oturumunda ifade verecek. 2 Aralık'ta şirketin hukuk işleri yöneticisi Tim Teter sorgulanacak.
-- Detaylar ve rakamlar:
-  - Konular: gelişmiş yapay zekâ çiplerinin Çin'e ulaşıp ulaşmadığı; Huang'ın, Çin istihbaratıyla bağlantılı olduğundan şüphelenilen eski Chaosu International yöneticisi Huang Le ile ilişkisi; yönetim kurulunun bağımsız soruşturma bitmeden Huang'ı neden geri getirdiği (doğrulandı, CNBC-e 27 Kasım).
-  - Senatör Elizabeth Warren yönetim kuruluna hangi üst düzey yetkililerin tavsiyede bulunduğunun açıklanmasını istiyor. Senatör John Kennedy, Huang'ın cezai kovuşturma riski nedeniyle susma hakkına (Beşinci Ek Madde) başvurabileceğini öne sürdü; Huang böyle bir karar açıklamadı (doğrulandı).
-  - Kongre sorgusu doğrudan görevden almaya yol açmıyor ve yasa ihlalini tek başına belirlemiyor (doğrulandı).
-  - Arşiv: FBI incelemesi (11 Kasım), istifa ve Colette Kress'in geçici CEO'luğu (13 Kasım), 11 gün sonra geri dönüş ve hissenin bir günde yüzde 31,5 yükselişi, 950 milyar dolar değer artışı (24 Kasım).
-  - Hisse geçen hafta yüzde 20 yükselmesine rağmen kasımda yüzde 26 değer kaybetti; piyasa değeri ekim zirvesinin 2,2 trilyon dolar altında; S&P şirketi not indirimi için izlemeye aldı, Moody's'ten de uyarı geldi (hepsi yalnız arama özeti).
-  - Asya haftaya yükselişle başladı: Nikkei yüzde 1,6, Güney Kore yüzde 2,7 (yalnız arama özeti). Piyasa Fed'in 9 Aralık'ta 25 baz puan artırımını neredeyse kesin fiyatlıyor; dolar endeksi 104,08 (doğrulandı, endeks24 30 Kasım 06.11). 4 Aralık Cuma: ABD istihdam raporu.
-- Kimsenin anlatmadığı taraf: Kongre yalnız Çin'e giden çipleri değil, yönetim kurulunun Huang'ı bağımsız soruşturma bitmeden neden geri getirdiğini ve buna hangi yetkililerin tavsiyede bulunduğunu da soruyor (CNBC-e).
-- Kim kazanıyor / kim kaybediyor: Belirsizlik sürdükçe Nvidia hissedarı ve yapay zekâ hisselerine yatırım yapan fonlar kaybediyor; rakip çip üreticileri için fırsat.
-- İzleyicinin sorusu: Dünyanın en değerli şirketlerinden birinin patronu susma hakkını kullanırsa hisseye ne olur?
-- Zayıflık: Türkiye'ye köprü dolaylı (yurt dışı hisse ve yabancı teknoloji fonu tutanlar). Bizim kanal 23 Kasım'da "Nvidia'nın patronu 11 gün sonra geri döndü" videosunu yayımladı (5.910 izlenme); yeni video ancak ifade gününden (3 Aralık) sonra yeni gelişmeyle anlamlı.
-- Kaynaklar: https://www.cnbce.com/teknoloji/nvidia-ceosu-huang-kongrede-iki-kez-ifade-verecek-tarih-belli-oldu-h42773 · https://www.endeks24.com/dolar-endeksi-104-08-de-fed-in-aralik-artirimi-cme-ye-gore-neredeyse-kesin
-
-## Merkez Bankası sunumu: swap hariç net rezerv 80 milyar doların üstünden 11,8 milyar dolara
-- Kategori: küçük detay
-- Puan: 9/13 (isim 3, cep 2, tazelik 3, boşluk 0, açı 1)
-- Tarih / yer: 29 Kasım 2026, Londra (Karahan'ın sunumu ve açıklamaları)
-- Ne oldu: TCMB Başkanı Karahan'ın Londra'da sunduğu belgeye göre swap hariç net rezerv 20 Kasım'da 11,8 milyar dolar; grafiğe göre 2026 başında 80 milyar doların üzerindeydi. Karahan rezerv kaybını altın fiyatındaki düşüşe, küresel portföy çıkışına ve firmaların yıl sonu döviz talebine bağladı.
-- Detaylar ve rakamlar:
-  - Brüt rezerv 13 Kasım'da 158,95, 20 Kasım'da 141,97 milyar dolar; haftalık düşüş 16,98 milyar dolar. Altın 99,70 → 91,60 milyar dolar (−8,10), döviz 59,25 → 50,38 milyar dolar (−8,87). Düşüşün yaklaşık yüzde 48'i altın, yüzde 52'si döviz (endeks24 hesabı, EVDS) (doğrulandı).
-  - Brüt rezerv 2 Mayıs 2025 haftasından beri en düşük (doğrulandı).
-  - Karahan: "Bazı yatırımcılar ek teminat taleplerini karşılayabilmek adına varlıklarını satmak durumunda kaldı." "Makroekonomik temellerimizin sağlam olduğunu çok net bir şekilde söyleyebiliriz." (doğrulandı, endeks24 29 Kasım 14.27)
-  - Yurt içi yerleşiklerin TL mevduat payı 20 Kasım'da yüzde 61,8 (doğrulandı).
-  - Sunumdan diğer rakamlar: ana eğilim ekimde yüzde 23,7 (önceki dip 2025 sonu yüzde 25,4); hizmet enflasyonu yüzde 36,6, temel mal yüzde 16,7; kira enflasyonu Ekim 2025'te yüzde 66,3, Ekim 2026'da yüzde 39,7; 12 ay sonrası enflasyon beklentisi hanehalkında yüzde 43,2, reel sektörde yüzde 31,7; kredi büyümesi (13 haftalık yıllıklandırılmış) toplam yüzde 22,1, TL ticari yüzde 36,5, bireysel yüzde 18,0 (doğrulandı, endeks24 29 Kasım 18.26).
-  - Dolar/TL 27 Kasım kapanışı 50,7450; 30 Ekim'den beri yüzde 1,63 artış. Ons altın 30 Ekim 3.875,36 → 27 Kasım 3.653,96 dolar (−yüzde 5,71); ay içi en yüksek kapanış 9 Kasım 4.138,66, en düşük 20 Kasım 3.533,11 dolar (doğrulandı, endeks24 30 Kasım 00.30). 30 Kasım sabahı dolar 50,82 TL, gram altın 5.973-6.003 TL, ons 3.654-3.674 dolar (yalnız arama özeti, kaynaklar farklı).
-- Kimsenin anlatmadığı taraf: Rakamı açıklayan Merkez Bankası'nın kendi sunumu: swap hariç net rezerv yıl başındaki 80 milyar doların üstünden 11,8 milyar dolara indi (endeks24).
-- Kim kazanıyor / kim kaybediyor: Bilinmiyor.
-- İzleyicinin sorusu: Rezerv bu hızla eriyorsa dolar neden hâlâ 50 lira civarında?
-- Not: Bizim kanal 29 Kasım'da "Altın yerinde, kasa neden eridi? Merkez Bankası'nda 17 milyar dolar" videosunu yayımladı (1.431 izlenme). Yeni video adayı değil; yalnız yeni rakam olarak kaydedildi.
-- Kaynaklar: https://www.endeks24.com/tcmb-nin-londra-sunumu-swap-haric-net-rezerv-11-8-milyar-dolara-indi · https://www.endeks24.com/karahan-rezerv-kaybinda-altin-portfoy-cikisi-ve-firma-doviz-talebi-etkili
-
-## Yumurta ihracatı 469 milyon dolar: geçen yılki sınırlama kalktı
-- Kategori: küçük detay
-- Puan: 8/13 (isim 3, cep 2, tazelik 2, boşluk 1, açı 0)
-- Tarih / yer: 28-29 Kasım 2026, Antalya (7. Yumurta Zirvesi)
-- Ne oldu: Ticaret Bakan Yardımcısı Mahmut Gürcan, 1 Ocak-14 Kasım 2026 arasında yumurta ihracatının 469 milyon dolar olduğunu açıkladı. Geçen yıl kuş gribi nedeniyle üretim ülkede kalsın diye getirilen ihracat sınırlaması bu yıl kaldırıldı.
-- Detaylar ve rakamlar:
-  - Ege İhracatçı Birlikleri: ocak-eylül 2025'te 271,43 milyon dolar, ocak-eylül 2026'da 418,68 milyon dolar; yaklaşık yüzde 54 artış (doğrulandı, endeks24 29 Kasım 10.13). İki veri seti farklı kaynak ve dönem; doğrudan karşılaştırılmamalı.
-  - Yıl sonu ihracat hedefi ekimde 500 milyon dolardan 550 milyon dolara çıkarıldı (doğrulandı).
-  - Üretim: ilk dokuz ayda 17,2 milyar adet, ekimde 2,1 milyar adet; üretim geçen yıla göre yüzde 20 arttı; Türkiye yumurta ithal etmiyor (Tarım ve Orman Bakan Yardımcısı Gümen) (doğrulandı).
-  - Pazarlar: Kuzey Afrika, Orta Doğu, ABD ve AB; ABD ve bazı Avrupa ülkelerindeki kuş gribi ihracatçıları ithalatçı yaptı (doğrulandı).
-  - Sofralık yumurta ihracatına Şubat 2024'te getirilen, kilogram başına 1,5 dolara kadar çıkabilen DFİF kesintisi 24 Temmuz 2025'te kaldırılmıştı (doğrulandı).
-  - Eksik: iç piyasada yumurta fiyatı haberde yok; metin aşamasında bakılmalı.
-- Kimsenin anlatmadığı taraf: Doğrulanmış ek bir taraf bulunamadı; iç fiyat verisi olmadan "ihracat arttı, raftaki fiyat ne oldu" sorusu cevapsız.
-- Kim kazanıyor / kim kaybediyor: İhracatçı üretici kazanıyor; iç fiyata etkisi doğrulanmadı.
-- İzleyicinin sorusu: Yumurta dışarıya bu kadar satılırken marketteki fiyat neden düşmüyor?
-- Kaynaklar: https://www.endeks24.com/yumurta-ihracati-469-milyon-dolara-ulasti-gecen-yilki-sinirlama-kalkti
+  - Bağımsız danışmanların Irak için ön kapasite değerlendirmesi günde 4,9 milyon varil; Irak'ın istediği 5,9 milyon varil bunun yaklaşık yüzde 20,4 üzerinde (endeks24 hesabı) (doğrulandı, endeks24 30 Kasım 15.51).
+  - Petrol Bakanı Basim Muhammed Hudayyır 27 Kasım'da üretim tavanının açılmasını istemişti (doğrulandı).
+  - OPEC'in 29 Kasım bildirisi: bağımsız kapasite değerlendirmesi 2027 üretim bazları için referans kabul edildi; bazı ülkeler danışmanlarla görüşmelerin Mart 2027 sonuna kadar sürmesini istedi; 2027 üretim kararı 6 Haziran 2027'ye bırakıldı, koşullar uygunsa daha erken (doğrulandı; sabah arşivinde "yalnız arama özeti" olan 6 Haziran bilgisi böylece doğrulandı).
+  - Birleşik Arap Emirlikleri Mayıs 2026'da OPEC ve OPEC+'tan ayrıldı (doğrulandı).
+  - Brent: 27 Kasım kapanışı 95,44 dolar (arşiv). 30 Kasım için 92,32 dolar yazan haberler var (yalnız arama özeti; aynı haberler bunu "yükseliş" diye veriyor, cuma kapanışıyla çelişiyor, vade farkı olabilir). Kullanılacaksa doğrulanmalı.
+  - Japonya ile BAE ortak petrol stok kapasitesini 24 milyon varile çıkarıyor (endeks24 14.05; yalnız başlık).
+- Kimsenin anlatmadığı taraf: Altı ay içinde ikinci büyük üye: BAE mayısta ayrıldı, şimdi örgütün büyük üreticilerinden Irak için askıya alma konuşuluyor; kotalar 2026 sonunda bitiyor ve yeni karar 6 Haziran 2027'ye kaldı (endeks24).
+- Kim kazanıyor / kim kaybediyor: Kota dağılırsa daha çok üreten ülkeler ve petrol ithal eden Türkiye gibi ülkeler kazanabilir; fiyatı kısıtla yüksek tutmak isteyen üreticiler kaybeder. Hürmüz kapalıyken ek üretimin pazara nasıl çıkacağı ayrı soru.
+- İzleyicinin sorusu: OPEC dağılırsa petrol ucuzlar mı, pompaya ne zaman yansır?
+- Kaynaklar: https://www.endeks24.com/irak-5-9-milyon-varil-kota-istiyor-opec-uyeligini-askiya-alma-iddiasi-var · https://www.endeks24.com/opec-2027-petrol-uretim-kararini-6-haziran-2027-toplantisina-birakti
 
 ## Telegram'a girmeyen notlar
-- Emekli / memur ocak zammı, dört senaryo (memurlar.net 29 Kasım 19.00, doğrulandı): TCMB yıl sonu tahmini (yüzde 29,5) ile SSK/Bağ-Kur yüzde 9,97, memur yüzde 7,91; FKB anketi (kasım 1,88) ile 10,22 / 8,16; AA Finans (kasım 1,13) ile 10,35 / 8,29; TCMB Piyasa Katılımcıları Anketi (kasım 1,09) ile 10,43 / 8,37. En düşük memur maaşı 70.224 TL, en düşük memur emeklisi 31.527,77 TL; en düşük SSK/Bağ-Kur aylığı altı aylık enflasyonla yaklaşık 25.900-26.008 TL. Not: 28 Kasım sabah arşivinde AA anketi için 8,50 / 10,57 yazılmıştı (çelişkili; hesap yöntemi farkı olabilir). Yeni konu açılmadı; 3 Aralık'ta rakam gelince bakılacak.
-- "40 bin TL'nin altında aylık alan yaklaşık 12,8 milyon emekliye prim ve yaşa göre 5 bin TL'ye kadar ek iyileştirme" formülü basında (Dünya, Ekonomim, Yeni Şafak); resmî açıklama değil, sayfalar açılamadı (yalnız arama özeti). İşlenmedi.
-- Asgari Ücret Tespit Komisyonu için hâlâ tarih yok; ilk toplantının aralığın ilk haftasında olabileceği yazılıyor (yalnız arama özeti). Geçen yıl 12, 18 ve 23 Aralık'ta toplanmıştı.
-- AYM, konkordatoda tedbir kararlarına karşı kanun yolunu kapatan hükmü iptal etti (İİK 287, son fıkradaki "tedbirlere" ibaresi; karar 25 Haziran 2026, Resmî Gazete 30 Kasım 2026, sayı 33446); iptal 30 Ağustos 2027'de yürürlüğe giriyor (doğrulandı, memurlar.net). Puan 6/13; işlenmedi.
-- Aralıkta 14 şirketin temettü tarihi belli: ilk SUMAS ve OYAKC (7 Aralık), en yoğun hafta 14-18 Aralık (BVSAN, EBEBK, YIGIT, BIMAS, NTHOL); pay başına en yüksek brüt Aygaz 4,65 TL (21 Aralık genel kurul onayına bağlı) (doğrulandı, endeks24 29 Kasım 22.18).
-- AB, Türkiye ve Çin menşeli yatak ithalatına damping soruşturması açtı (endeks24 30 Kasım 00.17; yalnız başlık).
-- BIST 100 27 Kasım'da 10.977,01 (günlük +yüzde 2,18), haftalık −yüzde 1,39 (doğrulandı, arşiv). Şanghay borsası "ulusal takım" çağrısıyla yüzde 3,73 yükseldikten sonra duraksadı (yalnız başlık).
-- X'te "Kurye" (20. sıra), "Emeğin Hakkı Nerde" (24.) ve "Stajyer Çırak Kandırıldı" (42.) listede; ilk ikisinin haber karşılığı bulunamadı, üçüncüsü staj ve çıraklık sigortası mağdurlarının süren etiketi. İşlenmedi.
+- İşsizlik (TÜİK, ekim, mevsim etkisinden arındırılmış): oran yüzde 8,4'ten 8,3'e; işsiz sayısı 29 bin azalarak 2 milyon 937 bin; istihdam 131 bin artarak 32 milyon 582 bin (kadın +138 bin, erkek −6 bin); genç işsizlik yüzde 14,4 (−0,5 puan). Geniş tanımlı işsizlik (atıl işgücü) yüzde 31,2'den 31,6'ya çıktı; 2026'da ilk açıklanan değerlerin en yükseği (önceki mart yüzde 31,5); bir yıl önce yüzde 29,6. Dar ve geniş tanım arasındaki fark 23,3 puan. Haftalık fiili çalışma 41,8 saat (doğrulandı, endeks24 10.06). Puan 9/13 (isim 1, cep 2, tazelik 3, boşluk 1, açı 2). İyi bir "işsizlik düşüyor ama neden iş bulamıyorum?" açısı; bugün dört konunun gerisinde kaldı.
+- Dış ticaret (ekim): ihracat yüzde 8 artışla 25,87 milyar dolar, ithalat yüzde 3,4 artışla 32,58 milyar dolar, açık yüzde 11,3 azalarak 6,71 milyar dolar (geçen yıl 7,56); ocak-ekim açığı 77,67 milyar dolar (+yüzde 3,9) (yalnız arama özeti; endeks24 başlığı aynı rakamı veriyor). Bakan Bolat ekimde 1,4 milyar dolar cari fazla bekliyor (yalnız başlık).
+- Hizmet üretici fiyatları ekimde yıllık yüzde 34,40 (yalnız başlık).
+- Bankacılık sektörünün 10 aylık net kârı 858,4 milyar TL; geniş para arzında yıllık büyüme yüzde 29,3 ile 2021'den beri en düşük (endeks24, ikisi de yalnız başlık). Bakılabilir: "bankalar 10 ayda 858 milyar kazandı" tanıdık isimle (banka adıyla) güçlenirse aday.
+- Şimşek Londra'da MSCI ile görüşüyor (30 Kasım'dan itibaren iki gün; aralık ortasında New York'ta ikinci görüşme). MSCI 15 Ekim'de Türkiye endekslerinde bazı değişiklikleri dondurmuş, Haziran 2027'ye kadar ilerleme olmazsa Türkiye'nin gelişen piyasadan sınır ya da tekil piyasa statüsüne geçirilmesi için danışma süreci açabileceğini bildirmişti. Şimşek (26 Kasım): "Hazirana kadar süre verilmiş ama biz onu beklemeyeceğiz", hedef Aralık 2026 (doğrulandı, endeks24 12.32). Puan 8/13; sonuç açıklanırsa aday.
+- BIST 100 açılış 11.054,83 (+yüzde 0,71); ilk yarı 11.011,82 (+yüzde 0,32); dolar 50,82 TL; gram altın 5.976 TL, ons 3.650-3.657 dolar (yalnız arama özeti). Endeks24 sayfasında BIST 100 11.012,79 (+yüzde 0,33).
+- MÜSİAD SAMEKS kasımda 45,3; Çin imalat PMI 49,4; Hindistan yıllık yüzde 7,9 büyüdü; Almanya'da ithalat fiyatları yıllık yüzde 12,2 arttı (2022'den beri en sert); ABD'de United Fidelity Bank kapatıldı (5,9 milyar dolar, 2024'ten beri en büyük) (hepsi yalnız başlık).
+- KAP: Prizma Press, Sekuro ve Tuğçelik 1 Aralık'ta endekslerden çıkarılıyor; Rekabet Kurulu Reysaş'ın Klepierre Gayrimenkul'ü devralmasına izin verdi (yalnız başlık).
+- X'te "Diploma" (33,9 bin gönderi), "Denklik", "Belçika", "Université", "Rektör": para konusu değil, haber karşılığı bulunamadı; işlenmedi. "#EmeklininAhıSandıktaçıkar", "#5000KısmininAhıçıkar" (emekli zam talebi) ve "#IsBankasiTMVOde" sabah saatlerinde listede; haber karşılığı bulunamadı. "Stajyer Çırak Kandırıldı" sürüyor.
 
 ## Süren hikâye gelişmeleri (bugün)
-- Akaryakıtta kademeli ÖTV – 12/13 (isim 3, cep 3, tazelik 3, boşluk 1, açı 2): Yukarıda ana konu olarak işlendi. Zam bu gece 00.01'de bekleniyor (benzin +4,15, motorin +3,60 TL); TCMB sunumu eşel mobilin benzin artışını yüzde 58,3'ten 43,8'e sınırladığını gösteriyor; OPEC+ 2027 için rakam vermedi. Kaynak: https://www.endeks24.com/tcmb-nin-londra-sunumu-swap-haric-net-rezerv-11-8-milyar-dolara-indi
-- Tasfiye edilen fonlar, ara ödemeler ve Tera – 8/13 (isim 2, cep 2, tazelik 3, boşluk 1, açı 0): SPK'nın 17 Eylül'de alım satıma kapattığı 26 fon (Bulls Portföy 9, A1 Capital Portföy 7, Pardus Portföy 10) 74 gün sonra bugün TEFAS ve TEFAS dışında yeniden işleme açılıyor (arşiv 28 Kasım, doğrulandı). TEFAS hesabına göre toplam büyüklük 15,75 milyar TL; karar 27 Kasım 2026 tarih ve 90/2114 sayılı (ikisi de yalnız arama özeti). YENİ Parti'den Murat Emir'in bu karar için SPK ve Şimşek'e sorular yönelttiği yazıldı (yalnız arama özeti, sayfa açılamadı). X'te 24 saatlik listede #FonMağdurlarıSusturulamaz skor 723 (15 saat), #HesapBoyleKapatilmaz 656 (14 saat; 23,5 bin gönderi), #VatanaihanetAsrinSoygunu 606 (13 saat); anlık listede "HisseVeSerbest FonaTamAnaPara" 7. sıra (16,8 bin gönderi), "1Aralikta FonMagdurlariTBMMde" 23., "DevletBahceli FonMagdurunuDUY" 49. sıra. Yeni resmî açıklama yok. Kaynak: https://getdaytrends.com/turkey/ · https://trends24.in/turkey/
-- Fon soruşturması – 6/13 (isim 1, cep 1, tazelik 2, boşluk 1, açı 1): Adalet Bakanı Gürlek 28 Kasım'da Antalya'da: "soruşturmanın büyük oranda tamamlanma aşamasına geldiğini görüyoruz", "İnşallah kısa sürede iddianame yazım aşamasına başlanacağını öngörüyoruz"; tarih yok (doğrulandı, Habertürk / DHA 28 Kasım 12.44). Not: 27 Kasım arşivinde "iddianame yazım aşamasında" ifadesi kayıtlıydı; iki açıklama tam örtüşmüyor. 29-30 Kasım'da yeni gözaltı / tutuklama haberi bulunamadı. Kaynak: https://www.haberturk.com/ekonomi/fon-sorusturmasinda-son-durum-ne-iste-bakan-gurlek-in-aciklamalari-3930812
+- Akaryakıtta kademeli ÖTV – 11/13 (isim 3, cep 3, tazelik 3, boşluk 1, açı 1): Sabahtan bu yana beklenti değişmedi: 1 Aralık 00.01'de benzine yaklaşık 4,15, motorine 3,60 TL zam. Benzinde ÖTV litre başına 11,36 TL'den 14,8277 TL'ye, motorinde 9 TL'den 12 TL'ye çıkıyor (yalnız arama özeti; arşivdeki aylık 3 TL takvimiyle uyumlu). (hesap) (14,8277 − 11,36) × 1,20 KDV = 4,16 TL; 3 × 1,20 = 3,60 TL: beklenen zam tutarlarıyla örtüşüyor. İstanbul Avrupa için beklenen tabela: benzin 72,55, motorin 88,20 TL. 30 Kasım'da pompa fiyatı değişmedi; resmî dağıtıcı listesi bülten saatinde yoktu. Çarşamba motorine 1,92 TL'lik ikinci zam ve benzinde indirim beklentisi sürüyor (yalnız arama özeti). Kaynak: https://www.karar.com/ekonomi-haberleri/akaryakitta-zam-ve-indirim-trafigi-motorine-cifte-zam-benzin-ve-lpgye-2086966
+- Tasfiye edilen fonlar, ara ödemeler ve Tera – 8/13 (isim 2, cep 2, tazelik 3, boşluk 1, açı 0): Mopaş 30 Kasım 10.58'de KAP'a, tasfiyedeki Hedef Portföy Para Piyasası Katılım Fonu'ndaki (HPH) yatırımının kalan yüzde 27,2'sini de tahsil ettiğini bildirdi; ilk yüzde 72,8 (380 milyon TL) 26 Ekim'de gelmişti. Toplam haberde "yaklaşık 514 milyon TL" deniyor, oranlardan hesap yaklaşık 522 milyon TL çıkıyor (fark açıklanmamış) (doğrulandı, endeks24 12.58). 26 fon bugün yeniden işleme açıldı; ilk gün giriş-çıkış verisi yok. Hanehalkı ilk yarıda para piyasası dışı fonlarda 148 milyar TL sattı (endeks24, yalnız başlık). X'te #PPFParaPiyasasiFonunuTamOde (anlık 2. sıra, 10,2 bin gönderi), #FonTasfiyeMagdurları (3.), #1AralıkMeclisZiyareti (4.), #AnaparasızGünlerGeçiyor (6.), #HisseFonlaraTamAnaPara (8.); 24 saatlik listede #FonMağdurlarıSusturulamaz skor 722 (15 saat), #HesapBoyleKapatilmaz 651 (14 saat), #VatanaihanetAsrinSoygunu 512 (11 saat). Yeni resmî açıklama yok. Kaynak: https://www.endeks24.com/mopas-tasfiyedeki-hph-fonundaki-514-milyon-liranin-tamamini-tahsil-etti · https://getdaytrends.com/turkey/
+- Fon soruşturması: Sabahtan bu yana yeni gelişme bulunamadı.
 
 ## Video adayları (yalnız arşivde, Telegram'a gitmez)
-1. Benzin zammı ve eşel mobil (12/13)
+1. Benzin zammı ve eşel mobil (sabah 12/13; hâlâ günün en güçlüsü)
    - Başlık taslağı: Devlet benzin zammının ne kadarını ödüyordu?
    - İlk cümle taslağı: Benzin mart ayından beri yüzde 44 zamlandı; Merkez Bankası'na göre devlet araya girmeseydi yüzde 58 olacaktı.
-   - Neden bugün: Zam bu gece yarısı; rakam dün Merkez Bankası sunumunda çıktı ve kimse işlemedi; sistem 2027'de kalkıyor.
-   - Takip değeri: Yüksek. Pompa fiyatının içindeki vergiyi ve eşel mobilin ne olduğunu öğretiyor; 2027'de fiyatın neye göre değişeceğini anlamaya yarıyor.
-2. Süper Lig yayın ihalesi (10/13)
-   - Başlık taslağı: Süper Lig'i izlemek için kime, ne kadar ödeyeceksin?
-   - İlk cümle taslağı: Süper Lig'in yayını için bugün yılda 182 milyon dolar ödeniyor; hedef 500 milyon dolar.
-   - Neden bugün: İhale bugün 14.00'te; sonuç akşam belli olur. Video ancak sonuçla birlikte çekilmeli.
-   - Takip değeri: Orta. Yayın parasının kimden çıkıp kime gittiğini öğretir; ağırlıkla merak konusu.
-3. Dünya / emtia adayı: Hürmüz ve petrolün yol parası (10/13)
-   - Başlık taslağı: Petrolün üçte biri neden yolda kalıyor?
-   - İlk cümle taslağı: Bir ayda 17 tanker vuruldu, 217 gemi boğazın dışında bekliyor.
-   - Neden bugün: OPEC+ dün rakam veremedi, aynı gün üç tanker iddiası geldi; benzin zammı gecesi.
-   - Takip değeri: Orta-yüksek. Benzin fiyatında petrolün, sigortanın ve verginin payını ayırmayı öğretir.
-- Not: Dünkü adaylar (vergi borcuna 72 ay taksit 11/13; Tapuda Güvenli Ödeme 11/13) hâlâ geçerli; Tapuda Güvenli Ödeme yarın başlıyor.
-- Yedek: haber şart değil – "A101 ile BİM neden hep yan yana açılıyor?" (Mağaza sayıları ve yer seçimi mantığı metin aşamasında şirket raporlarından doğrulanmalı. Bizim kanalda son 30 günde işlenmedi.)
-   - Takip değeri: Orta. Perakendede yer seçiminin mantığını herkesin her gün gördüğü örnekle öğretir.
+   - Neden bugün: Zam bu gece 00.01'de; sabah videosu için tabela rakamı gece kesinleşir. Ek rakam: ÖTV benzinde 11,36'dan 14,83 TL'ye çıkıyor (doğrulanmalı).
+   - Takip değeri: Yüksek. Pompa fiyatının içindeki vergiyi ve eşel mobili öğretiyor.
+2. Süper Lig yayın ihalesi (11/13)
+   - Başlık taslağı: Süper Lig'in 500 milyon doları neden 80'e düşmüştü?
+   - İlk cümle taslağı: 2017'de Süper Lig'in yayını için yılda 500 milyon dolar yazıldı; birkaç yıl sonra 80 milyona indi.
+   - Neden bugün: İhale bugün; altı adaydan üçü çekildi. Video SONUÇ AÇIKLANDIKTAN SONRA yazılmalı; kazanan ve bedel ilk cümleye girebilir.
+   - Takip değeri: Orta. Yayın parasının dolar-TL ve abone sayısıyla nasıl eridiğini öğretir; ağırlıkla merak konusu.
+3. Asgari ücret ve açlık sınırı (11/13)
+   - Başlık taslağı: Asgari ücreti kim belirliyor, işçi masada mı?
+   - İlk cümle taslağı: Açlık sınırı 39.508 lira, asgari ücret 28.075 lira; rakamı belirleyecek masanın tarihi bile yok.
+   - Neden bugün: Türk-İş rakamı bugün çıktı; komisyon aralıkta toplanacak, perşembe enflasyon açıklanıyor.
+   - Takip değeri: Yüksek. Komisyonun kimlerden oluştuğunu ve rakamın nasıl çıktığını öğretir; milyonların maaşına dokunuyor.
+4. Dünya / emtia adayı: Irak ve OPEC (10/13)
+   - Başlık taslağı: OPEC dağılırsa benzin ucuzlar mı?
+   - İlk cümle taslağı: Mayısta Birleşik Arap Emirlikleri çıktı, şimdi Irak üyeliğini askıya almayı konuşuyor.
+   - Neden bugün: İddia bugün çıktı; benzin zammı gecesi. Zayıflık: iddia resmî değil.
+   - Takip değeri: Orta-yüksek. Kotanın fiyatı nasıl tuttuğunu ve pompaya giden yolu öğretir.
+- Not: Quick Sigorta (10/13) cezanın somut gerekçesi doğrulanırsa güçlü aday: "Trafik sigortanın içine ne eklendi?" Dünkü adaylardan Tapuda Güvenli Ödeme bu gece başlıyor, hâlâ geçerli.
+- Yedek: haber şart değil – "Digiturk neden hep tek başına kalıyor?" yerine daha güvenlisi: "A101 ile BİM neden hep yan yana açılıyor?" (sabahki yedek; mağaza sayıları şirket raporlarından doğrulanmalı; bizim kanalda son 30 günde işlenmedi).
+   - Takip değeri: Orta. Perakendede yer seçiminin mantığını herkesin gördüğü örnekle öğretir.
 
 ## Rakip radarı
-Son 48 saat (28 Kasım 08.50 TSİ'den beri; saatler TSİ):
-- Yatırım 101 – 29 Kasım 13.47 – Dolar Reset 2.0 – 169.559 (dün öğleden sonra 9.294)
-- Yatırım 101 – 28 Kasım 15.06 – Güney Kore Türkiye'yi Nasıl Geçti? – 35.047
-- Melda Yücel Kocaalp – 29 Kasım 22.35 – BİM mi ŞOK mu? Hangisi daha çok kazanıyor? – 4.210
-- Melda Yücel Kocaalp – 28 Kasım 18.00 – FAİZ-DOLAR HESAP DEĞİŞİYOR! ALTINDA EN KRİTİK 10 GÜN! ALTINLA EV? BİM Mİ ŞOK MU? – 177.726
-- Abdulkadir Genç – yeni video yok (son: 26 Kasım, Türkiye neden daha çok zeytinyağı üretip Yunanistan'dan daha az kazanıyor? – 1.863.830, x2 yükleme)
-- BİZ – 29 Kasım 17.15 – Altın yerinde, kasa neden eridi? Merkez Bankası'nda 17 milyar dolar – 1.431
-- BİZ – 29 Kasım 12.00 – 1 milyon doları olan aile çalışmayı bırakırsa yoksulluk sınırına mı iner? – 1.207
-- BİZ – 28 Kasım 17.15 – Fon paran yattı: İlk ne yapacaksın? Acele etme – 783
-- BİZ – 28 Kasım 12.00 – Erzincan'dan Amerika'ya: Yoğurtla gelen milyar dolarlık servet – 2.494
-- BİZ – 28 Kasım 11.30 – Bankaları denetleyecek başkanın özgeçmişinde neden banka denetimi yok? – 2.824
-Değerlendirme: Rakipler dolar, altın ve genel karşılaştırma (Güney Kore, BİM-ŞOK) işledi; "Dolar Reset 2.0" bir günde 9 binden 170 bine çıktı, dolar konusu sıcak. Bu geceki benzin zammını, eşel mobil rakamını, yayın ihalesini, OPEC+ / Hürmüz'ü ve yarın başlayan Tapuda Güvenli Ödeme'yi kimse işlemedi.
+Sabah bülteninden (08.51 TSİ) sonra üç rakip kanal da yeni video yüklemedi. Güncel izlenmeler (saatler TSİ):
+- Yatırım 101 – 29 Kasım 13.47 – Dolar Reset 2.0 – 255.469 (sabah 169.559)
+- Yatırım 101 – 28 Kasım 15.06 – Güney Kore Türkiye'yi Nasıl Geçti? – 36.035
+- Melda Yücel Kocaalp – 29 Kasım 22.35 – BİM mi ŞOK mu? Hangisi daha çok kazanıyor? – 6.123 (sabah 4.210)
+- Melda Yücel Kocaalp – 28 Kasım 18.00 – FAİZ-DOLAR HESAP DEĞİŞİYOR! ALTINDA EN KRİTİK 10 GÜN! – 184.775
+- Abdulkadir Genç – yeni video yok (son: 26 Kasım, Türkiye neden daha çok zeytinyağı üretip Yunanistan'dan daha az kazanıyor? – 1.904.544, x2 yükleme)
+- BİZ – 30 Kasım 12.00 – Borsa düşünce en çok kim kaybeder? Borçla hisse alan – 175 (x2 yükleme)
+- BİZ – 29 Kasım 17.15 – Altın yerinde, kasa neden eridi? Merkez Bankası'nda 17 milyar dolar – 1.487
+- BİZ – 29 Kasım 12.00 – 1 milyon doları olan aile çalışmayı bırakırsa yoksulluk sınırına mı iner? – 1.240
+Değerlendirme: "Dolar Reset 2.0" bir günde 86 bin izlenme daha aldı; dolar konusu hâlâ en sıcak başlık. Bugünkü yayın ihalesini, açlık sınırı / asgari ücret komisyonunu, Quick Sigorta cezasını, Irak-OPEC iddiasını ve bu geceki benzin zammını rakiplerden hiçbiri işlemedi.
 
-## Takvim
-- 30 Kasım Pazartesi 10.00 – TÜİK ekim dış ticaret, işgücü ve hizmet üretici fiyat endeksi
-- 30 Kasım Pazartesi 14.00 – TFF Süper Lig ve 1. Lig yayın ihalesi (Riva)
-- 30 Kasım Pazartesi 14.30 – TCMB ekim para ve banka istatistikleri
-- 30 Kasım Pazartesi – Emlak vergisi ikinci taksitinde son gün; 26 fon yeniden işleme açılıyor
-- 1 Aralık Salı 00.01 – Akaryakıtta ÖTV artışı (benzin ~+4,15, motorin ~+3,60 TL); Tapuda Güvenli Ödeme 81 ilde zorunlu; kredi kartı azami faizi iniyor (30 bin TL altı yüzde 3,25'ten 3,08'e)
-- 1 Aralık Salı – TÜİK üçüncü çeyrek büyüme; Huang Temsilciler Meclisi'nde kapalı oturum; fon mağdurlarının TBMM önü çağrısı
-- 3 Aralık Perşembe 10.00 – Kasım enflasyonu; Huang Senato Bankacılık Komitesi'nde açık oturum
-- 4 Aralık Cuma – ABD tarım dışı istihdam
-- 7 Aralık Pazartesi – 2027 bütçesi Genel Kurul görüşmeleri başlıyor
-- 7 günün dışında: 8-9 Aralık Fed (karar 9 Aralık); 10 Aralık TCMB faiz kararı; 14-18 Aralık BİM temettü haftası
-Açıklanınca bakılacak rakamlar:
-- Büyüme (1 Aralık): beklenti yıllık yüzde 2,70 (AA Finans, 20 ekonomist; aralık 1,80-3,80); ikinci çeyrek yüzde 2,3; 2026 yıl sonu beklentisi yüzde 2,70; 2027 yüzde 3,75 (doğrulandı, Sözcü 25 Kasım). Matriks anketi: çeyreklik yüzde 0,5, yıllık yüzde 2,7 (yalnız arama özeti).
-- Kasım enflasyonu (3 Aralık 10.00): ekim yıllık yüzde 29,77 (arşiv); aylık beklenti AA Finans yüzde 1,13 (aralık 0,80-1,80), TCMB anketi yüzde 1,09, FKB yüzde 1,88; yıl sonu tahminleri yüzde 29,5-30,04. Bu rakama bağlı ödemeler: memur ve emekli ocak zammı (yukarıdaki dört senaryo), aralık kira artış tavanı (kasım tavanı yüzde 31,23).
+## Bu akşam
+- Saati belli değil – Süper Lig yayın ihalesinin sonucu (komisyon 16.00'da salona döndü)
+- 1 Aralık 00.01 – Benzin ve motorinde ÖTV artışı (benzin ~+4,15, motorin ~+3,60 TL); Tapuda Güvenli Ödeme 81 ilde zorunlu; kredi kartı azami faizi iniyor
+- 1 Aralık Salı 10.00 – TÜİK üçüncü çeyrek büyüme (beklenti yıllık yüzde 2,7); fon mağdurlarının Meclis ziyareti; Huang Temsilciler Meclisi'nde kapalı oturum
