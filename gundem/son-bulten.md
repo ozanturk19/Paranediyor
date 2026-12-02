@@ -1,181 +1,128 @@
-# Para Ne Diyor? – 2 Aralık 2026 Çarşamba Sabah Bülteni
-Hazırlanma: 2 Aralık 2026 08.55 TSİ
+# Para Ne Diyor? – 2 Aralık 2026 Çarşamba Öğleden Sonra Bülteni
+Hazırlanma: 2 Aralık 2026 16.06 TSİ
 
-Not: Bu oturumda finance.yahoo.com, abc.net.au, axios.com, ekoturk.com, borsavegundem.com, gzt.com, forbes.com.tr ve foreks.com açılamadı (ağ izni yok). Bu sitelerden gelen bilgiler "(yalnız arama özeti)" diye işaretlendi. Doğrulamalar memurlar.net, bloomberght.com, cnbc.com ve cumhuriyet.com.tr sayfaları açılarak yapıldı.
+Not: Bu oturumda karar.com ve ogretmenlersitesi.com açılamadı (ağ izni yok), dunya.com 403 verdi. Doğrulamalar memurlar.net sayfaları (AA, Cumhuriyet, Ekonomim, Milli Gazete aktarımları) açılarak yapıldı. ABD ADP verisi 16.15 TSİ'de açıklanacaktı; bülten hazırlanırken saati gelmemişti.
 
-## Otomobil satışları kasımda yüzde 29 düştü
+## Asgari ücret: Komisyon 9 Aralık'ta toplanıyor, Türk-İş "gelmem" diyor
 - Kategori: ana konu
-- Puan: 12/13 (isim 3, cep 2, tazelik 3, boşluk 2, açı 2)
-- Tarih / yer: 2 Aralık 2026 (ODMD kasım verisi), Türkiye
-- Ne oldu: Otomotiv Distribütörleri ve Mobilite Derneği (ODMD) verilerine göre kasımda otomobil ve hafif ticari araç pazarı geçen yılın aynı ayına göre yüzde 29,30 daraldı; 94.019 adet satıldı. Bloomberg HT, daralmayı "fon krizinin etkilerinin kasımda da sürmesi" ile açıklıyor.
+- Puan: 12/13 (isim 3, cep 3, tazelik 3, boşluk 1, açı 2)
+- Tarih / yer: 2 Aralık 2026 (Bakanlık duyurusu; Memurlar.net 10.30), Ankara
+- Ne oldu: Çalışma ve Sosyal Güvenlik Bakanlığı, 2027 asgari ücretini belirleyecek Asgari Ücret Tespit Komisyonu'nun ilk toplantısının 9 Aralık 2026 Çarşamba günü yapılacağını duyurdu. Aynı sabah Cumhuriyet, işçi tarafını temsil eden Türk-İş'in komisyonun yapısı değişmedikçe toplantılara katılmayacağını yinelediğini ve gerekçesini 400 sayfalık bir kitapla Cumhurbaşkanlığı, bakanlıklar ve partilere gönderdiğini yazdı.
 - Detaylar ve rakamlar:
-  - Kasım: toplam 94.019 adet (yüzde -29,30); otomobil 73.905 (yüzde -29,48); hafif ticari 20.114 (yüzde -28,65) (doğrulandı, Bloomberg HT 2 Aralık 08.34)
-  - Geçen yıl kasım toplamı 132.984 adet (yalnız arama özeti; hesap sağlaması: 132.984 × 0,707 = 94.020, tutuyor)
-  - Ocak-kasım: toplam 977.818 (yüzde -16,91); otomobil 766.821 (yüzde -18,26); hafif ticari 210.997 (yüzde -11,57) (doğrulandı)
-  - Ortalamalara göre kasım: 5 yıllık ortalamanın yüzde 8,1 altında; 10 yıllık ortalamanın yüzde 1 üstünde (otomobil yüzde 2,2 üstünde, hafif ticari yüzde 3,4 altında) (doğrulandı)
-  - Yakıt tipine göre kasım (yalnız arama özeti, Foreks; sayfa açılamadı): benzinli otomobil yüzde -40,69, dizel yüzde -85,58, hibrit yüzde -20,48; LPG'li otomobil yüzde +520,4 ile 1.551 adet. Ocak-kasım elektrikli otomobil 152.360 adet (yüzde -8,58), pay yüzde 19,87
-  - Kasımda pazar payı (yalnız arama özeti, Ekoturk): hibrit yüzde 36,9, elektrikli yüzde 22,2 (16.381 adet), benzinli yüzde 37,9; marka sıralaması Renault 11.011, Volkswagen 10.271, Fiat 5.145. "BYD kasımda yalnız 8 araç sattı" başlığı var; sayfa açılamadı, DOĞRULANMADI, kullanmadan önce kontrol edilmeli
-- Kimsenin anlatmadığı taraf: Yüzde 29'luk düşüş geçen yılın olağanüstü yüksek kasımına göre; aynı ay son 10 yılın kasım ortalamasının yüzde 1 üstünde (Bloomberg HT / ODMD). İkinci olgu (doğrulanırsa çok güçlü): benzin ve dizel satışı çökerken LPG'li otomobil satışı 6 kata çıkmış; akaryakıt zammı haftasında "herkes otogaza mı dönüyor?" sorusu.
-- Kim kazanıyor / kim kaybediyor: Kaybeden bayiler ve dizel; kazanan (yalnız arama özetine göre) LPG'li ve elektrikli hafif ticari modeller.
-- İzleyicinin sorusu: Satışlar bu kadar düşerken sıfır araç fiyatı neden düşmüyor, ne olacak?
-- Kaynaklar: https://www.bloomberght.com/otomotiv-satislari-kasim-da-da-sert-geriledi-3796268 · https://www.foreks.com/haber/detay/6b0facf34b1852391446c538/PICNEWS/tr/otomotiv-pazarinda-sert-daralma-kasimda-satislar-yuzde-29-3-dustu-02-12-26/ · https://www.ekoturk.com/sektorler/tesla-ve-bydnin-turkiye-satislari-belli-oldu-byd-kasimda-sadece-8-arac-satti
+  - İlk toplantı 9 Aralık 2026 Çarşamba (doğrulandı, Memurlar.net / AA); saat 11.00, Bakanlıkta; TÜRK-İŞ ve TİSK davet edildi (yalnız arama özeti, AA)
+  - Dört toplantı öngörülüyor; ilk toplantıda takvim belirlenecek; karar 31 Aralık'a kadar, yürürlük 1 Ocak 2027 (doğrulandı)
+  - Mevcut ücret: brüt 33.030 TL, net 28.075,50 TL; 2026 için artış yüzde 27 olmuştu; yaklaşık 8 milyon çalışan doğrudan etkileniyor (doğrulandı)
+  - İşverene maliyet (imalatta 5 puanlık prim indirimiyle): 39.223,13 TL = 33.030 brüt + 5.532,53 SGK primi + 660,60 işsizlik primi (doğrulandı)
+  - Komisyon 15 kişi: işçi, işveren, hükümetten beşer üye; toplantı için en az 10 üye; karar oy çokluğuyla; eşitlikte başkanın tarafı çoğunluk sayılır (doğrulandı)
+  - Türk-İş geçen yıl da toplantılara katılmadı; bu yıl da "yapı ve karar alma süreçleri değişmedikçe katılmayacağız" tutumunu sürdürüyor. Genel Başkan Ergün Atalay kitabın önsözünde bunun "ilkesel duruş" olduğunu, işçi haklarını savunmaktan vazgeçmek anlamına gelmediğini yazıyor (doğrulandı, Memurlar.net'in Cumhuriyet aktarımı). Haberde 9 Aralık toplantısına gelmeyeceği açıkça yazmıyor; genel tutum bu yönde. Bazı sendikalar Türk-İş'in masada olması gerektiğini savunuyor.
+  - Türk-İş kasım: açlık sınırı 39.508 TL, yoksulluk sınırı 128.690 TL, bekâr çalışanın yaşam maliyeti 50.999 TL (doğrulandı)
+  - Resmî tahminler: OVP 2026 sonu enflasyon yüzde 28,4, 2027 yüzde 21; Merkez Bankası 2026 tahmini yüzde 29,5. Yüzde 30 artış net ücreti 36.497 TL'ye çıkarır, açlık sınırının altında kalır (doğrulandı, aynı haber)
+  - Cevdet Yılmaz bugün rakam vermedi: "süreç devam ediyor" (doğrulandı, Memurlar.net 15.37)
+  - (hesap) 39.508 − 36.497 = 3.011 TL: yüzde 30 zamlı ücret bile kasım açlık sınırının 3 bin TL altında.
+- Kimsenin anlatmadığı taraf: Komisyonda toplantı için 10 üye yetiyor ve karar oy çokluğuyla alınıyor; işçi tarafının beş üyesi hiç gelmese de hükümet ve işveren (10 üye) ücreti belirleyebiliyor. Türk-İş geçen yıl da katılmamıştı (Memurlar.net / Cumhuriyet).
+- Kim kazanıyor / kim kaybediyor: İşçi tarafı masada yokken rakamı hükümet ve işveren belirliyor; Türk-İş'in kazancı yapının tartışmaya açılması olabilir (yorum, doğrulanmış sonuç yok).
+- İzleyicinin sorusu: İşçi masada yokken asgari ücreti kim, nasıl belirleyecek?
+- Kaynaklar: https://www.memurlar.net/haber/1185892/asgari-ucret-maratonu-basliyor-ilk-toplanti-9-aralik-ta.html · https://www.memurlar.net/haber/1185879/turk-is-komisyona-katilmama-kararini-400-sayfalik-kitapla-anlatti.html · https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonu-ilk-toplantisini-9-aralikta-yapacak/4144854
 
-## Emekliye ek zam için 700-800 milyar lira iddiası
-- Kategori: ana konu
-- Puan: 12/13 (isim 3, cep 3, tazelik 3, boşluk 1, açı 2). Not: Kaynak isimsiz parti yetkilileri; resmî rakam değil. Anlatırken "iddia" denmeli.
-- Tarih / yer: 1 Aralık 2026 (Türkiye gazetesi; Memurlar.net 23.03), Ankara
-- Ne oldu: Türkiye gazetesine konuşan AK Parti yetkilileri, 2027 bütçesinde emeklilere yapılacak ek artış için 700-800 milyar lira civarında kaynak ayrıldığını, ayrıntılar netleştikçe tutarın bir miktar artabileceğini söyledi. Ekonomi yönetimi ile parti yöneticileri hafta sonu farklı seçeneklerin maliyetini konuştu.
-- Detaylar ve rakamlar:
-  - Kaynak tutarı 700-800 milyar TL (doğrulandı: Memurlar.net'in Türkiye gazetesinden aktarımı; resmî açıklama yok)
-  - Erdoğan 18 Kasım: iyileştirme 17 milyonu aşkın emeklinin tamamını kapsayacak; yaş ve prim günü esas alınıyor (doğrulandı)
-  - En düşük emekli aylığı Temmuz 2026'dan beri 23.552 TL (doğrulandı, aynı haber)
-  - Formül: en düşük aylığa yeni taban yerine kök aylıkların kalıcı iyileştirilmesi; prim gününe göre kademeli artış güçlü seçenek; yüzdeli artış ile seyyanen artışın maliyeti karşılaştırıldı (doğrulandı)
-  - Takvim: bütçe görüşmeleri 7-20 Aralık; teklif 20 Aralık'tan sonra; yasalaşırsa ocak aylığı hem altı aylık enflasyon farkı hem ek artışla ödenecek (doğrulandı)
-  - (hesap) 700 milyar ÷ 17 milyon ÷ 12 ay = 3.431 TL; 800 milyar ÷ 17 milyon ÷ 12 = 3.922 TL. Yani para eşit bölünse kişi başı ayda yaklaşık 3.430-3.920 TL. Varsayım: tutar bir yıllık ve yalnız emekliye gidiyor; bu doğrulanmadı.
-  - (hesap) 3.430-3.920 TL, 23.552 TL'lik en düşük aylığın yüzde 14,6-16,6'sı.
-- Kimsenin anlatmadığı taraf: Haberler toplam tutarı yazıyor ama kişi başına düşeni yazmıyor; eşit bölünse ayda 3.430-3.920 TL eder (hesap). Formül kademeli olursa az prim günü olan bunun altında, çok prim günü olan üstünde alır.
-- Kim kazanıyor / kim kaybediyor: Kademeli formülde uzun prim ödemiş emekli kazanır; kök aylığı düşük olup tabandan alan emeklinin eline geçen değişmeyebilir (kök aylık tabanın altında kalırsa).
-- İzleyicinin sorusu: 800 milyar lira emekliye bölününce benim maaşıma ne kadar düşecek?
-- Kaynaklar: https://www.memurlar.net/haber/1185855/emekliye-ek-zam-icin-700-800-milyar-lira-ayrildi-iddiasi.html
-
-## Enflasyon yarın 10.00'da: İstanbul'dan ilk işaret
-- Kategori: ana konu
+## Motorine üç günde ikinci zam bekleniyor (süren hikâye)
+- Kategori: ana konu (süren hikâye: Akaryakıtta kademeli ÖTV)
 - Puan: 11/13 (isim 3, cep 3, tazelik 3, boşluk 1, açı 1)
-- Tarih / yer: 1 Aralık 2026 (İTO verisi 16.45); 3 Aralık 10.00 TÜİK
-- Ne oldu: İstanbul Ticaret Odası'na göre kasımda İstanbul'da perakende fiyatlar aylık yüzde 1,09, yıllık yüzde 32,32 arttı; toptan fiyatlar aylık yüzde 1,24, yıllık yüzde 24,41. TÜİK ülke geneli kasım enflasyonunu yarın 10.00'da açıklayacak.
+- Tarih / yer: 2 Aralık 2026 (Memurlar.net 08.48); beklenen yürürlük 3 Aralık 00.01
+- Ne oldu: 1 Aralık'taki ÖTV zammından (benzin 4,15-4,16, motorin 3,60 TL) sonra sektör kaynakları 3 Aralık Perşembe'den geçerli motorine 3,09 TL zam, otogaza 4,20 TL indirim bekliyor. Karar 16.00 itibarıyla kesinleşmemişti; "üst makamların" karar vereceği yazılıyor.
 - Detaylar ve rakamlar:
-  - İTO kasım: aylık 1,09, yıllık 32,32 (doğrulandı, Memurlar.net / AA). İTO ekim: aylık 2,47 (2 Kasım arşivi), yıllık 32,47 (yalnız arama özeti)
-  - Gruplar aylık: konut +2,21; gıda ve alkolsüz içecek +2,11; lokanta ve otel +1,45; giyim +1,35; sağlık +1,02; ev eşyası +1,01; eğlence ve kültür +0,93; çeşitli +0,63; eğitim +0,01; alkollü içecek-tütün ve haberleşme değişmedi; ulaştırma -1,61 (doğrulandı)
-  - İTO açıklaması: ulaştırmada "kamu kaynaklı aşağı yönlü fiyat hareketleri" etkili (doğrulandı). Kasımdaki motorin ve benzin indirimleriyle uyumlu; 1 Aralık ÖTV zammı (benzin +4,16, motorin +3,60 TL) aralık verisine girecek
-  - Yıllık gruplar (yalnız arama özeti, tek kaynak): eğitim 58,23, sağlık 45,07, konut 39,12
-  - TÜİK beklentisi: aylık 1,13, yıllık 30,10 (AA Finans; 28 Kasım arşivi); Merkez Bankası anketi aylık 1,09 (yalnız arama özeti). Ekim: aylık 2,58, yıllık 29,77
-  - Bağlı ödemeler: aralık kira tavanı (kasımda 31,23; beklenti yaklaşık 31,1); SSK ve Bağ-Kur emeklisinin ocak zammının beş aylık kısmı (dört aylık 8,29); memur ve memur emeklisi
-- Kimsenin anlatmadığı taraf: Aylık oranı aşağı çeken tek grup ulaştırma (yüzde -1,61) ve nedeni kamu kaynaklı; konut ve gıda yüzde 2'nin üstünde arttı. Yani düşük aylık rakam, evin ve mutfağın ucuzladığı anlamına gelmiyor (İTO).
-- Kim kazanıyor / kim kaybediyor: Düşük kasım rakamı ocak zammını küçültür; kiracı için aralık tavanı az da olsa düşer.
-- İzleyicinin sorusu: Enflasyon yüzde 1'e indiyse benim market ve kira harcamam neden hâlâ artıyor?
-- Kaynaklar: https://www.memurlar.net/haber/1185827/ito-acikladi-istanbul-un-kasim-ayi-enflasyonunu-yuzde-1-09.html · https://www.forbes.com.tr/ekonomi/istanbul-da-kasim-ayi-enflasyonu-yuzde-1-09-oldu
+  - Beklenen zam: motorin +3,09 TL; zam sonrası İstanbul 91,39, Ankara 92,49, İzmir 92,79, doğu illeri 94,19 TL (doğrulandı, Memurlar.net; beklenti)
+  - Zam öncesi İstanbul 88,30 TL (sabah arşivi; 91,39 − 3,09 ile tutuyor)
+  - Otogaz: 4,20-4,21 TL indirim beklentisi, 3 Aralık (yalnız arama özeti; karar.com açılamadı). Sabahki otogaz İstanbul Avrupa 50,70 TL (yalnız arama özeti)
+  - Benzinde değişiklik beklenmiyor (yalnız arama özeti)
+  - Neden: petrol fiyatındaki yükseliş. Brent 2 Aralık'ta 95 dolar civarında; önceki seansta 4 dolardan fazla arttı; İran Devrim Muhafızları üç tankerin Hürmüz yakınında mayına çarptığını açıkladı; Kpler'e göre Orta Doğu petrol yüklemeleri ekim ortasındaki günlük 23,29 milyon varilden yaklaşık 9 milyon varile indi (hepsi yalnız arama özeti)
+  - (hesap) 3,60 + 3,09 = 6,69 TL; 50 litrelik depo 6,69 × 50 = 334,5 TL pahalanıyor
+  - (hesap) Motorin İstanbul 26 Kasım'da 84,60 TL'ydi (26 Kasım arşivi); 91,39 olursa bir haftada 6,79 TL artış
+  - İTO kasım verisi: otogaz kasımda İstanbul'da yüzde 22,24 zamlanmıştı (doğrulandı); yani beklenen indirim kasım zammının yalnız bir kısmını geri alıyor
+- Kimsenin anlatmadığı taraf: Motorin 26 Kasım'da indirimle 84,60 TL'ye inmişti; zam gerçekleşirse bir haftada 6,79 TL artmış olacak ve ÖTV takvimine göre 1 Ocak'ta bir artış daha var (arşiv + hesap).
+- Kim kazanıyor / kim kaybediyor: Dizel araç sahipleri ve nakliye kaybediyor; otogaz kullanan (indirim gelirse) kazanıyor.
+- İzleyicinin sorusu: Motorin neden üç günde iki kez zamlanıyor, daha ne kadar artacak?
+- Kaynaklar: https://www.memurlar.net/haber/1185881/motorine-3-lirayi-asan-zam-kapida.html · https://www.karar.com/ekonomi-haberleri/motorine-bu-hafta-ikinci-zam-geliyor-lpgye-indirim-akaryakitta-2087472 · https://www.dunya.com/enerji/motorine-bir-zam-daha-geliyor-litre-fiyati-94-tlyi-asacak-haberi-849619
 
-## BİM, kuruyemiş üreticisi Milhans'ı fon üzerinden alıyor
-- Kategori: ana konu
-- Puan: 11/13 (isim 3, cep 1, tazelik 3, boşluk 2, açı 2)
-- Tarih / yer: 1 Aralık 2026 21.24 (KAP), İstanbul / Gebze
-- Ne oldu: BİM, basındaki haberler üzerine KAP'a açıklama gönderdi: Milhans Gıda'nın satın alınması henüz tamamlanmadı, yasal izin süreci sürüyor. Kasım ortasında birçok haberde hisselerin tamamının BİM'e geçtiği yazılmıştı; açıklama bunu düzeltiyor.
-- Detaylar ve rakamlar (hepsi doğrulandı, Memurlar.net'in KAP aktarımı):
-  - Rekabet Kurulu 5 Kasım 2026 tarihli, 26-40/1102-473 sayılı kararla Milhans Gıda ve Tarım Ürünleri Sanayi ve Ticaret AŞ'nin tamamının Albaraka Portföy Yönetimi AŞ Turizm Girişim Sermayesi Yatırım Fonu aracılığıyla nihai olarak BİM tarafından devralınmasına taahhütler çerçevesinde izin verdi; gerekçeli karar yayımlanmadığı için taahhütler bilinmiyor
-  - BİM bu fonun tek yatırımcısı; şu ana kadar yalnız fonun katılma paylarını aldı
-  - Fon ve yatırımları tam konsolidasyon dışında kalacak; BİM tablolarına etkisi fon paylarının gerçeğe uygun değerindeki değişimle sınırlı
-  - Devralınacak pay oranı, bedel ve tamamlanma tarihi açıklanmadı
-  - Milhans: 2009'da Gebze'de kuruldu; tesisler Gebze ve Nevşehir, toplam 67 bin m2; Otto ve List markaları; zincir marketlerin kendi markalı kuruyemiş ve atıştırmalıklarında satış hacmine göre pazar lideri, toplam paketli üründe ikinci; Japonya ve ABD'ye satış
-  - Milhans, BİM'in kendi markalı kuruyemişlerini uzun süredir fason üretiyor
-  - Önceki örnek: BİM, Afyon'da jeotermal serada topraksız domates üreten Bircan Fide'nin tamamını 51,3 milyon TL'ye almıştı
-- Kimsenin anlatmadığı taraf: BİM şirketi doğrudan değil, tek yatırımcısı olduğu girişim sermayesi fonuyla alıyor; bu yüzden Milhans'ın geliri, gideri ve borcu BİM'in konsolide tablolarına kalem kalem girmeyecek (KAP).
-- Kim kazanıyor / kim kaybediyor: BİM raftaki kuruyemişin üreticisine sahip oluyor; Milhans'tan mal alan diğer zincirler için Rekabet Kurulu taahhütleri belirleyici (içerik bilinmiyor).
-- İzleyicinin sorusu: BİM raftaki ürünleri neden kendi üretmeye başladı ve neden fonla alıyor?
-- Kaynaklar: https://www.memurlar.net/haber/1185863/bim-gida-devini-satin-aliyor.html · https://www.ekonomim.com/ekonomi/bim-gida-devini-satin-aliyor-kapa-aciklama-geldi-haberi-934735
+## GÜNCELLEME: İstanbul'da kasımın zam şampiyonu patlıcan
+- Kategori: güncelleme (sabah: "Enflasyon yarın 10.00'da: İstanbul'dan ilk işaret")
+- Puan: 11/13 (isim 3, cep 3, tazelik 3, boşluk 1, açı 1)
+- Tarih / yer: 2 Aralık 2026 (AA / İTO; Memurlar.net 15.20), İstanbul
+- Ne oldu: İTO, kasım ayı İstanbul perakende fiyatlarının ürün ayrıntısını açıkladı. İzlenen 336 ana üründen 208'inin fiyatı arttı, 42'sinin düştü. TÜİK ülke geneli rakamı 3 Aralık 10.00'da.
+- Detaylar ve rakamlar (hepsi doğrulandı; aylık değişim):
+  - En çok artanlar: patlıcan 37,03; kabak 35,11; salatalık 28,24; LPG (otogaz) 22,24; diğer sağlık ürünleri 22; kıvırcık 21,81; taze fasulye 19,75; domates 11,59; pul biber 11,21; kuru fasulye 10,46; şehirlerarası otobüs bileti 10,08; kadın montu 9,80; kesme şeker 9,20; toz şeker 9,07; özel TV yayın hizmetleri 8,26; bebek maması 8,07
+  - En çok düşenler: uçak bileti 30,80; limon 17,03; pırasa 12,24; fındık içi 7,50; altın mücevherat 7,15; dolmalık biber 6,98; çarliston biber 6,48; ıspanak 6,21; çamaşır kurutma makinesi 6,03; sivri biber 5,77; günlük araç kiralama 5,10; elma 4,04; ayçiçek yağı 1,92
+  - Genel: İTO kasım aylık 1,09, yıllık 32,32 (sabah arşivi)
+  - (hesap) 336 − 208 − 42 = 86 üründe fiyat değişmedi; ürünlerin yüzde 62'si zamlandı (208 ÷ 336)
+  - Bağlam: dünya şeker fiyatı kasımda yüzde 3,6 düştü (libresi 0,1866 dolar; AA) ama İstanbul'da toz şeker yüzde 9 zamlandı (doğrulandı, iki ayrı haber)
+- Kimsenin anlatmadığı taraf: Aylık oran yüzde 1,09 ama 336 ürünün 208'i zamlandı, yalnız 42'si ucuzladı; düşük oranı uçak bileti (yüzde -30,8) gibi az sayıda kalem aşağı çekti (İTO / AA).
+- Kim kazanıyor / kim kaybediyor: Mutfak alışverişi yapan kaybediyor (sebze ve şeker); kış ortasında uçakla seyahat eden kazanıyor.
+- İzleyicinin sorusu: Enflasyon yüzde 1 çıktıysa pazarda neden her şey zamlı?
+- Kaynaklar: https://www.memurlar.net/haber/1185899/istanbul-da-kasimin-zam-sampiyonu-patlican-oldu.html · https://www.memurlar.net/haber/1185905/seker-fiyatlari-uc-ay-sonra-yatirimcisina-kaybettirdi.html
 
-## Warren Buffett 96 yaşında öldü
-- Kategori: dünya
-- Puan: 10/13 (isim 3, cep 1, tazelik 3, boşluk 1, açı 2). Dürüst not: Türkiye köprüsü zayıf; doğrudan cebe dokunmuyor. Köprü "birikim yapan herkesin bildiği isim ve sade yatırım dersi" üzerinden kurulabilir. X'te Türkiye gündeminde 7. sıra, 222 bin gönderi.
-- Tarih / yer: 1 Aralık 2026 Salı (ABD); haber TSİ ile 2 Aralık gecesi; Omaha, ABD
-- Ne oldu: Berkshire Hathaway, Warren Buffett'ın salı günü 96 yaşında öldüğünü duyurdu; ölüm nedeni açıklanmadı. CEO Greg Abel "Tarih Warren'ı tüm zamanların en büyük yatırımcısı olarak yazacak" dedi.
-- Detaylar ve rakamlar (aksi yazılmadıkça doğrulandı, CNBC 1 Aralık 18.01 ET):
-  - 30 Ağustos 1930 Omaha doğumlu; serveti yaklaşık 160 milyar dolar (başka kaynakta 158 milyar; yalnız arama özeti)
-  - Berkshire'ın piyasa değeri salı kapanışında 1,2 trilyon dolar; Ağustos 2024'te 1 trilyon doları aşan ilk teknoloji dışı ABD şirketi
-  - Altmış yılda yıllık bileşik yaklaşık yüzde 20 getiri; S&P 500'ün neredeyse iki katı
-  - 2006'da servetinin yüzde 99'unu bağışlama sözü; o günden beri 60 milyar dolardan fazla bağış; Gates Vakfı 47 milyar dolardan fazla hisse aldı, 2026'da yıllık bağıştan çıkarıldı; son Şükran Günü bağışı 5,5 milyar dolar
-  - Temmuz 2026'da açıklanan plan: Berkshire servetinin tamamı 2034'e kadar aileyle bağlantılı dört vakfa dağıtılacak; hisselerin vergi ya da nakit vasiyet için satılması gerekmeyecek
-  - Yönetim: Greg Abel 2025 sonunda CEO oldu; Howard Buffett Eylül 2026'da yönetim kurulu başkanı
-  - See's Candies: 1972'de 25 milyon dolara alındı, Berkshire'a 2 milyar dolardan fazla gelir getirdi; Kraft Heinz'de 2019'da 5 milyar dolardan fazla zarar
-  - Hisse tepkisi: B sınıfı hisse kapanış sonrası yaklaşık yüzde 1,1 düştü; Buffett'ta 182.140 A sınıfı hisse kaldı (ikisi de yalnız arama özeti)
-  - (hesap) 160 milyar dolar × 50,84 TL = yaklaşık 8,1 trilyon TL
-- Kimsenin anlatmadığı taraf: Dünyanın en zengin insanlarından biri servetini çocuklarına bırakmıyor; yüzde 99'u bağış, kalan hisseler 2034'e kadar dört vakfa dağıtılacak (CNBC).
-- Kim kazanıyor / kim kaybediyor: Vakıflar kazanıyor; Berkshire yönetimi zaten devredilmiş olduğu için şirkette değişiklik yok.
-- İzleyicinin sorusu: 160 milyar doları olan adam parasını neden çocuklarına bırakmadı, şimdi kime gidecek?
-- Kaynaklar: https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html · https://www.washingtonpost.com/obituaries/2026/12/01/warren-buffett-homespun-investor-who-built-vast-fortune-dies-96/
-
-## Yumurta ucuzladı: Afyon'da duble yumurta bir haftada 4,60'tan 3,70 TL'ye
-- Kategori: küçük detay
-- Puan: 10/13 (isim 3, cep 2, tazelik 3, boşluk 1, açı 1)
-- Tarih / yer: 2 Aralık 2026 (Memurlar.net 07.50), Afyon / Kayseri
-- Ne oldu: Üretimdeki yüzde 20'lik artışla toptan yumurta fiyatı düştü; fiyatlar geçen yılın aynı döneminin de altına indi.
-- Detaylar ve rakamlar (doğrulandı):
-  - Afyon duble yumurta adet fiyatı (toptan): 23 Kasım 4,60 TL, 30 Kasım 3,70 TL (yüzde -19,6); Kayseri 4,20 TL (yüzde -8,7)
-  - Yıllık: Afyon 4,50'den 3,70'e (1 Aralık 2025 – 30 Kasım 2026); Kayseri 4,40'tan 4,20'ye
-  - İlk 10 ayda 19,3 milyar adet üretim; yıllık artış yüzde 20 (Tarım ve Orman Bakan Yardımcısı Ahmet Gümen, 7. Yumurta Zirvesi, Antalya)
-  - Üretici: yem ve işçilik maliyeti artarken satış fiyatı düşüyor
-  - Bağlam: 30 Kasım arşivinde yumurta ihracatı 1 Ocak-14 Kasım 469 milyon dolar
-- Kimsenin anlatmadığı taraf: Yıllık enflasyon yüzde 30 iken toptan yumurta geçen yıldan ucuz; market rafına ne kadar yansıdığına dair rakam haberde yok.
-- Kim kazanıyor / kim kaybediyor: Tüketici (raf fiyatı izlerse) kazanıyor; üretici kaybediyor.
-- İzleyicinin sorusu: Toptan yumurta ucuzladıysa markette neden aynı fiyat?
-- Kaynaklar: https://www.memurlar.net/haber/1185872/yumurta-fiyatlarinda-sert-dusus-uretim-artisi-etkili-oldu.html
-
-## Trafik kazasında değer kaybı tespiti 10 günde bitecek
-- Kategori: küçük detay
-- Puan: 8/13 (isim 2, cep 2, tazelik 3, boşluk 1, açı 0)
-- Tarih / yer: 1 Aralık 2026 (SEDDK genelgesi; Memurlar.net 18.25)
-- Ne oldu: SEDDK, Sigorta Eksperleri Atama Yönetmeliği genelgesini değiştirdi. Sigorta şirketi belgeler tamamlanınca 1 iş günü içinde eksper atama talebinde bulunacak; trafik sigortasında değer kaybı tespiti ekspertiz tarihinden sonraki 10 gün içinde tamamlanacak.
-- Detaylar ve rakamlar (doğrulandı):
-  - Şirket süresinde talep etmezse sigortalı ya da menfaat sahibi de eksper atanmasını isteyebilecek
-  - Eksper aynı ildeyse ilk iş günü, farklı ildeyse 2 iş günü içinde aracı görecek
-  - Süreyi aşan ekspere Sigorta Bilgi ve Gözetim Merkezi 5 iş günü yeni dosya vermeyecek
-  - Tespitler SBM üzerinden ilgililerin erişimine açılacak, ekspertiz raporu hükmünde olacak
-  - Bağlam (yalnız arama özeti): Ray Sigorta 30 Kasım'da KAP'a SEDDK'dan 2.013.216.425 TL idari para cezası aldığını bildirdi (gerekçe: 2024-2025'te İMM sigortasının zorunlu trafik sigortasıyla birlikte satılma biçimi ve primleri); peşin indirimle 1.509.912.319 TL ödeyecek. Quick Sigorta'nın 680,5 milyon TL'lik cezasıyla toplam 2,69 milyar TL
-- Kimsenin anlatmadığı taraf: Aynı hafta iki sigorta şirketine trafik poliçesi satışı nedeniyle toplam 2,69 milyar TL ceza kesildi (yalnız arama özeti).
-- İzleyicinin sorusu: Kazadan sonra aracımın değer kaybını nasıl ve ne kadar sürede alırım?
-- Kaynaklar: https://www.memurlar.net/haber/1185837/seddk-dan-yeni-duzenleme-deger-kaybi-tespitleri-10-gunde-bitecek.html · https://www.hisse.net/haber/quick-sigorta-nin-ardindan-ray-sigorta-ya-da-milyarlik-ceza-109453
+## Koç Holding, Alman soğutma şirketi Güntner'i almak için masada
+- Kategori: ana konu (dünya köprülü: veri merkezi / yapay zekâ altyapısı)
+- Puan: 9/13 (isim 3, cep 0, tazelik 3, boşluk 2, açı 1). Cebe doğrudan dokunmuyor; açı güçlenirse aday.
+- Tarih / yer: 1 Aralık 2026 akşam KAP; haberler 2 Aralık (Memurlar.net 12.46), İstanbul / Almanya
+- Ne oldu: Koç Holding, Almanya merkezli Güntner Group GmbH'nin çoğunluk hisselerini doğrudan ya da dolaylı almak için satıcıyla münhasır görüşmelere başladığını KAP'a bildirdi. Bedel, pay oranı ve tamamlanma tarihi açıklanmadı.
+- Detaylar ve rakamlar:
+  - Koç ilk bağlayıcı olmayan teklifi 18 Eylül 2026'da verdi; satıcı tarafın ihale sürecindeki belirsizlik nedeniyle açıklamayı SPK Özel Durumlar Tebliği kapsamında erteledi (doğrulandı)
+  - Güntner: ticari ve endüstriyel tesisler ile veri merkezleri için ısı değiştirici, soğutma ve iklimlendirme sistemleri üretiyor (doğrulandı); 1931'den beri faaliyette; satıcı A-HEAT Allied Heat Exchange Technology AG (yalnız arama özeti)
+  - Arama özetlerinde "bağlayıcı teklif verildi" diyen kaynaklar da var; Memurlar.net'in KAP aktarımı "bağlayıcı olmayan teklifin ardından münhasır görüşme" diyor. ÇELİŞKİ: metin yazmadan önce KAP bildirimi okunmalı.
+  - "Yaklaşık 2 milyar dolar" değer iddiası tek, kaynaksız sayfada; KULLANMA
+  - Tamamlanma: anlaşma, bağlayıcı sözleşme ve kapanış koşullarına bağlı
+  - Bağlam: Koç'ta 1 Aralık'ta CEO değişimi (Levent Çakıroğlu emekli, Özgür Burak Akkol vekil; 1 Aralık arşivi)
+- Kimsenin anlatmadığı taraf: Teklif 18 Eylül'de verilmiş ama açıklama iki buçuk ay ertelenmiş; Koç'un aldığı şey beyaz eşya değil, yapay zekâ veri merkezlerinin de kullandığı soğutma teknolojisi (KAP).
+- Kim kazanıyor / kim kaybediyor: Bilinmiyor (bedel açıklanmadı).
+- İzleyicinin sorusu: Koç neden bir Alman soğutma şirketi alıyor?
+- Kaynaklar: https://www.memurlar.net/haber/1185908/koc-holding-alman-guntner-group-u-satin-alma-surecinde-yeni-asamaya-gecti.html · https://www.cnbce.com/borsa/borsanin-dev-sirketi-koc-holdingden-almanyada-satin-alma-hamlesi-iste-o-sirket-h43058
 
 ## Telegram'a girmeyen notlar
-- Borsa: BIST 100 1 Aralık'ta yüzde 1,79 artışla 11.140,63 puandan kapandı; hacim 103,9 milyar TL; 93 hisse yükseldi, 7 hisse düştü; bankacılık +0,54, holding +2,65 (doğrulandı, Memurlar.net / AA). Yukarı yönlü devre kesicinin ilk gününde hangi hisselerde çalıştığına dair haber yine bulunamadı.
-- Dünya piyasaları (yalnız arama özeti): Nasdaq +1,31 (24.800), S&P 500 +0,81 (7.404), Dow 50.935; ABD 10 yıllık tahvil faizi yüzde 5,05; petrol İran'a atfedilen gemi saldırılarıyla yaklaşık yüzde 4,7 arttı; Nvidia +2,7, Beyaz Saray'ın şirkette devlet payı fikrini gündeme getirdiği haberi; ons altın 3.600 doların altına indi (3.573-3.583), gram altın 5.845-5.893 TL; dolar/TL 50,84.
-- Resmî Gazete 2 Aralık (yalnız arama özeti): AYM, tasarruf finansman şirketlerinde TMSF'nin bazı alacakları şirket sahiplerinden tahsil etmesine imkân veren iki hükmü iptal etti; Kamulaştırma Kanunu geçici 6. maddenin 11. fıkrası iptal (9 ay sonra yürürlükte); konaklama vergisi indirimi uzatıldı (ayrıntı yok).
-- Meclis: 1 Ocak 2017 öncesi ödenmemiş GSS prim borçlarının ve ferilerinin silinmesini içeren kanun teklifinin birinci bölüm görüşmeleri tamamlandı (doğrulandı, Memurlar.net 22.41). Muhalefet, aynı teklifte fonların tasfiye ve devir işlemlerindeki görevlilere sorumluluk muafiyeti getirildiğini öne sürdü (iddia; Yeni Yol milletvekili İdris Şahin). Yasalaşırsa aday konu.
-- Asgari ücret: Komisyonun ilk toplantı tarihi hâlâ yok; Bakanlık sendikalara resmî yazı göndermedi (yalnız arama özeti).
-- TCMB 2, 9 ve 28 Aralık vadeli birer milyar dolarlık üç dolar/TL swap ihalesi açtı; swap hariç net rezerv 11,2 milyar dolar (yalnız arama özeti).
-- AYM, EYT düzenlemesine yönelik iptal görüşmesini erteledi (yalnız başlık, Memurlar.net 23.11).
-- Trump "Türkiye'ye F-35 verilecek" dedi (yalnız başlık; para konusu değil, X'te F-35 ve S-400 trend).
+- Emekli düzenlemesi: Cevdet Yılmaz (AK Parti grup toplantısı öncesi): "Yılbaşından önce teknik çalışmayı tamamlayacağız"; prim gün sayısı ve yaşı dikkate alan alternatifler değerlendiriliyor (doğrulandı, Memurlar.net 12.36 ve 15.37). Sabahki 700-800 milyar iddiasına dair yeni rakam yok.
+- Erdoğan grup konuşması (hepsi yalnız arama özeti): birikmiş vergi borçlarına 72 aya kadar taksit (29 Kasım'da işlendi), KDV borçlarında vade 36 aya, faiz yükünde indirim için tebliğ hazır; KOBİ'lere Hazine kefaletli finansman, öncelikli finansman belgeli firmaların 1 milyar TL'ye kadar yatırımları; asgari ücretin elektrik ve doğal gaz faturasına giden payı yüzde 8,5; 2027 tarım desteği 325 milyar TL; 100 milyar TL istihdam koruma paketi; bütçe gelecek hafta Genel Kurul'da. Sayfalar açılamadı; kullanmadan önce doğrula.
+- Büyüme ayrıntıları (doğrulandı, Ekonomim / Memurlar.net 14.50): 3. çeyrek yüzde 3 (beklenti 2,7); hanehalkı tüketiminin katkısı 1,9 puanla 2025 ilk çeyreğinden beri en düşük; toplam yatırım yüzde 1 daraldı (2024 ilk çeyreğinden beri ilk); tarımın katkısı 1,67 puanla 2015 3. çeyreğinden beri en yüksek; işgücü ödemelerinin payı 34,3'ten 34,5'e. (Haberdeki "kişi başı gelir 2.036 dolar" ve "GSYH 1,76 trilyon dolar artış" ifadeleri ayıklamada bozuk çıktı; kullanma.)
+- 22 ilde dolandırıcılık operasyonu: 396 şüpheli, 250 tutuklama, 146 adli kontrol; vatandaşlar yaklaşık 300 milyon TL dolandırıldı; şüphelilerin hesap hareketi 13 milyar 906 milyon TL (doğrulandı, Memurlar.net 11.29). İller ve mağdur sayısı yok.
+- Ticaret Bakanlığı taksitli alışveriş uyarısı (doğrulandı, AA 15.13): her taksit için ayrı, kişi adına senet; "nama yazılıdır" ibaresi olmayan senede imza atma; satıcı kalan borcun tamamını istemeden önce en az 30 gün süre vermek zorunda; e-Devlet şifresi isteyen satıcıya verme. Rakam yok; puan 7.
+- Piyasalar gün ortası (yalnız arama özeti): BIST 100 ilk yarıda yüzde 0,32 düşüşle 11.104,66 (bankacılık -0,84); açılış Şimşek'in Londra'da MSCI teknik heyetiyle görüşmesi ve F-35 açıklamasıyla artıdaydı. Gram altın 5.884 TL (09.15), ons 3.602 dolar; Brent 95 dolar; ABD 10 yıllık yüzde 5'in üstünde; Nvidia açılış öncesi düşüşte.
+- Şeker: dünya fiyatı kasımda yüzde 3,6 düştü, üç ay sonra ilk düşüş; ağustosta yüzde 21,5 artmıştı (doğrulandı, AA).
 
 ## Süren hikâye gelişmeleri (bugün)
-- Akaryakıtta kademeli ÖTV: 9/13 (isim 3, cep 3, tazelik 2, boşluk 1, açı 0). Otogazda 4,20-4,21 TL'lik indirim beklentisi sürüyor; kaynaklar 2 Aralık gece yarısı ya da 3 Aralık diyor, bu sabah itibarıyla pompaya yansıdığını doğrulayan haber ya da resmî liste yok. İstanbul Avrupa benzin 72,60, motorin 88,30, LPG 50,70 TL (yalnız arama özeti). Motorine 1,92 TL ek zam ihtimali tek kaynakta, kesin değil. Kaynaklar: https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-indirim-gelecek-mi-iste-2-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-934751 · https://www.karar.com/ekonomi-haberleri/lpgde-dev-inidirim-icin-tarih-verildi-otogazin-litresi-421-tl-2087250
-- Fon soruşturması: 8/13 (isim 2, cep 1, tazelik 3, boşluk 1, açı 1). Gözaltındaki 13 şüpheliden 3'ü tutuklama, 10'u adli kontrol talebiyle sulh ceza hâkimliğine sevk edildi; hâkimlikteki işlemler sürüyor, karar haberi yok (doğrulandı, Cumhuriyet 1 Aralık 19.25). SPK bülteni 2026/87 için iki farklı sayı dolaşıyor: Memurlar.net / AA "101 kişiye 2 yıl yasak", Borsavegündem "5 hissede 138 kişiye işlem yasağı ve suç duyurusu" (ikincisi yalnız arama özeti; çelişki giderilmedi). Kaynaklar: https://www.cumhuriyet.com.tr/turkiye/fon-sorusturmasinda-gozaltina-alinan-13-supheliden-3-une-tutuklama-talebi-2561166
-- Tasfiye edilen fonlar, ara ödemeler ve Tera: 7/13 (isim 2, cep 2, tazelik 3, boşluk 0, açı 0). Yeni resmî ödeme açıklaması yok. X'te #HisseveSerbestFonTamAnaPara (skor 775, 16 saat; 40,8 bin gönderi), #FonlardaAlgiVarOdemeYok (skor 714, 15 saat), #FonzedeMecliste (skor 659, 14 saat), #PPFyiAraliktaTamOde (skor 467, 10 saat). Meclis Genel Kurulu'nda muhalefet milletvekilleri konuyu GSS teklifinin görüşmelerinde gündeme getirdi (doğrulandı, Memurlar.net). Kaynaklar: https://getdaytrends.com/turkey/ · https://www.memurlar.net/haber/1185853/enerji-ve-gss-borclarini-iceren-kanun-teklifi-genel-kurul-da.html
+- Akaryakıtta kademeli ÖTV: 11/13 – yukarıda ana konu olarak yazıldı.
+- Tasfiye edilen fonlar, ara ödemeler ve Tera: 9/13 (isim 2, cep 2, tazelik 3, boşluk 1, açı 1). Cumhurbaşkanı Yardımcısı Cevdet Yılmaz TBMM'de: ödemeler "kanuni çerçeve ve SPK kararları neyse o çerçevede"; "şişirilmiş değerler üzerinden bir ödeme yapılmasını beklemek doğru olmaz"; para piyasası fonlarında net yatırım değeri, hisse bazlı fonlarda güncel portföy değeri esas alınıyor; bunlar ara ödeme, nihai ödemede hukuk farklı; olağanüstü tasfiye bazı istisnalar dışında bitti, bundan sonra normal ve nihai tasfiye var (doğrulandı, Memurlar.net 15.37). Yeni ödeme tarihi ya da tutarı yok. X'te #FonGundemiDegismeyecek, #HerFonaTamAnaPara, #SerbestHisseFonParaAlamadi, #FonGeriKazanimHizlansin anlık 1.-4. sıra; 24 saatte #HisseveSerbestFonTamAnaPara skor 576 (12 saat), #FonlardaAlgiVarOdemeYok 521 (11 saat), #FonzedeMecliste 463 (10 saat); "Şişirilmiş" ve "FonMagdurununXhesabinaDokunma" da trend. Kaynaklar: https://www.memurlar.net/haber/1185918/yilmaz-sisirilmis-degerler-uzerinden-odeme-beklenmemeli.html · https://getdaytrends.com/turkey/
+- Fon soruşturması: 8/13 (isim 2, cep 1, tazelik 3, boşluk 1, açı 1). Milli Gazete'ye konuşan adı açıklanmayan üst düzey bir AK Partili: "Liste miste açıklanmayacak, bunu unutun"; yeni gözaltı ve tutuklamalar olacak, çoğunlukla finans ve iş dünyasından; siyasetçi ve bürokrat isimleri paylaşılmayacak (İDDİA, isimsiz kaynak; doğrulandı: Memurlar.net 14.29 aktarımı). 13 şüpheli için hâkimlik kararına dair haber yine bulunamadı. Kaynaklar: https://www.memurlar.net/haber/1185913/fon-tartismasinda-dikkat-ceken-aciklama-liste-aciklanmayacak.html
 
 ## Video adayları (yalnız arşivde, Telegram'a gitmez)
-1. Otomobil satışları (12/13)
+1. Asgari ücret komisyonu (12/13)
+   - Başlık taslağı: Asgari ücreti işçi masada yokken kim belirliyor?
+   - İlk cümle taslağı: 8 milyon kişinin maaşını 15 kişi belirleyecek, ama beşi masaya gelmeyebilir.
+   - Neden bugün: Tarih bu sabah açıklandı, X'te "Asgari" trend; 9 Aralık'a kadar bir hafta güncel kalır. Dikkat: Türk-İş'in 9 Aralık'a gelmeyeceği "genel tutum"; kesin cümle kurma.
+   - Takip değeri: Yüksek; izleyici ücretin hangi kuralla, kaç oyla belirlendiğini ve yüzde 30'un kaç lira ettiğini öğreniyor.
+2. Otomobil satışları (12/13, sabahtan; güncelleme)
    - Başlık taslağı: Otomobil satışı yüzde 29 düştü, fiyat neden düşmüyor?
    - İlk cümle taslağı: Kasımda Türkiye'de 94 bin araç satıldı; geçen yıl aynı ay 133 bindi.
-   - Neden bugün: Veri bu sabah çıktı, rakiplerde yok; akaryakıt zammı haftası. LPG'li araç satışındaki yüzde 520 artış doğrulanırsa (ODMD bülteni) asıl kanca o olur: "Herkes otogaza mı dönüyor?"
-   - Takip değeri: Orta-yüksek; araç almayı düşünen izleyiciye "pazar gerçekten çöktü mü, yoksa geçen yıl mı şişkindi" ayrımını öğretiyor.
-2. Emekliye 700-800 milyar (12/13)
-   - Başlık taslağı: Emekliye 800 milyar lira: kişi başı kaç lira eder?
-   - İlk cümle taslağı: 800 milyar lirayı 17 milyon emekliye bölersen ayda 3.900 lira çıkıyor.
-   - Neden bugün: İddia dün çıktı, herkes toplam rakamı yazıyor, kişi başı hesabı yok. Dikkat: resmî değil; "iddia" ve "eşit bölünse" denmeli.
-   - Takip değeri: Yüksek; izleyici kendi maaşı için kaba bir beklenti hesabı öğreniyor.
-3. BİM – Milhans (11/13)
-   - Başlık taslağı: BİM raftaki kuruyemişin fabrikasını neden alıyor?
-   - İlk cümle taslağı: BİM'de aldığın kuruyemişi üreten şirket yakında BİM'in olacak, ama bilançosunda görünmeyecek.
-   - Neden bugün: KAP açıklaması dün gece; rakip verisi BİM başlıklarının çok izlendiğini gösteriyor.
-   - Takip değeri: Orta; "market kendi tedarikçisini alınca fiyat ne olur" ve fonla satın alma mantığını öğretiyor.
-- Dünya adayı: Warren Buffett (10/13)
-   - Başlık taslağı: Buffett 160 milyar doları neden çocuklarına bırakmadı?
-   - İlk cümle taslağı: 160 milyar doları vardı, yüzde 99'unu bağışlamaya söz verdi.
-   - Neden bugün: Ölüm haberi bu gece; X'te Türkiye'de 222 bin gönderi. Kişi hikâyesi kanalda tutuyor (Ağaoğlu örneği).
-   - Takip değeri: Orta; servet ve miras üzerine merak ağırlıklı, ama "yılda yüzde 20 altmış yılda ne eder" bileşik getiri dersiyle öğretici yapılabilir.
-- Yedek: haber şart değil – "Şok market neden her mahallede iki tane?" (tanıdık marka + açık neden sorusu; son 30 günde kanalda işlenmedi; rakip Melda'nın "BİM mi ŞOK mu" kısa videosu 9.343'te kaldı, yani açı kazanç karşılaştırması değil mağaza sıklığı olmalı).
+   - Neden bugün: AA da öğlen geçti (Memurlar.net 12.39); rakiplerde hâlâ yok. Yeni olgu: İTO'ya göre otogaz kasımda İstanbul'da yüzde 22 zamlandı; "herkes LPG'li araca dönüyor" açısı (LPG'li satış yüzde 520, hâlâ yalnız arama özeti) bu rakamla birlikte sınanmalı.
+   - Takip değeri: Orta-yüksek; araç alacak izleyiciye baz etkisini ve yakıt tercihindeki kaymayı öğretiyor.
+3. Motorin (11/13)
+   - Başlık taslağı: Motorin neden üç günde iki kez zamlanıyor?
+   - İlk cümle taslağı: Bir hafta önce 84 lira 60 kuruştu, yarın 91 lirayı geçebilir.
+   - Neden bugün: Zam bu gece bekleniyor. Dikkat: kesinleşmezse konu düşer; sabah pompa fiyatı kontrol edilmeli.
+   - Takip değeri: Orta; ÖTV takvimi ile petrol fiyatının ayrı ayrı nasıl zam getirdiğini öğretiyor.
+- Dünya / emtia adayı: Petrol ve Hürmüz (motorin videosunun içinde; ayrı puan 10: isim 3, cep 2, tazelik 3, boşluk 1, açı 1)
+   - Başlık taslağı: Hürmüz'deki mayın senin deponu nasıl pahalandırıyor?
+   - İlk cümle taslağı: Brent bir günde 4 dolardan fazla arttı, iki gün sonra motorine 3 lira zam konuşuluyor.
+   - Neden bugün: Brent 95 dolar, yeni tanker haberi (rakamlar yalnız arama özeti; doğrulanmalı).
+   - Takip değeri: Orta-yüksek; dünyadaki olayın pompa fiyatına kaç günde, hangi yolla yansıdığını öğretiyor.
+- Yedek: haber şart değil – "Koç neden her işte var?" (tanıdık isim + açık neden sorusu; bugünkü Güntner haberi kanca olabilir ama şart değil; son 30 günde kanalda işlenmedi).
 
 ## Rakip radarı
-Son 48 saat (30 Kasım 08.46 TSİ'den sonra; saatler TSİ):
-- Yatırım 101 – 1 Aralık 11.10 – Dolar Reset 2.0 (ikinci yükleme) – 76.643; ilk yükleme (29 Kasım 13.47, 48 saatin dışında) 472.795
-- Melda Yücel Kocaalp – 30 Kasım 21.32 – REZERV ALARMI! GÖZLER LONDRA'DA! YÜKSELEN HİSSELER? KOÇ'A YENİ CEO? ARALIK'TA ALTIN? BENZİNE ZAM! – 74.038
-- Abdulkadir Genç – yeni video yok (son: 26 Kasım, zeytinyağı, 2.158.861; x2 yükleme)
-- BİZ – 1 Aralık 12.00 – 33 ülke "evde erzak tut" diyor: Türkiye'de 3 günlük erzak kaç lira? – 1.184
-- BİZ – 30 Kasım 12.00 – Borsa düşünce en çok kim kaybeder? Borçla hisse alan – 963
-Rakipler dolar ve rezerv gündeminde kaldı. Otomobil satışları, emekliye ayrılan tutar, BİM – Milhans, İstanbul enflasyonu ve Buffett henüz hiçbirinde yok.
+Sabah bülteninden (08.55 TSİ) sonra üç rakipte yeni video yok.
+- Yatırım 101 – 1 Aralık 11.10 TSİ – Dolar Reset 2.0 (ikinci yükleme) – 88.048 (sabah 76.643); ilk yükleme 488.374
+- Melda Yücel Kocaalp – 30 Kasım 21.32 TSİ – REZERV ALARMI! GÖZLER LONDRA'DA!... – 80.222 (sabah 74.038)
+- Abdulkadir Genç – yeni video yok (son: 26 Kasım, zeytinyağı, 2.192.593; x2 yükleme)
+- BİZ – 2 Aralık 12.00 TSİ – Piyasada cambaza bak oyunu: Trump, Fed ve faiz – 96
+- BİZ – 1 Aralık 12.00 TSİ – 33 ülke "evde erzak tut" diyor – 1.206
+Rakipler asgari ücret komisyonu, motorin zammı, otomobil satışları ve İstanbul fiyatlarını henüz işlemedi; hepsi boş.
 
-## Takvim
-- 2 Aralık Çarşamba – ABD ADP özel sektör istihdamı; Avro Bölgesi işsizlik (AA); TCMB 1 milyar dolarlık swap ihalesi (yalnız arama özeti). Telegram'a konmadı (yer).
-- 3 Aralık Perşembe 10.00 – TÜİK kasım enflasyonu. Açıklanınca bakılacak rakamlar: ekim aylık 2,58, yıllık 29,77; geçen yılın kasımı için arşivde rakam yok (bakılacak); beklenti aylık 1,13, yıllık 30,10 (AA Finans), Merkez Bankası anketi 1,09; İTO İstanbul 1,09 / 32,32. Bağlı ödemeler: aralık kira tavanı (kasımda 31,23; beklenti ~31,1), SSK ve Bağ-Kur ocak zammının beş aylık kısmı (dört aylık 8,29; beklentiyle ~9,5), memur ve memur emeklisi (~8,5).
-- 3 Aralık Perşembe – Kasım dış ticaret verileri; Nvidia CEO'su Huang Senato Bankacılık Komitesi'nde açık oturum.
-- 4 Aralık Cuma – ABD kasım tarım dışı istihdam.
-- 7 Aralık Pazartesi – 2027 bütçesi TBMM Genel Kurulu'nda (20 Aralık'a kadar); ardından emekli düzenlemesi teklifi bekleniyor.
-- 8-9 Aralık – Fed toplantısı (artırım beklentisi yüksek).
-- 7 günün dışında: 10 Aralık TCMB faiz kararı ve sanayi üretimi; 11 Aralık ödemeler dengesi; aralık içinde Asgari Ücret Tespit Komisyonu ilk toplantısı (tarih yok).
+## Bu akşam
+- 16.15 – ABD ADP özel sektör istihdamı (beklenti yaklaşık 80 bin, önceki 86 bin; yalnız arama özeti)
+- Gece yarısı – motorine 3,09 TL zam ve otogaza 4,20 TL indirim beklentisi (kesinleşmedi)
+- Yarın 10.00 – TÜİK kasım enflasyonu (beklenti aylık 1,13, yıllık 30,10)
