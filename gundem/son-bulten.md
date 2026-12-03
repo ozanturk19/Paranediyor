@@ -1,186 +1,127 @@
-# Para Ne Diyor? – 3 Aralık 2026 Perşembe Sabah Bülteni
-Hazırlanma: 3 Aralık 2026 08.50 TSİ
+# Para Ne Diyor? – 3 Aralık 2026 Perşembe Öğleden Sonra Bülteni
+Hazırlanma: 3 Aralık 2026 16.40 TSİ
 
-Not: Bülten TÜİK açıklamasından (10.00) önce hazırlandı; kasım enflasyonu rakamı bu dosyada yoktur, öğlen bültenine kalır. Bazı haber siteleri bu oturumdan açılamadı (12punto, gzt, hisse.net, aposto, uzmanpara, borsavegundem, ekonomigazetesi, marmarahaber); o rakamlar erişilebilen başka sayfalardan doğrulandı ya da "yalnız arama özeti" diye işaretlendi.
+Not: Bu oturumdan açılamayan siteler: medyascope.tv, haberler.com, ankahaber.net, dokuzeylul.com. Bu yüzden Ticaret Bakanı'nın enerji ithalatı rakamları "yalnız arama özeti" olarak kaldı ve Telegram'a girmedi. BIST 100 kapanışı bülten saatinde belli değildi.
 
-## Kasım enflasyonu bugün 10.00'da: memur ve emekli zammının beşinci ayı
-- Kategori: ana konu
+## Kasım enflasyonu yüzde 1,11: emekliye beş aylık fark yüzde 9,49, memura 7,44
+- Kategori: güncelleme (sabahki "Kasım enflasyonu bugün 10.00'da" maddesinin sonucu)
 - Puan: 12/13 (isim 3, cep 3, tazelik 3, boşluk 1, açı 2)
 - Tarih / yer: 3 Aralık 2026 saat 10.00, Ankara (TÜİK)
-- Ne oldu: TÜİK kasım ayı TÜFE ve Yİ-ÜFE verisini bugün 10.00'da açıklıyor. Rakam, memur ve emeklinin Ocak 2027 zammında kullanılacak altı aylık farkın beşinci ayını, ayrıca aralık ayı kira artış tavanını belirliyor. Bülten saatinde rakam açıklanmadı.
+- Ne oldu: TÜİK'e göre kasımda tüketici fiyatları aylık yüzde 1,11, yıllık yüzde 30,08 arttı. Yıllık oran eylül ve ekimde yüzde 30'un altındaydı, yeniden üstüne çıktı. Temmuz-kasım beş aylık birikim yüzde 9,49 oldu; memur ve emeklinin ocak zammı aralık verisiyle (4 Ocak 2027) kesinleşecek.
 - Detaylar ve rakamlar:
-  - Beklenti: AA Finans anketi (20 ekonomist) aylık yüzde 1,13; en düşük 0,80, en yüksek 1,80; yıllık yüzde 30,10 (doğrulandı, NTV 3 Aralık).
-  - Ekim: aylık yüzde 2,58, yıllık yüzde 29,77; eylül yıllık yüzde 29,73 (doğrulandı, NTV / Endeks24).
-  - Geçen yılın aynı ayı (Kasım 2025): aylık yüzde 0,87, yıllık yüzde 31,07; 0,87, 2025'in en düşük aylık artışıydı (doğrulandı, Endeks24).
-  - Eşik hesabı (Endeks24): kasım aylık 0,50 çıkarsa yıllık 29,29; 0,87 → 29,77 (değişmez); 1,00 → 29,94; 1,50 → 30,58; 2,00 → 31,22. Yıllığın yüzde 30'u aşması için aylık yaklaşık 1,05 gerekiyor (doğrulandı, Endeks24).
-  - 2026'da aylık artışlar en düşük yüzde 0,99 (haziran), en yüksek yüzde 4,84 (ocak); ilk 10 ayda hiçbir ay 0,87'nin altına inmedi (doğrulandı, Endeks24).
-  - İTO İstanbul kasım: aylık yüzde 1,09, yıllık yüzde 32,32 (2 Aralık bülteninde doğrulanmıştı).
-  - (hesap) Emekli (SSK / Bağ-Kur) için temmuz-ekim dört aylık birikim yüzde 8,29 (yalnız arama özeti; 4 Kasım arşivinde 8,28). Kasım beklentisi tutarsa beş aylık birikim: 1,0829 × 1,0113 = 1,0951, yani yaklaşık yüzde 9,5. Telegram'a sığmadığı için yalnız arşivde.
-  - Kasım kira artış tavanı yüzde 31,23 idi (3 Kasım arşivi); aralık tavanı bugünkü veriyle belli olacak.
-  - Veri 10 Aralık'taki Merkez Bankası faiz kararı için de belirleyici (doğrulandı, NTV). Politika faizi yüzde 36; anket beklentisi yüzde 35 (yalnız arama özeti). JPMorgan 27 Kasım'da aralık indirimi beklentisinden vazgeçmişti (arşiv).
-- Kimsenin anlatmadığı taraf: Haberler "aylık enflasyon yüzde 1'e iniyor" diye sunuyor; oysa geçen yılın kasımı yüzde 0,87 ile yılın en düşük ayı olduğu için bugünkü rakam 0,87'nin üstünde kaldığı sürece aylık artış yavaşlasa bile yıllık enflasyon yükseliyor (Endeks24 hesabı, doğrulandı).
-- Kim kazanıyor / kim kaybediyor: Rakam yüksek çıkarsa memur ve emeklinin ocak zammı büyür, kiracının aralık tavanı ve faiz indirimi bekleyen borçlu kaybeder.
-- İzleyicinin sorusu: Aylık enflasyon düşerken yıllık enflasyon neden yeniden yüzde 30'un üstüne çıkıyor?
-- Kaynaklar: https://www.ntv.com.tr/ntvpara/kasim-enflasyonu-bugun-aciklaniyor-1753682 · https://www.endeks24.com/kasim-enflasyonu-aylik-yuzde-0-87-yi-asarsa-yillik-enflasyon-yukselir
+  - Aylık yüzde 1,11 (beklenti 1,13; Kasım 2025'te 0,87), yıllık yüzde 30,08 (beklenti 30,10; ekim 29,77) (doğrulandı, Endeks24).
+  - On iki aylık ortalama yüzde 31,13 (ekimde 31,23): aralıkta yenilenen konut ve iş yeri kiralarında artış tavanı (doğrulandı, Endeks24).
+  - Aralık 2025'e göre (yılbaşından beri) yüzde 28,94 (doğrulandı, Endeks24).
+  - Yİ-ÜFE aylık yüzde 1,31, yıllık yüzde 28,00 (doğrulandı, Endeks24).
+  - Gıda ve alkolsüz içecekler aylık yüzde 2,24, yıllık yüzde 31,50; yıllık artışı hızlanan tek ana grup; aylık artışın 0,54 puanı gıdadan. Ulaştırma aylık 0,75, yıllık 35,03. Konut, su, elektrik, gaz aylık 1,39, yıllık 39,82. 174 alt sınıfın 119'unda fiyat arttı, 42'sinde düştü (doğrulandı, Endeks24).
+  - Çekirdek: B yıllık yüzde 28,17 (ekim 28,46), C yıllık yüzde 27,92 (ekim 28,28); C aylık yüzde 0,94 (doğrulandı, Endeks24 / ING notu).
+  - Beş aylık birikim yüzde 9,49: temmuz 1,78, ağustos 1,84, eylül 1,84, ekim 2,58, kasım 1,11 (hesap: 1,0178 × 1,0184 × 1,0184 × 1,0258 × 1,0111 = 1,0949; doğrulandı, Endeks24 ve Bloomberg HT). Geçen yılın aynı beş ayı yüzde 11,21 idi.
+  - SSK ve Bağ-Kur emeklisi: altı aylık TÜFE kadar zam; beş aylık yüzde 9,49. Memur ve memur emeklisi: yüzde 7,44 (hesap: beş aylık enflasyonun temmuzdaki yüzde 7'lik zammı aşan kısmı 1,0949 / 1,07 = yüzde 2,33; üstüne 2027 ilk yarı için yüzde 5; 1,0233 × 1,05 = 1,0744) (doğrulandı, Bloomberg HT 10.03).
+  - En düşük SSK ve Bağ-Kur emekli aylığı 23.552 TL (yalnız arama özeti). (hesap) Yalnız yüzde 9,49 uygulanırsa 23.552 × 1,0949 = yaklaşık 25.787 TL; ek iyileştirme çalışması sürüyor, rakam yok.
+  - Şimşek: yıllık kira enflasyonu kasımda yüzde 38,6 (yalnız arama özeti). ENAG yıllık yüzde 44,57 (yalnız arama özeti). İTO İstanbul yıllık 32,32 (arşiv).
+  - ING: rakam kendi tahmininin (0,8) üstünde; 10 Aralık'ta faiz indirimi beklemiyor, politika faizi yüzde 36'da kalır; daha önce 100 baz puan indirim bekliyordu. Gerekçe: Merkez Bankası kasım sonunda ortalama fonlama maliyetini fiilen 300 baz puan artırdı (doğrulandı, Endeks24 14.14).
+  - Bloomberg HT sayfasında yıllık oran dizgi hatasıyla "yüzde 230,08", Sözcü'de bir yerde "38,08" yazıyor; doğrusu 30,08.
+- Kimsenin anlatmadığı taraf: Yıllık enflasyon 29,77'den 30,08'e yükselirken aralık kira tavanı 31,23'ten 31,13'e indi; çünkü tavan yıllık orana değil on iki aylık ortalamaya bağlı (TÜİK, Endeks24). İkinci açı: aynı enflasyonda emekli yüzde 9,49, memur yüzde 7,44 görüyor; fark, memurun temmuzda aldığı yüzde 7'nin enflasyondan düşülmesinden (Bloomberg HT).
+- Kim kazanıyor / kim kaybediyor: Aralıkta sözleşmesi yenilenen kiracı tavanın 0,10 puan inmesinden az da olsa kazanıyor; faiz indirimi bekleyen borçlu kaybediyor.
+- İzleyicinin sorusu: Ocakta maaşıma yüzde kaç zam gelecek, memura neden emekliden az?
+- Kaynaklar: https://www.endeks24.com/yillik-enflasyon-kasimda-yuzde-30-08-e-cikip-yeniden-yuzde-30-u-asti · https://www.endeks24.com/bes-aylik-enflasyon-yuzde-9-49-oldu-emekli-zammi-aralik-verisine-kaldi · https://www.bloomberght.com/emekli-ve-memur-zamminda-3796369
 
-## Motorine üç günde ikinci zam, otogaza indirim (süren hikâye)
-- Kategori: ana konu (süren hikâye: Akaryakıtta kademeli ÖTV)
-- Puan: 12/13 (isim 3, cep 3, tazelik 3, boşluk 1, açı 2)
-- Tarih / yer: 3 Aralık 2026 gece yarısı, Türkiye geneli
-- Ne oldu: 3 Aralık gece yarısından itibaren motorine yaklaşık 3,10 TL zam, otogaza yaklaşık 4,20 TL indirim yapıldı; fiyatlar pompaya yansıdı. Benzinde değişiklik yok.
-- Detaylar ve rakamlar:
-  - İstanbul Avrupa: benzin 72,70, motorin 91,50, LPG 46,50 TL. Ankara: 73,70 / 92,60 / 46,59. İzmir: 74,00 / 92,80 / 46,50 TL (doğrulandı, Habertürk 3 Aralık 07.43).
-  - Zam tutarı kaynaklarda 3,07-3,10 TL; İstanbul motorin 91,30-91,50 TL (Sözcü 91,30, başka bir sitede 91,34; yalnız arama özeti). Otogaz indirimi 4,20-4,22 TL.
-  - 1 Aralık'ta ÖTV adımıyla benzine 4,16, motorine 3,60 TL zam gelmişti (1 Aralık arşivi, NTV).
-  - (hesap) Motorinde üç günde 3,60 + 3,10 = 6,70 TL; 50 litrelik depo 6,70 × 50 = 335 TL daha pahalı.
-  - (hesap) İstanbul motorin: 26 Kasım indirimi öncesi 88,90 TL, indirim sonrası 84,60 TL (4,32 TL indirim), bugün 91,50 TL. İndirimin tamamı silindi; fiyat indirim öncesinin 91,50 − 88,90 = 2,60 TL üstünde.
-  - (hesap) Otogaz: 3 Kasım'da 9 TL zam gelmişti; 4,20 TL indirim bunun yüzde 47'si.
-  - Brent 3 Aralık sabahı yüzde 0,6 artışla 95,33 dolar (doğrulandı, Endeks24 06.11). ABD ham petrol stokları art arda dördüncü haftada 3,3 milyon varil arttı (yalnız başlık, Endeks24). İran'a göre Hürmüz'de iki tanker daha mayına çarptı (yalnız başlık, Endeks24 2 Aralık).
-  - Haberlerde zammın gerekçesi yazılmıyor (Habertürk).
-- Kimsenin anlatmadığı taraf: 26 Kasım'daki 4,32 TL'lik motorin indirimi bir haftada tamamen geri alındı ve fiyat indirim öncesinin de 2,60 TL üstüne çıktı; bunun 3,60 TL'si vergi, 3,10 TL'si ürün fiyatı (hesap, arşiv rakamları + Habertürk).
-- Kim kazanıyor / kim kaybediyor: Otogazlı araç sahibi kazanıyor; dizel araç, nakliye ve servis kullananlar kaybediyor.
-- İzleyicinin sorusu: Motorin bir hafta önce ucuzlamışken neden üç günde 6,70 TL zamlandı?
-- Kaynaklar: https://www.haberturk.com/ekonomi/motorine-zam-lpg-ye-indirim-3931968 · https://www.sozcu.com.tr/motorine-310-lira-zam-lpgye-420-lira-indirim-p386279
-
-## Kredi kartı limitinde gelir kuralı: bankaların süresi 1 Ocak'ta doluyor
-- Kategori: ana konu
-- Puan: 11/13 (isim 3, cep 3, tazelik 2, boşluk 2, açı 1)
-- Tarih / yer: Haber 2 Aralık 2026 15.22; BDDK kararı 29 Ocak 2026; son tarih 1 Ocak 2027
-- Ne oldu: BDDK'nın 29 Ocak 2026 tarihli ve 11367 sayılı kararına göre bankaların kredi kartı limitlerini gelire göre hesaplanan azami limitle uyumlu hale getirme süresi 1 Ocak 2027'de doluyor. 2 Aralık itibarıyla 30 gün kaldı.
-- Detaylar ve rakamlar (tamamı Endeks24 haberinden doğrulandı; tek kaynak, BDDK kararına ve 30 Ocak basın açıklamasına dayanıyor):
-  - Bir kişiye bütün bankaların tanıdığı toplam limit yalnız aylık / yıllık ortalama gelire göre belirlenecek; gelir belgeyle teyit edilecek.
-  - Toplam limit ilk yıl aylık ortalama gelirin en fazla 2 katı, ikinci yıldan sonra en fazla 4 katı.
-  - Şubat 2026'da yapılan ilk azaltım: toplam limiti 400 bin TL'yi aşanlarda, kullanılmayan limitin 400-750 bin TL arası için yüzde 50'si, 750 bin TL üstü için yüzde 80'i kesildi (15 Şubat 2026'ya kadar).
-  - Aralık 2025 itibarıyla 40,7 milyon tekil kart kullanıcısı; 30,6 milyonunun (yüzde 75) limiti 400 bin TL'nin altında, şubattaki azaltımdan etkilenmedi.
-  - Bankalar limit tahsisinde kullandıkları gelir tutarını aynı gün Risk Merkezi'ne bildirecek.
-  - BDDK 19 Kasım'da asgari ödemeyi limite göre üç kademeye ayırmıştı (21 Kasım arşivi).
-  - Belirsiz: 1 Ocak 2027'den sonra limitlerin ne ölçüde düşeceği, geliri belgeleyemeyenlere ne olacağı haberde yok. BDDK nisanda "yeni karar alınmadı" demişti.
-- Kimsenin anlatmadığı taraf: Şubattaki kesinti yalnız 400 bin TL üstü limitleri vurmuştu; 1 Ocak'taki kural ise gelire bağlı olduğu için 400 bin TL altındaki 30,6 milyon kişiyi de ilgilendirebilir, ama bunun nasıl uygulanacağı açıklanmış değil (BDDK kararı, Endeks24).
-- Kim kazanıyor / kim kaybediyor: Geliri kayıtlı ve yüksek olan etkilenmez; geliri düşük ya da belgesiz olup yüksek limitle dönen kart sahibi kaybeder.
-- İzleyicinin sorusu: 1 Ocak'ta kredi kartı limitim düşecek mi?
-- Kaynaklar: https://www.endeks24.com/kredi-karti-limitlerinde-bankalara-taninan-sure-1-ocak-2027-de-doluyor
-
-## Vergi ve trafik cezası borcuna taksit başladı, ama herkese 72 ay yok
-- Kategori: ana konu (29 Kasım öğlen bülteninde duyuru olarak işlenmişti; bugün tebliğ yayımlandı ve ayrıntılar belli oldu)
-- Puan: 11/13 (isim 2, cep 3, tazelik 3, boşluk 1, açı 2)
-- Tarih / yer: 3 Aralık 2026, Resmî Gazete sayı 33449 (Tahsilat Genel Tebliği Seri:B Sıra No:21)
-- Ne oldu: Vergi dairelerinin takip ettiği, vadesi 30 Kasım 2026 ve öncesi olan borçlar için taksit imkânı getiren tebliğ bugün yayımlandı ve yürürlüğe girdi. Borç silinmiyor, anaparada indirim yok; yalnız vadeye yayılıyor.
-- Detaylar ve rakamlar (doğrulandı, Haber7 3 Aralık 08.38 ve Bloomberg HT Resmî Gazete listesi):
-  - Tecil faizi yıllık yüzde 18. Son başvuru 5 Şubat 2027; ilk taksit Şubat 2027; aylık eşit taksit.
-  - Kapsam: gelir ve kurumlar vergisi, KDV, harçlar, trafik idari para cezaları, adli para cezaları, ecrimisil, öğrenim kredisi borçları. SGK borcu haberde geçmiyor.
-  - Kapsam dışı: ÖTV, BSMV, 2026 geçici vergisi.
-  - Taksit sayısı: defter tutan mükellefte likidite oranına göre 48 (0,50 ve üstü), 60 (0,30-0,50), 72 (0,30 ve altı). Bunların dışındaki herkes 60 taksit. KDV ve bağlı borçlar 36 taksit. Belediyeler, il özel idareleri ve şirketleri 72 taksit.
-  - 10 milyon TL'ye kadar teminat yok; aşan kısmın yarısı kadar teminat.
-  - Bir takvim yılında en fazla iki taksit geciktirilebilir (bir sonraki taksit süresinde tamamlanırsa).
-  - Daha önce taksitlendirilmiş borçların kalan taksitlerine 3 Aralık'tan itibaren başvurusuz yüzde 18 faiz uygulanacak.
-  - Arka plan: tecil faizi 27 Kasım'da yüzde 39'dan 29'a, bu düzenlemeyle 18'e indi (27 ve 29 Kasım arşivi). Gecikme zammı aylık yüzde 3,2 (yıllık basit yüzde 38,4).
-- Kimsenin anlatmadığı taraf: Başlıklar "72 ay taksit" diyor ama 72 ay yalnız likidite oranı 0,30 ve altındaki şirketlere ve belediyelere; trafik cezası ya da öğrenim kredisi borcu olan sıradan kişi en fazla 60 ay alıyor, KDV borcu 36 ay (tebliğ, Haber7).
-- Kim kazanıyor / kim kaybediyor: Borcunu geciktiren yüzde 38,4 yerine yüzde 18 faizle ödüyor; borcunu zamanında ödemiş olan bir şey kazanmıyor.
-- İzleyicinin sorusu: Trafik cezası borcumu kaç aya, ne kadar faizle bölebilirim?
-- Kaynaklar: https://ekonomi.haber7.com/ekonomi/haber/3681801-vergi-borclarinda-yapilandirma-firsati-karar-resmi-gazetede · https://www.bloomberght.com/resmi-gazete-de-bugun-03122026-3796357 · https://www.endeks24.com/vadesi-gecmis-vergi-borcu-72-aya-kadar-yuzde-18-faizle-odenebilecek
-
-## Trump: Türkiye'ye F-35 vereceğiz. Önünde hangi engeller var?
+## Bitcoin bir günde yüzde 10 düştü: 52 bin dolar, Ağustos 2024'ten beri en düşük
 - Kategori: dünya
+- Puan: 11/13 (isim 3, cep 2, tazelik 3, boşluk 2, açı 1)
+- Tarih / yer: 3 Aralık 2026, küresel; tetikleyici açıklamalar 1-3 Aralık, ABD
+- Ne oldu: Bitcoin 3 Aralık'ta gün içinde yüzde 10-11 düşerek 52 bin dolara indi; Ağustos 2024'ten beri en düşük seviye. Düşüş, ABD Ulusal Güvenlik Ajansı'nın (NSA) 2 Aralık'ta şifreleme sistemlerinin kuantum sonrası standartlara hızla taşınmasını istemesinin ve sekiz teknoloji şirketinin 3 Aralık'ta bu çağrıyı desteklemesinin ardından geldi.
+- Detaylar ve rakamlar:
+  - Coinbase BTC-USD: 14.10 TSİ'de 52.674,62 dolar, 2 Aralık kapanışı 58.856,59 dolara göre yüzde 10,50 düşük; gün içi en düşük 52.033,31 dolar (doğrulandı, Endeks24). AA / Sözcü: en düşük 51.972 dolar, yüzde 11'in üzerinde düşüş, sonra 53 bin dolara toparlandı (doğrulandı, Sözcü 14.21). Rakamlar veri kaynağına göre birkaç on dolar farklı.
+  - Önceki dip: 5 Ağustos 2024'te 49.050,01 dolar. Fiyat 21 Kasım dibinin (55.111 dolar) yüzde 4,42, 2025 yıl sonu kapanışının yüzde 39,80 altında (doğrulandı, Endeks24). Eylülde 83.597, ekimde 77.437 dolar görülmüştü (doğrulandı, Sözcü).
+  - Ethereum 1.505,87 dolara indi (hazirandan beri en düşük), günlük kayıp yüzde 10'a yaklaştı (doğrulandı, Sözcü).
+  - Zaman çizelgesi: 1 Aralık Pazartesi Anthropic, şirket içi bir Claude modelinin kuantum sonrası şifrelemenin dayandığı onlarca yıllık bir matematik problemine çözüm bulduğunu, bulguların bugünkü sistemlere acil tehdit oluşturmadığını açıkladı. 2 Aralık Çarşamba NSA, yapay zekâ kaynaklı risklerin hassas bilgiyi koruyan şifreleme sistemleri için önemli tehdit olduğunu söyleyip geçişin hızlandırılmasını istedi. 3 Aralık Perşembe Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI ve Oracle ortak açıklamayla çağrıyı destekledi (doğrulandı, CNBC).
+  - Cloudflare CEO'su Prince: "Bunu görmezden gelmeyin… bu artık tatbikat değil"; ama araştırmacıların sorumlu davrandığını ve teknikler yayımlanmadan önce zaman olduğunu da söyledi (doğrulandı, CNBC).
+  - Aynı haberle CrowdStrike, Palo Alto Networks, IBM, IonQ açılış öncesinde yüzde 6-10, Cloudflare yaklaşık yüzde 10 yükseldi (doğrulandı, CNBC).
+  - NSA, CISA ve Ulusal Siber Direktörlük ortak açıklaması: yakın ya da yaygın bir tehdit yok (doğrulandı, Endeks24). Bitcoin'in güvenliğinin kırıldığına dair doğrulanmış bulgu yok (analist Mete Ali Başkaya, Sözcü; Admirals Markets, Endeks24).
+  - Bitcoin işlemleri ECDSA ile imzalanıyor; Anthropic'in çalıştığı kafes (lattice) tabanlı şemalar farklı, doğrudan teknik bağ zayıf (yalnız arama özeti; yayından önce doğrulanmalı).
+  - Diğer baskılar: Fed'in 9 Aralık'ta faiz artırma beklentisi, spot Bitcoin ETF'lerinden çıkış, kaldıraçlı pozisyon tasfiyeleri (doğrulandı, Sözcü; tutar yok).
+  - X'te Türkiye'de "Bitcoin" 114 bin gönderi, "Kuantum" ve "$BTC" trend.
+  - Türkiye köprüsü: Türkiye'deki kripto yatırımcı sayısı bu oturumda doğrulanmadı; metinde kullanılacaksa ayrıca bakılmalı.
+- Kimsenin anlatmadığı taraf: Aynı haber iki ayrı piyasada ters okundu: Bitcoin yüzde 10 düşerken siber güvenlik ve kuantum hisseleri açılış öncesinde yüzde 6-10 yükseldi; resmî açıklamalar ise "yakın tehdit yok" diyor (CNBC, Endeks24).
+- Kim kazanıyor / kim kaybediyor: Kaldıraçlı kripto alıcısı kaybediyor; şifreleme altyapısını yenileyecek siber güvenlik şirketleri kazanıyor.
+- İzleyicinin sorusu: Yapay zekâ Bitcoin'in şifresini kırabilir mi, param tehlikede mi?
+- Kaynaklar: https://www.endeks24.com/bitcoin-52-bin-dolara-geriledi-agustos-2024-ten-beri-en-dusuk-seviyede · https://www.sozcu.com.tr/bitcoin-yapay-zeka-kaynakli-guvenlik-endiseleriyle-sert-dustu-p386447 · https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html
+
+## Merkez Bankası rezervi 136,7 milyar dolar: düşüşün neredeyse tamamı altından
+- Kategori: güncelleme (26 Kasım öğlen bülteninde 141,97 milyar dolar olarak işlenmişti)
 - Puan: 10/13 (isim 3, cep 1, tazelik 3, boşluk 1, açı 2)
-- Tarih / yer: Trump 1 Aralık 2026, Beyaz Saray; Erdoğan 2 Aralık 2026, Ankara
-- Ne oldu: Trump, Aliyev'i ağırlarken "S-400'leri elden çıkarmayı kabul ettiler. Olacak olan şey şu: Türkiye'ye F-35'leri vereceğiz" dedi. Erdoğan 2 Aralık'ta grup toplantısı sonrası "Hayırlı olsun" diye yanıt verdi. Kesinleşmiş anlaşma, S-400'lerin gideceği ülke ve takvim açıklanmadı.
+- Tarih / yer: 3 Aralık 2026 14.30, Ankara (27 Kasım haftası verisi)
+- Ne oldu: Merkez Bankası'nın toplam rezervi 27 Kasım haftasında 5,315 milyar dolar azalarak 136,657 milyar dolara indi.
 - Detaylar ve rakamlar:
-  - Hegseth: Türkiye S-400'leri taşıyacak yer arıyor; taşıma olursa kendisi ve Rubio doğrulayacak, karar sonra Trump'ta (doğrulandı, Habertürk / Endeks24).
-  - Güler 30 Kasım'da Pentagon'da Hegseth ile görüştü; hedef programa dönüş ve ilk 100 uçaklık siparişin ilk sözleşme koşullarıyla yerine getirilmesi, yıl sonuna kadar çözüm (doğrulandı, Endeks24).
-  - Hukuki engeller: Kongre'nin 2019 sonundaki yasası Türkiye S-400'lere sahipken satışı yasaklıyor ve S-400'ün elden çıkarıldığının satıştan en az 90 gün önce Kongre'ye yazılı bildirilmesini şart koşuyor. Aralık 2020'de SSB'ye CAATSA yaptırımı uygulandı (doğrulandı, Endeks24).
-  - 3 Kasım ara seçimlerinde Demokratlar Kongre'nin iki kanadında çoğunluğu kazandı; yeni Kongre ocakta göreve başlıyor (doğrulandı, Endeks24).
-  - Yunan News247: S-400'ler için Suudi Arabistan, Katar, BAE adı geçiyor; üçüncü ülkeye devir Rusya'nın onayını gerektirebilir; Erdoğan-Trump görüşmesi aralık ortasında Miami'deki G20'de olabilir (iddia, Cumhuriyet aktarımı).
-  - Türkiye'nin programa ödediği para yaklaşık 1,3-1,4 milyar dolar (yalnız arama özeti; Erdoğan'ın eski açıklamalarına dayanıyor, bu oturumda sayfa açılarak doğrulanmadı). 2019'da 6 uçak teslim edilmemişti (yalnız arama özeti).
-  - X'te "S-400" 16,7 bin, "F-35" 15,3 bin gönderi (getdaytrends, 3 Aralık sabahı).
-  - Piyasa etkisi: savunma hisselerine yansıması bu oturumda doğrulanamadı; 2 Aralık'ta en çok işlem gören hisse ASELSAN (doğrulandı, CNBC-e).
-- Kimsenin anlatmadığı taraf: Haberler Trump'ın sözünü "F-35 geliyor" diye veriyor; oysa yasa gereği S-400'ler gittikten sonra bile Kongre'ye bildirim ve en az 90 günlük bekleme var, bu süre ocakta göreve başlayacak ve iki kanadında Demokratların çoğunlukta olduğu Kongre'ye denk geliyor (Endeks24).
-- Kim kazanıyor / kim kaybediyor: Belirsiz; S-400'lere ödenen para ile F-35 programına ödenen paranın akıbeti açık soru.
-- İzleyicinin sorusu: Parası ödenen F-35'ler gerçekten gelecek mi, S-400'ler ne olacak?
-- Not: Cebe etkisi zayıf (1). Dünya kategorisinin bugünkü en güçlü adayı; para köprüsü "ödenen 1,4 milyar dolar ve S-400 bedeli" üzerinden kurulabilir ama o rakamlar önce doğrulanmalı.
-- Kaynaklar: https://www.endeks24.com/erdogan-trump-in-f-35-sozlerine-hayirli-olsun-diye-yanit-verdi · https://www.haberturk.com/dunya/son-dakika-trump-turkiye-ye-f-35-leri-verecegiz-3931591 · https://www.cumhuriyet.com.tr/dunya/yunan-basini-f-35-kararinin-perde-arkasini-yazdi-ankara-s-400-leri-nereye-gonderecek-2561355
+  - Toplam: 141,972 → 136,657 milyar dolar. Brüt döviz: 50,376 → 50,325 milyar dolar (51 milyon dolar azalış). Altın: 91,596 → 86,332 milyar dolar (5,264 milyar dolar, yüzde 5,7 azalış) (doğrulandı, Memurlar.net 14.56).
+  - (hesap) Düşüşün yüzde 99'u altın kaleminde: 5,264 / 5,315.
+  - Dünya gazetesi: 10 Mayıs 2024'ten beri en düşük, "2,5 yılın dibi" (yalnız arama özeti; Memurlar.net tablosuyla uyumlu: 26 Nisan 2024'te 124,08 milyar dolar).
+  - Net rezerv 27,11 milyar dolar; yönü kaynaklarda çelişkili (Dünya: 2,92 milyar artış; başka bir site: 14,15 milyar azalış). Swap hariç net rezerv bu oturumda doğrulanmadı (yalnız arama özeti; kullanılmamalı).
+  - Arka plan: önceki hafta rezerv 17 milyar dolar erimişti (26 Kasım arşivi); ons altın 25 Kasım'da 3.485 dolara kadar inmişti (arşiv). Altın kalemindeki düşüşün ne kadarının fiyattan, ne kadarının satış ya da swaptan geldiği haberde yok.
+- Kimsenin anlatmadığı taraf: Başlıklar "rezerv eridi" diyor; oysa bu hafta döviz rezervi neredeyse hiç değişmedi (51 milyon dolar), 5,3 milyar dolarlık düşüşün tamamına yakını altın kaleminden (Memurlar.net tablosu).
+- Kim kazanıyor / kim kaybediyor: Belirsiz.
+- İzleyicinin sorusu: Merkez Bankası dolar satmadıysa rezerv neden 5 milyar dolar azaldı?
+- Kaynaklar: https://www.memurlar.net/haber/1186024/tcmb-toplam-rezervleri-136-7-milyar-dolara-geriledi.html · https://www.dunya.com/ekonomi/son-dakika-tcmb-rezervleri-25-yilin-dibinde-haberi-849786
 
-## Kasımda 33.574 çek karşılıksız çıktı
-- Kategori: küçük detay
-- Puan: 9/13 (isim 1, cep 2, tazelik 3, boşluk 1, açı 2)
-- Tarih / yer: 3 Aralık 2026 07.20, Türkiye (TCMB takas odası verisi, Endeks24 hesabı)
-- Ne oldu: Kasım 2026'da 33.574 çek karşılıksız çıktı; Eylül 2019'daki 40.202'den beri en yüksek aylık sayı. Tutar 36,03 milyar TL.
-- Detaylar ve rakamlar (doğrulandı, Endeks24):
-  - Kasım 2025'te 13.658 adetti; yaklaşık 2,5 kat.
-  - İbraz edilen çek sayısı ekimdeki 727.063'ten 1.193.731'e çıktı; toplam tutar 954,80 milyar TL.
-  - Karşılıksız oranı adet bazında yüzde 2,81 (ekim 2,95), tutar bazında yüzde 3,77 (ekim 3,90); 2018'den beri en yüksek kasım. Kasım oranları: 2018 yüzde 4,48, 2020 yüzde 0,91, 2022 yüzde 0,72, 2024 yüzde 1,82, 2025 yüzde 2,30.
-  - 12 aylık adet oranı yüzde 2,31; art arda 44. ay yükseliş, Nisan 2020'den beri en yüksek.
-- Kimsenin anlatmadığı taraf: Sayı rekora yaklaşırken oran ekime göre düştü; yani artışın bir kısmı kasımda ibraz edilen çek sayısının bir ayda yüzde 64 artmasından geliyor (hesap: 1.193.731 / 727.063).
-- Kim kazanıyor / kim kaybediyor: Çekle mal satan esnaf ve tedarikçi kaybediyor.
-- İzleyicinin sorusu: Piyasada çekler neden bu kadar çok dönmeye başladı?
-- Kaynaklar: https://www.endeks24.com/kasimda-33-574-cek-karsiliksiz-cikti-eylul-2019-dan-bu-yana-en-cok
-
-## Rekabet Kurulu'ndan Bosch ve Siemens'in sahibi BSH'ye soruşturma
-- Kategori: küçük detay
-- Puan: 9/13 (isim 3, cep 2, tazelik 2, boşluk 1, açı 1)
-- Tarih / yer: Duyuru 2 Aralık 2026; karar 17 Eylül 2026 (sayı 26-34/971-M)
-- Ne oldu: Rekabet Kurulu, BSH Ev Aletleri (Bosch, Siemens, Profilo, Gaggenau) ile Çetinler Dayanıklı Tüketim (Electrolux, Relux distribütörü) hakkında bayilerin satış fiyatına müdahale iddiasıyla soruşturma açtı.
+## İhracat rekor kırdı, dış ticaret açığı yüzde 31 büyüdü
+- Kategori: ana konu
+- Puan: 9/13 (isim 2, cep 1, tazelik 3, boşluk 1, açı 2)
+- Tarih / yer: 3 Aralık 2026, İzmir (Ticaret Bakanı Ömer Bolat; geçici veri)
+- Ne oldu: Kasımda ihracat yüzde 9,1 artışla 24,562 milyar dolar oldu; kasım ayları için Cumhuriyet tarihi rekoru. İthalat yüzde 14,7 artışla 34,988 milyar dolara çıktı; dış ticaret açığı 7,982 milyardan 10,426 milyar dolara yükseldi (yüzde 30,6).
 - Detaylar ve rakamlar:
-  - Karar 17 Eylül'de alındı, 2 Aralık'ta duyuruldu: 76 gün (doğrulandı, Endeks24). Bloomberg HT metninde Çetinler'in kapsamı net değil; Endeks24 iki şirketi de sayıyor.
-  - BSH'nin Türkiye'de 3.500 bayisi, Çetinler'in 1.500'den fazla satış noktası var (doğrulandı, Bloomberg HT).
-  - BSH hakkında 9 Eylül 2021'de aynı konuda soruşturma açılmış, taahhütleri 8 Eylül 2022'de bağlayıcı kılınmıştı; Çetinler'e 30 Haziran 2022'de soruşturma açılmıştı (doğrulandı, Endeks24).
-  - 27 Kasım'da Xiaomi, Infinix ve dağıtıcıları için benzer soruşturma duyurulmuştu (27 Kasım arşivi).
-  - Ceza üst sınırı cironun yüzde 10'u (yalnız arama özeti). Soruşturma açılması ihlal anlamına gelmiyor.
-- Kimsenin anlatmadığı taraf: BSH aynı iddiayla 2021'de de soruşturulmuş ve taahhüt vererek kapatmıştı; dört yıl sonra aynı konu yeniden açıldı (Endeks24).
-- İzleyicinin sorusu: Beyaz eşyada internette ucuz fiyat neden bulunmuyor?
-- Kaynaklar: https://www.bloomberght.com/rekabet-ten-bshye-sorusturma-3796333 · https://www.endeks24.com/rekabet-kurulu-beyaz-esyada-bsh-ve-cetinler-hakkinda-sorusturma-acti
+  - Karşılama oranı yüzde 73,8'den 70,2'ye indi; dış ticaret hacmi 59,55 milyar dolar (doğrulandı, Endeks24).
+  - (hesap) İhracat bir yılda yaklaşık 2,05 milyar dolar, ithalat yaklaşık 4,48 milyar dolar arttı (24,562 − 24,562/1,091; 34,988 − 34,988/1,147). Endeks24 de ihracat artışını 2,055 milyar dolar veriyor.
+  - Ocak-kasım: ihracat 261,398 milyar dolar (yüzde 5,9), ithalat 349,495 milyar dolar (yüzde 6,0), açık 88,097 milyar dolar (yüzde 6,6 artış) (doğrulandı, Endeks24).
+  - Son 12 ay ihracat 287,7 milyar dolar, rekor (ekim sonunda 285,6) (doğrulandı, Endeks24).
+  - Bolat: enerji ithalatı kasımda 4,8 milyardan 8,8 milyar dolara çıktı; enerji hariç açık yüzde 24,1 azalarak 3,2 milyar dolar; son 12 ay açık 97,5 milyar dolar (yalnız arama özeti, birden çok site; sayfa açılamadı). Rakamlar tutarsız görünüyor: açık 10,4, enerji hariç 3,2 ise enerji açığı 7,2 milyar dolar eder; yayından önce Bakanlık tablosundan doğrulanmalı.
+  - Brent 95 dolar civarında (sabah arşivi); TÜİK kesin veriyi 31 Aralık'ta açıklayacak.
+- Kimsenin anlatmadığı taraf: Rekor ihracat ayında ithalat dolar olarak ihracatın iki katından fazla arttı; her 100 dolarlık ithalatın ihracatla karşılanan kısmı 73,8 dolardan 70,2 dolara indi (hesap, Endeks24 rakamları).
+- Kim kazanıyor / kim kaybediyor: İhracatçı kazanıyor; enerji faturası döviz ihtiyacını büyütüyor.
+- İzleyicinin sorusu: İhracat rekor kırıyorsa dış ticaret açığı neden büyüyor?
+- Kaynaklar: https://www.endeks24.com/kasimda-ithalat-yuzde-14-7-artti-dis-ticaret-acigi-10-4-milyar-dolar-oldu · https://www.endeks24.com/yillik-ihracat-287-7-milyar-dolarla-cumhuriyet-tarihinin-zirvesine-cikti
 
 ## Telegram'a girmeyen notlar
-- Dünya / piyasa: Fed'in 9 Aralık'ta 25 baz puan artırma olasılığı yüzde 91,3, kalanı 50 baz puan; dolar endeksi 104,92 ile 5 Mart 2025'ten beri en yüksek; ABD 10 yıllık tahvil yüzde 5,068; Brent 95,33 dolar; Kospi altı günde yüzde 13,87, Nikkei yüzde 6,35 yükseldi (doğrulandı, Endeks24 06.11). ABD ADP özel sektör istihdamı kasımda 76 bin (beklenti 80 bin), ekim 67 bine revize (yalnız arama özeti, çok kaynak). Wall Street 2 Aralık: Dow +yüzde 0,63 (51.257), S&P 500 −yüzde 0,04, Nasdaq −yüzde 0,45; Nvidia −yüzde 3 (yalnız arama özeti).
-- Nvidia: Huang bugün Senato Bankacılık Komitesi'nde açık oturumda (saat 10.00 ET = 18.00 TSİ; saat yalnız arama özeti). Yazılı ifadesinde "Megaspeed'in Çin'e çip yönlendirdiğine inanmıyordum" diyor; kapalı oturumdan sonra bazı çiplerin Çin'e gittiğini kabul ettiği aktarıldı; kimse hakkında suçlama yok (doğrulandı, CNBC). Puan 9/13 (3,1,3,1,1); 30 Kasım'da işlendiği ve oturum henüz yapılmadığı için Telegram'da yalnız takvimde.
-- Altın: gram 5.991,78 TL satış, ons 3.658,92 dolar (doğrulandı, Habertürk 06.26). 2 Aralık'ta ons 3.570,87 dolara kadar inip ADP sonrası toparlandı (yalnız arama özeti). Yılbaşından 1 Aralık'a ons yüzde 16,7 düştü (4.320,08 → 3.596,68 dolar), gram yalnız yüzde 0,8 (5.963,41 → 5.915,78 TL); aradaki fark dolar/TL'nin yüzde 18,3 artışı (42,97 → 50,84). Ons zirvesi 5.518,21 dolar (28 Ocak), gram zirvesi 7.549,47 TL (2 Mart) (doğrulandı, Endeks24). Video açısı olabilir: "Altın dolarla yüzde 17 düştü, senin gramın neden düşmedi?"
-- BIST 100 2 Aralık: 11.107,58, −yüzde 0,30; bankacılık +yüzde 1,20; hacim 91,3 milyar TL (doğrulandı, CNBC-e). Dolar 50,86 TL.
-- Emekli ek zammı: Cevdet Yılmaz 2 Aralık'ta "Yılbaşından önce teknik çalışmayı tamamlayacağız" dedi; rakam yok (doğrulandı, Memurlar.net 23.00). Yeni rakam olmadığı için madde yapılmadı.
-- Erdoğan: enerji desteğinin toplam maliyeti 712 milyar TL; Nefes Kredisi tükenince KOBİ'lere yeni paket; TOBB 100 milyar TL istedi (yalnız başlık, Endeks24).
-- Yapı Kredi Portföy 19,5 milyar TL'ye Azimut'a devredildi; Arçelik, Arçelik Hitachi'deki yüzde 60 payını yaklaşık 292,96 milyon dolara Kadenova'ya (Nojima) devretti (yalnız arama özeti / başlık).
-- Satış taahhüdü biten ya da bitecek 9 halka arzın 7'si arz fiyatının altında; Migros 93,8 milyar TL brüt kâra karşın esas faaliyette zararda (yalnız başlık, Endeks24). Öğlen bülteni için bakılabilir.
-- Ticaret Bakanlığı: taksitte kalan borç için en az 30 gün süre tanınmalı (yalnız başlık, Endeks24). Öğlen için aday.
-- Bugün ayrıca: Ticaret Bakanı Bolat İzmir'de kasım dış ticaret verisini açıklıyor; BDDK haftalık veri 14.00 (doğrulandı, Memurlar.net / AA gündemi).
+- Kartla elektronik harcaması: 31 Ekim-27 Kasım'da elektrik-elektronik-bilgisayar kart harcaması nominal yüzde 9,7 artışla 110,95 milyar TL; genel enflasyonla reel yüzde 15,7 düşüş. Mobilya reel −12,8, giyim −2,5, hava yolu −24,3; market ve AVM +8; toplam kartlı harcama reel +3,5 (nominal +34,6). Efsane Cuma haftasında (27 Kasım'da biten hafta) elektronik nominal yalnız yüzde 4 arttı. Yöntem notu: sektör fiyatı yerine genel enflasyonla indirgenmiş (doğrulandı, Endeks24 15.17). Puan 9/13 (2,2,3,1,1). Video açısı olabilir: "Efsane Cuma'da neden kimse televizyon almadı?" https://www.endeks24.com/kartla-elektronik-harcamasi-kasimda-reel-yuzde-15-7-geriledi
+- Piyasa: BIST 100 açılışta 11.145,66 (+yüzde 0,34), günün ilk yarısında 11.032,13 (−yüzde 0,68) (yalnız arama özeti). Dolar 50,89 TL; gram altın 6.024 TL, ons 3.660-3.713 dolar (kaynağa göre değişiyor; yalnız arama özeti). Kapanış bülten saatinde yok.
+- Emlak Konut, TOKİ'nin Başakşehir'deki taşınmazlarının yüzde 80'ini 8,8 milyar TL'ye aldı; Vodafone Türkiye'nin yeni CEO'su Hana Jalel Milesi; Fitch Türk sigorta sektörünün 2027 görünümünü "kötüleşen" yaptı; ECB üyesi Rehn: yüzde 3,7 enflasyon aralıkta faiz artırımı gerektirebilir (yalnız başlık / arama özeti).
+- Smart Solar (X'te trend): İzmir Aliağa fabrikasında direnişin 57. gününde işçiler 2 Aralık gecesi üretimi durdurdu, çatıya çıktı; yaklaşık 570 işçi DİSK/Enerji-Sen'e geçmişti, işten çıkarılan sayısı 85, maaşlardan 18-19 bin TL kesinti iddiası (yalnız arama özeti, Cumhuriyet / Evrensel). Telegram'a karakter sınırı nedeniyle girmedi.
+- Akaryakıt: yeni zam ya da indirim beklentisi yok; Brent gün içinde 95,95 dolara çıkıp 94,66 dolara indi (yalnız arama özeti).
+- ABD haftalık işsizlik başvuruları 16.30 TSİ'de açıklanmış olmalı (beklenti 192-195 bin, önceki 189 bin); sonuç bu oturumda doğrulanmadı.
 
 ## Süren hikâye gelişmeleri (bugün)
-- Akaryakıtta kademeli ÖTV – 12/13 (3,3,3,1,2): yukarıda ana konu olarak işlendi.
-- Tasfiye edilen fonlar, ara ödemeler ve Tera – 9/13 (isim 2, cep 2, tazelik 3, boşluk 1, açı 1): Cevdet Yılmaz Plan ve Bütçe Komisyonu'nda "toplam ne kadar ödenince bitecek" sorusuna "Öyle bir hesap henüz tam çıkarılamadı" dedi; MKK çalışıyor. Bugüne kadar ödenen 199 milyar TL'nin üzerinde; nakit 1 milyon TL alan 20 binin, ayni dahil 40 binin üzerinde kişi; olağanüstü tasfiyede 313 kişinin bulunduğu 9 fon kaldı (doğrulandı, Cumhuriyet 3 Aralık 04.00). AK Parti'li Aksu: 131 fondan 122'sinin tasfiyesi tamamlandı, 455.758 yatırımcının yüzde 98'ine 199,55 milyar TL ödendi (doğrulandı, Endeks24). SPK: kurum yöneticisi gibi davranıp yatırımcıdan para isteyen dolandırıcılara karşı uyarı (doğrulandı, Endeks24 2 Aralık 20.11). Ziraat Bankası Genel Müdürü Çakar: "Tera'da 1 kuruş alacağımız yok" (yalnız başlık, Endeks24 00.14). X'te #FonGundemiDegismeyecek (skor 686, 14 saat; 22,8 bin gönderi), #FonHırsızlarıParamızıVerin (skor 633, 13 saat), #HerFonaTamAnaPara (skor 621, 13 saat), #SerbestHisseFonParaAlamadi (skor 517, 11 saat), SisirilmisDegerDegilAnaPara. Kaynaklar: https://www.cumhuriyet.com.tr/turkiye/fon-krizinin-ardindan-toplam-ne-kadar-odeme-yapilacak-iktidar-da-bilmiyor-2561447 · https://www.endeks24.com/spk-uyardi-fon-sorusturmasi-bahanesiyle-yonetici-adiyla-para-isteniyor
-- Fon soruşturması – 8/13 (isim 2, cep 1, tazelik 3, boşluk 1, açı 1): Yeni Yol Grubu'nun "fon listesi açıklansın" konulu genel görüşme önergesi 2 Aralık'ta TBMM Genel Kurulu'nda AK Parti ve MHP oylarıyla reddedildi (18, 24 ve 26 Kasım'daki önergeler de reddedilmişti). Saadet Partisi kampanyasında 5.429.525 tekil imza açıklandı. AK Parti'nin verdiği rakamlar: 638 şüpheli, 141 tutuklu, 734 kişinin mal varlığına el konuldu, SPK 551 kişi hakkında suç duyurusunda bulundu; SPK Kanunu değişikliği yeni yılda (doğrulandı, Endeks24 2 Aralık 22.13). 13 şüpheli için hâkimlik kararı haberi yine bulunamadı. Kaynak: https://www.endeks24.com/fon-listesi-aciklansin-onerisi-ak-parti-ve-mhp-oylariyla-reddedildi
+- Tasfiye edilen fonlar, ara ödemeler ve Tera – 8/13 (isim 2, cep 2, tazelik 3, boşluk 0, açı 1): MKK verisine göre fon katılma belgesi bakiyeli yatırımcı sayısı kasımda 33.339 kişi (yüzde 0,57) azalarak 5.836.893'e indi; eylül (15.116) ve ekim (15.436) düşüşlerinin yaklaşık iki katı. Ağustos sonunda 5.900.784 idi; üç ayda 63.891 kişi (hesap). Pay senedi yatırımcısı 6.551.215'ten 6.505.013'e geriledi (46.202 kişi) (doğrulandı, Endeks24 12.17). Yeni resmî ödeme açıklaması yok. X'te #FonHırsızlarıParamızıVerin (skor 725, 15 saat), #FonGundemiDegismeyecek (584, 12 saat), #HerFonaTamAnaPara (427, 9 saat), #SerbestHisseFonParaAlamadi (327, 7 saat); anlık listede #FondaCozumKopruFinansmanPPF, #FonlarinGuncelDegeriHirsizlik, EmreveOguzTezmeneHapis. "Köprü finansman" mağdurların talebi; resmî karar yok (yalnız arama özeti). Kaynak: https://www.endeks24.com/mkk-fon-yatirimci-sayisi-kasimda-33-bin-azalarak-5-84-milyona-indi
+- Fon soruşturması: sabahtan bu yana yeni gelişme bulunamadı (13 şüpheli için hâkimlik kararı haberi yine yok).
+- Akaryakıtta kademeli ÖTV: sabahtan bu yana yeni gelişme yok.
 
 ## Video adayları (yalnız arşivde, Telegram'a gitmez)
-1. Kredi kartı limiti (11/13)
+1. Kasım enflasyonu ve ocak zammı (12/13)
+   - Başlık taslağı: Emekliye 9,49, memura neden 7,44?
+   - İlk cümle taslağı: Beş ayda fiyatlar yüzde 9,49 arttı; emekli bunun tamamını, memur ise yalnız yüzde 7'yi aşan kısmını alıyor.
+   - Neden bugün: Rakam bugün açıklandı, X'te Bağ-Kur, #memur, #kira trend; hesabın nasıl yapıldığını haberler tek cümleyle geçiyor.
+   - Takip değeri: Yüksek; izleyiciye kendi ocak zammını hesaplamayı öğretiyor, 4 Ocak'ta devam videosu yapılabilir.
+2. Kredi kartı limiti (11/13; sabah adayı, hâlâ geçerli)
    - Başlık taslağı: Kredi kartı limitin 1 Ocak'ta düşecek mi?
    - İlk cümle taslağı: 40,7 milyon kart sahibi için geri sayım başladı: 1 Ocak'tan sonra bütün kartlarının toplam limiti maaşının en fazla 4 katı olabilecek.
-   - Neden bugün: Son tarihe 29 gün kaldı, rakipler işlemedi, haberlerde "bana ne olacak" sorusunun cevabı yok. Dikkat: tek kaynak; yayından önce BDDK'nın 11367 sayılı karar metni okunmalı, "limitin düşecek" diye kesin konuşulmamalı.
-   - Takip değeri: Yüksek; izleyiciye kendi limitini maaşıyla karşılaştırmayı öğretiyor.
-2. Kasım enflasyonu (12/13; rakam 10.00'da gelince)
-   - Başlık taslağı: Aylık enflasyon düştü, yıllık neden yükseldi?
-   - İlk cümle taslağı: Geçen yılın kasımında fiyatlar yalnız yüzde 0,87 artmıştı; bu yıl bunun üstündeki her rakam yıllık enflasyonu yukarı itiyor.
-   - Neden bugün: Veri bugün 10.00'da; memur ve emekli zammının beşinci ayı ve aralık kira tavanı aynı anda belli oluyor. Rakam çıkmadan çekilmemeli.
-   - Takip değeri: Yüksek; "baz etkisi"ni tek örnekle öğretiyor, her ay yeniden kullanılabilir.
-3. Motorin (12/13)
-   - Başlık taslağı: Motorin bir haftada neden 7 lira zamlandı?
-   - İlk cümle taslağı: 26 Kasım'da 4 lira 32 kuruş ucuzlayan motorin, bir hafta sonra indirim öncesinden de 2 lira 60 kuruş pahalı.
-   - Neden bugün: Zam bu gece pompaya yansıdı; 6,70 TL'nin 3,60'ı vergi, 3,10'u ürün fiyatı ayrımını kimse yapmıyor.
-   - Takip değeri: Orta; pompa fiyatının vergi ve ürün payını ayırmayı öğretiyor ama konu kanalda sık işlendi.
-- Dünya / emtia adayı (10/13): Trump'ın F-35 sözü. Başlık taslağı: F-35'ler geliyor mu, önünde ne var? İlk cümle taslağı: Trump "F-35'leri vereceğiz" dedi ama Amerikan yasası satıştan önce Kongre'ye en az 90 gün bildirim istiyor. Zayıf yanı: cebe etkisi düşük, ödenen para rakamı doğrulanmadı. Takip değeri: Düşük-orta; daha çok merak uyandırıyor. Daha "öğreten" dünya alternatifi: "Altın dolarla yüzde 17 düştü, gram neden düşmedi?" (9/13; ons −yüzde 16,7, gram −yüzde 0,8, dolar/TL +yüzde 18,3); takip değeri yüksek, ama altın kanalda son iki haftada üç kez işlendi.
-- Yedek: haber şart değil – Bosch ve Siemens Türkiye'de aynı fabrikadan mı çıkıyor? (BSH; Profilo da aynı şirketin). Soru: Aynı şirketin üç markası neden üç ayrı fiyata satılıyor? Kanalda son 30 günde işlenmedi; dünkü Rekabet soruşturması hafif bir kanca veriyor. Takip değeri: Orta; marka ve fiyat ayrımını öğretiyor.
+   - Neden bugün: Son tarihe 29 gün kaldı, rakipler işlemedi. Dikkat: tek kaynak; BDDK'nın 11367 sayılı karar metni okunmalı.
+   - Takip değeri: Yüksek; kendi limitini maaşıyla karşılaştırmayı öğretiyor.
+3. Dünya / emtia adayı – Bitcoin (11/13)
+   - Başlık taslağı: Yapay zekâ Bitcoin'in şifresini kırabilir mi?
+   - İlk cümle taslağı: Bitcoin bir günde yüzde 10 düşüp 52 bin dolara indi; çünkü Amerikan istihbaratı "şifrelerinizi hemen yenileyin" dedi.
+   - Neden bugün: Düşüş bugün, Ağustos 2024'ten beri en düşük; X'te 114 bin gönderi; haberler "neden" sorusunu yarım bırakıyor. Dikkat: teknik iddialar (ECDSA ve kafes şifreleme farkı) yayından önce doğrulanmalı; fiyat tahmini yapılmamalı.
+   - Takip değeri: Orta-yüksek; "şifre kırıldı mı, kırılmadı mı" ayrımını ve kuantum sonrası şifrelemeyi bir cümleyle öğretiyor, ama merak ağırlıklı.
+- Yedek: haber şart değil – Bosch, Siemens ve Profilo aynı şirketin: neden üç ayrı fiyat? (sabahki yedek geçerli; kanalda son 30 günde işlenmedi). Takip değeri: Orta.
+- Not: Merkez Bankası rezervi (10/13) "dolar satılmadı ama rezerv 5 milyar azaldı" açısıyla dördüncü aday olabilir; kanalda 29 Kasım'da benzer video ("Altın yerinde, kasa neden eridi?", 1.830 izlenme) yayımlandığı için öne alınmadı.
 
 ## Rakip radarı
-Son 48 saat (1 Aralık 08.50 TSİ sonrası):
-- Yatırım 101 – 1 Aralık 11.10 TSİ – Dolar Reset 2.0 – 97.180 izlenme (x2 yükleme; 29 Kasım 13.47 TSİ yüklemesi 512.998)
-- Melda Yücel Kocaalp – 2 Aralık 20.26 TSİ – DOLAR MI GRAM ALTIN MI? REZERVDE ERİME DURDU MU? OTODA SERT FREN TOGG SOLLADI "DÖVİZLE BORÇLANMAYIN" – 50.542 izlenme
-- Abdulkadir Genç – yeni video yok (son: 26 Kasım, zeytinyağı, 2.267.596)
-- BİZ – 2 Aralık 12.00 TSİ – Piyasada cambaza bak oyunu: Trump, Fed ve faiz – 134 izlenme; 1 Aralık 12.00 TSİ – 33 ülke "evde erzak tut" diyor: Türkiye'de 3 günlük erzak kaç lira? – 1.251 izlenme
-Değerlendirme: Rakipler dolar, rezerv ve altın ekseninde; kredi kartı limiti, vergi borcu taksiti ve motorindeki ikinci zam boş. Bizim dünkü soyut başlıklı video ("cambaza bak oyunu", 134) kanalın en düşüklerinden; tanıdık isim ve tek soru formülünün dışında kaldı.
+Bugün (3 Aralık, TSİ):
+- Melda Yücel Kocaalp – 14.14 – Otomotiv Kasım'da sert fren yaptı! Aralık kampanyaları hızlanır mı? – 750 izlenme (yeni)
+- Melda Yücel Kocaalp – 2 Aralık 20.26 – DOLAR MI GRAM ALTIN MI? REZERVDE ERİME DURDU MU? OTODA SERT FREN TOGG SOLLADI "DÖVİZLE BORÇLANMAYIN" – 64.907 izlenme (sabah 50.542)
+- Yatırım 101 – yeni video yok; Dolar Reset 2.0: 1 Aralık yüklemesi 99.611, 29 Kasım yüklemesi 518.804 (x2 yükleme)
+- Abdulkadir Genç – yeni video yok (son: 26 Kasım, zeytinyağı, 2.287.835; x2 yükleme)
+- BİZ – 3 Aralık 12.00 – Maaş 2.000 yıldır eriyor mu? – 407 izlenme; 2 Aralık – Piyasada cambaza bak oyunu: Trump, Fed ve faiz – 156 izlenme
+Değerlendirme: Rakiplerden bugün yalnız Melda Yücel Kocaalp yükledi ve otomotiv satışlarını (dün sabah bültenimizdeki konu) işledi. Kasım enflasyonu, ocak zammı hesabı, Bitcoin düşüşü ve rezerv bugün rakiplerde boş. Bizim son iki video (soyut / tarihsel başlık) 156 ve 407 izlenmede kaldı.
 
-## Takvim
-- Bugün 10.00 – TÜİK kasım enflasyonu (TÜFE, Yİ-ÜFE); aralık kira tavanı ve memur-emekli beş aylık farkı belli olur
-- Bugün – Ticaret Bakanı Bolat kasım dış ticaret verisi (İzmir)
-- Bugün 14.00 – BDDK haftalık veriler; 14.30 – Merkez Bankası haftalık rezerv ve para-banka verisi
-- Bugün 18.00 – Nvidia CEO'su Huang, ABD Senatosu Bankacılık Komitesi açık oturumu
-- 4 Aralık Cuma – ABD kasım tarım dışı istihdam (beklenti 86-90 bin, işsizlik yüzde 4,1; yalnız arama özeti)
-- 7 Aralık Pazartesi – 2027 bütçesi Genel Kurul görüşmeleri başlıyor (20 Aralık'a kadar)
-- 9 Aralık Çarşamba 11.00 – Asgari Ücret Tespit Komisyonu ilk toplantı; TÜİK inşaat maliyet endeksi; gece Fed faiz kararı
-- 10 Aralık Perşembe 14.00 – Merkez Bankası yılın son faiz kararı (faiz yüzde 36); TÜİK sanayi üretimi
-- 7 günün dışında: 11 Aralık ödemeler dengesi; 15 Aralık kasım bütçe sonuçları; 1 Ocak 2027 kredi kartı limit uyum süresi sonu; 5 Şubat 2027 vergi borcu taksit başvurusu son gün
-- Açıklanınca bakılacak rakamlar (kasım enflasyonu): önceki ay aylık 2,58 / yıllık 29,77; geçen yıl kasım aylık 0,87 / yıllık 31,07; beklenti aylık 1,13 / yıllık 30,10 (aralık 0,80-1,80); yıllığın yükselme eşiği 0,87, yüzde 30 eşiği yaklaşık 1,05. Bağlı ödemeler: memur ve emekli Ocak 2027 zammı (beş aylık birikim; emeklide dört aylık 8,29), aralık kira artış tavanı (kasım 31,23), yeniden değerleme sonrası 2027 harç ve cezaları (oran 27,83 olarak belli), 10 Aralık faiz kararı.
+## Bu akşam
+- 18.00 – Nvidia CEO'su Huang, ABD Senatosu Bankacılık Komitesi açık oturumu (saat yalnız arama özeti)
+- Yarın (4 Aralık Cuma) 16.30 – ABD kasım tarım dışı istihdam (beklenti yaklaşık 90 bin; yalnız arama özeti)
