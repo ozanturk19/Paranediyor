@@ -1,167 +1,113 @@
-# Para Ne Diyor? – 10 Aralık 2026 Perşembe Sabah Bülteni
-Hazırlanma: 10 Aralık 2026 08.50 TSİ
+# Para Ne Diyor? – 10 Aralık 2026 Perşembe Öğleden Sonra Bülteni
+Hazırlanma: 10 Aralık 2026 16.05 TSİ
 
-Not: Rakamlar Endeks24 ve Memurlar.net sayfaları açılarak doğrulandı; açılamayanlar "(yalnız arama özeti)" diye işaretli. Merkez Bankası kararı (14.00) ve TÜİK sanayi üretimi (10.00) bülten hazırlanırken henüz açıklanmamıştı. sondakika.com ve tigrishaber.com bu oturumdan açılamadı. Telegram metninde Fed oylaması "oy birliğiyle" diye geçti (12 üyenin tamamı).
+Not: Rakamlar Endeks24, Habertürk, Bloomberg HT ve CNBC-e sayfaları açılarak doğrulandı; açılamayanlar "(yalnız arama özeti)" diye işaretli. Bu oturumdan açılamayan siteler: aa.com.tr (zaman aşımı), forbes.com.tr, capital.com.tr, gzt.com, ensondakika.com.tr, haberler.com, sondakika.com, haber.doviz.com, dunya.com (engel). ABD kasım enflasyonu (16.30) bülten hazırlanırken henüz açıklanmamıştı. Borsa İstanbul kapanmamıştı; kapanış rakamı yok. Telegram metni 2.444 karakter gitti; X bölümündeki "Merkez Bankası" satırı uzunluk sınırı için çıkarıldı.
 
-## Tofaş Bursa'da iki yeni SUV üretecek: 670 milyon euro yatırım, ayrıca Stellantis'e 500 milyon euro
-- Kategori: ana konu
-- Puan: 11/13 (isim 3, cep 1, tazelik 3, boşluk 2, açı 2)
-- Tarih / yer: 9 Aralık 2026 akşamı (KAP açıklaması), Bursa
-- Ne oldu: Tofaş, Stellantis Europe S.p.A. ile Türkiye'de iki SUV modelinin üretimi ve dağıtımı için iki sözleşme imzaladı. Toplam yatırım 670 milyon euro (yaklaşık 750 milyon dolar); hedef 2027-2036 arasında 1 milyon araç. Modellerin adı ve markası açıklanmadı.
-- Detaylar ve rakamlar:
-  - Yatırımın çoğu 2027 ve 2028'de yapılacak; modeller çoklu enerji platformunda üretilecek (doğrulandı, Endeks24).
-  - (hesap, Endeks24) 670 milyon euro / 1 milyon araç = araç başına 670 euro; 10 yılda yılda ortalama 100 bin araç.
-  - 1 Mart 2023 tarihli çerçeve sözleşme değişti: 1 Ocak 2027'den itibaren yurt içinde üretilen, ithal ve ihraç edilen araçların ticari şartları ile risk ve getiri paylaşımı yeniden düzenleniyor. Karşılığında Tofaş, 30 Haziran 2027'den başlayarak dört yılda yıllık taksitlerle toplam 500 milyon euro ödeyecek; maddi olmayan duran varlık olarak yazılacak, altı yılda itfa edilecek (doğrulandı, Endeks24).
-  - (hesap) 670 + 500 = 1.170 milyon euro = 1,17 milyar euro; Karar da aynı toplamı veriyor (yalnız arama özeti).
-  - 2028 vergi öncesi kâr marjı beklentisi yüzde 5-7'den yüzde 6-8'e yükseltildi (doğrulandı).
-  - Üçüncü çeyrek net kârı 1 milyar 568 milyon TL'den 4 milyar 332 milyon TL'ye çıktı (doğrulandı).
-  - Stellantis Europe'un Tofaş içindeki payı: 2025 net satışlarının yüzde 12,7'si, alımların yüzde 61,0'ı (doğrulandı).
-  - Eylül 2025'teki K9 hafif ticari araç sözleşmesi: 256 milyon euroya kadar yatırım, 2034 sonuna kadar yaklaşık 660 bin araç (doğrulandı).
-  - Modellerden biri B, diğeri C segmentinde (yalnız arama özeti, Teknoblog / Haber.com). Hisse tepkisi bugünkü açılışta görülecek; henüz veri yok.
-- Kimsenin anlatmadığı taraf: Haber başlıkları 670 milyon euroluk yatırımı veriyor; aynı açıklamada Tofaş'ın Stellantis'e ticari şartlar değiştiği için dört yılda 500 milyon euro ödeyeceği de var (Endeks24, KAP açıklamasından).
-- Kim kazanıyor / kim kaybediyor: Bursa fabrikası 2036'ya kadar üretim güvencesi alıyor; karşılığında Tofaş'tan Stellantis'e 500 milyon euro çıkıyor.
-- İzleyicinin sorusu: Egea bitti, Tofaş Bursa'da şimdi ne üretecek ve bunun için neden ortağına para ödüyor?
-- Not: Kanalımızda 9 Aralık 20.00'de "Egea bitti, Tofaş nasıl pazar lideri oldu?" (uzun video, 19 izlenme) yayımlandı; bu haber o videonun devamı olabilir.
-- Kaynaklar: https://www.endeks24.com/tofas-670-milyon-euroluk-yatirimla-stellantis-icin-iki-suv-uretecek · https://www.karar.com/ekonomi-haberleri/tofastan-670-milyon-euroluk-dev-yatirim-turkiyede-iki-yeni-suv-modeli-2089194 · https://www.haberturk.com/ekonomi/tofas-tan-670-milyon-euroluk-yatirim-bursa-da-iki-yeni-suv-uretilecek-3933729
-
-## Fed faizi artırdı, bugün sıra Merkez Bankası'nda
-- Kategori: dünya
+## GÜNCELLEME: Merkez Bankası faizi yüzde 36'da bıraktı
+- Kategori: güncelleme
 - Puan: 11/13 (isim 3, cep 2, tazelik 3, boşluk 1, açı 2)
-- Tarih / yer: 9 Aralık 2026 22.00 TSİ, Washington; Merkez Bankası kararı 10 Aralık 14.00
-- Ne oldu: Fed politika faizini 25 baz puan artırarak yüzde 4-4,25 aralığına çıkardı; karar 12 üyenin tamamının oyuyla alındı. 16 Eylül'deki artırımdan sonra yılın ikinci artırımı. Yeni oranlar 10 Aralık'ta yürürlükte.
-- Detaylar ve rakamlar (doğrulandı, Endeks24):
-  - Ekim toplantısında Lisa Cook ve Beth Hammack artırım istemiş, faiz sabit kalmıştı.
-  - Nokta grafiği: 18 katılımcının 9'u 2027 sonu için yüzde 4,625 (iki artırım), 8'i yüzde 4,875 (üç artırım), 1'i yüzde 3,625 (indirim). Medyan yüzde 4,625.
-  - Projeksiyonlar (eylül → aralık): 2027 sonu faiz 4,1 → 4,6; 2028 sonu 3,9 → 4,1; uzun vade 3,2 → 3,4; 2027 çekirdek enflasyon 2,5 → 2,7; 2026 büyüme 2,3 → 2,9; 2027 işsizlik yüzde 4,2.
-  - Piyasa: Dow Jones yaklaşık 419 puan (yüzde 0,8) düştü; S&P 500 ve Nasdaq yüzde 0,7-0,9 geriledi; iki yıllık tahvil 4,81'den 4,83'e; on yıllık 4,98.
-  - Altın: ons 10 Aralık 07.34'te 3.785,41 dolar; 9 Aralık'ın en yükseği 3.824,94 dolar; üç haftanın en düşüğü 3.533,11 dolar (20 Kasım). Hesaplanan gram altın 6.216,24 TL (kuyumcu fiyatı değil); dolar/TL 51,077 (doğrulandı, Endeks24).
-  - Karar anında altının düşüşü için rakamlar çelişkili: ons 3.786'dan 3.718 dolara, gram 6.266'dan 6.152 TL'ye (tek kaynak, Tigris Haber); başka kaynaklarda gram 6.104-6.111 TL dip, sonra 6.301 TL (hepsi yalnız arama özeti). Warsh'ın konuşmasıyla kayıplar geri alındı (yalnız arama özeti, Bigpara).
-  - Warsh: enflasyon hedefin üstünde, büyüme güçlü, iş gücü piyasası büyük ölçüde dengede (yalnız arama özeti).
-  - Merkez Bankası: politika faizi yüzde 36; 20 ekonomistten 19'u sabit bekliyor, biri 100 baz puan indirim (arşiv ve arama özeti). Merkez Bankası bankalara TL payı hedefinde 100 baz puanlık esneklik tanıdı (Endeks24, yalnız başlık).
-  - Arşiv: Trump karardan önce "dev faiz indirimi" istemişti (7 Aralık).
-- Kimsenin anlatmadığı taraf: Karar bekleniyordu; yeni olan, 18 Fed yetkilisinin 17'sinin 2027'de en az iki artırım daha yazması ve eylülde yüzde 4,1 olan 2027 sonu tahmininin yüzde 4,6'ya çıkması (Endeks24).
-- Kim kazanıyor / kim kaybediyor: Dolar faizi yükseldikçe dolar cinsinden borçlanan ülke ve şirketlerin maliyeti artıyor; faiz getirmeyen altın baskı görüyor.
-- İzleyicinin sorusu: ABD faiz artırırken Merkez Bankası faizi indirebilir mi, dolara ve altına ne olur?
-- Kaynaklar: https://www.endeks24.com/fed-enflasyon-icin-faizi-25-baz-puan-artirdi-2027-de-iki-artis-ongordu · https://www.endeks24.com/ons-altin-fed-artirimindan-sonra-3-785-dolarda-uc-haftanin-zirvesine-yakin · https://www.bloomberght.com/piyasa-aralik-ta-tcmb-den-hamle-beklemiyor-3797121
-
-## Sebze ve meyvede hal yasası taslağı: zincir marketlere doğrudan üreticiden alım şartı
-- Kategori: ana konu
-- Puan: 10/13 (isim 3, cep 2, tazelik 3, boşluk 1, açı 1)
-- Tarih / yer: 10 Aralık 2026 (Ekonomim'den aktaran Memurlar.net), Ankara
-- Ne oldu: Ticaret Bakanlığı sebze ve meyve hallerindeki işlemleri yeniden düzenleyen bir yasa taslağını sektörün görüşüne sundu. Taslak henüz Meclis'te değil; yürürlük tarihi yok.
-- Detaylar ve rakamlar (doğrulandı, Memurlar.net):
-  - Bakanlığa, zincir marketlerin yıl içinde sattığı ürünün yüzde 20'sine kadarını doğrudan üreticiden ya da üretici örgütünden alma zorunluluğu getirme yetkisi verilecek (doğrudan zorunluluk değil, "yüzde 20'ye kadar belirleme yetkisi").
-  - Hal içinde komisyoncudan komisyoncuya, tüccardan tüccara ve üretici örgütünden üretici örgütüne satış yasaklanacak.
-  - Komisyoncu dışındaki ödemeler banka, PTT ya da sayısal ödeme kanalıyla yapılacak; ödeme en geç 30 gün içinde tamamlanacak.
-  - Hal dışı tüccara bakanlıktan yetki belgesi ve teminat şartı; yalnız sanayiciye, ihracatçıya ve haldeki komisyoncuya satabilecek.
-  - Üretici örgütlerine hal kirası ve vergi kolaylığı.
-  - Bağlam: hal dışı tüccarlara yönelik yakın dönemdeki operasyonlar, gözaltı ve tutuklamalar haberde anılıyor (ayrıntı yok).
-  - Aynı hafta: Rekabet Kurulu 8 Aralık'ta sebze fidesinde fiyat ve satış koşulu anlaşması yapan 16 işletme ile Fide Üreticileri Alt Birliği'ne toplam 81.395.174 TL ceza kesti; uzlaşma nedeniyle yüzde 25 indirim uygulandı (yalnız arama özeti; Dünya, CNBC-e, Memurlar.net başlıkları tutarlı).
-  - Arşiv (9 Aralık): sebze bir yılda yüzde 64,3 pahalandı, meyve yüzde 3,5; fırıncılar zincir marketlerin kâr sınırını dolandığını öne sürdü.
-- Kimsenin anlatmadığı taraf: Taslak, sebzenin yüzde 64 pahalandığı hesabın ve fide üreticilerine kesilen 81,4 milyon TL'lik cezanın açıklandığı haftada ortaya çıktı; üçü birlikte "tarladan markete zincirin hangi halkası" sorusunu cevaplıyor.
-- Kim kazanıyor / kim kaybediyor: Taslak yasalaşırsa hal içinde ürünü elden ele geçiren aracılar kaybediyor; üretici örgütleri kazanıyor. Fiyata etkisi bilinmiyor.
-- İzleyicinin sorusu: Domates tarladan markete gelene kadar kaç el değiştiriyor, yeni yasa bunu azaltır mı?
-- Kaynaklar: https://www.memurlar.net/haber/1186738/ticaret-bakanligi-sebze-meyve-ticareti-icin-yeni-yasa-hazirliyor.html · https://www.memurlar.net/haber/1186558/sebze-fidesi-sektorunde-rekabet-ihlali-81-milyon-liralik-ceza.html · https://www.endeks24.com/sebze-fiyatlari-yuzde-64-3-artisla-gidanin-en-hizli-pahalanan-grubu-oldu
-
-## Genel sağlık sigortası: 2017 öncesi borçları silen yasa bugün yürürlükte
-- Kategori: ana konu
-- Puan: 9/13 (isim 2, cep 3, tazelik 3, boşluk 0, açı 1)
-- Tarih / yer: 10 Aralık 2026, 33456 sayılı Resmî Gazete
-- Ne oldu: TBMM'nin 3 Aralık'ta kabul ettiği 7599 sayılı Kanun yayımlandı. 5510 sayılı Kanun'a eklenen geçici 114. madde ile 1 Ocak 2017 öncesine ait ödenmemiş genel sağlık sigortası primleri ile gecikme cezası ve gecikme zammının tamamının tahsilinden vazgeçildi. (Konu 4 Aralık sabah bülteninde yasalaşma aşamasında işlenmişti; bugünkü yenilik yürürlüğe girmesi.)
+- Tarih / yer: 10 Aralık 2026 14.00, Ankara
+- Ne oldu: Para Politikası Kurulu yılın son toplantısında bir hafta vadeli repo faizini yüzde 36'da sabit tuttu. Gecelik borç verme faizi yüzde 39'da, gecelik borçlanma faizi yüzde 34,5'te kaldı. Ekimdeki 100 baz puanlık indirimden (yüzde 37'den 36'ya, 22 Ekim) sonra oranların değişmediği ilk toplantı.
 - Detaylar ve rakamlar:
-  - Yayım tarihine kadar bu dönem için ödenmiş primler iade ve mahsup edilmeyecek (doğrulandı, Endeks24).
-  - 2,2 milyon kişi, 5,6 milyar TL; (hesap) kişi başına yaklaşık 2.558 TL (arşiv, 4 Aralık; bugünkü kaynakta yok).
-  - Başvuru gerekip gerekmediği haberde yazmıyor.
-  - Aynı kanunda: istihdam teşviki süreleri 2028 ve 2029 sonuna uzadı; BOTAŞ'ın 31 Aralık 2026 - 31 Aralık 2027 arasında ödemesi gereken vergi, fon ve paylar Hazine'den alacaklarına mahsup edilecek; 750 kilovat ve üstü lisanssız tesisler lisanslı üretime geçebilecek (doğrulandı).
-  - Aynı Resmî Gazete: Bahamalar ve Curaçao'ya yapılan ödemelerde yüzde 30 vergi kesintisi; Ticaret Kanunu cezaları yüzde 27,83 artıyor, en yükseği 222.169 TL; tarım sigortası prim desteği 2027'de değişmedi, don teminatı 25 ürüne çıktı (Endeks24, yalnız başlık).
-- Kimsenin anlatmadığı taraf: Borcunu düzenli ödeyen ya da yapılandırıp kapatan hiçbir şey geri alamıyor; ödemeyenin borcu siliniyor (Endeks24, kanun metninden).
-- Kim kazanıyor / kim kaybediyor: Borcunu ödemeyen 2,2 milyon kişi kazanıyor; ödemiş olan iade alamıyor.
-- İzleyicinin sorusu: Borcu silinen var, ödeyen ne olacak?
-- Kaynaklar: https://www.endeks24.com/2017-oncesi-gss-prim-borclarinin-tahsilinden-vazgecen-kanun-yururluge-girdi · https://www.alomaliye.com/2026/12/10/10-aralik-2026-tarihli-resmi-gazetede-yayimlanan-mevzuat/
+  - Beklenti: AA Finans anketindeki 20 ekonomistin 19'u sabit bekliyordu; bir ekonomist 100 baz puan indirim (yüzde 35) bekliyordu; medyan yüzde 36 (doğrulandı, Endeks24). Matriks anketinde 32 ekonomistin 32'si sabit dedi (yalnız arama özeti).
+  - Politika faizi, yüzde 30,08'lik kasım yıllık enflasyonunun 5,92 puan üstünde (Endeks24 hesabı: 36 − 30,08; doğrulandı). Kasım TÜFE aylık yüzde 1,11; ekimde yıllık yüzde 29,77 idi.
+  - Karar metni: son enflasyon verileri ana eğilimdeki gerilemeyi "teyit etmektedir"; iç talepte zayıf seyir belirginleşiyor; enerji fiyatları kısmen geriledi ama jeopolitik gerilimler yukarı yönlü riskleri canlı tutuyor. Ekim metninde olmayan yeni tespit: küresel finansal piyasalarda belirsizlik arttı, risk iştahı zayıfladı (doğrulandı, Endeks24).
+  - Yönlendirme: adımların zamanlaması ve büyüklüğü "enflasyon görünümü odaklı, toplantı bazlı ve ihtiyatlı"; görünümde belirgin ve kalıcı bozulma olursa duruş sıkılaştırılacak (doğrulandı, Bloomberg HT ve Endeks24).
+  - Karar duyurusunda fonlama tarafındaki adımlara değinilmedi. Arşiv notu (6 Aralık sabah): fonlama maliyeti 27 Kasım'dan beri yüzde 36'dan 39'a çıkmıştı; bir haftalık repo ihalelerine 26 Kasım'da ara verildi (yalnız arama özeti). Yani kâğıt üstündeki faiz 36, bankaların fiilî maliyeti 39'a yakın.
+  - Aynı gün 14.30 verileri (4 Aralık haftası): toplam rezerv 136,66 milyar dolardan 140,25 milyar dolara (+3,59 milyar, yüzde 2,63); brüt döviz rezervi 50,33'ten 54,45 milyar dolara (+4,12 milyar); altın rezervi 86,33'ten 85,80 milyar dolara; net rezerv 27,11'den 33,25 milyar dolara; swap hariç net rezerv eksi 112 milyon dolardan artı 255 milyon dolara (Endeks24, doğrulandı; Bloomberg HT bandında 268 milyon dolar — iki kaynak farklı, tek rakam kullanılmamalı). Gösterge 27 Kasım haftasında Mayıs 2024'ten beri ilk kez eksiye geçmişti; artış üç haftalık düşüşten sonra geldi.
+  - Yabancılar geçen hafta 456,6 milyon dolar hisse, 634 milyon dolar tahvil sattı; yurt içi yerleşiklerin döviz mevduatı pariteden arındırılmış 132 milyon dolar geriledi (doğrulandı, Bloomberg HT bandı).
+  - Piyasa: karar öncesi dolar 51,0979, karar sonrası ilk veride 51,0974; BIST 100 karar sonrası 10.808 (yalnız arama özeti). BIST 100 açılış 10.799,04 (yüzde −0,12; doğrulandı), önceki kapanış 10.812,17.
+  - Takvim: toplantı özeti 17 Aralık; sonraki karar 21 Ocak 2027 (doğrulandı).
+- Kimsenin anlatmadığı taraf: Karar metnine ekimde olmayan "küresel belirsizlik arttı, risk iştahı zayıfladı" tespiti girdi; karar, Fed'in faiz artırmasından 16 saat sonra geldi. Rezerv aynı hafta 3,59 milyar dolar arttı ve swap hariç net rezerv yeniden artıya geçti (Endeks24).
+- Kim kazanıyor / kim kaybediyor: Mevduat sahibi yüksek faizi almayı sürdürüyor; kredi kullanan ve kredi kartı borcu olan için maliyet düşmüyor.
+- İzleyicinin sorusu: Enflasyon yüzde 30'a inmişken faiz neden yüzde 36'dan aşağı inemiyor?
+- Kaynaklar: https://www.endeks24.com/tcmb-politika-faizini-beklentiye-uygun-olarak-yuzde-36-da-sabit-tuttu · https://www.endeks24.com/tcmb-nin-toplam-rezervi-doviz-artisiyla-140-25-milyar-dolara-yukseldi · https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-10-aralik-2026-3797233
+- Not: Bizim kanal bugün 14.03'te "'Faiz her geçen ay inecek' demişti: faiz neden inemiyor?" videosunu yayımladı; aynı konu yeniden aday yapılmamalı, yalnız karar sonrası rakamla güncelleme olarak düşünülebilir.
 
-## ABD'de Çinli otomobillere 15 yıllık yasak Temsilciler Meclisi'nden geçti
+## Emekli maaşı: kök aylık iyileştirmesinden vazgeçildi
+- Kategori: ana konu
+- Puan: 11/13 (isim 3, cep 3, tazelik 3, boşluk 1, açı 1)
+- Tarih / yer: 9-10 Aralık 2026, Ankara (Habertürk, Buse Gençtürk; AK Parti kaynakları)
+- Ne oldu: Tüm emeklilerin kök aylıklarında iyileştirme yapılması seçeneğinden vazgeçildi. Bunun yerine enflasyon farkına ek olarak refah payı ya da seyyanen (herkese eşit tutarda) zam verilecek. Kanun teklifi, 6 aylık enflasyon farkı netleştikten sonra Meclis'e sunulacak.
+- Detaylar ve rakamlar:
+  - Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı, Hazine ve Maliye Bakanlığı ile Çalışma Bakanlığı etki analizi yapıyor; ek kaynak için bütçenin hangi kalemlerinde kesinti yapılabileceği değerlendiriliyor (doğrulandı, Habertürk).
+  - Aralık enflasyonunun 4 Ocak 2027'de açıklanması bekleniyor (Habertürk metninde "ocak ayı enflasyonu" diye geçiyor; kastedilen ocakta açıklanacak aralık verisi). A Haber 3 Ocak diyor (yalnız arama özeti) — tarih çelişkili.
+  - Üzerinde durulan ölçütler: prim miktarı, prim gün sayısı, yaş; 65 yaş üstü emekliler ayrıca değerlendiriliyor (doğrulandı).
+  - En düşük emekli aylığı 23.552 TL; beş aylık enflasyon farkıyla (yüzde 9,49) 25.787 TL şimdiden hak edildi (doğrulandı, Habertürk). En düşük aylığa ilişkin artış da teklifte olacak.
+  - İşverene asgari ücret desteği aynı torba teklifte: 2026'da 1.270 TL, 2027 için 1.600-1.700 TL öngörülüyor (doğrulandı, Habertürk). (hesap) artış yüzde 26-34: 1.600/1.270 = 1,26; 1.700/1.270 = 1,34.
+  - Bütçede emekli düzenlemesi için 700-800 milyar TL ayrıldığı iddiası (2 Aralık arşivi).
+  - Arşivle fark: 6 Aralık öğleden sonra bülteninde "kök aylık iyileştirmesi öne çıkıyor" yazılmıştı; bugünkü yenilik bu seçeneğin düşmesi ve asgari ücret desteği rakamı.
+- Kimsenin anlatmadığı taraf: Haberler "ek zam geliyor" diyor ama iki ay konuşulan kök aylık formülü sessizce düştü; kök aylığı düşük olanın kalıcı kazanımı yerine herkese aynı tutar ya da oran gündemde. En düşük aylık alan 2.235 TL'lik artışı (hesap: 25.787 − 23.552) zaten enflasyon farkından hak etmiş durumda.
+- Kim kazanıyor / kim kaybediyor: Seyyanen zam düşük aylık alanı oran olarak daha çok korur; kök aylığı yüksek, prim günü fazla olan emekli kök aylık formülüne göre daha az kazanır (formül kesinleşmedi).
+- İzleyicinin sorusu: Kök aylık zammı neden rafa kalktı, emekliye ocakta tam olarak ne verilecek?
+- Kaynaklar: https://www.haberturk.com/ekonomi/emeklilere-iyilestirme-calismasi-suruyor-enflasyon-farkina-ek-refah-payi-ya-da-seyyanen-zam-gundemde-3933459 · https://www.ahaber.com.tr/ekonomi/2026/12/10/emekli-maaslarinda-torba-yasa-hazirligi
+
+## Tüpgaz bir yılda yüzde 70 pahalandı
+- Kategori: ana konu
+- Puan: 11/13 (isim 3, cep 3, tazelik 3, boşluk 1, açı 1)
+- Tarih / yer: 10 Aralık 2026 (Endeks24'ün TÜİK kasım TÜFE alt sınıflarından hesabı), Türkiye
+- Ne oldu: Tüpgaz fiyatı kasımda bir yıl öncesine göre yüzde 70,1 arttı; genel enflasyon yüzde 30,1. Tüpgaz genel fiyatlardan iki kattan fazla hızlı pahalandı.
+- Detaylar ve rakamlar (tümü doğrulandı, Endeks24; kaynak TÜİK TÜFE 2025=100, EVDS):
+  - Kasım 2026 / Kasım 2025: tüpgaz yüzde 70,1; katı yakıt (kömür, odun) yüzde 56,2; doğal gaz ve abonelik ücretleri yüzde 52,5; genel yüzde 30,1; elektrik yüzde 27,6.
+  - Elektrik, gaz ve diğer yakıtlar grubunun tamamı yüzde 44,7.
+  - Tüpgaz, verisi olan 166 beş haneli alt sınıf içinde en hızlı pahalanan beşinci kalem.
+  - Alternatif ölçü (Aralık 2025'ten Kasım 2026'ya 11 ay): tüpgaz yüzde 63,4; doğal gaz yüzde 51,5.
+  - Aynı gün ikinci hesap: mobil iletişim hizmetleri yüzde 44,4 (enflasyonun 14,3 puan üstü; 92 dört haneli sınıf içinde dokuzuncu); internet erişimi yüzde 29,2; mobil telefon ekipmanı yüzde 10,7; bilgi ve iletişim grubu yüzde 39,8; 11 aylık artış mobil iletişimde yüzde 39,0, genelde yüzde 28,9.
+  - Sınır: veri nedeni göstermiyor; tarife, vergi ve maliyet etkisi ayrışmıyor. Arşiv bağlamı: doğal gazda kademeli tarife 4 Nisan 2026'da başladı; otogaza 3 Kasım'da 9 TL zam, 3 Aralık'ta 4,20 TL indirim geldi (arşiv). Tüp fiyatının TL tutarı bu kaynakta yok; çekimden önce güncel 12 kg tüp fiyatı doğrulanmalı.
+  - 8 Aralık öğleden sonra bülteniyle fark: orada akaryakıt (yüzde 54,7) işlendi; tüpgaz ve mobil iletişim yeni.
+- Kimsenin anlatmadığı taraf: Doğal gaz olmayan evin yakıtı (tüp, kömür, odun) doğal gazdan da hızlı pahalandı; en ucuz kalan elektrik (yüzde 27,6) enflasyonun altında. Telefon cihazı yüzde 10,7 artarken fatura yüzde 44,4 arttı.
+- Kim kazanıyor / kim kaybediyor: Doğal gaz hattı olmayan, tüple yemek pişiren ve sobayla ısınan haneler en çok kaybeden; veri kimin kazandığını göstermiyor.
+- İzleyicinin sorusu: Tüpgaz neden enflasyonun iki katından hızlı pahalandı?
+- Kaynaklar: https://www.endeks24.com/tupgaz-bir-yilda-yuzde-70-1-ile-enflasyonun-iki-katindan-fazla-pahalandi · https://www.endeks24.com/mobil-iletisim-hizmetleri-bir-yilda-yuzde-44-4-pahalandi
+
+## Çin, Türk tavuğuna dört yıllık yasağı kaldırdı
 - Kategori: dünya
-- Puan: 8/13 (isim 3, cep 0, tazelik 3, boşluk 1, açı 1) — zayıf; Türkiye'ye köprüsü doğrulanmış bir olguyla kurulamadı.
-- Tarih / yer: 9 Aralık 2026, Washington
-- Ne oldu: Temsilciler Meclisi, Çin, Rusya, İran ve Kuzey Kore bağlantılı araçları 15 yıl yasaklayan H.R. 8730 sayılı tasarıyı sözlü oyla kabul etti. Yasalaşması için Senato'nun kabulü ve Trump'ın imzası gerekiyor.
-- Detaylar ve rakamlar (doğrulandı, Endeks24):
-  - Kapsamdaki kuruluşlar ABD'de araç üretemeyecek, satamayacak, ithal edemeyecek; ortak girişim ve bayi yoluyla da olmaz. Kısıtlamalar 1 Ocak 2027'de başlıyor; bağlantı donanımı 1 Ocak 2030'dan itibaren yasak.
-  - Sahiplik eşiği: Çin kaynaklı sahiplik ya da kontrol 2029 sonuna kadar yüzde 20'yi, 2030'dan itibaren yüzde 15'i aşarsa üretici kapsama giriyor.
-  - Mercedes-Benz: BAIC yüzde 9,98 + Li Shufu (Geely'nin kurucusu) yüzde 9,69 = yüzde 19,67 (hesap, Endeks24). 2029'a kadarki eşiğin 0,33 puan altında, 2030 eşiğinin 4,67 puan üstünde. Pasif payların sayılmaması için Ticaret Bakanı kararı gerekiyor. Mercedes 3 Aralık'ta metne destek verdi.
-  - Ceza: ihlal başına en az 1,5 milyon dolar ya da işlem değerinin beş katı.
-  - Senatör Rand Paul pasif yatırımcı muafiyetine karşı.
-- Kimsenin anlatmadığı taraf: Yasak yalnız Çinli markaları değil, Çinli ortağı olan Batılı üreticiyi de ilgilendiriyor; Mercedes eşiğin 0,33 puan altında (Endeks24).
-- Kim kazanıyor / kim kaybediyor: ABD'li üreticiler rakipsiz kalıyor; Çinli markalar ABD dışındaki pazarlara (Avrupa, Türkiye) yöneliyor olabilir, ancak bu bir yorum, doğrulanmış veri yok.
-- İzleyicinin sorusu: ABD'ye giremeyen Çinli otomobiller nereye gidecek?
-- Kaynaklar: https://www.endeks24.com/abd-de-cinli-otomobillere-15-yillik-yasak-tasarisi-meclis-ten-gecti
-
-## Küçük ama çarpıcı: İdari para cezası geliri eski zirvenin yüzde 73,8 üstünde
-- Kategori: küçük detay
-- Puan: 8/13 (isim 2, cep 2, tazelik 3, boşluk 0, açı 1)
-- Tarih / yer: Endeks24 hesabı, 9 Aralık 2026 20.17; veri Hazine ve Maliye Bakanlığı bütçe gelirleri
-- Ne oldu: Devletin idari para cezası geliri ekimde biten 12 ayda ekim 2026 fiyatlarıyla 168,4 milyar TL (nominal 151,4 milyar TL). Eski zirve Haziran 2021'de biten 12 ayda 96,9 milyar TL idi.
-- Detaylar ve rakamlar (doğrulandı, Endeks24):
-  - Ekim itibarıyla 12 aylık reel toplamlar (milyar TL): 2019 63,2 · 2020 83,7 · 2021 87,2 · 2022 85,9 · 2023 72,2 · 2024 117,2 · 2025 161,8 · 2026 168,4.
-  - Eski zirve Mayıs 2024'te aşıldı; son bir yılda artış yüzde 4,1'e yavaşladı.
-  - Trafik cezalarının payı veride yok; artışın nedeni (ceza tutarı mı, sayısı mı) belirlenemiyor.
-  - Karşılaştırma: vergi cezası geliri aynı dönemde reel yüzde 12,1 geriledi (167,7 milyar TL; bir yıl önce 190,7 milyar TL).
-- Kimsenin anlatmadığı taraf: İdari para cezası geliri 2023'ten bu yana reel olarak 2,3 katına çıktı (hesap: 168,4 / 72,2 = 2,33).
-- Kim kazanıyor / kim kaybediyor: Bütçe kazanıyor; cezayı ödeyen kaybediyor.
-- İzleyicinin sorusu: Devlet cezalardan neden üç yıl öncesinin iki katından fazla para topluyor?
-- Kaynaklar: https://www.endeks24.com/idari-para-cezasi-geliri-reel-olarak-eski-zirvesinin-yuzde-73-8-uzerinde · https://www.endeks24.com/vergi-cezasi-geliri-reel-olarak-bir-yilda-yuzde-12-1-geriledi
-
-## Küçük ama çarpıcı: Borsa İstanbul'da takas süresi iki günden bir güne iniyor
-- Kategori: küçük detay
-- Puan: 7/13 (isim 3, cep 1, tazelik 2, boşluk 1, açı 0)
-- Tarih / yer: 9 Aralık 2026, Borsa İstanbul açıklaması (AA'dan aktaran Memurlar.net)
-- Ne oldu: Borsa İstanbul, Pay Piyasası'nda takas süresini T+2'den T+1'e indirme çalışmalarının sürdüğünü, geçişin Avrupa Birliği ile aynı tarihte hedeflendiğini açıkladı.
-- Detaylar ve rakamlar (doğrulandı, Memurlar.net): Kesin tarih verilmedi; test ve geçiş provaları takvime uygun ilerliyor. Yatırımcıya etkisi (satılan hissenin parasının bir gün erken çekilebilmesi) haberde yazmıyor; bu bizim açıklamamız. AB'nin geçiş tarihi çekimden önce doğrulanmalı.
-- Kimsenin anlatmadığı taraf: yok (haber kısa).
-- İzleyicinin sorusu: Hisse satınca param neden iki gün sonra geliyor?
-- Kaynaklar: https://www.memurlar.net/haber/1186711/borsa-istanbul-dan-takas-suresinin-kisaltilmasina-dair-aciklama.html
+- Puan: 10/13 (isim 3, cep 2, tazelik 3, boşluk 1, açı 1)
+- Tarih / yer: Çin duyurusu 3 Aralık 2026 tarihli; Türkiye'de 8 Aralık'ta yansıdı; Tarım ve Orman Bakanlığı açıklaması 10 Aralık 2026
+- Ne oldu: Çin Gümrükler Genel İdaresi ile Tarım ve Kırsal İşler Bakanlığı, 171 sayılı ortak duyuruyla Türkiye menşeli kanatlı hayvan ve ürünlerine 17 Şubat 2023'ten beri uygulanan kuş gribi kaynaklı ithalat yasağını kaldırdı. Karar duyurunun yayımlandığı tarihten geçerli; fiilî ihracat için işletmelerin Çin'in CIFER kayıt sistemindeki işlemleri sürüyor.
+- Detaylar ve rakamlar:
+  - Yasak yaklaşık 3 yıl 10 ay sürdü (17 Şubat 2023 – Aralık 2026) (hesap); haberlerde "yaklaşık dört yıl".
+  - Duyuruda protokol, işletme kaydı, ürün listesi ya da sevkiyat tarihi yok (doğrulandı, Endeks24).
+  - Süreç: 14 Temmuz'da İstanbul'da Çin gümrük heyetiyle toplantı; 13 Ekim'de beş kişilik Çin heyeti Türkiye'de tesis denetimi yaptı (doğrulandı).
+  - Türkiye 2025'te 772 milyon dolarlık kanatlı eti ve ürünleri ihraç etti; alıcılar Irak yüzde 48,9, Suriye yüzde 13,3, Gana ve Kongo yüzde 3,6'şar; Çin listede yok (Ticaret Bakanlığı raporu; doğrulandı, Endeks24).
+  - Çin'in dünyadan kanatlı eti ithalatı: 2023'te 4.217,7 milyon dolar, 2024'te 3.114,8, 2025'te 2.107,2 milyon dolar; iki yılda yüzde 50,0 düşüş (ITC Trademap; doğrulandı).
+  - Bakanlık açıklaması tavuk ayağını öne çıkarıyor: Çin'de yoğun talep gören ürün (yalnız arama özeti; AA sayfası açılamadı).
+  - İç piyasa bağlamı: Ticaret Bakanlığı bu yıl Ramazan öncesi tavuk fiyatındaki yüzde 15'lik artışın ardından tavuk ihracatını durdurmuştu (doğrulandı, Endeks24).
+- Kimsenin anlatmadığı taraf: Haberler "Çin kapısı açıldı" diyor; ama Çin'in tavuk ithalatı iki yılda yarıya inmiş durumda ve Türkiye'nin ihracatının yarısı tek ülkeye, Irak'a gidiyor. Türkiye'de pek yenmeyen tavuk ayağı ise Çin'de aranan ürün.
+- Kim kazanıyor / kim kaybediyor: İhracatçı tavuk üreticileri (Banvit, Beypiliç, Şenpiliç gibi; isimler doğrulanmış bir kazanım haberine dayanmıyor) yeni pazar kazanabilir; iç piyasa fiyatına etkisi bilinmiyor.
+- İzleyicinin sorusu: Tavuk Çin'e gitmeye başlarsa marketteki fiyatı artar mı?
+- Kaynaklar: https://www.endeks24.com/cin-subat-2023-te-koydugu-turk-kanatli-eti-yasagini-kaldirdi · https://www.aa.com.tr/tr/ekonomi/cin-turkiyeden-kanatli-eti-ve-urunleri-ihracatindaki-kisitlamalari-kaldirdi/4153848
 
 ## Süren hikâye gelişmeleri (bugün)
-- Tasfiye edilen fonlar, ara ödemeler ve Tera — 7/13 (isim 2, cep 2, tazelik 2, boşluk 1, açı 0): Yeni ödeme duyurusu ya da resmî açıklama bulunamadı. S&P Global Ratings'in 7 Aralık tarihli 2027 bankacılık sektörü raporu, yakın dönemdeki fon krizinin ve süren piyasa dolandırıcılığı soruşturmalarının sermaye piyasalarına güveni zayıflatabileceğini, bunun lira ve kredi kalitesi üzerinde yeniden baskı yaratabileceğini yazdı (doğrulandı, Memurlar.net). Aynı rapor: bankaların dış borcu Haziran 2026 sonunda yaklaşık 185 milyar dolar, yarıdan fazlası 12 ay içinde vadeli; özkaynak kârlılığı beklentisi yüzde 27-30; büyüme 2026 yüzde 2,7, 2027 yüzde 3,5. X'te #FonDohTlyThfDfiTp2TmvTamOde 24 saatlik skor 711, 15 saattir trend (15 bin gönderi); #YaistifaYaSecimFonzede 559 (12 saat), #HasanDoganFonzedeyiDuy 408 (9 saat), #FonHIRSIZıParamızıVersin 301, #ParaPiyasasiFonundaMHPNerede 291, #13AralikKartalMeydanindayiz 290 (8 saat). Kaynaklar: https://www.memurlar.net/haber/1186725/s-pden-turk-bankacilik-sektoru-icin-dikkat-ceken-uyarilar.html · https://getdaytrends.com/turkey/
-- Fon soruşturması — 5/13 (isim 2, cep 1, tazelik 1, boşluk 1, açı 0): Yeni gözaltı, tutuklama ya da iddianame haberi bulunamadı. Kavcıoğlu için itiraz süresinin son günü yarın (11 Aralık; arşiv). Telegram'a yazılmadı.
-- Akaryakıtta kademeli ÖTV — 6/13 (isim 3, cep 2, tazelik 1, boşluk 0, açı 0): 10 Aralık'ta pompada değişiklik yok; İstanbul Avrupa yakası benzin 72,80, motorin 85,90, LPG 46,50 TL (yalnız arama özeti). Brent 90 dolar civarında; İran, ABD uçaklarının koruduğu iki tankerin Hürmüz'de patladığını duyurdu; ABD ham petrol stokları beşinci hafta beklentinin üstünde arttı (Endeks24, yalnız başlık). Telegram'a yazılmadı. Kaynak: https://www.endeks24.com/iran-abd-ucaklarinin-korudugu-iki-tankerin-hurmuz-de-patladigini-duyurdu
+- Tasfiye edilen fonlar, ara ödemeler ve Tera — 6/13 (isim 2, cep 2, tazelik 1, boşluk 1, açı 0): Sabahtan bu yana yeni ödeme duyurusu ya da resmî açıklama bulunamadı. X'te #FonDohTlyThfDfiTp2TmvTamOde 24 saatlik skor 476 (10 saat); anlık listede #FonTlyDohThfDfiTp2TmvTamOde 2., #PPFleriKimlerSoyduAciklayin 3., "StopajlarFonHavuzunaiade" 8. sırada; #YaistifaYaSecimFonzede 375 (8 saat), #13AralikKartalMeydanindayiz 304 (9 saat), #FonHIRSIZıParamızıVersin 301 (8 saat), #ParaPiyasasiFonundaMHPNerede 244. Talep: fonlardan kesilen stopajın fon havuzuna iadesi (mağdur iddiası: 90-110 milyar TL; resmî doğrulama yok, yalnız arama özeti). JPMorgan'ın 17 Kasım'daki "fon krizi sona erdi" değerlendirmesi bugünkü hisse raporuyla yeniden haberlerde. Kaynak: https://getdaytrends.com/turkey/ · https://trends24.in/turkey/
+- Fon soruşturması — 5/13 (isim 2, cep 1, tazelik 1, boşluk 1, açı 0): Yeni gözaltı, tutuklama ya da iddianame haberi yok. Kavcıoğlu'nun ifadesi hâlâ alınmadı; itiraz süresinin son günü yarın, 11 Aralık (arşiv). Danıştay'a başvurursa sürecin uzayabileceği yazılıyor (yalnız arama özeti). Telegram'a yazılmadı.
+- Akaryakıtta kademeli ÖTV — 5/13 (isim 3, cep 2, tazelik 0, boşluk 0, açı 0): Pompada değişiklik yok; 11 Aralık için zam ya da indirim beklentisi haberi bulunamadı. Brent 88-90 dolar bandında (yalnız arama özeti). Telegram'a yazılmadı.
 
 ## Günün diğer notları (Telegram'a girmedi)
-- Emekli düzenlemesi (Memurlar.net 07.00, "edinilen bilgiye göre"; doğrulandı): AK Parti'nin teklifi yeni yılın ilk haftasında Meclis'e sunacağı bekleniyor. Tüm emeklilere enflasyon oranında artış; 65 yaş üstü, kök aylığı en düşük aylığa tamamlananlar ve çalışmaya devam edenler için ayrı ek artış (ölçütler: yaş, prim günü, maddi durum, bakmakla yükümlü olunan kişi sayısı); en düşük aylıkta artış; işverene asgari ücret desteği aynı pakette ve asgari ücret zammı oranında. Rakam yok; kaynak ay sonunda netleşecek. 4 ve 6 Aralık bültenlerindeki bilgiye göre yeni olan: ölçütlerin sayılması ve asgari ücret desteğinin aynı pakete girmesi. 10/13 (3, 3, 3, 0, 1) ama rakam olmadığı için Telegram'a alınmadı. Kaynak: https://www.memurlar.net/haber/1186671/emekli-maaslarina-duzenleme-yeni-yilin-ilk-haftasinda-meclis-te.html
-- Memur aralık bordrosu (yalnız arama özeti; sondakika.com açılamadı): bordrolar KBS'ye işlendi, yıl içinde biriken matrah nedeniyle gelir vergisi kesintisi yılın en yükseği; kişisel bordrolar 10 Aralık'tan sonra e-Bordro'da. 2026 dilimleri: 190 bin TL'ye kadar yüzde 15, 400 bine kadar 20, 1,5 milyona kadar 27 (yalnız arama özeti). Açı: "Aralık maaşı neden yılın en düşüğü?" — rakamlar doğrulanırsa güçlü, zamansız ama her aralıkta taze.
-- Altın ticareti (Endeks24, doğrulandı): ağustos ve eylülde 2021'den beri ilk kez iki ay üst üste fazla verdi; ağustos ihracat 1.149, ithalat 323 milyon dolar; eylül 1.054 ve 429; iki ayın fazlası 1,45 milyar dolar. Ağustos ithalatı Aralık 2021'den beri en düşük. Neden veriden çıkmıyor.
-- Mavi (yalnız arama özeti): 1 Şubat-31 Ekim net kârı yüzde 39 azalarak 1,75 milyar TL.
-- Nvidia (yalnız arama özeti): gecikmiş 10-Q'nun CEO onay belgesi 9 Aralık tarihli; rapor son gün verilmiş görünüyor. Hisse 7 Aralık'ta 130,87 dolar.
-- Siber Güvenlik Başkanlığı (X'te trend): Microsoft ASP.NET'te "NemesIIS" adlı kritik açık için kurumlara acil uyarı; ulusal tarama başlatıldı (yalnız arama özeti). Para konusu sayılmadı.
-- "Meclisten EhliyetAffı" (X): teklif İçişleri Komisyonu'nda bekliyor, yasalaşmadı (yalnız arama özeti). Para konusu sayılmadı.
-- Enerji Bakanı Bayraktar bugün Nijer'de altın üretim tesisinin açılışında (Memurlar.net gündem listesi); öğleden sonra bakılabilir.
-- Asgari ücret: yeni rakam yok; ikinci toplantı 15 Aralık.
+- Rekabet Kurulu, Electrolux'e soruşturma açtı (CNBC-e 15.19; doğrulandı): Electrolux Dayanıklı Tüketim Mamulleri Sanayi ve Ticaret AŞ'nin yeniden satıcıların satış fiyatına müdahale edip etmediği incelenecek; karar 17 Eylül 2026 toplantısında alındı (yalnız arama özeti), duyuru 10 Aralık — arada 84 gün var (hesap). 3 Aralık'ta BSH (Bosch, Siemens, Profilo) için aynı gerekçeyle soruşturma duyurulmuştu (arşiv): bir haftada ikinci beyaz eşya soruşturması. Puan 9/13 (isim 2, cep 2, tazelik 3, boşluk 1, açı 1). Açı: "Beyaz eşyada fiyatı mağaza mı belirliyor, marka mı?" Kaynak: https://www.cnbce.com/haberler/rekabet-kurulundan-beyaz-esya-firmasi-hakkinda-sorusturma-satis-fiyatlarina-mudahale-iddiasi-h43744
+- Putin, yıllık basın toplantısında Akkuyu'yu anlattı (yalnız arama özeti; AA ve Dünya açılamadı): santralin yaklaşık 25 milyar dolarlık maliyetinin tamamını Rusya karşılıyor; Rosatom proje şirketine "önemli payla" katılacak ortaklar buldu (Bloomberg HT bandında başlık doğrulandı: "Rosatom, Türkiye'deki nükleer santral için ortak buldu"); inşaat işlerinin en az yüzde 30'u Türk şirketlerinde. Ortakların adı yok. Dünya adayı olabilir ama rakamlar sayfa açılarak doğrulanmalı. X'te "Putin" 102,7 bin gönderi.
+- JPMorgan 11 Türk hissesi için rapor (Endeks24, doğrulandı): Migros 1.030, BİM 694, THY 585, Tofaş 494, Coca-Cola İçecek 137, Anadolu Efes 33 TL (endeks üstü getiri); Koç Holding 300, Ülker 121, Arçelik 110, Ford Otosan 100, Şok 81 TL (nötr). Koç'un tavsiyesi "ağırlık artır"dan "nötr"e indirildi (yalnız arama özeti). Banka ayrıca 2027 asgari ücret artışını yüzde 30 (36.498 TL), 2026 enflasyonunu yüzde 30, 2027 sonunu yüzde 27 öngörüyor (yalnız arama özeti). Hedef fiyatlar yatırım tavsiyesi sayılabileceği için Telegram'a rakamla yazılmadı; videoda kullanılmamalı.
+- Sanayi üretimi (TÜİK, 10.00; yalnız arama özeti): ekimde yıllık yüzde 2,6 arttı, aylık yüzde 0,5 azaldı; imalat yüzde 2,9, madencilik yüzde −2,7; yüksek teknoloji yıllık yüzde 27,1 arttı, aylık yüzde 9,6 azaldı. Kuru veri; aday değil.
+- Kadın ve genç istihdam teşviki (Endeks24, doğrulandı): 7599 sayılı Kanun süreyi 31 Aralık 2028'e uzattı; 2027-2029 için 220,5 milyar TL; yararlananların yaklaşık yüzde 56'sı kadın.
+- Volkswagen (Endeks24, doğrulandı): 28 Şubat 2027'ye kadar gönüllü ayrılana 50 bin euroya kadar ek brüt prim, sonra 25 bin euro; 2026 sonucuna yaklaşık 3,5 milyar euro gider; program yaklaşık 15 bin çalışanı kapsıyor. 9 Aralık sabah konusunun güncellemesi.
+- Mavi (Endeks24 başlığı): 9 aylık net kâr 2,68 milyar TL'den 1,49 milyar TL'ye indi (sabah notundaki 1,75 milyar ile çelişiyor; dönem tanımı farklı olabilir, doğrulanmalı).
+- Diğer: Dünya Bankası'ndan 603,7 milyon euro kredi (Endeks24 başlığına göre üniversite hastaneleri için; başka kaynaklar "afet hazırlığı" diyor — çelişkili); Avrupa Yatırım Bankası 666 milyon euro (yalnız arama özeti); dış ticaret haddi ekimde 84,1 (başlık).
 
 ## Video adayları (yalnız arşivde, Telegram'a gitmez)
-1. Tofaş (11/13) — Başlık: "Tofaş Bursa'da kimin SUV'unu üretecek?" İlk cümle: "1 milyar 170 milyon euro: Tofaş'ın dün akşam imzaladığı iki sözleşmenin toplam bedeli bu." Neden bugün: açıklama dün akşam geldi, hisse tepkisi bugün görülecek; rakipler işlemedi. Takip değeri: bir Türk fabrikasının yabancı ortağından "üretim hakkı" almasının ne demek olduğunu ve neden para ödendiğini öğretiyor; işe yarar. Dikkat: model ve marka açıklanmadı, tahmin yürütülmemeli; hisse için yön söylenmemeli.
-2. Fed ve Merkez Bankası (11/13, dünya) — Başlık: "Fed faiz artırdı, dolar ve altın ne olacak?" İlk cümle: "18 kişiden 17'si: Fed'de gelecek yıl en az iki faiz artırımı daha bekleyenlerin sayısı bu." Neden bugün: karar dün gece çıktı, Merkez Bankası 14.00'te açıklıyor; video karardan sonra çekilirse iki kararı birlikte anlatır. Takip değeri: ABD faizinin Türkiye'de dolara, altına ve mevduata nasıl dokunduğunu öğretiyor; işe yarar. Dikkat: Melda Yücel Kocaalp dün "3 senaryo" ile işledi; bizim farkımız karar sonrası kesin rakamlar. Fiyat tahmini yok.
-3. Sebze-meyve hal taslağı (10/13) — Başlık: "Domates markete gelene kadar kaç el değiştiriyor?" İlk cümle: "Yüzde 64: sebze bir yılda bu kadar pahalandı, şimdi bakanlık hal yasasını değiştiriyor." Neden bugün: taslak bugün haber oldu; dünkü sebze hesabı ve 8 Aralık fide cezasıyla aynı hafta. Takip değeri: halin, komisyoncunun ve zincir marketin fiyat zincirindeki yerini öğretiyor; işe yarar. Dikkat: taslak henüz yasa değil; tarla-market fiyat farkı için doğrulanmış güncel rakam çekimden önce bulunmalı.
-- Dünya adayı: Fed (yukarıda, 11/13). Çinli otomobil yasağı 8/13 ile zayıf.
-- Yedek (haber şart değil): "THY neden dünyada en çok ülkeye uçan havayolu?" — tanıdık marka, açık bir "neden" sorusu; RSS'teki son 15 videomuzda yok (30 günün tamamı RSS'ten doğrulanamadı). Takip değeri: aktarma merkezi modelini ve İstanbul'un konumunun paraya nasıl çevrildiğini öğretirse işe yarar. Çekimden önce ülke ve nokta sayısı THY'nin kendi verisinden doğrulanmalı.
+1. Tüpgaz (11/13) — Başlık: "Tüpgaz neden bir yılda yüzde 70 zamlandı?" İlk cümle: "Yüzde 70: mutfaktaki tüp bir yılda bu kadar pahalandı, enflasyon ise yüzde 30." Neden bugün: hesap bugün yayımlandı, kış başında; rakipler işlemedi. Takip değeri: evin enerji kalemlerinden hangisinin ne kadar arttığını ve doğal gazı olmayan evin neden daha çok ödediğini öğretiyor; işe yarar. Dikkat: neden veride yok; çekimden önce güncel tüp fiyatı (TL) ve zam tarihleri EPDK / dağıtıcı listelerinden doğrulanmalı, nedeni tahmin edilmemeli.
+2. Emekli zammı (11/13) — Başlık: "Emekliye kök aylık zammı neden rafa kalktı?" İlk cümle: "25 bin 787 lira: en düşük emekli aylığı ocakta en az buraya çıkıyor, ama asıl beklenen formül masadan kalktı." Neden bugün: haber son 24 saatte çıktı; teklif ocak başında Meclis'te. Takip değeri: kök aylık, refah payı ve seyyanen zam farkını öğretiyor; 17 milyon emekli için işe yarar. Dikkat: bilgi AK Parti kaynaklarına dayanan kulis; "kesinleşti" denmemeli.
+3. Tofaş (sabah, 11/13) — sabah dosyasındaki hâliyle geçerli: "Tofaş Bursa'da kimin SUV'unu üretecek?" Güncelleme: JPMorgan bugün Tofaş için olumlu görüş bildirdi (hedef fiyat videoda kullanılmamalı). Takip değeri: üretim hakkı için ödenen paranın ne olduğunu öğretiyor; işe yarar.
+- Dünya adayı: Çin'in tavuk yasağını kaldırması (10/13) — Başlık: "Çin Türk tavuğunu alırsa fiyat artar mı?" İlk cümle: "772 milyon dolar: Türkiye geçen yıl bu kadar tavuk sattı, yarısını tek bir ülkeye." Neden bugün: bakanlık açıklaması bugün; satış henüz başlamadı. Takip değeri: ihracatın iç fiyata nasıl dokunduğunu ve tavuk ayağı gibi burada değersiz bir ürünün başka pazarda neden para ettiğini öğretiyor; işe yarar. Dikkat: iç fiyat için tahmin yok; Ramazan öncesi ihracat durdurma kararının tarihi doğrulanmalı. (Fed ve Merkez Bankası konusu bugün kanalda yayımlandı; yeniden aday değil.)
+- Yedek (haber şart değil): "Beyaz eşyada fiyatı mağaza mı belirliyor, marka mı?" — Bosch, Siemens, Profilo ve Electrolux'e bir hafta içinde açılan iki soruşturmaya yaslanabilir; RSS'teki son 15 videomuzda yok (30 günün tamamı RSS'ten doğrulanamadı). Takip değeri: "tavsiye edilen fiyat" ile "dayatılan fiyat" farkını ve pazarlık payının nereden geldiğini öğretirse işe yarar. Sabahki yedek (THY) de geçerli.
 
 ## Rakip radarı
-(RSS 08.47 TSİ; saatler TSİ; son 48 saat = 8 Aralık 08.45'ten sonrası)
-- Abdulkadir Genç: 10 Aralık 03.11-03.12 "Hepinizi Kandırdım" 15.145 (x2 yükleme; diğeri 2.874). Daha eski: 7 Aralık "İnternetten tişört satarak para kazanmak..." 448.159 (x3 yükleme; dün 427.202); 6 Aralık "Türk futbolu batıyor..." 1.189.237.
-- Yatırım 101: 8 Aralık 17.27 "Asgari Ücret Artıyor Kim Fakirleşiyor?" 12.337 (dün 10.231). Daha eski: 7 Aralık "Avrupa Ekonomisinin Sonu" 113.488.
-- Melda Yücel Kocaalp: 9 Aralık 13.33 "ALTIN-DOLAR-MEVDUAT İÇİN KRİTİK SAATLER! FED SONRASI ALTIN İÇİN 3 SENARYO! TCMB ŞOK FAİZ ARTIRIR MI?" 72.832 (dün öğleden sonra 4.861). Daha eski: 7 Aralık "FAİZ HAFTASI SÜRPRİZ OLUR MU?..." 65.329.
-- BİZ: 10 Aralık 01.15 "Fenerbahçe'ye Maltepe teklifi: hediye mi, kira mı?" 1.286 · 9 Aralık 20.00 "Egea bitti, Tofaş nasıl pazar lideri oldu?" 19 (uzun video) · 9 Aralık 17.15 "Buffett neden hiç emekli olmadı?" 1.127 · 8 Aralık 17.15 "Altın neden değerli? Bütün dünyanın altını 7 katlı bir bina" 1.980 · 8 Aralık 12.00 "Kıyma diye tavuk mu yedin? 43 üründen 28'inde çıktı" 1.795. Daha eski: 7 Aralık "Rekor hasat yılında zeytin neden dalda kalıyor?" 39.145 (dün 35.113).
-- Değerlendirme: Rakiplerden Fed'i yalnız Melda Yücel Kocaalp karar öncesi senaryolarla işledi (bir günde 73 bin); karar sonrası anlatım, Tofaş'ın 1,17 milyar euroluk anlaşması, hal yasası taslağı ve silinen sağlık sigortası borcu boşta. Abdulkadir Genç'in yeni videosunun konusu başlıktan anlaşılmıyor.
+(RSS 16.02 TSİ; saatler TSİ; son 48 saat = 8 Aralık 16.00'dan sonrası)
+- Abdulkadir Genç: bugün ve son 48 saatte RSS'te yeni video yok (sabah görülen "Hepinizi Kandırdım" artık RSS'te görünmüyor). 7 Aralık "İnternetten tişört satarak para kazanmak gerçekten mümkün mü?" 456.210 (x3 yükleme; sabah 448.159); 6 Aralık "Türk futbolu batıyor..." 1.207.059 (sabah 1.189.237).
+- Yatırım 101: yeni video yok. 8 Aralık 17.27 "Asgari Ücret Artıyor Kim Fakirleşiyor?" 12.736 (sabah 12.337); 7 Aralık "Avrupa Ekonomisinin Sonu" 116.075.
+- Melda Yücel Kocaalp: bugün yeni video yok. 9 Aralık 13.33 "ALTIN-DOLAR-MEVDUAT İÇİN KRİTİK SAATLER! FED SONRASI ALTIN İÇİN 3 SENARYO! TCMB ŞOK FAİZ ARTIRIR MI?" 77.913 (sabah 72.832).
+- BİZ: 10 Aralık 14.03 "'Faiz her geçen ay inecek' demişti: faiz neden inemiyor?" 353 · 10 Aralık 12.00 "33 ülke 3 günlük erzak tut diyor: 4 kişilik aileye kaç liraya çıkar?" 1 (yeni) · 10 Aralık 01.15 "Fenerbahçe'ye Maltepe teklifi: hediye mi, kira mı?" 5.347 (sabah 1.286) · 9 Aralık 20.00 "Egea bitti, Tofaş nasıl pazar lideri oldu?" 51 · 9 Aralık 17.15 "Buffett neden hiç emekli olmadı?" 1.250 · 7 Aralık "Rekor hasat yılında zeytin neden dalda kalıyor?" 40.436.
+- Değerlendirme: Rakipler sabah bülteninden sonra yeni video yüklemedi; Merkez Bankası kararının sonrası, emeklide düşen kök aylık formülü, tüpgaz ve tavuk ihracatı boşta. Fenerbahçe videosu yarım günde dört katına çıktı (tanıdık isim + taze haber).
 
-## Takvim
-- 10 Aralık Perşembe 10.00 – TÜİK ekim sanayi üretimi ve dış ticaret endeksleri
-- 10 Aralık Perşembe 14.00 – Merkez Bankası faiz kararı; 14.30 haftalık para ve banka istatistikleri; BDDK haftalık veriler
-- 10 Aralık Perşembe – ABD kasım tüketici enflasyonu (arşiv; saat doğrulanmadı); Putin'in yıllık basın toplantısı; memur e-Bordro'ları açılmaya başlıyor (yalnız arama özeti)
-- 11 Aralık Cuma 10.00 – Ekim ödemeler dengesi (cari denge); Kavcıoğlu soruşturma iznine itiraz süresinin son günü (arşiv)
-- 13 Aralık Pazar – Fon yatırımcılarının Kartal Meydanı buluşması çağrısı (saat ve düzenleyici doğrulanmadı)
-- 15 Aralık Salı – Asgari Ücret Tespit Komisyonu ikinci toplantı; kasım merkezi yönetim bütçe sonuçları; Volkswagen ile IG Metall ikinci tur (arşiv)
-- 7 günün dışında: 20 Aralık'a kadar 2027 bütçe görüşmeleri; 31 Aralık'a kadar asgari ücret kararı; 4 Ocak 2027 TÜİK aralık enflasyonu (emekli ve memur zammı kesinleşir); yeni yılın ilk haftası emekli düzenlemesi teklifi.
-- Açıklanınca bakılacak rakamlar:
-  - Merkez Bankası (14.00): politika faizi yüzde 36 (ekimde 100 baz puan inmişti); beklenti sabit (20 ekonomistten 19'u); karar metninde Fed artırımına, rezervlere ve TL mevduata değinme; karar sonrası dolar/TL (sabah 51,08), gram altın (hesaplanan 6.216 TL), BIST 100 (dünkü kapanış 10.816,66; yüzde 1,42 artış, yalnız arama özeti).
-  - Sanayi üretimi (ekim): önceki ay ve beklenti bulunamadı; açıklanınca yıllık ve aylık değişim ile eylül rakamı birlikte yazılmalı.
-  - Cari denge (ekim): beklenti 1,167 milyar dolar fazla; eylül 2,72 milyar dolar fazla; yıl sonu beklentisi 42,89 milyar dolar açık (arşiv, yalnız arama özeti).
-  - ABD kasım enflasyonu: Fed'in 2027 çekirdek enflasyon tahmini yüzde 2,7'ye çıktı; veri yüksek gelirse 2027'de üç artırım yazan 8 üyenin görüşü güçlenir.
-  - Asgari ücret (15 Aralık): mevcut net 28.075,50 TL; Türk-İş talebi 46.000 TL (yüzde 63,8); bakanlık bütçe projeksiyonu 36.498 TL (yüzde 30).
+## Bu akşam
+- 16.30 – ABD kasım ayı tüketici enflasyonu
+- (Yarın) 11 Aralık Cuma 10.00 – Ekim ödemeler dengesi; Kavcıoğlu soruşturma iznine itiraz süresinin son günü
