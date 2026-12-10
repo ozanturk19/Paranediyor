@@ -1,9 +1,9 @@
 # Süren hikâyeler
-(Güncelleme: 9 Aralık 2026 16.05 TSİ)
+(Güncelleme: 10 Aralık 2026 08.50 TSİ)
 
 ## Tasfiye edilen fonlar, ara ödemeler ve Tera
 - Durum: aktif
-- Başlangıç: 15 Eylül 2026 · Son gelişme: 9 Aralık 2026
+- Başlangıç: 15 Eylül 2026 · Son gelişme: 10 Aralık 2026
 - Özet: Pusula Portföy'ün 15 Eylül'de bazı fonlarda katılma payı iadesinde temerrüt açıklamasıyla başlayan krizde SPK fonları tasfiyeye aldı. Olağanüstü tasfiyedeki 7 fonun (Atlas, Pusula, Tera Portföy kurucu) 235.705 yatırımcısına 29,3 milyar TL'lik ilk ara ödeme 30 Ekim'de başladı; 1 milyon TL'ye kadar ödeme beklenirken hesaplara en fazla 250 bin TL yattı. Ayrıca Tera Yatırım Menkul Değerler'in izinleri 27 Ekim'de iptal edildi, yatırımcı tazmini Yatırımcı Tazmin Merkezi'ne (YTM) geçti.
 - Zaman çizelgesi:
   - 15 Eylül 2026 – Pusula Portföy KAP'ta kurucusu olduğu bazı fonların katılma payı iade ödemelerinde temerrüt oluştuğunu duyurdu (sonraki haberlere göre iki para piyasası fonu) – https://www.ekonomim.com/ekonomi/pusula-portfoy-fonlari-temerrude-dustu-haberi-918387
@@ -77,6 +77,7 @@
   - 8 Aralık 2026 öğleden sonra – Yeni resmî açıklama ya da ödeme duyurusu yok. X'te #TlyThfDohTmvDfiTp2TamOde (skor 730, 15 saat), #13AraliktaTumMagdurKartalda (603, 14 saat), #PPFyiBuHaftaTamOde (528, 11 saat); 15.46 TSİ anlık listede ilk dört sıra #PPFTekKurusundanVazgecmez, #ThfDohTlyTmvDfiTp2TamOde, #13AralikFonToplantisiKartalda, #YaistifaYaErkenSecimFonzede. 13 Aralık Kartal buluşması için haber yine bulunamadı – https://getdaytrends.com/turkey/ · https://trends24.in/turkey/
   - 9 Aralık 2026 – SPK 8 Aralık tarihli 2026/89 sayılı bülteniyle TFG İstanbul Menkul Değerler'in faaliyetlerini 8 Aralık itibarıyla geçici olarak durdurdu; gerekçe ve süre yok. TFG dar yetkili aracı kurum, tek ortağı Trive Investment B.V.; 21 Ekim'de Alnus, Bulls ve Pusula Yatırım, 7 Kasım'da Trive Yatırım durdurulmuştu (hesap: beşinci kurum). Yatırımcı Tazmin Merkezi aidat katsayı ve tutarları 2027'den itibaren yüzde 50 artırıldı (doğrulandı, Endeks24). Yeni ödeme açıklaması yok. X'te #ThfDohTlyTmvDfiTp2TamOde (skor 426, 9 saat), #13AralikFonToplantisiKartalda (381, 9 saat), #YaistifaYaErkenSecimFonzede (367, 8 saat), #PPFTekKurusundanVazgecmez (297, 6 saat) – https://www.endeks24.com/spk-tfg-istanbul-menkul-degerler-in-faaliyetlerini-gecici-durdurdu · https://getdaytrends.com/turkey/
   - 9 Aralık 2026 öğleden sonra – Yeni resmî açıklama ya da ödeme duyurusu yok. X'te 15.04 TSİ anlık listede ilk dört sıra fon etiketi: #FonDohTlyThfDfiTp2TmvTamOde (24 saatlik skor 235, 5 saat), #ParaPiyasasiFonundaMHPNerede, #YaistifaYaSecimFonzede, #HasanDoganFonzedeyiDuy (skor 221, 5 saat); 24 saatlik listede #PPFTekKurusundanVazgecmez 250 – https://getdaytrends.com/turkey/ · https://trends24.in/turkey/
+  - 10 Aralık 2026 – Yeni ödeme duyurusu yok. S&P'nin 7 Aralık tarihli 2027 bankacılık raporu, fon krizinin ve süren soruşturmaların sermaye piyasalarına güveni zayıflatabileceğini yazdı. X'te #FonDohTlyThfDfiTp2TmvTamOde skor 711, 15 saat; 13 Aralık Kartal çağrısı sürüyor – https://www.memurlar.net/haber/1186725/s-pden-turk-bankacilik-sektoru-icin-dikkat-ceken-uyarilar.html
 - Açık sorular: 250 bin TL sınırı nereden çıktı, kalan para ne zaman ve hangi oranda ödenecek? Ara ödeme alanların katılma payları ne olacak? Tera Yatırım için alacaklılar cetveli ne zaman ilan edilecek? Olağanüstü tasfiyedeki dokuz fonda kalan ödeme ne zaman? Net tutarı sıfır sayılan 10.680 kişi itiraz edebilecek mi? Mevduat stopajı ne zaman, kaç puan inecek? 30 Kasım'da yeniden açılan 26 fonda ilk gün ne kadar çıkış olacak, bu fonlarda kaç yatırımcı var?
 
 ## Fon soruşturması
@@ -164,7 +165,7 @@
 
 ## Akaryakıtta kademeli ÖTV
 - Durum: aktif
-- Başlangıç: 13 Ağustos 2026 · Son gelişme: 9 Aralık 2026
+- Başlangıç: 13 Ağustos 2026 · Son gelişme: 10 Aralık 2026
 - Özet: 11606 sayılı Cumhurbaşkanı Kararı ile motorinin ÖTV'si 13 Ağustos'ta sıfırlandı ve her ay 3 TL artırılarak 1 Ocak 2027'de 13,9006 TL'ye dönecek şekilde takvime bağlandı; benzinde ÖTV 1 Kasım'da 7,90 TL'den 11,36 TL'ye çıkıyor. Dünyadaki dizel sıkışıklığı nedeniyle motorin benzinden ~20 TL pahalı; İstanbul'da 31 Ekim'de motorin 96,90, benzin 76,30 TL.
 - Zaman çizelgesi:
   - 4 Mart 2026 – 10995 sayılı CK (önceki motorin ÖTV düzenlemesi; 11606 ile bu iki motorin türü için uygulanmaz oldu) – https://www.yenisafak.com/galeri/ozgun/motorin-otv-duzenlemesi-2026-ay-ay-uygulanacak-yeni-tutarlar-belli-oldu-eylulden-sonra-fiyatlar-nasil-degisecek-4847647
@@ -231,6 +232,7 @@
   - 8 Aralık 2026 öğleden sonra – Endeks24 hesabı (TÜİK TÜFE, yakıt ve yağlar): akaryakıt fiyatları kasımdan kasıma yüzde 54,7 arttı, genel TÜFE yüzde 30,1; fark 24,6 puan, reel artış hesapla yüzde 18,9; önceki iki yılın aynı döneminde yakıt reel olarak gerilemişti (doğrulandı). Brent 90 doların altında; cumadan beri Füceyre yakınında en az üç gemi saldırıya uğradı, Katar bir LNG tankerinin İran tarafından vurulduğunu açıkladı (doğrulandı, Bloomberg HT). Pompada yeni değişiklik ya da 9 Aralık beklentisi yok – https://www.endeks24.com/akaryakit-fiyatlari-bir-yilda-enflasyonun-24-6-puan-uzerinde-artti · https://www.bloomberght.com/petrol-fiyatlarinda-arz-bollugunun-baskisi-suruyor-3797015
   - 9 Aralık 2026 – Pompada yeni değişiklik ya da beklenti haberi yok; İstanbul Avrupa benzin 72,80, motorin 85,90, LPG 46,50 TL (yalnız arama özeti; 8 Aralık'ta doğrulanan motorin 85,50). Brent yaklaşık 89 dolar (yalnız arama özeti). Ayrı dosya: Can Holding iddianamesinde depodaki akaryakıtın ÖTV artışından önce satılmış gibi gösterildiği, 2025'in ilk sekiz ayında 861,2 milyon TL kamu zararı oluştuğu öne sürülüyor (doğrulandı, Memurlar.net / Yeni Şafak; iddia) – https://www.memurlar.net/haber/1186611/can-holding-dosyasinda-861-milyon-liralik-otv-iddiasi.html
   - 9 Aralık 2026 öğleden sonra – Pompada değişiklik yok; 10 Aralık için beklenti haberi bulunamadı. Endeks24: petrol ve doğal gaz ÖTV'sinin reel geliri nisan-ekimde yüzde 76,4 azaldı (yalnız başlık). Fırıncılar Federasyonu Başkanı Balcı ekmek maliyetini anlatırken akaryakıtın nisanda 58, bugün 88 TL olduğunu söyledi (kendi rakamı) – https://www.endeks24.com/petrol-ve-dogalgaz-otv-si-nisan-ekimde-reel-olarak-yuzde-76-4-azaldi
+  - 10 Aralık 2026 – Pompada değişiklik yok (İstanbul Avrupa yakası benzin 72,80, motorin 85,90 TL; yalnız arama özeti). Brent 90 dolar civarı; İran iki tankerin Hürmüz'de patladığını duyurdu; ABD stokları beşinci hafta beklentinin üstünde arttı – https://www.endeks24.com/iran-abd-ucaklarinin-korudugu-iki-tankerin-hurmuz-de-patladigini-duyurdu
 - Açık sorular: Aralık'taki 12 TL'lik ÖTV adımı pompaya ne kadar yansıyacak? EPDK'nın yoğunluk değeri değişikliği pompa fiyatını kalıcı olarak ne kadar etkiliyor? LPG'ye zam gelecek mi (3 Kasım iddiası doğrulanmadı)? Benzindeki 2,95 TL'lik indirimde EPDK'nın yoğunluk değişikliğinin payı ne? 2027'de eşel mobil kalkarsa petrol ve kur artışı pompaya doğrudan mı yansıyacak? Sıradaki ÖTV adımı ne zaman ve ne kadar? Petrol düşerken pompa neden zamlandı sorusu 1 Aralık'ta yanıtlandı: zammın tamamı vergi. 8 Aralık indirimi gerçekleşti (5,72 TL); 1 Ocak'taki ÖTV adımı pompaya ne kadar yansıyacak, Brent 90 doların altında kalırsa yeni indirim gelir mi?
 
 ## Kapananlar
