@@ -1,113 +1,87 @@
-# Para Ne Diyor? – 12 Aralık 2026 Cumartesi Sabah Bülteni
-Hazırlanma: 12 Aralık 2026 08.50 TSİ
+# Para Ne Diyor? – 12 Aralık 2026 Cumartesi Öğleden Sonra Bülteni
+Hazırlanma: 12 Aralık 2026 16.40 TSİ
 
-Not: Cumartesi, piyasalar kapalı; son işlem günü Cuma 11 Aralık. Rakamlar Bloomberg HT, Endeks24, Memurlar.net sayfaları açılarak doğrulandı. tr.investing.com, ekonomist.com.tr, forbes.com.tr, yeniasir.com.tr, sbb.gov.tr, business-standard.com bu oturumdan açılamadı (ağ engeli); bu kaynaklardan gelen rakamlar "(yalnız arama özeti)" diye işaretli. Kendi kanalımızın YouTube RSS'i iki denemede de 503 verdi.
+Not: Cumartesi, piyasalar kapalı (son işlem günü Cuma 11 Aralık). sabah.com.tr, takvim.com.tr, adanapost.com, politikam.com, bha.net.tr, yeniankara.com.tr bu oturumdan açılamadı (ağ engeli); bunlardan gelen bilgiler "(yalnız arama özeti)". Sabahtan sonra rakiplerden yeni video yok.
 
-## Petrol düşünce THY ve Pegasus yüzde 6 uçtu
+## Doğal gaz tüketim desteği yüzde 160 artırıldı: aylık 490-1.140 TL
 - Kategori: ana konu
-- Puan: 10/13 (isim 3, cep 1, tazelik 3, boşluk 1, açı 2)
-- Tarih / yer: 11 Aralık 2026 Cuma, Borsa İstanbul
-- Ne oldu: Brent petrol 10 Aralık'taki 90,18 dolardan 11 Aralık'ta gün içi 84,77 dolara indi, ağustostan beri en düşük seviye. THY yüzde 6,37 artıp 334 liradan, Pegasus yüzde 6,36 artıp 158,90 liradan kapandı. BIST 100 ise yüzde 0,59 düşüşle 10.775,95'te kaldı.
+- Puan: 10/13 (isim 3, cep 2, tazelik 3, boşluk 1, açı 1)
+- Tarih / yer: 12 Aralık 2026, Türkiye (Aile ve Sosyal Hizmetler Bakanlığı)
+- Ne oldu: Bakan Mahinur Özdemir Göktaş, Düzenli Doğal Gaz Tüketim Desteği'nin aylık tutarlarını yüzde 160 artırdı. Yeni tutarlar en düşük 490 TL, en yüksek 1.140 TL.
 - Detaylar ve rakamlar:
-  - THY 314 → 334 TL (+20 TL, hesap: 20/314 = yüzde 6,37; doğrulandı, Endeks24 19.05). BIST 100'ün en çok yükselen hissesi.
-  - Pegasus 149,40 → 158,90 TL, yüzde 6,36 (doğrulandı, Endeks24).
-  - Gün içi en çok işlem gören: KTLEV (yüzde 9,97, 13,24 TL), THYAO (yüzde 6,37, 334 TL), ASELS (yüzde -0,29, 349 TL). Sektörlerde ulaştırma yüzde 5,88 artış (Bloomberg HT 18.30; Endeks24 başka bir endekste yüzde 3,15 diyor, çelişkili: "en çok yükselen sektör" demek güvenli).
-  - Düşenler: kimya-petrol-plastik yüzde 3,64, inşaat yüzde 3,34, sigorta yüzde 2,80 (doğrulandı, Bloomberg HT). Sanayi endeksi yüzde 2,16 düştü, finans yüzde 0,21 yükseldi (Endeks24).
-  - Petrol düşüşünün gerekçesi: ABD Temsilciler Meclisi'nin Trump'ın Kongre onayı olmadan İran'a saldırısını sınırlayan tasarısı ve İsrail'de koalisyonun güvenoyu alması. Analist Priyanka Sachdeva: piyasa barışın kendisini değil barış ihtimalini fiyatlıyor (Endeks24).
-  - Bank of America müşterileri 11 Aralık'ta en çok net alımı THY'de yaptı: 984,9 milyon TL; THY'nin işlem hacmi 15,52 milyar TL ile günün en yükseği (yalnız arama özeti; Aselsan hacmi 6,70 milyar TL, 3. sıra).
-  - THY kasım yolcusu yaklaşık 7,2 milyon, geçen yıla göre yüzde 3,1 az; doluluk yüzde 84,5'ten 85,9'a (yalnız arama özeti).
-  - Aynı gün Brent'in 2 Aralık'taki 95,72 dolardan düşüşü ve pompaya 2,10 TL benzin zammı için akaryakıt süren hikâyesine bak.
-- Kimsenin anlatmadığı taraf: Aynı gün aynı borsada petrolün düşüşünden kazanan (havayolu) da kaybeden (kimya-petrol-plastik, yüzde 3,64) da var; piyasa barış ihtimalini fiyatlıyor, gerçekleşmiş barışı değil (Bloomberg HT + Endeks24).
-- Kim kazanıyor / kim kaybediyor: Yakıtı en büyük maliyet kalemi olan havayolu hisseleri kazandı; kimya-petrol-plastik sektörü kaybetti.
-- İzleyicinin sorusu: Petrol düşünce neden THY uçuyor, pompaya ve bilete yansıyacak mı?
-- Kaynaklar: https://www.endeks24.com/petrol-dususunun-ardindan-thy-yuzde-6-artarken-bist-100-yuzde-0-59-azaldi · https://www.bloomberght.com/piyasa-ozeti-11-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797497
+  - Tutarlar 2024 başından 2026 Aralık'a konutlarda kullanılan doğal gazın toptan satış fiyatındaki değişime göre yeniden hesaplandı (yalnız arama özeti, çok sayıda siteden aynı).
+  - Program 2026'da 1,2 milyar TL; 2027 bütçesinde 3,9 milyar TL (yalnız arama özeti).
+  - 2027'de 600 bin hak sahibine ulaşılması öngörülüyor (yalnız arama özeti).
+  - Başvuru e-Devlet ya da Sosyal Yardımlaşma ve Dayanışma Vakıfları üzerinden.
+  - (hesap) 3,9 milyar TL / 600 bin hane = hane başı yıllık ortalama 6.500 TL, ayda yaklaşık 542 TL; aralığın içinde.
+  - (hesap) Yüzde 160 artışla 490 ve 1.140 TL'ye çıkıldıysa eski tutarlar kabaca 188 ve 438 TL (490/2,6; 1.140/2,6). Eski rakamlar kaynakta doğrudan yazmıyor, doğrulanmadı.
+  - Bir kaynak tutarların illere göre değişeceğini yazıyor, diğerleri yazmıyor (tek kaynaklı).
+- Kimsenin anlatmadığı taraf: Hane başı ortalama yaklaşık 540 TL/ay (hesap); yani üst sınır olan 1.140 TL'yi alan az, orta bantta kalan çok olabilir. Bütçe 600 bin haneyle sınırlı.
+- Kim kazanıyor / kim kaybediyor: Yoksul haneler kazanıyor; kapsam dışında kalan milyonlarca abone fatura artışını kendisi ödüyor.
+- İzleyicinin sorusu: Doğal gaz faturam artarsa bu destek kime yeter?
+- Kaynaklar: https://www.sabah.com.tr/ekonomi/milyonlari-ilgilendiriyor-bakan-goktas-acikladi-dogal-gaz-destegine-yuzde-160-artis-iste-yeni-tutarlar-7720599 · https://www.adanapost.com/gundem/dogal-gaz-tuketim-destegi-yuzde-160-artirildi-aylik-tutarlar-490-1-140-tl-oldu-225258h
 
-## Kasko ve trafik sigortasında hasar kuralları değişti
-- Kategori: ana konu
-- Puan: 10/13 (isim 2, cep 3, tazelik 3, boşluk 1, açı 1)
-- Tarih / yer: 11 Aralık 2026 Resmi Gazete, Türkiye
-- Ne oldu: SEDDK'nın "Motorlu Araç Sigortalarında Hasar ve Tazminat İşlemlerine İlişkin Yönetmelik"i yayımlandı; zorunlu trafik, ihtiyari mali mesuliyet ve kasko hasarlarını kapsıyor. Hasar dosyası ihbarı izleyen ilk iş gününde açılacak, tazminat KDV dahil ve kural olarak tek seferde ödenecek.
-- Detaylar ve rakamlar:
-  - Dosya, ihbarı izleyen ilk iş günü açılır; dosya numarası Sigorta Bilgi ve Gözetim Merkezi'nden alınıp başvurana bildirilir (doğrulandı, Bloomberg HT + Memurlar.net).
-  - Belgeler mümkünse ilk başvuruda ve toplu istenir; hasarla ilgisiz belge istenemez; sonradan ek belge istenirse nedeni kaydedilir; belge taleplerini zamana yaymak iyi niyet kurallarına aykırı sayılır.
-  - Tam / ağır hasarlı (pert) araç: tazminat hasar günündeki piyasa değeri üzerinden; hak sahibi aracı almaya, satış, ihale ya da sovtaj işlemlerini yürütmeye zorlanamaz; ödeme aracın satılmasına ya da ihalenin bitmesine bağlanamaz; ihale şartları şirket sitesinde önceden ilan edilir; ihaleyi yürüten kuruluş hak sahibinden hizmet bedeli ya da komisyon alamaz (Memurlar.net).
-  - Ödemede indirim yapılırsa gerekçe ve yasal dayanak yazılı bildirilir.
-  - Araç sahibi dosyayı şirketin sitesinden ya da mobil uygulamasından takip edebilir; sigorta şirketleri 7 gün 24 saat ulaşılabilir çağrı merkezi kurar (kayıt sistemi, altyapı ve çağrı merkezi hükümleri yayımdan 6 ay sonra yürürlükte; hangi maddenin ne zaman başladığı kaynaklarda net değil, Resmi Gazete metninden bakılmalı).
-  - Kayıtlar en az 10 yıl saklanır. Prim artışı içeren bir hüküm bulunmadı (yalnız arama özeti).
-  - Önceki bülten bağlantısı: 2 Aralık SEDDK değer kaybı 10 gün, 7 Aralık kar-dolu hasarında 5 iş günü bildirim.
-- Kimsenin anlatmadığı taraf: Pert araçta ödeme aracın satışına bağlanamıyor ve ihaleyi yürüten kuruluş komisyon alamıyor; yani sigortalının aracı elinde kalıp parayı alma hakkı yazıya geçti (Memurlar.net).
-- Kim kazanıyor / kim kaybediyor: Araç sahibi kazanıyor; hasar sürecini geciktirme ve ihale komisyonu alışkanlığı olan şirketler ve ihale kuruluşları kaybediyor.
-- İzleyicinin sorusu: Kaskoda aracım pert olursa artık parayı ne zaman ve nasıl alacağım?
-- Kaynaklar: https://www.bloomberght.com/trafik-sigortasi-ve-kaskoda-yeni-duzenleme-3797386 · https://www.memurlar.net/haber/1186872/hasar-dosyalarinda-yeni-donem-arac-sahipleri-sureci-anbean-takip-edebilecek.html
-
-## Nvidia destekli Nscale, Anthropic'in veri merkezini durdurdu
-- Kategori: dünya
+## GÜNCELLEME: Erdoğan-Trump Miami'de F-35 ve CAATSA'yı konuşacak
+- Kategori: dünya (güncelleme; 3 Aralık'taki F-35 konusunun devamı)
 - Puan: 9/13 (isim 3, cep 1, tazelik 3, boşluk 1, açı 1)
-- Tarih / yer: 9-11 Aralık 2026, ABD (West Virginia) ve İngiltere
-- Ne oldu: Nvidia destekli İngiliz yapay zekâ altyapı şirketi Nscale, Anthropic'in kullanacağı West Virginia'daki Monarch Compute Campus'te inşaatı finansman bulunamadığı için yavaşlattı. Haber, borçla kurulan veri merkezlerinin sürdürülebilirliği tartışmasını yeniden açtı.
-- Detaylar ve rakamlar (hepsi yalnız arama özeti; business-standard ve investing sayfaları açılamadı):
-  - Anthropic'in Nscale kapasitesini 6 yıl kullanmak için yaklaşık 45 milyar dolarlık taahhüdü var; bir analize göre bu rakam inşaat maliyeti değil hizmet anlaşması değeri ve ücretlendirme Anthropic'in tamamlanmış bir aşamayı yazılı kabulünden sonra başlıyor. Bir kaynak projeyi 69 milyar dolar diye yazıyor (çelişkili).
-  - Nscale halka arzını 2027'ye erteledi, 1,65 milyar dolarlık Anyscale alımından vazgeçti, işe alımı dondurdu ve fatura ödemelerini geciktiriyor (yalnız arama özeti).
-  - Nvidia ile kredi garantisi görüşmelerinin uzaması süreci etkilemiş; inşaatın finansman kapandıktan sonra, büyük olasılıkla 2027'nin ilk çeyreğinde yeniden başlaması bekleniyor.
-  - Nvidia, CoreWeave, Nebius hisseleri 10 Aralık'ta düştü. Bir kaynak (foreignpolicyjournal, güvenilirliği düşük) Nvidia'nın 118 milyar dolarlık garanti maruziyeti açıkladığını yazıyor: doğrulanmadı, Telegram'a alınmadı.
-  - Investing.com Türkçe: ABD borsaları perşembe günkü sert satışın ardından cuma kayıplarının bir kısmını geri aldı (yalnız arama özeti). Önceki bültende (11 Aralık sabah): Dow yüzde 3,13, Nasdaq yüzde 3,03, Nvidia yüzde 5,46 düşmüştü.
-  - Türkiye köprüsü: Nvidia ve ABD teknoloji hisseleri Türk bireysel yatırımcıların da yakından izlediği kalemler; bu bültende yalnız bilgi, yorum yok.
-- Kimsenin anlatmadığı taraf: "45 milyar dolar" başlığı inşaat bedeli değil 6 yıllık hizmet anlaşması değeri; Anthropic'in ödemesi aşama kabulünden sonra başlıyor (tek kaynaklı analiz).
-- Kim kazanıyor / kim kaybediyor: Belirsiz; kısa vadede borçla büyüyen veri merkezi şirketleri baskıda.
-- İzleyicinin sorusu: Yapay zekâ yatırımı borçla mı büyüyor, Nvidia'nın hisseleri bu yüzden mi düşüyor?
-- Kaynaklar: https://beinsure.com/news/nscale-halts-anthropic-data-center-as-ai-debt-crisis-hits-nvidia-stock/ · https://www.siliconrepublic.com/business/nscale-halts-data-centre-build-for-anthropic-amid-cash-troubles
+- Tarih / yer: 14-15 Aralık G20 zirvesi, Trump National Doral, Miami
+- Ne oldu: Trump perşembe günü Erdoğan'la 14 Aralık Pazartesi Miami'de görüşeceğini söyledi. Türk basınına göre gündemin başında F-35 ve CAATSA yaptırımları var.
+- Detaylar ve rakamlar:
+  - ABD, Türkiye'yi 2019'da S-400 alımı yüzünden F-35 programından çıkardı; Aralık 2020'de SSB'ye CAATSA yaptırımı uyguladı (yalnız arama özeti, AA/TRT World/Türkiye Today).
+  - Trump: "Türkiye'nin hayranıyım"; Irak'a olası S-400 devri için "bir haftaya biliriz" dedi.
+  - Erdoğan 13 Aralık'ta İstanbul'dan çıkacak. NATO Ankara zirvesinden (Temmuz) sonra ilk görüşme.
+  - Siyasi anlaşma tek başına yetmez; Kongre bildirimi gibi yasal adımlar gerekiyor. Kaynaklar yakınlık konusunda ayrışıyor.
+  - Tüm rakam ve bilgiler yalnız arama özeti; sayfa açılamadı.
+- Kimsenin anlatmadığı taraf: Daha önce ödenen F-35 payı ve olası tutar kaynaklarda net yok; çok kaynakta "altı F-35" ifadesi tek kaynakta geçti (doğrulanmadı).
+- Kim kazanıyor / kim kaybediyor: Belirsiz; savunma sanayii ve hava kuvvetleri kazanabilir, karar henüz yok.
+- İzleyicinin sorusu: F-35 anlaşması olursa bunun ekonomiye ve dolara etkisi ne olur?
+- Kaynaklar: https://aa.com.tr/en/economy/trump-says-he-will-meet-erdogan-on-sidelines-of-g20-summit-in-miami/4154769 · https://www.trtworld.com/article/cf6671d74cdf
 
-## 11 ilde yatırım dolandırıcılığı operasyonu
-- Kategori: küçük detay
-- Puan: 7/13 (isim 1, cep 2, tazelik 3, boşluk 0, açı 1)
-- Tarih / yer: 11 Aralık 2026 21.23, 11 il
-- Ne oldu: Memurlar.net gündem başlıklarında "11 ilde yatırım dolandırıcılığı operasyonu: 16,6 milyar liralık işlem hacmi" yer aldı; ayrıca 15 ilde iş ve yatırım dolandırıcılığından 5 tutuklama (19.41) (yalnız başlık; haber metni açılmadı).
-- Detaylar ve rakamlar: Yalnız başlık; kaç gözaltı, hangi platform olduğu bilinmiyor.
-- Kimsenin anlatmadığı taraf: Yok (metin açılmadı).
-- Kim kazanıyor / kim kaybediyor: Bilinmiyor.
-- İzleyicinin sorusu: Bu dolandırıcılıklar nasıl işliyor, para nereye gidiyor?
-- Kaynaklar: https://www.memurlar.net/haber/1186955/12-aralik-2026-dan-onemli-gundem-basliklari.html
+## SGK geri ödeme listesine 12 ilaç ve bir test girdi
+- Kategori: ana konu
+- Puan: 9/13 (isim 3, cep 1, tazelik 3, boşluk 1, açı 1)
+- Tarih / yer: 12 Aralık 2026, Resmi Gazete sayı 33458
+- Ne oldu: SGK Sağlık Uygulama Tebliği'nde 36 maddelik değişiklik yayımlandı. 7 yenilikçi kanser ilacı, nörolojik ve hematolojik 5 ilaç ve bir inflamatuvar bağırsak testi geri ödemeye alındı.
+- Detaylar ve rakamlar:
+  - 5 etken madde (tiyotepa, tezepelumab, risankizumab, marstacimab, safinamid) katılım payından muaf ilaçlar listesine eklendi (madde 32).
+  - Ameliyat listeleri, tıbbi malzeme geri ödeme şartları, hastane sınıflandırması ve kanser ilacı kriterleri de güncellendi.
+  - Muayene ve ilaç katılım payı tutarlarında değişiklik yok (2026 tutarları 31 Aralık 2025 tebliğiyle belirlenmişti). Tüm bilgiler yalnız arama özeti (rayhaber, yeniçağ vb.).
+- Kimsenin anlatmadığı taraf: Listeye girmek her kullanımda bedelin koşulsuz karşılanması demek değil; ilaç bazlı şartlar var.
+- Kim kazanıyor / kim kaybediyor: İlgili hastalar kazanıyor; katılım payı artmadı.
+- İzleyicinin sorusu: Yeni geri ödeme kararı benim ilaç masrafımı değiştirir mi?
+- Kaynaklar: https://rayhaber.com/2026/12/sgk-sut-ilac-geri-odeme-katilim-payi-12-aralik-2026/ · https://www.yenicaggazetesi.com/sgk-saglik-uygulama-tebligi-degisti-5-etken-madde-katilim-payindan-muaf-yutuldu-1097814h.htm
 
-## Rekabet Kurulu müzik şirketlerine soruşturma açtı
-- Kategori: küçük detay
-- Puan: 6/13 (isim 2, cep 1, tazelik 3, boşluk 0, açı 0)
-- Tarih / yer: 11 Aralık 2026, Türkiye
-- Ne oldu: Rekabet Kurulu Universal Music, Sony Music ve Warner Music hakkında soruşturma başlattı; dijital müzik platformlarıyla yapılan anlaşmaların rekabete etkisi, üç yapımcıya tanınan avantajlı koşullar ve asgari ödeme garantileri incelenecek (yalnız arama özeti; sayfa açılmadı).
-- Kaynaklar: https://www.hisse.net/haber/rekabet-kurumu-kuresel-muzik-devlerine-sorusturma-acti-111427
+## Tandoğan mitingi: gelir vergisinin ilk dilimi yüzde 15'ten 10'a insin talebi
+- Kategori: ana konu
+- Puan: 8/13 (isim 1, cep 2, tazelik 3, boşluk 1, açı 1)
+- Tarih / yer: 12 Aralık 2026, Ankara Tandoğan
+- Ne oldu: DİSK, KESK, TMMOB ve TTB'nin "Gelirde ve vergide adalet, halk için bütçe" mitingine binlerce kişi katıldı. Talepler: ilk gelir vergisi diliminin yüzde 15'ten yüzde 10'a inmesi, dilimlerin en az yeniden değerleme oranında artması, dolaylı vergilerin düşmesi.
+- Detaylar ve rakamlar:
+  - Katılımcı sayısı kaynaklarda "binlerce" / "on binlerce" diye değişiyor; bağımsız sayı yok.
+  - Aynı gün TBMM Genel Kurulu'nda Hazine ve Maliye ile Dışişleri'nin 2027 bütçeleri görüşülüyor.
+  - Tüm bilgiler sendika açıklamalarına dayanan haberler; yalnız arama özeti.
+- Kimsenin anlatmadığı taraf: Talep kamu emekçisinin gelir vergisi dilimi; hükümetten resmî yanıt bulunamadı.
+- Kim kazanıyor / kim kaybediyor: Belirsiz; yalnız talep.
+- İzleyicinin sorusu: Maaşımdan neden bu kadar vergi kesiliyor, dilim nedir?
+- Kaynaklar: https://www.evrensel.net/haber/6013591/isciler-ve-emekciler-bugun-tandogan-da-gelirde-vergide-adalet-halk-icin-butce · https://www.cumhuriyet.com.tr/siyaset/yoksulluga-ve-adaletsizlige-karsi-ankara-da-buyuk-miting-binler-tandogan-da-bulustu-2564265
 
 ## Süren hikâye gelişmeleri (bugün)
-- Fon tasfiyesi ve ödemeler: 6/13 (isim 2, cep 2, tazelik 1, boşluk 1, açı 0). Yeni resmî açıklama yok. X'te #FondaTamAnaParaOdeBitsinBuis 24 saatlik skor 736 (15 saat), #KartalMeydanindayizAralik13 skor 677 (14 saat, 22 bin tweet): 13 Aralık Pazar Kartal çağrısı sürüyor (getdaytrends). Kaynak: https://getdaytrends.com/turkey/
-- Akaryakıt: 6/13 (isim 3, cep 3, tazelik 0, boşluk 0, açı 0). Cumartesi için pompada yeni zam/indirim kararı yok; İstanbul Avrupa benzin 74,90, motorin 85,90, LPG 46,50 TL (yalnız arama özeti; tablo 10-11 Aralık fiyatlarıyla örtüşüyor). Brent Cuma 18.30'da 84,24 dolar (doğrulandı, Bloomberg HT). Kaynak: https://www.bloomberght.com/piyasa-ozeti-11-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797497
-
-## Günün diğer notları (Telegram'a girmedi)
-- Bakır: Londra'da ton fiyatı Fed kararı sonrası 10 Aralık'ta yaklaşık 12.247 dolar; Eylül'deki yaklaşık 15.000 dolarlık rekordan düşüş (hesap: yaklaşık yüzde 18). Gümüş 41 dolarla 14 ayın dibini gördü, sonra 44 doların üzerine çıktı; dolar endeksi 104 civarında, son 19-21 ayın zirvesi (kaynaklar farklı yazıyor; yalnız arama özeti).
-- Cuma kapanışı (Bloomberg HT): dolar/TL 51,21, euro/TL 55,31, gram altın 6.076,90 TL, ons altın 3.697-3.718 dolar (sayfa iki rakam veriyor), Bitcoin 46.180 dolar. BIST 100 haftayı yüzde 1,34 düşüşle kapattı (yalnız arama özeti).
-- Fitch Türkiye'nin 2026 büyüme tahminini yüzde 2,8'den 2,5'e, 2027'yi 4,3'ten 4,1'e indirdi (yalnız arama özeti).
-- TCMB ekim cari: 1.043 milyon dolar fazla, yıllık açık 38,4 milyar dolar (önceki bültende işlendi).
-- Resmi Gazete 12 Aralık: SGK Sağlık Uygulama Tebliği değişikliği ve Sağlık Hizmetleri Fiyatlandırma Komisyonu 2026/6 sayılı karar (başlık düzeyinde; içerik açılmadı), EPDK kararları 15111, 15114, 15115. Ekonomik büyük karar yok.
-- Memurlar.net başlıkları: Turkuaz Kart online ön başvurusu geliyor; Bolat: İsrail ile ticaret 2 yıl 8,5 aydır tamamen durdu; kış tedbirleri 81 il.
-- Siyasi/magazin başlıkları (Mevlüt İmamoğlu, İBB soruşturmaları, Netanyahu, Wilder) atlandı.
+- Tasfiye edilen fonlar / Kartal çağrısı: sabahtan beri yeni resmî açıklama yok. X'te #FondaTamAnaParaOdeBitsinBuis skor 777 (16 saat), #KartalMeydanindayizAralik13 skor 627 (13 saat); 13 Aralık Pazar Kartal'da çağrı. Puan 6/13 (isim 2, cep 2, tazelik 1, boşluk 0, açı 1).
+- Fon soruşturması: Kavcıoğlu hakkında soruşturma izni (kisadalga, t24) önceki bültenlerde var; bugün yeni gelişme bulunamadı.
 
 ## Video adayları (yalnız arşivde, Telegram'a gitmez)
-Puanı 9 ve üstü olan üç konu:
-1. THY – Başlık: "Petrol düşünce THY neden yüzde 6 uçtu?" İlk cümle: "Cuma günü petrol 90 dolardan 84'e inerken THY hissesi 314 liradan 334 liraya çıktı." Neden bugün: Cuma haberi ama hafta sonu "petrolün kazananı ve kaybedeni" açısı boş; pazartesi piyasa açılışına kadar sıcak. Takip değeri: orta; "petrol düşünce kim kazanır, kim kaybeder" mantığını öğretir, ama izleyicinin cebine doğrudan işlem getirmez.
-2. Kasko – Başlık: "Kaskoda pert araç kuralı neden değişti?" İlk cümle: "Cuma günü Resmi Gazete'de çıkan yönetmeliğe göre sigorta şirketi hasar dosyasını ilk iş günü açmak zorunda." Neden bugün: yayım dün, yönetmelik haftalarca konuşulur. Takip değeri: yüksek; araç sahibine kendi hakkını öğretiyor ("pert araçta aracı sattırıp öyle ödeme yapamazlar").
-3. Dünya – Başlık: "Anthropic'in 45 milyar dolarlık veri merkezi neden durdu?" İlk cümle: "Nvidia'nın desteklediği Nscale, Anthropic için kurduğu veri merkezinin inşaatını durdurdu." Neden bugün: yapay zekâ borcu tartışması sürüyor; Nvidia hisseleri son iki haftanın en çok konuşulan konusu. Zayıf yan: Türkiye köprüsü ince, tek kaynaklı rakamlar (9/13). Takip değeri: düşük-orta; öğreten kısım "borçla büyüyen yapay zekâ yatırımı" mantığı.
-Yedek (haber şart değil): "BİM mi Şok mu, hangisi daha çok kazanıyor?" Son 30 günde bizde işlenmedi. Not: Melda Yücel 29 Kasım'da benzer konuyu açtı, 13,3 bin izlenme (zayıf); eğer açılırsa "herkesin merak ettiği" rakam (net kâr, mağaza sayısı, ürün başı marj) şart.
+Gün boyunca 9 ve üstü: sabahtan THY/Pegasus-petrol (10), kasko hasar yönetmeliği (10), bugünden doğal gaz desteği (10), SGK 12 ilaç (9), F-35 Miami (9, dünya).
+1. Başlık: "Doğal gaz desteği neden 490 TL'den başlıyor?" İlk cümle: "Doğal gaz desteği yüzde 160 arttı; en düşük 490, en yüksek 1.140 lira." Neden bugün: bugün açıklandı. Takip değeri: orta yüksek; kimin başvurabileceğini ve nasıl başvurulduğunu öğretir. Eksik: kimin hak sahibi olduğu şartı doğrulanmadı (yalnız özet).
+2. Başlık: "Petrol düşünce THY neden uçtu?" (sabah adayı; hâlâ güçlü, Brent 84,24 Cuma) İlk cümle: "Brent 90,18 dolardan 84,77'ye indi, THY bir günde yüzde 6,37 yükseldi." Neden bugün: Pazartesi piyasa açılışı öncesi. Takip değeri: yüksek; petrol-havayolu bağlantısını öğretir.
+3. Başlık: "F-35 anlaşması Türkiye'ye ne kazandırır?" (dünya) İlk cümle: "Pazartesi Miami'de Erdoğan ve Trump F-35'i konuşacak." Neden bugün: 14 Aralık görüşmesi. Takip değeri: düşük-orta; ödenen tutar doğrulanmadı, daha çok merak.
+Yedek (haber şart değil): bu bültende eklenmedi; uygun, son 30 günde işlenmemiş marka sorusu doğrulanmadı.
 
 ## Rakip radarı
-- Yatırım 101: 10 Aralık 19.14 TSİ – Sabredenler Kazanacak: ALTIN - NASDAQ - BİST – 117.363 izlenme.
-- Melda Yücel Kocaalp: 10 Aralık 19.13 TSİ – DOLAR Mİ MEVDUAT Mİ? DEV BANKA: 2027'DE DOLAR 60 TL?! – 81.869; 11 Aralık 09.08 TSİ – 50 milyar Dolar nereye koşar? Dolar 2027 sonu kaç TL olur? – 4.578; 11 Aralık 21.46 TSİ – Anne keki (ekonomi dışı) – 3.753.
-- Abdulkadir Genç: son 48 saatte yeni video yok (son: 7 Aralık tişört satışı, aynı başlıkla üç yükleme 522 bin / 208 bin / 59 bin; 6 Aralık "Türk futbolu batıyor..." 1,33 milyon).
-- Bizim kanal: RSS 503 verdi (iki denemede de).
-- Yorum: Yatırım 101 yatırım aracı karşılaştırması, Melda dolar/mevduat/faiz beklentisi işliyor. Kasko hakları, havayolu / petrol bağlantısı, yapay zekâ borcu açıkta; dolar tahmini yoğun işleniyor.
+- Abdulkadir Genç: son video 7 Aralık "İnternetten tişört satarak para kazanmak mümkün mü?" (529.539 / 210.235 / 60.187, x3 yükleme); 6 Aralık "Türk futbolu batıyor..." 1.345.788. Bugün yeni video yok.
+- Yatırım 101: 10 Aralık "Sabredenler Kazanacak: ALTIN - NASDAQ - BİST" 126.746; 8 Aralık "Asgari Ücret Artıyor Kim Fakirleşiyor?" 14.492. Bugün yeni video yok.
+- Melda Yücel Kocaalp: 11 Aralık "50 milyar Dolar nereye koşar?" 4.846; 10 Aralık "DOLAR MI MEVDUAT MI? ..." 88.839. Bugün yeni video yok.
+- BİZ: 12 Aralık 10.11 UTC "Bir bardak suya saltanatının yarısı" 496; 08.08 UTC "Faizi artır kasa boşalır..." 952; 9 Aralık 22.15 UTC "Fenerbahçe'ye Maltepe teklifi" 136.892.
+- Yorum: Rakipler dolar/altın/faiz tahminine yoğunlaşmış; doğal gaz desteği, SGK ilaç ve F-35 açısı boş.
 
-## Takvim
-- Pazar 13 Aralık – Fon mağdurlarının Kartal çağrısı (resmî toplantı değil, X çağrısı)
-- Salı 15 Aralık – Asgari Ücret Tespit Komisyonu 2. toplantısı (Çalışma Bakanlığı; toplantı 4 kez yapılacak, nihai karar beklenmiyor; 1. toplantı 9 Aralık, Türk-İş net 46 bin TL istedi; mevcut net 28.075,50 TL, yalnız arama özeti)
-- Pazar 27 Aralık – Staj ve çıraklık mağdurları federasyonunun İstanbul basın açıklaması (yalnız arama özeti)
-- Aralık'ın son haftası – Emekli refah payı / seyyanen zam ayrıntıları ve asgari ücret açıklaması bekleniyor (resmî tarih yok)
-- Perşembe 31 Aralık – Asgari ücret için hedef tarih; memurların 2025'ten devreden izinlerinin son günü
-- Ocak 2027 başı – Aralık enflasyonu açıklanacak (kesin gün kaynaklarda yok); 1 Ocak'ta akaryakıt ÖTV adımı
-- 7 günün dışında: ocak ayı memur / emekli zam hesapları, 2027 bütçesinin Genel Kurul oylaması.
-Açıklanınca bakılacak rakamlar: Asgari ücret → 2026 net 28.075,50 TL (yalnız arama özeti), Türk-İş talebi net 46 bin TL (yüzde 63,8 zam), önceki bülten hesabı 33.971-39.305 TL arası; bağlı ödemeler: işsizlik, SGK taban primi, memur sosyal yardımlar. Emekli zammı → beş aylık fark yüzde 9,49, en düşük emekli aylığı 23.552 TL (arama özeti) ya da önceki bülten 25.787 TL hesabı.
+## Bu akşam
+- Yok. (Sonraki: Pazar 13 Aralık Kartal çağrısı; Salı 15 Aralık asgari ücret 2. toplantı.)

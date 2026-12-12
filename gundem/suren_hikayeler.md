@@ -1,5 +1,5 @@
 # Süren hikâyeler
-(Güncelleme: 12 Aralık 2026 08.50 TSİ)
+(Güncelleme: 12 Aralık 2026 16.40 TSİ; öğleden sonra: fon hikâyesinde yeni resmî gelişme yok, X çağrıları sürüyor)
 
 ## Tasfiye edilen fonlar, ara ödemeler ve Tera
 - Durum: aktif
