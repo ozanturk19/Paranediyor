@@ -1,5 +1,5 @@
 # Süren hikâyeler
-(Güncelleme: 13 Aralık 2026 08:55 TSİ; sabah: Kartal buluşması günü, akaryakıtta indirim açıklanmadı)
+(Güncelleme: 13 Aralık 2026 16:30 TSİ; öğleden sonra: Kartal mitingi yapıldı, yeni ödeme yok. Önceki: 08:55 TSİ; sabah: Kartal buluşması günü, akaryakıtta indirim açıklanmadı)
 
 ## Tasfiye edilen fonlar, ara ödemeler ve Tera
 - Durum: aktif
@@ -84,6 +84,7 @@
   - 12 Aralık 2026 – Yeni resmî açıklama yok; X'te #FondaTamAnaParaOdeBitsinBuis skor 736 (15 saat), #KartalMeydanindayizAralik13 skor 677 (14 saat); 13 Aralık Pazar Kartal çağrısı sürüyor – https://getdaytrends.com/turkey/
   - 13 Aralık 2026 – Saat 13.00'te İstanbul Kartal'da FOMADER "Büyük İstanbul Buluşması"; talep tam anapara + TÜFE farkı; İzmir'den ~100 kişi; X'te #Aralik13KartalMeydanindayiz 26,2 bin, #DohTlyThfTp2DfiTamAnaParaOde 16,4 bin tweet – https://www.cumhuriyet.com.tr/turkiye/fon-magdurlarindan-iktidara-adalet-cagrisi-2563943
 - Açık sorular: 250 bin TL sınırı nereden çıktı, kalan para ne zaman ve hangi oranda ödenecek? Ara ödeme alanların katılma payları ne olacak? Tera Yatırım için alacaklılar cetveli ne zaman ilan edilecek? Olağanüstü tasfiyedeki dokuz fonda kalan ödeme ne zaman? Net tutarı sıfır sayılan 10.680 kişi itiraz edebilecek mi? Mevduat stopajı ne zaman, kaç puan inecek? 30 Kasım'da yeniden açılan 26 fonda ilk gün ne kadar çıkış olacak, bu fonlarda kaç yatırımcı var?
+  - 13 Aralık 2026 öğleden sonra – Kartal mitingi yapıldı (13.00; bir haberde ~3 bin kişi, tek kaynak); talepler tam anapara + enflasyon farkı, yeni resmî açıklama yok. X'te #FonzedeKartalMeydanda 22,1 bin tweet, 1. sıra – https://cumhuriyet.com.tr/turkiye/fon-magdurlari-istanbul-da-bir-araya-geldi-kartal-da-hak-arama-mitingi-2564513
 
 ## Fon soruşturması
 - Durum: aktif
