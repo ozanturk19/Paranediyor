@@ -190,5 +190,89 @@ for ad,c in K:
 - Emoji, tablo, markdown ve link yok. Bölümler ayırıcı çizgiyle (━━━━━━━━━━━━━━━━━━━━) ayrılır.
 - Telegram'a YALNIZCA BİR KEZ, talimattaki gönderim komutuyla gönderilir. "GONDERILDI" görüldükten sonra hiçbir şey gönderilmez. Token asla yazdırılmaz.
 
-## 14. Metin çerçevesi: Abdülkadir Genç analizi
-(Analiz bugün eklenecek. O zamana kadar §8 geçerli.)
+## 14. Metin çerçevesi: Abdülkadir Genç analizi (13 Ara 2026, 21 video)
+Tekniği öğreniyoruz; cümlesi, başlığı, kurgusu kopyalanmaz. §8 ile çelişirse §8 kazanır.
+Bizim metinlerde uygulanacak 5 şey: (1) ilk cümlede isim ya da tek tehdit/soru, rakam listesi değil; (2) cevap iki katlı, ilk cevap %35-40'ta, asıl cevap %75-80'de; (3) en az bir "tahmin → Hayır → gerçek" dönüşü; (4) izleyicinin itirazını metin kendisi seslendirir; (5) terim geç gelir, "bunun adı…" diye, %50-65 civarında.
+
+
+Örneklem: 14 Eylül–12 Aralık arası 21 video (20 YouTube altyazısı, 1 IG dökümü). Dönem medyanı yaklaşık 760 B. Gruplar: hit (1,3 Mn üstü, 8 video), orta (6), zayıf (450 B altı, 5). ★ işareti Eylül raporuna göre yeni bulguları gösterir.
+
+**1. Konu**
+- Kavram değil, bir isim ya da paradoks seç. Hitlerin 7/8'inde ilk cümlede isim geçiyor (BİM, Elon, CarrefourSA, Jet Fadıl, Süper Lig, Yunanistan, "bu arkadaş"). Zayıflarda bu oran 0/5.
+- Tek bir soru taşı: "Neden X?" ya da "X'ten ne kadar kazanılır?". Hitlerin 8/8'i böyle. Zayıfların 3/5'i liste ya da tavsiye formatında.
+- ★ Gerçek bir kişinin işini kuruşu kuruşuna hesapla. Ekmek videosu 3,1 Mn, tişört videosu IG'de medyanın 6,3 katı.
+- Haberdeki iyimser rakamı ters çevir. Örnek: "iki katına çıktı" aslında enflasyondan arındırınca yarısı. Hitlerde 3/8.
+- Ucunu izleyiciye son %15'te bağla. Hitlerde 6/8.
+
+**2. Açılış**
+- Selamsız, gerilimle aç. 20/21 videoda böyle.
+- ★ Rakam listesiyle açma; tek bir tehdit ya da soruyla aç. En güçlü kanıt, aynı gövdenin iki farklı açılışla yayınlanması:
+  - "Devlet seni bile isteye araba alamaz hale getirebilir mi?" diye açılan sürüm 762 B. Maaş rakamlarıyla açılan sürüm 10,6 B.
+  - "67 yaşında şu kadar birikimin yoksa çalışmak zorundasın" diye açılan sürüm 861 B. "BES mantıksız mı?" diye açılan sürüm 197 B.
+- İkinci cümlede "ama" ile kır (hitlerde 6/8) ya da "gelin açıklayayım" diye köprü kur (9/20).
+
+**3. İskelet**
+- Sıra: olay → soru → ilk cevap → mekanizma → beklenti kırma → derin cevap → ders.
+- ★ Cevabı iki katta ver. İlk cevap medyan %38 civarında, derin cevap medyan %80 civarında geliyor. Örnek: önce "ihracatın yalnız %10'u", sonra "eksik olan toprak değil, marka". 7/8 hitte bu yapı var. Bu bulgu Eylül'deki "tek döngü, cevap %72'de" tespitinin yerine geçiyor.
+- En az bir kez "tahmin → Hayır/Alakası yok → gerçek" dönüşü kur. Hitlerin 8/8'inde var.
+- İzleyicinin itirazını sen seslendir ("e kardeşim, faizden farkı ne?"). Hitlerde 7/8, toplamda 12/21.
+- Tarihle bugünü bağla: 2013 altını, 2009 Yunanistan, Renault–Nissan. Hitlerde 5/8.
+- ★ Terimi geç ver, "bunun adı" diye; videonun %50-65'i civarında. Örnekler: katma değer, Ponzi, başa baş, ruj etkisi. 12/20 videoda var.
+
+**4. Cümle**
+- Not: Onun videoları yaklaşık 470 kelime; bizim hedefimiz 180-220 kelime (§8) olarak kalır. Ondan uzunluğu değil, iki katlı cevabı, kendi seslendirdiği itirazı ve soru sıklığını alıyoruz.
+- Ortalama 9,1 kelime. Cümlelerin %27'si 5 kelime ya da daha kısa.
+- Rakam: cümle başına 0,42; rakam içeren cümle oranı %26. Hitlerle zayıflar arasında fark yok (0,46'ya 0,42). Farkı rakam değil soru yaratıyor: video başına soru hitlerde 5,9, zayıflarda 3,0.
+- Büyük rakamı tanıdık bir ölçeğe çevir. Örnekler: "Pegasus'un cirosu kadar", "tek gol tüm lig ihalesinden fazla", "sıfır bir Egea". Hitlerde 6/8.
+- Gövdeyi isimli bir karakter ya da analoji taşısın: Ahmet abi, Haluk Bey ile Mehmet amca, bakkal. 11/21 videoda var.
+- Bağlaç sıklığı (video başına): "yani" 4, "ama" 4, "bakın" 2,7. Soruları "E ...?" köprüsüyle aç.
+- ★ Uzunluk: medyan 158 sn, yaklaşık 470 kelime.
+
+**5. Kapanış (21 video)**
+- Kural ya da aforizma: 8.
+- Pratik talimat: 4.
+- İzleyiciye açık soru: 4.
+- Seri ya da yorum çağrısı: 3.
+- Duygusal imge: 2.
+- Reklam: 2.
+- Gelecek sahnesi ("katalogda görünce hatırla"): 1.
+- ★ İmza cümle 11/20 videoda var.
+
+**6. Bizden farkı**
+1. Aynı konuyu aynı gün 2-3 farklı açılışla yayınlıyor; son 12 konunun 6'sında. Biz bunu Trial Reels ile test edebiliriz.
+2. Cevabı iki katta veriyor. Biz ya sonuna kadar saklıyoruz ya da başta harcıyoruz.
+3. Gerçek bir kişinin hesabını dizi formatına çeviriyor ("kasa puanı").
+4. İtirazı kendisi seslendirip tek cümleyle cevaplıyor.
+5. Bize göre 2 kat daha uzun yazıyor (yaklaşık 470 kelimeye karşı 200). Bu ona mekanizma ve karakter için yer açıyor.
+
+**7. Kopyalanmayacaklar**
+- Altın seviyeleri (7.250 / 4.100 TL), "paranın %15-20'si altına", "%70/%30" gibi dağılım oranları.
+- Hisse ve ETF getirisi üzerinden yönlendirme ("Aselsan 81 kat", robot ETF'leri, BIST30/50, "dolar lehine kaydır").
+- "Seçim yaklaşınca faiz düşer" gibi tahminler.
+- Aşağılayıcı ya da suç imâ eden etiketler ("boş vaat", "insanlar salak mıydı"). "Dolandırıcı" sözcüğü yalnız kesinleşmiş hükümle kullanılabilir.
+- "Üniversitede öğretildi" gibi kişisel otorite cümleleri.
+- Doğrulanmamış rakamları (Chobani, 640 milyar dolar) ve gövdeye gömülü reklamı almıyoruz.
+
+### Kanıt
+YouTube izlenmeleri 13 Aralık itibarıyla, en iyi varyanta göre. H = hit, O = orta, Z = zayıf.
+- 18.10 Elon Musk neden uçan araba yapıyor? 3,19 Mn (H)
+- 22.11 Ekmek alıp satarak aylık ne kadar? 3,14 Mn (H)
+- 30.10 BİM neden İslami banka açıyor? 2,38 Mn (H)
+- 26.11 Türkiye neden daha çok zeytinyağı üretip daha az kazanıyor? 2,38 Mn (H)
+- 24.10 Jet Fadıl ve saadet zinciri: 1,58 Mn (H)
+- 06.12 Türk futbolu batıyor: 1,38 Mn (H)
+- 01.11 Altın'da bizi ne bekliyor? 1,37 Mn (H)
+- 10.10 CarrefourSA, BİM'e rakip mi? 1,36 Mn (H)
+- 12.12 Neden her köşeye kafe açılıyor? IG 522 B (medyanın 4,9 katı); YT 208 B, 1 günlük (H-IG)
+- 01.10 Risk ile kumar farkı (Acun): 910 B (O)
+- 18.11 Emeklilikte ne kadar paranız olmalı? 861 B (O)
+- 15.10 Arabalar reel olarak ucuzlarken... 762 B (O)
+- 07.12 Tişört satarak para kazanmak (iş birliği): IG 700 B, YT 556 B (O)
+- 21.10 Faizler düşerse kim zenginleşir? 656 B (O)
+- 16.10 McDonald's sistemi (reklam): 535 B (O)
+- 28.10 2012'de dünyaya ne oldu? 528 B (O)
+- 08.11 Elindeki parayla yıl sonuna kadar: 413 B (Z)
+- 18.11 BES mantıksız mı? 197 B (Z)
+- 06.11 Robot sektörü para kazandıracak mı? 189 B (Z)
+- 06.10 "Elimde 2 milyon lira var": 140 B (Z)
+- 15.10 Dezenflasyon nedir? (arabalar videosuyla aynı gövde): 10,6 B (Z)
