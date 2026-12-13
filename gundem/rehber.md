@@ -73,6 +73,7 @@ Hedef: 2 gündem, 1 sektör, 1 cüzdan, 1 korku + net cevap, 1 isim/olay, 1 dene
 - Her çalışmada `gundem/secimler.csv` dosyasının son 7 gününü oku ve hangi merceğin eksik kaldığını yaz.
 - İki aday birbirine yakınsa (en fazla 1 puan fark) eksik merceği seç.
 - `gundem/dersler.md` bir merceğin son haftalarda açıkça daha iyi tuttuğunu söylüyorsa o mercek bir adım öne alınır. Ama karışım bozulmaz: aynı mercekten haftada en fazla 3.
+- **YouTube uzun video:** haftada EN AZ 3 (Pazartesi, Çarşamba, Cuma taslakları; §15). Karışım: 1 gündem-açıklama ("neden oluyor, bana ne"), 1 kişi/şirket "ne oldu?" hikâyesi, 1 serbest (Kriz Defteri, sektör, ters bilinen).
 
 ## 7. Açı ve kanca
 - **Açı:** Puanı en yüksek 3 adayın her biri için 3 farklı açı yaz. Örnek açılar: kim kaybediyor, en son ne zaman böyle oldu, senin cebine hesap, paradoks, isim üzerinden. Her açıyı tek cümle yaz. En iyisini seç ve nedenini bir cümleyle söyle.
@@ -126,22 +127,13 @@ En yüksek kanca 7'nin altındaysa kancaları yeniden yaz ve yeniden puanlat (en
 9'un altındaysa düzelt ve yeniden puanlat (en fazla 2 tur). Yeniden anlatım senin tek cümlelik hikâyenle örtüşmüyorsa sorun metindedir. Arşive her turun puanını yaz.
 
 ## 10. Rakip analizi
-- **Yerel ajanın dosyası:** `gundem/rakipler.md` dosyasını yerel rakip ajanı her sabah 07:35'te yazar. İçinde IG ve YT rakiplerinin son 72 saatteki videoları, izlenmeleri, hesap medyanına oranları, kancaları ve neden tuttukları var. Dosyanın tarihi bugün değilse aşağıdaki YouTube RSS komutuyla yetin ve bültene "IG rakip verisi bugün yok" yaz.
-- **YouTube RSS (anahtar gerekmez):**
-```
-python3 -c "
-import urllib.request,re
-K=[('Abdulkadir Genç','UCim53_SbtMRlurYDf_fN7DQ'),('Yatırım 101','UCWsudnBrEOJLQ1JpkdloxKg'),('Melda Yücel Kocaalp','UCfPSUchAr0qmlDIfdLz4ykA'),('BİZ: Para Ne Diyor?','UCHTILzG67rladFlE1RyJC_g')]
-for ad,c in K:
-    try:
-        t=urllib.request.urlopen(urllib.request.Request('https://www.youtube.com/feeds/videos.xml?channel_id='+c,headers={'User-Agent':'Mozilla/5.0'}),timeout=20).read().decode()
-        print('=====',ad)
-        for e in re.findall(r'<entry>(.*?)</entry>',t,re.S)[:15]:
-            ti=re.search(r'<title>(.*?)</title>',e).group(1); p=re.search(r'<published>(.*?)</published>',e).group(1)[:16]; v=(re.search(r'views=\"(\d+)\"',e) or [0,'?'])[1]
-            print(p,'|',v,'izlenme |',ti)
-    except Exception as x: print('=====',ad,'HATA',x)
-"
-```
+- **YouTube radarı (her çalışmada, anahtar gerekmez):** `python3 -I gundem/araclar/yt_rakip.py 72` (öğleden sonra: `… 12`). 21 kanal, iki grup:
+  - **g (gündem/kısa):** Abdulkadir Genç, Melda Yücel, Oğuzhan Güzelkaralar, Tahir Elkoca, Batuğ Özdek, Yatırım 101, Murat Muratoğlu, Selçuk Geçer, Devrim Akyıl, Barış Soydan, Emre Alkin, Emrah Lafçı, BİZ (bizim kanal).
+  - **u (uzun hikâye):** ÖZGÜR X, Last Story Bender, Hikayesi Neydi, Gece Gelen Tarih, İbrahim Balsak, Kadir Kuru, Tolga Turan, Halil İbrahim Göker.
+  Çıktı oran sırasıyla gelir: oran = izlenme / kanalın son 15 videosunun medyanı. Oranı 1,5 üstü ya da 100 binin üstündeki her video incelenir. Yeni yüklenen videonun oranı düşük görünür; 24 saatten genç videoda izlenmeyi saate böl, "hızlı açılıyor" diye not et.
+  - Aynı konu birden çok kanalda aynı anda çıkıyorsa (bugün 3 kanal "dolar 2027") bu bir **dalga**dır: bültene yaz, ama biz aynı açıyı kopyalamayız; boş kalan açıyı ararız.
+  - **u** grubundaki tutan video konusu bizim uzun video havuzumuza aday olur (§15).
+- **Yerel ajanın dosyası (varsa):** `gundem/rakipler.md` yerel rakip ajanının sabah 07:35'te yazdığı IG + YT verisidir (IG Reels izlenme/medyan, kanca dökümü). Tarihi bugünse oku; değilse yalnız YouTube radarıyla yetin, bunu bültende ayrıca yazma.
   RSS saatleri UTC'dir; TSİ için 3 saat ekle. Aynı başlıkla birden fazla kez yüklenen video tek video sayılır.
 - **Analiz:** Her öne çıkan rakip videosu için şunları yaz:
   - Ne paylaştı?
@@ -178,6 +170,8 @@ for ad,c in K:
 ```
 {"id":"bot_YYYYMMDD_kisa_ad","baslik":"...","tab":"Bot: kısa ad","tez":"tek cümlelik hikâye","kanca":"ilk satır","lead_etiket":"BÜLTEN BOTU TASLAĞI","lead":"mercek, kanca türü, kör puanlar (kanca X/10, metin Y/12), zayıf noktalar, doğrulanmamış ya da hesap olan rakamlar","loop":{},"bolum_basliklari":[],"bolum_kaynaklari":{},"ek_kaynaklar":[{"metin":"kaynak adı","url":"..."}],"satirlar":[{"bolum":"kanca|gelisme|donus|gorus|final","metin":"..."}]}
 ```
+- **`gundem/taslak/YYYY-MM-DD-uzun.json`:** Uzun video taslağı (§15); aynı betik Metinler'in uzun sekmesine aktarır.
+- **`gundem/uzun_havuz.md`:** Uzun video aday havuzu (§15). Sabah rutini ekler, uzun masa seçer ve işaretler.
 - **`gundem/rakipler.md`:** Yerel rakip ajanı yazar; rutinler yalnız okur.
 - **`gundem/dersler.md`:** Yerel haftalık analiz yazar; rutinler yalnız okur.
 - **Push:**
@@ -276,3 +270,24 @@ YouTube izlenmeleri 13 Aralık itibarıyla, en iyi varyanta göre. H = hit, O = 
 - 06.11 Robot sektörü para kazandıracak mı? 189 B (Z)
 - 06.10 "Elimde 2 milyon lira var": 140 B (Z)
 - 15.10 Dezenflasyon nedir? (arabalar videosuyla aynı gövde): 10,6 B (Z)
+
+## 15. Uzun video (YouTube, haftada en az 3)
+Kanal büyümesi için YouTube'da uzun video şart; kısa Reels'in yanında ayrı bir iş.
+**Her sabah:** 8 adayın her birine "Uzun potansiyeli" 0-3 ver ve arşivde gerekçesiyle yaz:
+- 3 = 8-12 dakikayı dolduracak hikâye var: başı, dönemeci, kim kazandı/kaybetti, bugün ne durumda. Rakam ve belge bol.
+- 2 = konu var ama zaman çizgisi ya da para analizi zayıf; araştırmayla açılır.
+- 0-1 = tek haber, tek rakam; Reels'te biter.
+Potansiyeli 2-3 olanları `gundem/uzun_havuz.md`'ye ekle (tarih | başlık | tür | neden uzun | ana kaynaklar). Rakiplerin **u** grubunda tutan konular ve bizim kısa videolarımızdan tutanlar (dersler.md) da havuza girer. Havuz en fazla 25 madde; 30 günü geçen ve seçilmeyen maddeyi sil.
+
+**Uzun video masası (Pazartesi, Çarşamba, Cuma 11:00 ayrı rutin):** havuzdan en iyisini seçer, derin araştırır, tam metni yazar.
+- **Seçim:** havuzdaki her maddeye 10'luk puan: merak (0-3, "bunu herkes biliyor mu?"), para (0-3, kim kazandı/kaybetti, bugünün parasıyla), belge (0-2, birincil kaynak, arşiv görüntüsü bulunur mu), zaman (0-2, gündemle bağı). Haftanın uzun karışımına (§6) bak. Bizim kanalda son 60 günde yapılan uzun konu yeni gelişme yoksa seçilmez.
+- **Türler:**
+  1. **Ne oldu? (kişi/şirket):** künye (yıl, yaş, para) → tırmanış → dönemeç → kırılma → kim kazandı, kim kaybetti (bugünün parasıyla) → bugün ne durumda → ders. "Bugün ne durumda" bölümü ŞART.
+  2. **Gündem açıklama:** "neden oluyor?" sorusu → mekanizma adım adım (önce kavram sonra adı) → tarihte aynısı → kim kazanıyor/kaybediyor → izleyicinin cebine ne → görüş.
+  3. **Kriz Defteri / tarih:** tarih ve saatle açılış sahnesi → öncesi → o gün → bedeli kim ödedi → bugüne köprü.
+- **Biçim:** 800-1.100 kelime (8-12 dakika), 5-9 bölüm, her bölümün başlığı var. Sohbet havası, samimi, zorlamasız; Ozan'ın sesi ("ben"). Açılış ilk 15 saniyede sahne + tek soru (Reels kancası gibi). Cevap iki katlı: ilk cevap ~%35, asıl cevap ~%75-80 (§14). Orta bölümde rakam var ama boğmaz: bölüm başına en fazla 3-4 rakam, yuvarlak. En az bir yerde izleyicinin itirazını metin kendisi seslendirir. Kapanış metnin içinden çıkar, şablon yok, çağrı yok.
+- **Para ve analiz unutulmaz:** kim kazandı, kim kaybetti, bugünün parasıyla ne kadar. Görüş net; yatırım tavsiyesi, suç isnadı, fiyat tahmini yok. Soruşturmadaki kişide yalnız olgu.
+- **Doğrulama:** her rakam ve tarih en az bir sayfa açılarak doğrulanır; kaynak listesi `ek_kaynaklar`a. Doğrulanmayan girmez.
+- **Kör puanlama (§9 gibi, YENİ alt ajan):** satırlar numaralı verilir; 10 üzerinden: açılış 0-2 (ilk 15 sn'de kalır mıyım?), tek hikâye 0-2, anlaşılırlık 0-2 (bilmediğim terim kaldı mı?), para/analiz 0-2, kapanış 0-2. Ayrıca: "Hangi dakikada kapatırdın, neden?" ve 3 cümlelik yeniden anlatım. 7/10 altı ya da "kapatırdım" dediği yer varsa düzelt, en fazla 2 tur. Hâlâ geçmezse yine yaz, lead başına "EŞİĞİ GEÇMEDİ".
+- **Kısa türev:** uzun metnin ilk 15 saniyesi + en güçlü bölümünden 180-220 kelimelik Reels taslağı aynı dosyada `reels_turevi` alanına yazılır (satır listesi).
+- **Dosya:** `gundem/taslak/YYYY-MM-DD-uzun.json`, §12 biçimi + `"tur":"uzun"`, `bolum_basliklari` bir sözlüktür (`{"acilis":"Açılış","b1":"…"}`), her satırda `"bolum"` bu anahtarlardan biri ve `"mod":"dış ses"` (Ozan'ın kamera satırı varsa `"mod":"kamera"`). `lead`: tür, tahmini dakika, kör puan, zayıf noktalar, önerilen arşiv görüntüleri (gerçek görüntü: haber, belge, kişi fotoğrafı). Seçilen madde `uzun_havuz.md`'den "yapıldı" diye işaretlenir; `secimler.csv`'ye bulten=uzun satırı eklenir.

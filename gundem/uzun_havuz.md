@@ -1,0 +1,14 @@
+# Uzun video havuzu
+Sabah rutini ekler (uzun potansiyeli 2-3), uzun masa (Pzt/Çar/Cum 11:00) seçer. Biçim: tarih | başlık | tür | neden uzun | ana kaynaklar | durum
+
+## Açık
+2026-12-04 | İhlas Finans: güvencesiz paraya ne oldu? | ne oldu | fon krizi ödemeleriyle bağ, rakip zayıf | BDDK, TMSF, dönemin haberleri | açık
+2026-12-04 | İmar Bankası: olmayan mevduat | ne oldu | TMSF/kayyum bağı; Kadir Kuru Eki 2026 285 B (farklı açı şart) | TMSF, Yargıtay kararları | açık
+2026-12-04 | Profilo'ya ne oldu? | ne oldu | yerli üretim; hikâye videosu yok | şirket tarihi, BSH devri | açık
+2026-12-04 | Türk Telekom satışı neden geri döndü? | ne oldu | döviz borcu/kur bağı; rakip zayıf | ÖİB, KAP, Hazine | açık
+2026-12-04 | Asil Nadir / Polly Peck | ne oldu | borsa güveni | İngiliz mahkeme kayıtları, FT arşivi | açık
+2026-12-04 | Kriz Defteri: 5 Nisan 1994 | kriz defteri | kur/seçim bağı | TCMB, Resmî Gazete, TÜİK | açık
+2026-12-04 | Yimpaş: ortaklık parası | ne oldu | fon krizi bağı | SPK, mahkeme kayıtları | açık
+2026-12-04 | Sümerbank'a ne oldu? | ne oldu | hazır giyim krizi bağı; LSB 42 B | ÖİB, Sümerbank tarihi | açık
+2026-12-04 | Hayali ihracat (1980'ler) | kriz defteri | ihracatçı ve kur | TBMM araştırma raporu, dönemin basını | açık
+2026-12-04 | Ali Ağaoğlu: ona ne oldu? | ne oldu | kişi hikâyesi Reels ~500 B tuttu | KAP, şirket haberleri | açık
