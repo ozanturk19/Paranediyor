@@ -11,4 +11,4 @@ Sabah rutini ekler (uzun potansiyeli 2-3), uzun masa (Pzt/Çar/Cum 11:00) seçer
 2026-12-04 | Yimpaş: ortaklık parası | ne oldu | fon krizi bağı | SPK, mahkeme kayıtları | açık
 2026-12-04 | Sümerbank'a ne oldu? | ne oldu | hazır giyim krizi bağı; LSB 42 B | ÖİB, Sümerbank tarihi | açık
 2026-12-04 | Hayali ihracat (1980'ler) | kriz defteri | ihracatçı ve kur | TBMM araştırma raporu, dönemin basını | açık
-2026-12-04 | Ali Ağaoğlu: ona ne oldu? | ne oldu | kişi hikâyesi Reels ~500 B tuttu | KAP, şirket haberleri | yapıldı 2026-12-13 (bot_20261213_agaoglu_uzun)
+2026-12-04 | Ali Ağaoğlu: ona ne oldu? | ne oldu | kişi hikâyesi Reels ~500 B tuttu | KAP, şirket haberleri | yapıldı 2026-12-13 (bot_20261213_agaoglu_uzun) — MÜKERRER: agaoglu_uzun 8 Kas'ta zaten yazılmıştı
