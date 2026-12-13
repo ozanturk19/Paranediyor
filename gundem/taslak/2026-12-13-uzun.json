@@ -1,0 +1,482 @@
+{
+ "id": "bot_20261213_agaoglu_uzun",
+ "tur": "uzun",
+ "baslik": "Ali Ağaoğlu'na ne oldu? Müteahhit batmadı, hisse alanlar zararda",
+ "tab": "Bot uzun: Ağaoğlu",
+ "tez": "Ağaoğlu konut satarak zirveye çıktı ve batmadı; ama şirketini halka arz edince hisseyi alanlar kâğıt üstünde yüzde 68 kaybetti, çünkü ürün satmak ile güven satmak aynı şey değil.",
+ "kanca": "Nisan 2013. Bir Suudi iş insanı tek seferde 469 daire alıyor.",
+ "lead_etiket": "UZUN MASA TASLAĞI",
+ "lead": "Tür: ne oldu (kişi/şirket). ~6-7 dk (≈800 kelime; hedefin alt sınırı, istersen b1 ve b3'ü genişlet). Kör puan: tur 1 7/10 (kapatma noktası: 47. satırdaki sayı yağmuru, düzeltildi), tur 2 7/10 (kapanış 1/2, biyografi bölümünde kapatma riski; kapanış netleştirildi, tekrar eden satır silindi). Son hâl yeniden puanlanmadı (2 tur sınırı). Türkçe editör önerilerinin çoğu uygulandı. Zayıf noktalar: 6-11 biyografi bölümü yavaş; Ağaoğlu'nun şimdiki yüzde 59 payı Ekim 2026 haberine dayanıyor; TATEN (Tatlıpınar) bugünkü fiyatı doğrulanamadığı için metne girmedi. Hesap olanlar: 1,5 milyar lira (70,3 mn pay x 21,10), 2,2 milyar lira (105,7 mn x 21,10), yüzde 68 düşüş (21,10 → ~6,80), 8,8 → 2,8 milyar lira pay değeri (415 mn pay), 1.000 lot 21.100 → ~6.800 TL, servet yüzde 60+ azaldı (2,7 → 1 milyar dolar). Önerilen gerçek arşiv görüntüleri: Maslak 1453 tanıtım ve inşaat görüntüleri, 17 Aralık 2013 adliye çıkışı haber görüntüsü, Borsa İstanbul AAGYO gong töreni, Forbes 2013 listesi haber kesiti. Kapak fikri: Ağaoğlu portresi (arşiv fotoğrafı) + 'TUĞLA mı, SÖZ mü?'. Kanca A (sahne) ve kanca B (rakam) puanı: kanca A kör turda açılış 2/2 aldı; kanca B ayrıca puanlatılmadı. Soruşturma/operasyon kısmı yalnız olgu: gözaltı, adli kontrolle serbest, 2014'te takipsizlik.",
+ "loop": {},
+ "bolum_basliklari": {
+  "acilis": "Açılış",
+  "b1": "Of'tan Ataşehir'e",
+  "b2": "Zirve: Maslak 1453",
+  "b3": "Aralık 2013",
+  "b4": "Servet küçüldü, şirket batmadı",
+  "b5": "İki halka arz",
+  "b6": "Para hesabı: kim kazandı, kim kaybetti",
+  "b7": "Bugün ne durumda",
+  "kapanis": "Kapanış"
+ },
+ "bolum_kaynaklari": {
+  "acilis": "haber7 (23.04.2013), BloombergHT, Borsatek",
+  "b1": "Vikipedi TR, haberler.com",
+  "b2": "haber7 (469 daire, 190,71 mn dolar), Vikipedi TR (Forbes 2012-2013)",
+  "b3": "haber7 (21.12.2013), AA (2 Mayıs 2014 takipsizlik)",
+  "b4": "Vikipedi TR (Forbes 2017), AA (7 Ağustos 2018), Sözcü (Maslak 1453 2016)",
+  "b5": "halkarz.com (TATEN), BloombergHT (AAGYO), Borsatek",
+  "b6": "hesap: BloombergHT halka arz verileri + Borsatek 10.12.2026 geri alım fiyatı",
+  "b7": "Borsatek (geri alım programı ve 10.12 bildirimi), haberler.com (59,23 pay, 19 Ekim)"
+ },
+ "ek_kaynaklar": [
+  {
+   "metin": "haber7: 469 daire, 190,71 milyon dolar (23.04.2013)",
+   "url": "https://m.haber7.com/konut/haber/1017492-agaoglundan-tam-469-daire-satin-aldi"
+  },
+  {
+   "metin": "Vikipedi TR: Ali Ağaoğlu",
+   "url": "https://tr.wikipedia.org/wiki/Ali_Ağaoğlu"
+  },
+  {
+   "metin": "haber7: 17 Aralık operasyonunda neler oldu (21.12.2013)",
+   "url": "https://www.haber7.com/guncel/haber/1108182-17-aralik-operasyonunda-neler-oldu"
+  },
+  {
+   "metin": "AA: 60 kişiye takipsizlik kararı (2 Mayıs 2014)",
+   "url": "https://www.aa.com.tr/tr/turkiye/60-kisiye-takipsizlik-karari/162785"
+  },
+  {
+   "metin": "AA: Ağaoğlu borç açıklaması (7 Ağustos 2018)",
+   "url": "https://www.aa.com.tr/tr/ekonomi/ali-agaoglundan-borc-aciklamasi-en-az-borcu-olan-sirketlerdenim/1224564"
+  },
+  {
+   "metin": "Sözcü: Maslak 1453 2016 satış rakamları",
+   "url": "https://www.sozcu.com.tr/maslak-1453-satis-rekortmeni-oldu-wp1629942"
+  },
+  {
+   "metin": "halkarz.com: Tatlıpınar Enerji (TATEN) halka arz sonuçları",
+   "url": "https://halkarz.com/haberler/tatlipinar-enerji-taten-halka-arz-sonuclari/"
+  },
+  {
+   "metin": "BloombergHT: Ağaoğlu GYO halka arz 3,7 milyar TL",
+   "url": "https://www.bloomberght.com/agaoglu-gyo-da-halka-arz-buyuklugu-3-7-milyar-tl-3773817"
+  },
+  {
+   "metin": "haberler.com: AAGYO hisse ve pay oranı (19 Ekim 2026)",
+   "url": "https://www.haberler.com/haber/ali-agaoglu-kimdir-nereli-halka-arzdan-bu-yana-20347479-haberi/"
+  },
+  {
+   "metin": "Borsatek: AAGYO 10.12.2026 geri alım bildirimi",
+   "url": "https://www.borsatek.com/aagyo-175-bin-pay-geri-alimi/"
+  },
+  {
+   "metin": "Borsatek: AAGYO geri alım programı (29.09.2026)",
+   "url": "https://www.borsatek.com/aagyo-pay-geri-alim-programi/"
+  }
+ ],
+ "almadiklarim": [
+  "Tatlıpınar (TATEN) bugünkü hisse fiyatı: kaynaklar çelişkili (3,22 / 11 TL), metne girmedi",
+  "Ağaoğlu'nun bugünkü AAGYO payı: yüzde 59,23 Ekim haberine dayanıyor, güncel KAP teyidi yok",
+  "Geri alım program tutarı: 250 mn mı 500 mn TL mi, kaynaklar çelişkili, girmedi",
+  "Forbes 2026 listesinde Ağaoğlu'nun yeri bulunamadı",
+  "Gözaltı gün sayısı ('4 gün') kaynaklar arasında çelişkili; metinde yalnız adli kontrolle serbest kalışı var",
+  "Servetin neden küçüldüğü: şirket açıklaması yok, yorum olarak işaretli",
+  "11 Aralık AAGYO kapanışı doğrulanamadı; 10 Aralık geri alım fiyat aralığı (6,77-6,81) kullanıldı",
+  "'Ağaoğlu ekranlardan kayboldu' ve yeniden görüntülendi haberlerinin nedeni doğrulanamadı, girmedi"
+ ],
+ "satirlar": [
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Nisan 2013. Bir Suudi iş insanı tek seferde 469 daire alıyor."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Ödediği para 190 milyon dolar. Satan şirketin sahibi Ali Ağaoğlu."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "O gün Ağaoğlu, Türkiye'nin en zengin sekizinci insanıydı."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Bugün aynı adam, şirketini borsada halka arz ediyor. Hisseyi ilk günden alanların parası, kâğıt üstünde yüzde 68 eridi."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Bu adama ne oldu? Battı mı, yoksa başka bir şey mi oldu? Cevap, iki satış arasındaki farkta."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Ali Ağaoğlu, Trabzon'un Of ilçesinde doğdu. Babası İstanbul'da tanınan bir müteahhitti."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Lisenin son sınıfında okulu bıraktı. 1975'te babası kalp rahatsızlığı geçirdi, işi de o devraldı."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "İki yıl sonra, 1977'de kendi şirketler grubunu kurdu. 1981'den itibaren toplu konut siteleri yaptı."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "90'ların sonunda o meşhur isimler geldi: My World, My Office, My Towerland."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Ataşehir'de, Çekmeköy'de, Ayazma'da. İstanbul'da yaşıyorsan bunlardan en az birinin önünden geçmişsindir."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "2008'de Türkiye'nin en çok vergi ödeyenler listesine ilk kez girdi."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Asıl sıçrama 2012'de geldi. Projenin adı Maslak 1453. Toplam 4.789 konut."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Nisan 2013'teki o Suudi satışı, bu konutların yaklaşık yüzde 10'unu tek hamlede sattı."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "190 milyon dolar, o gün yaklaşık 343 milyon lira ediyordu."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Aynı yılın mart ayında Forbes, Ağaoğlu'nun servetini 2,7 milyar dolar yazdı."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Türkiye'de sekizinci, dünyada 527'nci sıra. İşte tepe noktası buydu."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Bir yıl önce, 2012'de Forbes listesinde onuncuydu. Yani iki sıra yükselmişti."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Konut sattığı sürece kasaya para giriyordu."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Aralık 2013'e gelelim. 17 Aralık operasyonu, yolsuzluk ve rüşvet soruşturması."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Ağaoğlu, gözaltına alınıp adliyeye sevk edilen isimlerden biriydi."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Tutuklanmadı. Gece saat 22.05'te, yurt dışına çıkış yasağıyla serbest bırakıldı."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Mayıs 2014'te savcı, TOKİ dosyasında Ağaoğlu dahil 60 kişi hakkında kovuşturmaya yer olmadığına karar verdi."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Gerekçe, dinleme kararlarının hukuka uygunluğunun tartışmalı olmasıydı."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Operasyonun satışları etkileyip etkilemediğini bilmiyorum."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Ama rakamlar ortada: servet o günden sonra küçüldü."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "2013'te 2,7 milyar dolar. 2017'de Forbes'a göre yaklaşık 1 milyar dolar, listede 27'nci sıra."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Dört yılda servetin yüzde 60'tan fazlası erimiş. Bu benim hesabım."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "2018'de iflas söylentisi çıktı. Yani borçlarını ödeyemeyip mahkemeden süre isteyeceği konuşuldu. Ağaoğlu ise 'böyle bir şey yok' dedi."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Kendi sözüne göre toplam borcu 200 milyon dolardı. Bu, şirketin toplam değerinin yüzde 10'undan azdı."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "İstanbul Finans Merkezi'ne 400 milyon dolar yatırım yaptığını da söyledi."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Bunlar onun kendi beyanı. Bağımsız doğrulama ya da böyle bir mahkeme başvurusuna dair kayıt bulamadım."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Üstelik satışlar durmadı. 2016'da Maslak 1453, 936 konut satıp yaklaşık 1,35 milyar lira ciro yaptı."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "2012'den beri toplam ciro yaklaşık 4,2 milyar lira. Bu batan bir şirketin tablosu değil."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Peki servet neden yarıdan fazla küçüldü? Çünkü servet, şirketin her ay kestiği faturalarla ölçülmez."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Hisse, arsa ve proje değerleri üzerinden hesaplanıyor. O değerler düşünce, kâğıt üstündeki servet de düşüyor. Bu benim yorumum."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "İlk cevap şu: Ağaoğlu batmadı. Asıl cevap ise borsada saklı."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Ağustos 2023. Ağaoğlu'nun enerji şirketi Tatlıpınar, borsaya çıkıyor. Hisse fiyatı 22 lira 50 kuruş."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "2 milyon 233 bin kişi başvurdu. Toplanan para 1,6 milyar lira. Ağaoğlu da kendi payının bir kısmını sattı."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Nisan 2026'da ikinci halka arz geldi. Bu kez bir GYO. Yani kira ve gayrimenkul satışından gelir elde eden bir şirket."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Hisse fiyatı 21 lira 10 kuruş. Talep, satılan payların 3,6 katı oldu."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "917 bin kişiye hisse dağıtıldı. Toplam 3,7 milyar lira toplandı."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Satılan payların 70 milyon adedi, Ali Ağaoğlu'nun kendi payıydı."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Yani bir müteahhit, ürününü sattığı gibi şirketinin kendisini de satışa çıkardı."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Önce Ağaoğlu'nun cebine bakalım. Kendi payını satarak yaklaşık 1,5 milyar lira aldı. Vergi hariç hesap bu."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Şirketin kasasına da yeni paylardan yaklaşık 2,2 milyar lira girdi."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Şimdi küçük bir yatırımcıya bakalım. 1.000 hisse, yani 1.000 lot alan biri 21.100 lira ödedi."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Bugün aynı hisseler yaklaşık 6.800 lira ediyor. 10 Aralık itibarıyla fiyat 6 lira 80 kuruş civarında."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Ağaoğlu hâlâ şirketin yüzde 59'una sahip. Bu payın değeri 8,8 milyar liradan 2,8 milyar liraya düştü."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Aradaki fark altı milyar lira. Ama bu kâğıt üstünde; nakit kaybı değil."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Diyeceksin ki: borsada fiyat düşer, şaşıracak ne var? Haklısın."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Ama bu halka arzda fiyatı baştan şirket ile işi yürüten aracı kurum belirledi. Alan da o fiyatı kabul etti."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Kazananlar satış anında belli oldu: hisseyi satan Ağaoğlu ve kasası dolan şirket."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Kaybeden taraf, bugün kâğıt üstünde zararda olan yüz binlerce küçük yatırımcı."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Eylül'de şirketin yönetim kurulu bir karar aldı. Şirket kendi hissesini borsadan geri alacak."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Karar oybirliğiyle çıktı. Program en fazla bir yıl sürecek."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Bunun adı geri alım. Gerekçe de şu: fiyat, şirketin performansını yansıtmıyor."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "10 Aralık'a kadar şirket, kendi hissesinin yüzde 1,86'sını geri aldı."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Fiyat yine de halka arz fiyatının çok altında. Ekim'de 7 lira 99 kuruşa kadar indi."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Konut satmakla hisse satmak aynı iş değil. Konutun metrekaresini alıcı gözüyle görür, fiyatını hesaplarsın."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Hissenin gerçek değerini kimse görmez. Sadece güvenirsin."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Üstelik GYO'da hissenin değeri, şirketin elindeki bina ve arsaların değerine bağlı."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "O değerleri de yatırımcı kendi gözüyle göremiyor. Yalnızca bildirimlerden okuyabiliyor."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Tanıdık bir patron adı güven verir, ama fiyatı garanti etmez."
+  },
+  {
+   "bolum": "kapanis",
+   "mod": "dış ses",
+   "metin": "Nisan 2013'teki o 190 milyon dolarlık satış gerçekti. 469 daire, yani teslim edilecek tuğla ve beton."
+  },
+  {
+   "bolum": "kapanis",
+   "mod": "dış ses",
+   "metin": "Nisan 2026'daki 21 liralık hisse ise bir sözdü."
+  },
+  {
+   "bolum": "kapanis",
+   "mod": "dış ses",
+   "metin": "Ağaoğlu batmadı. Ama hisseyi alanlar bugün zararda. Aradaki fark, tuğla satmakla söz satmak arasındaki fark."
+  }
+ ],
+ "reels_turevi": [
+  {
+   "bolum": "kanca",
+   "metin": "Nisan 2013. Bir Suudi iş insanı tek seferde 469 daire alıyor."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Ödediği para 190 milyon dolar. Satan şirketin sahibi Ali Ağaoğlu."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "O gün Türkiye'nin en zengin sekizinci insanıydı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Bugün aynı adam, şirketini borsada halka arz etti. Hisseyi ilk günden alanların parası kâğıt üstünde yüzde 68 eridi."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Nisan 2026'da hisse 21 lira 10 kuruştan satıldı. 917 bin kişiye dağıtıldı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Satılan payların 70 milyonu Ağaoğlu'nundu. Kendi payını satarak yaklaşık 1,5 milyar lira aldı. Vergi hariç hesap bu."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Şirketin kasasına da yeni paylardan yaklaşık 2,2 milyar lira girdi."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "10 Aralık itibarıyla hisse 6 lira 80 kuruş civarında."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "1.000 hisse alan biri 21.100 lira ödedi. Bugün aynı paylar yaklaşık 6.800 lira ediyor."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Ağaoğlu hâlâ şirketin yüzde 59'una sahip. Bu payın değeri 8,8 milyar liradan 2,8 milyar liraya düştü. Altı milyar lira fark, ama nakit kaybı değil."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Ama bu kâğıt üstünde. Şirket batmış değil. 2016'da bile Maslak 1453'te 936 konut sattı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Konut satmakla hisse satmak aynı iş değil. Konutu görür, hesaplarsın. Hissenin gerçek değerini kimse görmez. Sadece güvenirsin."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Tanıdık bir patron adı güven verir, ama fiyatı garanti etmez."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Nisan 2013'teki satış gerçekti: 469 daire, tuğla ve beton. 21 liralık hisse ise bir sözdü."
+  }
+ ],
+ "kanca_b": [
+  "Halka arzda 21 lira 10 kuruşa satılan hisse, sekiz ay sonra 6 lira 80 kuruş.",
+  "917 bin kişi o hisseyi aldı. Satan taraf ise 1,5 milyar lira cebe koydu."
+ ]
+}
