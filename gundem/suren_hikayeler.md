@@ -264,3 +264,5 @@
   - 8 Kasım 2026 – BOTAŞ 81 ilde limitleri güncelledi: İstanbul kasım 136,01 (önceki 101,71), aralık 259,35; Ankara 283,78 / 420; İzmir 67,97 / 196,23 (güncelleme günü kaynaklarda net değil, 30 Ekim sonrası). Yukarıdaki 936 TL hesabı eski limite aitti; yeni limitle hesap: 136,01 m3 ~2.420 TL, 137,01 m3 ~3.662 TL, fark ~1.240 TL (hesap; 17,79 / 26,73 TL/m3 vergili fiyat varsayımı) – https://www.aa.com.tr/tr/enerjiterminali/dogal-gaz/dogal-gazda-kasim-ve-aralik-aylarina-iliskin-tuketim-limitleri-guncellendi/60616
 - Açık sorular: Aralık-Mart doğal gaz limitleri ne olacak? Desteksiz elektrik tarifesi kWh başına ne kadar daha pahalı? Faturası limiti aşan ev bunu faturadan nasıl anlayacak?
 
+
+<!-- 13 Aralık akşam ek: Fon mağdurları - 12 Aralık Şimşek: 123 fonda 444.995 kişiye 200 milyar TL ödendi, 46.211 yatırımcı net yatırımın tamamını alamadı, 8 fonda ödeme yok; 13 Aralık Kartal mitingi (X #FonzedeKartalMeydanda 31,2 bin). Kaynak: https://www.hurriyet.com.tr/gundem/bakan-simsek-fon-sorusturmasinda-son-durumu-acikladi-444-bin-995-kisiye-200-milyar-tl-odeme-yapildi-43411992 -->
