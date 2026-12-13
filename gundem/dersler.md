@@ -31,7 +31,7 @@ Etiketler: mercek (rehber §2), kanca türü (rehber §7), iskelet.
 \* 12.12 videosu yaklaşık 1 günlük, 13.12 videosu birkaç saatlikti (yayın planında deneme işaretli). 13.12'den ders çıkarılmadı.
 
 **Bu haftanın 3 dersi**
-1. **İsim + yeni olay izlenmeyi getirdi.** Aziz Yıldırım: 719 bin, geçme %36,4, ortalama 43 sn. Paylaşım oranı düşük (5,8) ama adet olarak haftanın en çoğu (4.158). İsim tek başına yetmedi: Buffett konusunda ilk satırda isim de yeni olay da yoktu (4,5 bin, geçme %50,7).
+1. **İsim + yeni olay izlenmeyi getirdi.** Aziz Yıldırım: 719 bin, geçme %36,4, ortalama 43 sn. Paylaşım oranı düşük (5,8) ama adet olarak haftanın en çoğu (4.158). Karşı örnek Buffett videosu: ilk satırda ne adı ne de yeni bir olay vardı (4,5 bin, geçme %50,7).
 2. **Sektör derdi ve tarihli söz paylaşıldı.** Tekstil 18,5 paylaşım/1000 (89 bin); tarihli faiz sözü 42,4 (17 bin, 735 paylaşım). İkisinde de geçme %40'ın üstünde (46,2 ve 40,1); yüksek paylaşım oranı tek başına geniş erişim getirmedi.
 3. **Kaybı ya da kahramanı görünmeyen açılış tutmadı.** Altın tonu, 95 yaşındaki zengin, 15 kişilik masa: 3,8-4,9 bin, geçme %51-53, ortalama 16-20 sn. Soyut paradoks daha zayıf: %61,3, ortalama 13 sn (erken ölçüm).
 
