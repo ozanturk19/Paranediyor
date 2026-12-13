@@ -168,7 +168,7 @@ En yüksek kanca 7'nin altındaysa kancaları yeniden yaz ve yeniden puanlat (en
 - **`gundem/secimler.csv`:** Her çalışmanın seçtiği en iyi aday. Biçim: `tarih,bulten,mercek,puan,kanca_turu,kanca_puani,metin_puani,"başlık"`. Taslak yazılmadıysa `metin_puani` boş kalır. Dosya yoksa başlık satırıyla oluştur.
 - **`gundem/taslak/YYYY-MM-DD-sabah.json`** (ve varsa `-oglen.json`): Reels taslağı. Yerel bir betik bunu Metinler uygulamasına aktarır. Biçim:
 ```
-{"id":"bot_YYYYMMDD_kisa_ad","baslik":"...","tab":"Bot: kısa ad","tez":"tek cümlelik hikâye","kanca":"ilk satır","lead_etiket":"BÜLTEN BOTU TASLAĞI","lead":"mercek, kanca türü, kör puanlar (kanca X/10, metin Y/12), zayıf noktalar, doğrulanmamış ya da hesap olan rakamlar","loop":{},"bolum_basliklari":[],"bolum_kaynaklari":{},"ek_kaynaklar":[{"metin":"kaynak adı","url":"..."}],"satirlar":[{"bolum":"kanca|gelisme|donus|gorus|final","metin":"..."}]}
+{"id":"bot_YYYYMMDD_kisa_ad","baslik":"...","tab":"Bot: kısa ad","tez":"tek cümlelik hikâye","kanca":"ilk satır","lead_etiket":"BÜLTEN BOTU TASLAĞI","lead":"mercek, kanca türü, kör puanlar (kanca X/10, metin Y/12), zayıf noktalar, doğrulanmamış ya da hesap olan rakamlar; sonda KANCA B: farklı türde ikinci açılış (Trial A/B) + kör puanı","loop":{},"bolum_basliklari":[],"bolum_kaynaklari":{},"ek_kaynaklar":[{"metin":"kaynak adı","url":"..."}],"satirlar":[{"bolum":"kanca|gelisme|donus|gorus|final","metin":"..."}]}
 ```
 - **`gundem/taslak/YYYY-MM-DD-uzun.json`:** Uzun video taslağı (§15); aynı betik Metinler'in uzun sekmesine aktarır.
 - **`gundem/uzun_havuz.md`:** Uzun video aday havuzu (§15). Sabah rutini ekler, uzun masa seçer ve işaretler.
@@ -272,6 +272,8 @@ YouTube izlenmeleri 13 Aralık itibarıyla, en iyi varyanta göre. H = hit, O = 
 - 15.10 Dezenflasyon nedir? (arabalar videosuyla aynı gövde): 10,6 B (Z)
 
 ## 15. Uzun video (YouTube, haftada en az 3)
+
+**Konu kutusu önce:** `gundem/konu_kutusu.md` "## Açık" altındaki maddeler Ozan'ın kendi konularıdır ve EN ÖNCE işlenir (Ozan'ın verdiği konular sistematik olarak daha iyi izleniyor). Uzun masa önce oraya bakar; uzun olabilecek madde varsa havuzdan önce onu seçer, Reels konusuysa sabah/öğle bülteni ilk adayı yapar. İşlenen madde "## Yapıldı" altına tarih ve taslak kimliğiyle taşınır. Kutudaki konular puan eşiğine takılmaz, ama doğrulama kuralları aynen geçerli.
 Kanal büyümesi için YouTube'da uzun video şart; kısa Reels'in yanında ayrı bir iş.
 **Her sabah:** 8 adayın her birine "Uzun potansiyeli" 0-3 ver ve arşivde gerekçesiyle yaz:
 - 3 = 8-12 dakikayı dolduracak hikâye var: başı, dönemeci, kim kazandı/kaybetti, bugün ne durumda. Rakam ve belge bol.
@@ -290,4 +292,5 @@ Potansiyeli 2-3 olanları `gundem/uzun_havuz.md`'ye ekle (tarih | başlık | tü
 - **Doğrulama:** her rakam ve tarih en az bir sayfa açılarak doğrulanır; kaynak listesi `ek_kaynaklar`a. Doğrulanmayan girmez.
 - **Kör puanlama (§9 gibi, YENİ alt ajan):** satırlar numaralı verilir; 10 üzerinden: açılış 0-2 (ilk 15 sn'de kalır mıyım?), tek hikâye 0-2, anlaşılırlık 0-2 (bilmediğim terim kaldı mı?), para/analiz 0-2, kapanış 0-2. Ayrıca: "Hangi dakikada kapatırdın, neden?" ve 3 cümlelik yeniden anlatım. 7/10 altı ya da "kapatırdım" dediği yer varsa düzelt, en fazla 2 tur. Hâlâ geçmezse yine yaz, lead başına "EŞİĞİ GEÇMEDİ".
 - **Kısa türev:** uzun metnin ilk 15 saniyesi + en güçlü bölümünden 180-220 kelimelik Reels taslağı aynı dosyada `reels_turevi` alanına yazılır (satır listesi).
+- **İki kanca (Trial Reels A/B):** kısa türev için FARKLI türde ikinci bir açılış (ilk 1-2 satır) `kanca_b` alanına yazılır (ör. A soru ise B rakam/iddia/sahne). İkisi de kör puanlanır; puanlar lead'e yazılır.
 - **Dosya:** `gundem/taslak/YYYY-MM-DD-uzun.json`, §12 biçimi + `"tur":"uzun"`, `bolum_basliklari` bir sözlüktür (`{"acilis":"Açılış","b1":"…"}`), her satırda `"bolum"` bu anahtarlardan biri ve `"mod":"dış ses"` (Ozan'ın kamera satırı varsa `"mod":"kamera"`). `lead`: tür, tahmini dakika, kör puan, zayıf noktalar, önerilen arşiv görüntüleri (gerçek görüntü: haber, belge, kişi fotoğrafı). Seçilen madde `uzun_havuz.md`'den "yapıldı" diye işaretlenir; `secimler.csv`'ye bulten=uzun satırı eklenir.
