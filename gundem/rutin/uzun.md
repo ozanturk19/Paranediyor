@@ -7,7 +7,7 @@ ADIM 0 — SAAT: Bash: TZ=Europe/Istanbul date "+%Y-%m-%d %A %H:%M"
 ADIM A — DEPO VE REHBER:
 Depo klasörüne geç (genelde /home/user/Paranediyor; değilse `ls /home/user` ile bul). Depo yoksa mcp__claude-code-remote__add_repo aracını (gerekirse ToolSearch ile yükle) owner=ozanturk19, repo=Paranediyor, access=push ile çağır, verdiği clone komutunu çalıştır. Sonra:
 git fetch origin gundem-arsivi && git checkout gundem-arsivi && git pull --ff-only origin gundem-arsivi
-Oku: gundem/rehber.md TAMAMI (özellikle §8, §11, §14, §15), gundem/konu_kutusu.md, gundem/uzun_havuz.md, gundem/dersler.md, gundem/secimler.csv (bulten=uzun satırları: son 60 gündeki uzun konular), bugünün gundem/YYYY/MM/YYYY-MM-DD-sabah.md dosyası (varsa), gundem/suren_hikayeler.md.
+Oku: gundem/rehber.md TAMAMI (özellikle §8, §11, §14, §15), gundem/konu_kutusu.md, gundem/uzun_havuz.md, gundem/dersler.md, gundem/secimler.csv (bulten=uzun satırları: son 60 gündeki uzun konular), bugünün gundem/YYYY/MM/YYYY-MM-DD-sabah.md dosyası (varsa), gundem/suren_hikayeler.md, gundem/rakipler.md (IG rakip verisi; "UZUN ADAYI" bölümü havuz maddesi gibi puanlanır).
 
 ADIM 1 — SEÇİM: ÖNCE gundem/konu_kutusu.md "## Açık": Ozan'ın uzun olabilecek bir konusu varsa onu seç (puan eşiği yok, doğrulama aynı). Yoksa havuzdaki açık maddeleri rehber §15'e göre 10'luk puanla (merak, para, belge, zaman). Bu haftanın uzun karışımına bak (1 gündem-açıklama, 1 ne oldu, 1 serbest). Son 60 günde yapılan konuyu yeni gelişme yoksa seçme. Rakiplerin uzun grubunu kontrol et: `python3 -I gundem/araclar/yt_rakip.py 720 | grep '| u |'` — aynı konuyu son 30 günde güçlü biçimde işleyen varsa farklı açı bul ya da başka konu seç. En iyi konuyu ve nedenini yaz.
 

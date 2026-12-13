@@ -133,7 +133,7 @@ En yüksek kanca 7'nin altındaysa kancaları yeniden yaz ve yeniden puanlat (en
   Çıktı oran sırasıyla gelir: oran = izlenme / kanalın son 15 videosunun medyanı. Oranı 1,5 üstü ya da 100 binin üstündeki her video incelenir. Yeni yüklenen videonun oranı düşük görünür; 24 saatten genç videoda izlenmeyi saate böl, "hızlı açılıyor" diye not et.
   - Aynı konu birden çok kanalda aynı anda çıkıyorsa (bugün 3 kanal "dolar 2027") bu bir **dalga**dır: bültene yaz, ama biz aynı açıyı kopyalamayız; boş kalan açıyı ararız.
   - **u** grubundaki tutan video konusu bizim uzun video havuzumuza aday olur (§15).
-- **Yerel ajanın dosyası (varsa):** `gundem/rakipler.md` yerel rakip ajanının sabah 07:35'te yazdığı IG + YT verisidir (IG Reels izlenme/medyan, kanca dökümü). Tarihi bugünse oku; değilse yalnız YouTube radarıyla yetin, bunu bültende ayrıca yazma.
+- **Yerel ajanın dosyası (varsa):** `gundem/rakipler.md` yerel rakip ajanının Pzt/Çar/Cum 07:35'te yazdığı IG verisidir (Reels izlenme/medyan, kanca, boş açı, uzun adayı; 72 saatlik pencere). Son 3 gün içindeyse oku; daha eskiyse yalnız YouTube radarıyla yetin, bunu bültende ayrıca yazma.
   RSS saatleri UTC'dir; TSİ için 3 saat ekle. Aynı başlıkla birden fazla kez yüklenen video tek video sayılır.
 - **Analiz:** Her öne çıkan rakip videosu için şunları yaz:
   - Ne paylaştı?
