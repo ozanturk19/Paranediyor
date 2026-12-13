@@ -1,87 +1,93 @@
-# Para Ne Diyor? – 12 Aralık 2026 Cumartesi Öğleden Sonra Bülteni
-Hazırlanma: 12 Aralık 2026 16.40 TSİ
+# Para Ne Diyor? – 13 Aralık 2026 Pazar Sabah Bülteni
+Hazırlanma: 13 Aralık 2026 08:55 TSİ (Pazar; piyasalar kapalı, son işlem günü Cuma 11 Aralık)
 
-Not: Cumartesi, piyasalar kapalı (son işlem günü Cuma 11 Aralık). sabah.com.tr, takvim.com.tr, adanapost.com, politikam.com, bha.net.tr, yeniankara.com.tr bu oturumdan açılamadı (ağ engeli); bunlardan gelen bilgiler "(yalnız arama özeti)". Sabahtan sonra rakiplerden yeni video yok.
-
-## Doğal gaz tüketim desteği yüzde 160 artırıldı: aylık 490-1.140 TL
+## Bira ÖTV'si bugün yürürlüğe girdi
 - Kategori: ana konu
-- Puan: 10/13 (isim 3, cep 2, tazelik 3, boşluk 1, açı 1)
-- Tarih / yer: 12 Aralık 2026, Türkiye (Aile ve Sosyal Hizmetler Bakanlığı)
-- Ne oldu: Bakan Mahinur Özdemir Göktaş, Düzenli Doğal Gaz Tüketim Desteği'nin aylık tutarlarını yüzde 160 artırdı. Yeni tutarlar en düşük 490 TL, en yüksek 1.140 TL.
+- Puan: 11/13 (isim 3, cep 2, tazelik 3, boşluk 2, açı 1)
+- Tarih / yer: 13 Aralık 2026, Türkiye (Resmi Gazete 33459)
+- Ne oldu: 12129 sayılı Cumhurbaşkanı Kararı ile ÖTV (III) sayılı listenin (A) cetvelindeki bazı mallar için asgari maktu tutarlar yeniden belirlendi; haberler biranın asgari maktu tutarının artırıldığını yazıyor. Karar yayım günü (13 Aralık) yürürlükte. Otomobil, akaryakıt, LPG, sigara için değişiklik yok.
 - Detaylar ve rakamlar:
-  - Tutarlar 2024 başından 2026 Aralık'a konutlarda kullanılan doğal gazın toptan satış fiyatındaki değişime göre yeniden hesaplandı (yalnız arama özeti, çok sayıda siteden aynı).
-  - Program 2026'da 1,2 milyar TL; 2027 bütçesinde 3,9 milyar TL (yalnız arama özeti).
-  - 2027'de 600 bin hak sahibine ulaşılması öngörülüyor (yalnız arama özeti).
-  - Başvuru e-Devlet ya da Sosyal Yardımlaşma ve Dayanışma Vakıfları üzerinden.
-  - (hesap) 3,9 milyar TL / 600 bin hane = hane başı yıllık ortalama 6.500 TL, ayda yaklaşık 542 TL; aralığın içinde.
-  - (hesap) Yüzde 160 artışla 490 ve 1.140 TL'ye çıkıldıysa eski tutarlar kabaca 188 ve 438 TL (490/2,6; 1.140/2,6). Eski rakamlar kaynakta doğrudan yazmıyor, doğrulanmadı.
-  - Bir kaynak tutarların illere göre değişeceğini yazıyor, diğerleri yazmıyor (tek kaynaklı).
-- Kimsenin anlatmadığı taraf: Hane başı ortalama yaklaşık 540 TL/ay (hesap); yani üst sınır olan 1.140 TL'yi alan az, orta bantta kalan çok olabilir. Bütçe 600 bin haneyle sınırlı.
-- Kim kazanıyor / kim kaybediyor: Yoksul haneler kazanıyor; kapsam dışında kalan milyonlarca abone fatura artışını kendisi ödüyor.
-- İzleyicinin sorusu: Doğal gaz faturam artarsa bu destek kime yeter?
-- Kaynaklar: https://www.sabah.com.tr/ekonomi/milyonlari-ilgilendiriyor-bakan-goktas-acikladi-dogal-gaz-destegine-yuzde-160-artis-iste-yeni-tutarlar-7720599 · https://www.adanapost.com/gundem/dogal-gaz-tuketim-destegi-yuzde-160-artirildi-aylik-tutarlar-490-1-140-tl-oldu-225258h
+  - Asgari maktu tutar 14,4937 TL → 17,8270 TL, yaklaşık %23 artış (yalnız arama özeti, birçok haber sitesinde aynı; Resmi Gazete sayfasında karar başlığı doğrulandı, tutarlar PDF ekinde, açılamadı).
+  - Nispi oran %63 aynı kaldı (arama özeti).
+  - (hesap) 17,8270 − 14,4937 = 3,3333 TL birim başına artış; birimin ne olduğu (litre/şişe) doğrulanamadı.
+  - Bazı kaynaklar önceki cetveli 3 Temmuz 2026 yürürlüklü gösteriyor ve eski tutarı 12,4849 TL yazıyor; çelişki var, tek kaynaklı.
+  - Referans: Aralık 2026'da 50 cl Efes şişe listelerde yaklaşık 123 TL + 2 TL depozito (blog/market listesi, doğrulanmadı).
+- Kimsenin anlatmadığı taraf: haberler yalnız vergi tutarını veriyor, rafa yansıyacak fiyat ve birimi söylemiyor.
+- Kim kazanıyor / kim kaybediyor: Hazine kazanıyor; bira içen tüketici ve üreticiler maliyet baskısı görüyor (yorum).
+- İzleyicinin sorusu: Bira ÖTV'si %23 artınca bir şişe bira kaç lira olacak?
+- Kaynaklar: https://www.resmigazete.gov.tr/eskiler/2026/12/20261213.htm ; https://www.yenicaggazetesi.com/birada-asgari-maktu-otv-tutarina-yuzde-23-zam-resmi-gazetede-yayimlandi-1097995h.htm
 
-## GÜNCELLEME: Erdoğan-Trump Miami'de F-35 ve CAATSA'yı konuşacak
-- Kategori: dünya (güncelleme; 3 Aralık'taki F-35 konusunun devamı)
+## Asgari ücret komisyonu 15 Aralık'ta ikinci kez toplanıyor
+- Kategori: ana konu
+- Puan: 10/13 (isim 3, cep 3, tazelik 2, boşluk 1, açı 1)
+- Tarih / yer: 15 Aralık 2026 Salı, Çalışma ve Sosyal Güvenlik Bakanlığı, Ankara
+- Ne oldu: Asgari Ücret Tespit Komisyonu ilk toplantıda çalışma takvimini belirledi; Türk-İş katılmadı. İkinci toplantı 15 Aralık'ta.
+- Detaylar ve rakamlar:
+  - 2026 asgari ücret: brüt 33.030, net 28.075,50 TL (%27 artışla) (arama özeti, birçok kaynak).
+  - Toplam 3-4 toplantı bekleniyor; karar 31 Aralık'a kadar, yürürlük 1 Ocak 2027 (arama özeti).
+  - İlk toplantıda hükümet ve TİSK vardı, Türk-İş yoktu (AA, doğrulandı).
+  - Önceki arşivde geçen "Türk-İş net 46 bin TL istedi" bilgisi bugünkü aramada doğrulanamadı.
+  - Ocak zammı: Temmuz-Kasım enflasyonundan emekli artışı %9,49'a çıktı, Aralık eklenince %10-11 bandı bekleniyor; refah payı/seyyanen kesin değil (arama özeti).
+- Kimsenin anlatmadığı taraf: İkinci toplantıda kesin rakam çıkması zorunlu değil; karar sonraki toplantılara kalabilir.
+- Kim kazanıyor / kim kaybediyor: Belli değil; rakam açıklanınca.
+- İzleyicinin sorusu: Asgari ücret ocakta kaç lira olacak?
+- Kaynaklar: https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonu-ikinci-toplantisini-15-aralikta-yapacak/4152874 ; https://www.haberturk.com/ekonomi/son-dakika-asgari-ucrette-2-toplantinin-tarihi-aciklandi-3933567
+
+## Altın haftayı düşüşle kapattı
+- Kategori: dünya
+- Puan: 9/13 (isim 3, cep 3, tazelik 2, boşluk 1, açı 0)
+- Tarih / yer: 11 Aralık 2026 Cuma kapanışı, dünya / Türkiye
+- Ne oldu: Fed 25 baz puan artırıp 2027'de iki artırım daha sinyali verince altın baskı altında; ons haftalık düşüşle ~3.700 dolara indi.
+- Detaylar ve rakamlar:
+  - Gram altın 6.076,90 TL (BloombergHT, doğrulandı, +%0,16 gün içinde).
+  - Ons altın: BloombergHT sayfasında hem 3.697 hem 3.718 dolar (çelişkili); bir kaynakta haftalık -%2,49, 3.692,43 dolar.
+  - Gram altın haftalık değişim: -%0,16 (bir kaynak) / -%1,12 (başka kaynak): çelişkili.
+  - Dolar/TL 51,21; haftalık +%0,42 (arama özeti).
+  - Fed faizi %4,00-4,25 aralığına çıkardı (arama özeti; arşivde 10 Aralık kaydıyla uyumlu).
+- Kimsenin anlatmadığı taraf: Onsa göre TL gram düşüşünün farkını dolar/TL yaratıyor olabilir; rakamlar çelişkili olduğu için doğrulanmadı.
+- Kim kazanıyor / kim kaybediyor: Belli değil.
+- İzleyicinin sorusu: Altın Fed'in faiz artırımından sonra neden düşüyor?
+- Kaynaklar: https://www.bloomberght.com/piyasa-ozeti-11-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797497 ; https://www.aa.com.tr/tr/ekonomi/bu-hafta-yatirim-araclarinin-performansi/4156065
+
+## Erdoğan Miami'de Trump'la görüşecek
+- Kategori: dünya
 - Puan: 9/13 (isim 3, cep 1, tazelik 3, boşluk 1, açı 1)
-- Tarih / yer: 14-15 Aralık G20 zirvesi, Trump National Doral, Miami
-- Ne oldu: Trump perşembe günü Erdoğan'la 14 Aralık Pazartesi Miami'de görüşeceğini söyledi. Türk basınına göre gündemin başında F-35 ve CAATSA yaptırımları var.
+- Tarih / yer: 14 Aralık 2026, Miami (G20, 14-15 Aralık)
+- Ne oldu: Erdoğan 13-16 Aralık ABD'de; Cevdet Yılmaz vekalet edecek (Resmi Gazete). Trump 14 Aralık'ta görüşeceğini açıkladı.
 - Detaylar ve rakamlar:
-  - ABD, Türkiye'yi 2019'da S-400 alımı yüzünden F-35 programından çıkardı; Aralık 2020'de SSB'ye CAATSA yaptırımı uyguladı (yalnız arama özeti, AA/TRT World/Türkiye Today).
-  - Trump: "Türkiye'nin hayranıyım"; Irak'a olası S-400 devri için "bir haftaya biliriz" dedi.
-  - Erdoğan 13 Aralık'ta İstanbul'dan çıkacak. NATO Ankara zirvesinden (Temmuz) sonra ilk görüşme.
-  - Siyasi anlaşma tek başına yetmez; Kongre bildirimi gibi yasal adımlar gerekiyor. Kaynaklar yakınlık konusunda ayrışıyor.
-  - Tüm rakam ve bilgiler yalnız arama özeti; sayfa açılamadı.
-- Kimsenin anlatmadığı taraf: Daha önce ödenen F-35 payı ve olası tutar kaynaklarda net yok; çok kaynakta "altı F-35" ifadesi tek kaynakta geçti (doğrulanmadı).
-- Kim kazanıyor / kim kaybediyor: Belirsiz; savunma sanayii ve hava kuvvetleri kazanabilir, karar henüz yok.
-- İzleyicinin sorusu: F-35 anlaşması olursa bunun ekonomiye ve dolara etkisi ne olur?
-- Kaynaklar: https://aa.com.tr/en/economy/trump-says-he-will-meet-erdogan-on-sidelines-of-g20-summit-in-miami/4154769 · https://www.trtworld.com/article/cf6671d74cdf
+  - Gündem: F-35'e dönüş, S-400, CAATSA yaptırımları.
+  - Takvim gazetesi: 100 milyar dolarlık ticaret hedefi ve Avrupa'da Türk otomotiv ihracatına eşit muamele talebi (tek kaynak, doğrulanmadı).
+  - Kongre'de S-400 hizmetteyken F-35 satışını engelleyen yasa var (arama özeti).
+- Kimsenin anlatmadığı taraf: Ekonomi boyutu haberlerde ikinci planda; somut anlaşma rakamı yok.
+- Kim kazanıyor / kim kaybediyor: Belli değil.
+- İzleyicinin sorusu: Trump görüşmesinden Türkiye'ye ne çıkabilir?
+- Kaynaklar: https://www.takvim.com.tr/guncel/2026/12/12/f-35-icin-gozler-erdogan-trump-gorusmesinde ; https://www.turkiyetoday.com/world/trump-to-meet-erdogan-dec-14-at-g20-as-turkiye-moves-to-sell-s-400s-amid-f-35-push-3234397
 
-## SGK geri ödeme listesine 12 ilaç ve bir test girdi
-- Kategori: ana konu
-- Puan: 9/13 (isim 3, cep 1, tazelik 3, boşluk 1, açı 1)
-- Tarih / yer: 12 Aralık 2026, Resmi Gazete sayı 33458
-- Ne oldu: SGK Sağlık Uygulama Tebliği'nde 36 maddelik değişiklik yayımlandı. 7 yenilikçi kanser ilacı, nörolojik ve hematolojik 5 ilaç ve bir inflamatuvar bağırsak testi geri ödemeye alındı.
-- Detaylar ve rakamlar:
-  - 5 etken madde (tiyotepa, tezepelumab, risankizumab, marstacimab, safinamid) katılım payından muaf ilaçlar listesine eklendi (madde 32).
-  - Ameliyat listeleri, tıbbi malzeme geri ödeme şartları, hastane sınıflandırması ve kanser ilacı kriterleri de güncellendi.
-  - Muayene ve ilaç katılım payı tutarlarında değişiklik yok (2026 tutarları 31 Aralık 2025 tebliğiyle belirlenmişti). Tüm bilgiler yalnız arama özeti (rayhaber, yeniçağ vb.).
-- Kimsenin anlatmadığı taraf: Listeye girmek her kullanımda bedelin koşulsuz karşılanması demek değil; ilaç bazlı şartlar var.
-- Kim kazanıyor / kim kaybediyor: İlgili hastalar kazanıyor; katılım payı artmadı.
-- İzleyicinin sorusu: Yeni geri ödeme kararı benim ilaç masrafımı değiştirir mi?
-- Kaynaklar: https://rayhaber.com/2026/12/sgk-sut-ilac-geri-odeme-katilim-payi-12-aralik-2026/ · https://www.yenicaggazetesi.com/sgk-saglik-uygulama-tebligi-degisti-5-etken-madde-katilim-payindan-muaf-yutuldu-1097814h.htm
-
-## Tandoğan mitingi: gelir vergisinin ilk dilimi yüzde 15'ten 10'a insin talebi
-- Kategori: ana konu
-- Puan: 8/13 (isim 1, cep 2, tazelik 3, boşluk 1, açı 1)
-- Tarih / yer: 12 Aralık 2026, Ankara Tandoğan
-- Ne oldu: DİSK, KESK, TMMOB ve TTB'nin "Gelirde ve vergide adalet, halk için bütçe" mitingine binlerce kişi katıldı. Talepler: ilk gelir vergisi diliminin yüzde 15'ten yüzde 10'a inmesi, dilimlerin en az yeniden değerleme oranında artması, dolaylı vergilerin düşmesi.
-- Detaylar ve rakamlar:
-  - Katılımcı sayısı kaynaklarda "binlerce" / "on binlerce" diye değişiyor; bağımsız sayı yok.
-  - Aynı gün TBMM Genel Kurulu'nda Hazine ve Maliye ile Dışişleri'nin 2027 bütçeleri görüşülüyor.
-  - Tüm bilgiler sendika açıklamalarına dayanan haberler; yalnız arama özeti.
-- Kimsenin anlatmadığı taraf: Talep kamu emekçisinin gelir vergisi dilimi; hükümetten resmî yanıt bulunamadı.
-- Kim kazanıyor / kim kaybediyor: Belirsiz; yalnız talep.
-- İzleyicinin sorusu: Maaşımdan neden bu kadar vergi kesiliyor, dilim nedir?
-- Kaynaklar: https://www.evrensel.net/haber/6013591/isciler-ve-emekciler-bugun-tandogan-da-gelirde-vergide-adalet-halk-icin-butce · https://www.cumhuriyet.com.tr/siyaset/yoksulluga-ve-adaletsizlige-karsi-ankara-da-buyuk-miting-binler-tandogan-da-bulustu-2564265
+## Küçük ama çarpıcı
+- Kategori: küçük detay | Puan: 7/13 (isim 3, cep 2, tazelik 1, boşluk 1, açı 0) – Aralık kira artış tavanı %31,13 (Kasım %31,23); 20.000 TL kirada en fazla 6.226 TL (hesap: 20.000 × 0,3113). Ocak oranı Aralık TÜFE ile (4 Ocak civarı) belli olacak. Yalnız arama özeti (hukuk/blog siteleri). Kaynak: https://www.istanbulkirahukuku.com/kira-artis-orani
+- Kategori: küçük detay | Puan: 6/13 (isim 3, cep 1, tazelik 2, boşluk 0, açı 0) – BIST 100 Cuma %0,59 düşüşle 10.775,95, haftalık %1,34 düşüş (haftalık: arama özeti). Dolar 51,21, Brent 84,24 (BloombergHT, doğrulandı).
 
 ## Süren hikâye gelişmeleri (bugün)
-- Tasfiye edilen fonlar / Kartal çağrısı: sabahtan beri yeni resmî açıklama yok. X'te #FondaTamAnaParaOdeBitsinBuis skor 777 (16 saat), #KartalMeydanindayizAralik13 skor 627 (13 saat); 13 Aralık Pazar Kartal'da çağrı. Puan 6/13 (isim 2, cep 2, tazelik 1, boşluk 0, açı 1).
-- Fon soruşturması: Kavcıoğlu hakkında soruşturma izni (kisadalga, t24) önceki bültenlerde var; bugün yeni gelişme bulunamadı.
+- Fon mağdurları – Kartal buluşması: puan 9/13 (isim 2, cep 2, tazelik 3, boşluk 1, açı 1). Bugün 13.00'te İstanbul Kartal'da (Anadolu Da Bugün: Çeçenistan Parkı; Normal Sözlük kullanıcısı adliye önü diyor, doğrulanmadı) FOMADER "Büyük İstanbul Buluşması"; İzmir'den ~100 kişi, Ankara'da ~20 milletvekiliyle görüşülmüş (Cumhuriyet). Talep: tam anapara + TÜFE farkı. X'te #Aralik13KartalMeydanindayiz 26,2 bin, #DohTlyThfTp2DfiTamAnaParaOde 16,4 bin tweet. Mitinge Değer Partisi, İYİ Parti destek açıkladı (X paylaşımları). Kaynak: https://www.cumhuriyet.com.tr/turkiye/fon-magdurlarindan-iktidara-adalet-cagrisi-2563943
+- Akaryakıt: puan 8/13 (isim 3, cep 3, tazelik 2, boşluk 0, açı 0). Brent Cuma 84,24 dolar (BloombergHT), ağustostan beri en düşük; sebep olarak ABD Temsilciler Meclisi'nin İran savaşını sınırlayan kararı ve İsrail'de hükümet değişikliği (arama özeti). İstanbul benzin 74,90, motorin 85,90, LPG 46,50 TL; benzine 11 Aralık'ta 2,10 TL zam geldi; motorinde son değişiklik 8 Aralık indirimi; yeni indirim açıklanmadı. Kaynak: https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-13-aralik-2026-haberi-850795
 
 ## Video adayları (yalnız arşivde, Telegram'a gitmez)
-Gün boyunca 9 ve üstü: sabahtan THY/Pegasus-petrol (10), kasko hasar yönetmeliği (10), bugünden doğal gaz desteği (10), SGK 12 ilaç (9), F-35 Miami (9, dünya).
-1. Başlık: "Doğal gaz desteği neden 490 TL'den başlıyor?" İlk cümle: "Doğal gaz desteği yüzde 160 arttı; en düşük 490, en yüksek 1.140 lira." Neden bugün: bugün açıklandı. Takip değeri: orta yüksek; kimin başvurabileceğini ve nasıl başvurulduğunu öğretir. Eksik: kimin hak sahibi olduğu şartı doğrulanmadı (yalnız özet).
-2. Başlık: "Petrol düşünce THY neden uçtu?" (sabah adayı; hâlâ güçlü, Brent 84,24 Cuma) İlk cümle: "Brent 90,18 dolardan 84,77'ye indi, THY bir günde yüzde 6,37 yükseldi." Neden bugün: Pazartesi piyasa açılışı öncesi. Takip değeri: yüksek; petrol-havayolu bağlantısını öğretir.
-3. Başlık: "F-35 anlaşması Türkiye'ye ne kazandırır?" (dünya) İlk cümle: "Pazartesi Miami'de Erdoğan ve Trump F-35'i konuşacak." Neden bugün: 14 Aralık görüşmesi. Takip değeri: düşük-orta; ödenen tutar doğrulanmadı, daha çok merak.
-Yedek (haber şart değil): bu bültende eklenmedi; uygun, son 30 günde işlenmemiş marka sorusu doğrulanmadı.
+1. Bira ÖTV (11/13): başlık "Bira neden bu kadar pahalı olacak?" – ilk cümle: "Biranın asgari ÖTV'si bugün 14,49 liradan 17,83 liraya çıktı." Neden bugün: bugün yürürlükte, rakipler işlemedi. Takip değeri: orta; ÖTV'nin fiyata nasıl yansıdığını öğretirse işe yarar, yalnız zam haberi olursa merak.
+2. Asgari ücret (10/13): "Asgari ücret ocakta kaç lira olur?" – "Bugün asgari ücret net 28.075 lira, komisyon Salı toplanıyor." Neden bugün: 15 Aralık toplantısı arifesi. Takip değeri: yüksek, hesap öğretebilir.
+3. Dünya – Altın (9/13): "Fed artırınca altın neden düşüyor?" – "Gram altın 6.076 lira, ons haftayı yaklaşık yüzde 2,5 düşüşle kapattı." Neden bugün: hafta başı. Zayıf: rakamlar çelişkili; açı yok. Takip değeri: orta (faiz-altın ilişkisi öğretir).
+Yedek (haber şart değil): "Yemeksepeti'nde menü fiyatı neden restorandan farklı?" – son 30 günde işlenmemiş (konular.csv'de Yemeksepeti yok). Takip değeri: orta-yüksek.
 
 ## Rakip radarı
-- Abdulkadir Genç: son video 7 Aralık "İnternetten tişört satarak para kazanmak mümkün mü?" (529.539 / 210.235 / 60.187, x3 yükleme); 6 Aralık "Türk futbolu batıyor..." 1.345.788. Bugün yeni video yok.
-- Yatırım 101: 10 Aralık "Sabredenler Kazanacak: ALTIN - NASDAQ - BİST" 126.746; 8 Aralık "Asgari Ücret Artıyor Kim Fakirleşiyor?" 14.492. Bugün yeni video yok.
-- Melda Yücel Kocaalp: 11 Aralık "50 milyar Dolar nereye koşar?" 4.846; 10 Aralık "DOLAR MI MEVDUAT MI? ..." 88.839. Bugün yeni video yok.
-- BİZ: 12 Aralık 10.11 UTC "Bir bardak suya saltanatının yarısı" 496; 08.08 UTC "Faizi artır kasa boşalır..." 952; 9 Aralık 22.15 UTC "Fenerbahçe'ye Maltepe teklifi" 136.892.
-- Yorum: Rakipler dolar/altın/faiz tahminine yoğunlaşmış; doğal gaz desteği, SGK ilaç ve F-35 açısı boş.
+- Abdulkadir Genç: 13 Aralık 00:18 TSİ "Neden her yere kafe açılıyor?" 84.219 (x3 yükleme; diğerleri 33.913, 30.718). Önceki: 7 Aralık tişört 548 bin (x3), 6 Aralık "Türk futbolu batıyor" 1,37 milyon.
+- Yatırım 101: 12 Aralık 17:04 TSİ "Türkiye'de Emeklilik Bitti!" 51.377.
+- Melda Yücel Kocaalp: 12 Aralık 19:14 TSİ "Düştükçe altın mı? 2027'de de mevduat mı? Stopaj indirimi sona mı kaldı? Petrol bize ne diyor?" 52.665; 11 Aralık 09:08 TSİ "50 milyar dolar nereye koşar?" 5.548; 11 Aralık 21:46 TSİ aile videosu 8.037.
+- Biz: 12 Aralık "Faiz mi, dolar mı?" 10 (yeni); "Bir bardak suya saltanat" 1.654; "Faizi artır kasa boşalır" 1.257. En yüksek son hafta: Fenerbahçe-Maltepe 143.881 (9 Aralık).
+- Yorum: Rakipler emeklilik, altın/mevduat ve işletme/kafe konularını işledi; hiçbiri bira ÖTV'sini ya da asgari ücret komisyonu arifesini işlemedi.
 
-## Bu akşam
-- Yok. (Sonraki: Pazar 13 Aralık Kartal çağrısı; Salı 15 Aralık asgari ücret 2. toplantı.)
+## Takvim
+- 14 Aralık Pzt: Erdoğan–Trump Miami (G20 14-15 Aralık); TÜİK bu hafta: ücretli çalışan, hizmet üretim, inşaat üretim endeksleri, tarım ÜFE (günler doğrulanmadı).
+- 15 Aralık Sal: Asgari Ücret Tespit Komisyonu 2. toplantı.
+- 17 Aralık Per: TÜİK kasım konut/işyeri satışları; TCMB kısa vadeli dış borç.
+- Bu hafta: TCMB kasım Konut Fiyat Endeksi (ekimde konut %21,1, yeni kiracı kira %24,5 yıllık).
+- 31 Aralık: asgari ücret hedef tarihi; 4 Ocak civarı: Aralık enflasyonu.
+- Açıklanınca bakılacak rakamlar (Aralık TÜFE): kasım yıllık %30,08 (aylık %1,11); TCMB anketi yıl sonu beklentisi %29,93, aralık aylık %0,79; emekli zammı Temmuz-Kasım %9,49'dan başlıyor; kira tavanı %31,13.
