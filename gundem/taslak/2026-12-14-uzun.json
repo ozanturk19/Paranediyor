@@ -1,0 +1,455 @@
+{
+ "id": "bot_20261214_besici_ithalat_uzun",
+ "tur": "uzun",
+ "baslik": "Et fiyatı 11 ayda kıpırdamadı, besici neden zarar ediyor?",
+ "tab": "Bot uzun: besici ve ithalat",
+ "tez": "Et fiyatı 11 ayda hiç artmazken yem yüzde 55, hayvan yüzde 23 arttı; ucuz et ithalatla tutuluyor ve farkı bugün besici ödüyor.",
+ "kanca": "15 Ocak'ta bir kilo dana karkas eti 601 liraydı.",
+ "lead_etiket": "UZUN MASA TASLAĞI",
+ "lead": "UZUN MASA TASLAĞI | Tür: gündem açıklama (sektör derdi) | ~6,5 dk (799 kelime, 59 satır) | Kör puan: metin 7/10 (tur 1: 6/10, tur 2: 7/10, 'kapatmazdım'); kanca A (601→600 rakam) 7/10, kanca B 7/10. Zayıf noktalar: besici hesabı bir varsayım (250→550 kg, 300 kg karkas, ~2 ton yem; 'hesap' diye işaretli); 515 TL canlı kilo UKON Ekim ortalaması, Aralık ilanı 150 bin TL/250 kg daha yüksek; 'bugünün parası' 765 TL = 601×1,30^(11/12) hesabı; ESK-restoran 510 TL anlaşması Şubat haberi. Arşiv görüntüsü önerisi: hayvan pazarı/besi ahırı, ESK ithal hayvan gemisi, UKON fiyat tablosu, Resmî Gazete 2010 ithalat kararı, kasap tezgâhı. Kapak: dana karkası + '601 → 600' yazısı. Kör puan: kanca_b ayrıca puanlandı.",
+ "loop": {},
+ "bolum_basliklari": {
+  "acilis": "Açılış",
+  "b1": "Karkas ne demek",
+  "b2": "Besicinin hesabı",
+  "b3": "Hayvan ve et makası",
+  "b4": "Et fiyatı neden artmıyor",
+  "b5": "Bugün ne durumda",
+  "b6": "İtiraz ve asıl cevap",
+  "b7": "Kim kazanıyor, kim kaybediyor",
+  "b8": "Görüş ve kapanış"
+ },
+ "bolum_kaynaklari": {},
+ "ek_kaynaklar": [
+  {
+   "metin": "UKON/İlkses: besilik canlı kg 418,83→514,81, karkas 589,13→582,85, 2026 ithalat 500 bin plan/350 bin beklenti, üretim -%10,5",
+   "url": "https://ilkses.com.tr/ekonomi/besicinin-maliyeti-artti-karkas-fiyati-geriledi-ithalat-kapida-468065"
+  },
+  {
+   "metin": "Tarım Haberleri: dana karkas 601 (15 Ocak) → 600 (3 Aralık)",
+   "url": "https://www.tarimdanhaber.com/ithalatin-besiciye-faturasi-dana-kesim-fiyati-ocakta-601-liraydi-aralikta-600-lira"
+  },
+  {
+   "metin": "Karar: Bursa DSYB Aralık bülteni, besi yemi 730→1.135 TL/50 kg, karkas 608, süt, buzağı",
+   "url": "https://www.karar.com/guncel-haberler/bir-cuval-yem-icin-neredeyse-49-litre-sut-gerekiyor-11-aydir-yerinde-2088497"
+  },
+  {
+   "metin": "ESK ithal besilik sığır satış duyurusu (420 TL + KDV, aylık Yİ-ÜFE)",
+   "url": "https://www.esk.gov.tr/tr/17285/Yeni-2026-YILI-ITHAL-BESILIK-SIGIR-SATISLARI-HAKKINDA-DUYURU"
+  },
+  {
+   "metin": "AA: 2027 için 480 bin baş",
+   "url": "https://www.aa.com.tr/tr/ekonomi/besilik-erkek-sigir-icin-gelecek-yil-480-bin-bas-ithalata-izin-verilmesi-planlandi/4069948"
+  },
+  {
+   "metin": "Türkiye Today: kota 520/500/480 bin, karkas ort. 590,65",
+   "url": "https://www.turkiyetoday.com/business/turkiye-plans-to-cut-cattle-imports-boost-red-meat-exports-in-2027-3232705"
+  },
+  {
+   "metin": "AA/TÜİK: sığır 17,544 milyon, +%4,3",
+   "url": "https://www.aa.com.tr/tr/ekonomi/buyukbas-hayvan-sayisi-2025te-17-7-milyon-kucukbas-sayisi-yaklasik-57-9-milyon-oldu/3825424"
+  },
+  {
+   "metin": "Habertürk: 2010-Haz 2024 6,86 milyon büyükbaş, ~11,36 milyar dolar",
+   "url": "https://www.haberturk.com/14-yilda-6-milyon-buyukbas-hayvan-ithal-edildi-3739461-ekonomi"
+  },
+  {
+   "metin": "Tarım Dünyası: 2009-2012 ithalat tablosu (35 milyon → 1,5 milyar dolar)",
+   "url": "https://www.tarimdunyasi.net/2012/11/01/et-ithalatinda-fatura-3-milyar-dolar/"
+  },
+  {
+   "metin": "Tarım Dünyası: ithalatın 14 yıllık serüveni (2009 et 10→15 TL)",
+   "url": "https://www.tarimdunyasi.net/2024/01/16/hayvan-ithalatinin-14-yillik-seruveni/"
+  },
+  {
+   "metin": "Tarım Haberleri: ESK-restoran zinciri 510 TL (4 Şubat 2026)",
+   "url": "https://www.tarimdanhaber.com/esknin-ithal-et-politikasi-piyasada-soru-isaretleri-olusturuyor"
+  }
+ ],
+ "almadiklarim": [
+  "Hayvan fiyatının karkas fiyatına oranı (%71→%88): tek kaynak, metne girmedi",
+  "Yem dönüşümü (~2 ton yem/300 kg artış) ve 550 kg/300 kg karkas: varsayım, 'hesap' denildi",
+  "Brezilya/Uruguay payı: yalnız Türkiye Today özeti, rakam verilmedi",
+  "2018 ithalat zirvesi, ESK karkas geri alım 600 TL, şap kaynaklı sürü kaybı: tek kaynak/arama özeti, çıkarıldı",
+  "Aydınlık'taki 'ilk yarıda Brezilya'dan 250 bin' rakamı: kendi içinde çelişkili, kullanılmadı",
+  "Kasım kıyma 770 TL kasap fiyatı: arama özeti (UKON 26 Kasım aktarımı), sayfa açılmadı; yalnız tek ürün/ortalama olarak söylendi"
+ ],
+ "satirlar": [
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "15 Ocak'ta bir kilo dana karkas eti 601 liraydı."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "3 Aralık'ta 600 lira."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "On bir ay geçti. Yıllık enflasyon yüzde 30 civarındaydı. Et fiyatı kıpırdamadı."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Peki herkes et pahalı derken, o eti üreten besici neden zarar ediyor?"
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Bu videoda bir besicinin hesabını açacağım. Sonra o hesabı kimin ödediğine bakacağım. Cevap senin kıyma fiyatına da dokunuyor."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Önce bir kelime. Karkas, kesilmiş hayvanın temizlenmiş gövdesi. Kasaba giden et bu."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Besici hayvanı canlı alır, büyütür, kesimhaneye satar. Fiyat karkas kilosu üzerinden konuşulur."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Besicinin eline geçen fiyat bu: 600 lira civarı. Sen kasaba gidince kıymaya 770 lira ödüyorsun. Kasım'da orta yağlı kıymanın kasap fiyatı buydu."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Aradaki farkı kesimhane, nakliye ve kasap alıyor. Besiciye giden pay 600."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Şimdi besicinin yerine geç. 250 kiloluk bir besilik dana alıyorsun."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Ekim'de besilik hayvanın canlı kilosu 515 liraydı. 250 kilo, yaklaşık 129 bin lira. Aralık'ta aynı boydaki hayvan 150 bin liraya kadar çıktı."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Hayvanı büyütüp 550 kiloya getirdin. Bundan 300 kilo et, yani karkas çıktığını varsayalım. Bu bir hesap."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "300 kilo karkas, kilosu 600 liradan 180 bin lira eder."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Yani 129 bine aldın, 180 bine sattın. Elinde 51 bin lira var. En pahalı hayvana göre hesaplasan bile elinde 30 bin kalıyor."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Şimdi yemi hesaba kat. 50 kiloluk besi yemi çuvalı 1.135 lira. Ocakta 730 liraydı. Yüzde 55 arttı."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Hayvan o kiloya gelene kadar kabaca iki ton yem yer, diyelim. Bu da yaklaşık 48 bin lira eder. Bu da bir hesap."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Kazandığın 51 bin lira, 48 bin liralık yeme gidiyor. Saman, işçilik, veteriner ve faiz daha hesaba girmedi."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Düşün. Sabah ahıra giriyorsun. Önünde on hayvan var, bağlı 1,5 milyon lira. Altı ay çalışıyorsun, kâr yem faturasına gidiyor."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Bu hesap neden böyle? Birinci sebep hayvanın kendisi."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Ulusal Kırmızı Et Konseyi'nin raporuna göre besilik hayvanın canlı kilosu Ocak'ta 419 liraydı. Ekim'de 515 liraya çıktı. Yüzde 23 arttı."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Karkas fiyatı aynı dönemde 589'dan 583'e indi."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Yani besici hayvanı daha pahalıya alıyor, etini daha ucuza satıyor."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Makas kapanıyor. Girdi yukarı gidiyor, satış fiyatı yatay kalıyor."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Bu, cevabın yarısı. Çünkü asıl soru şu: Yem de hayvan da artarken et fiyatı neden artmıyor?"
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Cevap bir devlet kurumunda: Et ve Süt Kurumu, kısaca ESK. Görevi dışarıdan hayvan ve et getirmek."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Yani devlet piyasaya ucuz et sokuyor. Fiyat yukarı çıkamıyor."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Bu fikir yeni değil. 2009'da et 10 liradan 15 liraya çıkmıştı. Bakan önce ithalata gerek yok dedi."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Sonra karar değişti. 2010'da kamu kurumuna canlı hayvan ve et ithal etme yetkisi verildi."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Geçici bir ilaç gibi anlatıldı. Ama ithalat 2010'dan beri hiç kesilmeden sürüyor."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Yılda 35 milyon dolarlık ithalat, iki yıl içinde 1,5 milyar dolara çıktı."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Haziran 2024'e kadar 6,9 milyon hayvan geldi. Fatura yaklaşık 11 milyar dolara ulaştı."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "2026'ya gelelim. Bu yıl için 500 bin baş besilik hayvan ithalatı izni verildi. Yıl sonuna kadar 350 bini gelecek."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "ESK hayvanları getirip besiciye satıyor. Haziran'da canlı kilosu 420 lira artı KDV'ydi."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Temmuz'dan beri bu fiyat her ay, fabrika çıkışı fiyatların artışı kadar yükseliyor. Eksi çıksa bile düşmüyor."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Şubat'ta ESK, ithal karkası bir restoran zincirine 510 liradan satmak üzere anlaştı. Yerli karkas o ay 600'e yakındı. Yani ithal et daha ucuza dağıtılıyor."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "2027 için plan 480 bin baş. 2025'ten beri verilen izin yavaş yavaş düşüyor."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Hayvan sayısı gerçekten artıyor. TÜİK'e göre 2025 sonunda 17,5 milyon sığır var. Bir yılda yüzde 4,3 artmış."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "2026'nın ilk on ayında dana karkas ortalaması 590 lira oldu. Kırmızı et fiyatı, genel enflasyondan yavaş arttı."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Sektörün konseyi 2026'yı istikrarlı fiyat yılı diye anlatıyor. Besicinin cebinden bakınca hikâye başka."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Şimdi itirazını duyar gibiyim. E kardeşim, ithalat olmasa et daha da pahalı olmaz mıydı?"
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Olurdu. 2025'te şap salgını yüzünden hayvan pazarları kapandı. Kırmızı et üretimi yüzde 10,5 düştü. O yıl ithalat olmasa et fiyatı çok daha sert artardı."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Mesele ithalatın olması değil. Mesele hesabın kimin sırtına yazıldığı."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Ben ithalata karşı değilim. Ama fiyatı sabit tutmanın faturası görünmüyor diye yok sayılamaz."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Yem yüzde 55 artarken et fiyatı hiç artmıyor. Bu farkı kimse silmiyor. Besici ödüyor."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Bunun adı maliyet makası. Girdi yukarı, satış fiyatı yatay."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Besici bu makasta dayanamazsa ahırı küçültür. Üretim azalırsa ithalat artar. Yani bu döngü kendini besliyor."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Peki kim kazanıyor, kim kaybediyor?"
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Kısa vadede kazanan sensin. Kıymanın fiyatı tutuldu. Kasapta 770 lira."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Kaybeden besici. Bunu bugünün parasıyla da hesaplayalım."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Ocak'taki 601 lirayı yıllık yüzde 30 enflasyonla büyütürsen, bugün yaklaşık 765 lira eder. Bu bir hesap."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Besici ise 600 lira alıyor. Kilo başına 165 lira eksik kalıyor. 300 kilo karkasta yaklaşık 50 bin lira."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Ödediğimiz para da ithalata gidiyor. Hayvanlar ağırlıklı Brezilya ve Uruguay'dan geliyor."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Yani ucuz et senin için bugün iyi haber. Ama bedeli ertelendi."
+  },
+  {
+   "bolum": "b8",
+   "mod": "dış ses",
+   "metin": "Benim görüşüm net. Fiyatı besicinin zararına tutmak, borcu ertelemektir. Borç da bir gün ödenir."
+  },
+  {
+   "bolum": "b8",
+   "mod": "dış ses",
+   "metin": "Bu hesap bir yerde kapanmak zorunda. Ya kasap tezgâhında ya ithalat faturasında."
+  },
+  {
+   "bolum": "b8",
+   "mod": "dış ses",
+   "metin": "Besiciye bırak gitsin diyebilirsin. Ama hayvanı zararına satan, bir sonraki buzağıyı almaz."
+  },
+  {
+   "bolum": "b8",
+   "mod": "dış ses",
+   "metin": "15 Ocak'ta 601 lira. 3 Aralık'ta 600 lira. İkisinin arasında enflasyon yüzde 30'du."
+  },
+  {
+   "bolum": "b8",
+   "mod": "dış ses",
+   "metin": "O farkı sen ödemedin. Besici ödedi. Yarın kimin ödeyeceği, sana kalmış."
+  }
+ ],
+ "reels_turevi": [
+  {
+   "bolum": "kanca",
+   "mod": "dış ses",
+   "metin": "15 Ocak'ta bir kilo dana karkas eti 601 liraydı."
+  },
+  {
+   "bolum": "kanca",
+   "mod": "dış ses",
+   "metin": "3 Aralık'ta 600 lira. Arada enflasyon yüzde 30 oldu."
+  },
+  {
+   "bolum": "kanca",
+   "mod": "dış ses",
+   "metin": "Peki besici bu fiyata neden zarar ediyor?"
+  },
+  {
+   "bolum": "gelisme",
+   "mod": "dış ses",
+   "metin": "Hesabı besicinin yerine geçerek yapalım. 250 kiloluk besilik dana 129 bin lira."
+  },
+  {
+   "bolum": "gelisme",
+   "mod": "dış ses",
+   "metin": "Altı ay sonra 300 kilo karkas çıkarsa, 600 liradan 180 bin lira eder."
+  },
+  {
+   "bolum": "gelisme",
+   "mod": "dış ses",
+   "metin": "Elinde 51 bin lira kalıyor. Besi yemi ise Ocak'tan beri yüzde 55 arttı."
+  },
+  {
+   "bolum": "gelisme",
+   "mod": "dış ses",
+   "metin": "İki ton yem, yaklaşık 48 bin lira. Bu bir hesap. Kazancın neredeyse tamamı yeme gidiyor."
+  },
+  {
+   "bolum": "donus",
+   "mod": "dış ses",
+   "metin": "Et fiyatı neden artmıyor? Çünkü ithalat var. Et ve Süt Kurumu 2010'dan beri hiç ara vermeden hayvan ve et getiriyor."
+  },
+  {
+   "bolum": "donus",
+   "mod": "dış ses",
+   "metin": "2010'dan 2024 yazına kadar 6,9 milyon hayvan geldi. Ödenen para yaklaşık 11 milyar dolar."
+  },
+  {
+   "bolum": "donus",
+   "mod": "dış ses",
+   "metin": "Bu yıl da 500 bin baş için izin verildi. Gelecek yıl için 480 bin."
+  },
+  {
+   "bolum": "gorus",
+   "mod": "dış ses",
+   "metin": "E kardeşim, ithalat olmasa et daha pahalı olmaz mıydı? Olurdu."
+  },
+  {
+   "bolum": "gorus",
+   "mod": "dış ses",
+   "metin": "Ama mesele ithalat değil. Mesele hesabın kimin sırtına yazıldığı."
+  },
+  {
+   "bolum": "gorus",
+   "mod": "dış ses",
+   "metin": "Yem yüzde 55 artarken et sıfır artıyor. Aradaki farkı besici ödüyor."
+  },
+  {
+   "bolum": "gorus",
+   "mod": "dış ses",
+   "metin": "Benim görüşüm net. Fiyatı besicinin zararıyla tutmak bir borç. O borç bir gün ödenir."
+  },
+  {
+   "bolum": "final",
+   "mod": "dış ses",
+   "metin": "15 Ocak'ta 601 lira. 3 Aralık'ta 600 lira."
+  },
+  {
+   "bolum": "final",
+   "mod": "dış ses",
+   "metin": "O farkı sen ödemedin. Besici ödedi. Yarın kimin ödeyeceği, sana kalmış."
+  }
+ ],
+ "kanca_b": [
+  "Besici yemi Ocak'tan beri yüzde 55 arttı.",
+  "Kestiği hayvanın eti ise 11 ayda bir lira bile artmadı. Aradaki farkı kim ödüyor?"
+ ]
+}
