@@ -2,6 +2,7 @@
 Sabah rutini ekler (uzun potansiyeli 2-3), uzun masa (Pzt/Çar/Cum 11:00) seçer. Biçim: tarih | başlık | tür | neden uzun | ana kaynaklar | durum
 
 ## Açık
+2026-12-14 | Besici ve ithalat: et fiyatı yerinde, hayvan pahalı | gündem açıklama | ESK ithalat politikası, UKON verileri, 2027 480 bin baş planı | UKON, ESK, TÜİK girdi endeksi | açık
 2026-12-04 | İhlas Finans: güvencesiz paraya ne oldu? | ne oldu | fon krizi ödemeleriyle bağ, rakip zayıf | BDDK, TMSF, dönemin haberleri | açık
 2026-12-04 | İmar Bankası: olmayan mevduat | ne oldu | TMSF/kayyum bağı; Kadir Kuru Eki 2026 285 B (farklı açı şart) | TMSF, Yargıtay kararları | açık
 2026-12-04 | Profilo'ya ne oldu? | ne oldu | yerli üretim; hikâye videosu yok | şirket tarihi, BSH devri | açık

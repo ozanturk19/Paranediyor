@@ -1,0 +1,88 @@
+{
+ "id": "bot_20261214_besici_hesabi",
+ "baslik": "Et pahalı derler, besici neden zarar ediyor?",
+ "tab": "Bot: besici",
+ "tez": "Besilik hayvan ocaktan ekime yüzde 23 pahalandı, dana karkası yerinde saydı; besici satışın 88 lirasını hayvana veriyor, ithal hayvan fiyatı da hiç inmiyor.",
+ "kanca": "Et pahalı derler. Peki besici neden zarar ediyor?",
+ "lead_etiket": "BÜLTEN BOTU TASLAĞI",
+ "lead": "Mercek: sektör derdi. Kanca türü: net soru (paradoks). Kör puan: kanca 9/10, metin 10/12 (ilk tur). Zayıf noktalar: karkas Ocak 589 (Ilkses/UKON) ile 601 (Tarimdanhaber/UKON) iki seride farklı, metinde 'yaklaşık 600' denmiş; %71->%88 oranı yalnız UKON raporu (İlkses 18.11, tek kaynak); 420 lira ESK duyurusu 26 Mayıs, aylık Yİ-ÜFE ile artıyor (güncel tutar doğrulanmadı); 'ahırı küçültür' görüş cümlesi. Hesap yok, kendi hesabımız yok. KANCA B: Besici sattığı etin her 100 lirasının 88 lirasını daha hayvana veriyor. (rakam şoku; kör puan 8/10)",
+ "loop": {},
+ "bolum_basliklari": [],
+ "bolum_kaynaklari": {},
+ "ek_kaynaklar": [
+  {
+   "metin": "İlkses, UKON 2026 raporu (18.11.2026)",
+   "url": "https://ilkses.com.tr/ekonomi/besicinin-maliyeti-artti-karkas-fiyati-geriledi-ithalat-kapida-468065"
+  },
+  {
+   "metin": "Tarım Haberleri, dana kesim fiyatı (UKON 3 Aralık)",
+   "url": "https://www.tarimdanhaber.com/ithalatin-besiciye-faturasi-dana-kesim-fiyati-ocakta-601-liraydi-aralikta-600-lira"
+  },
+  {
+   "metin": "Et ve Süt Kurumu ithal besilik sığır duyurusu",
+   "url": "https://www.esk.gov.tr/tr/17285/Yeni-2026-YILI-ITHAL-BESILIK-SIGIR-SATISLARI-HAKKINDA-DUYURU"
+  }
+ ],
+ "satirlar": [
+  {
+   "bolum": "kanca",
+   "metin": "Et pahalı derler. Peki besici neden zarar ediyor?"
+  },
+  {
+   "bolum": "kanca",
+   "metin": "Cevap tek bir hesapta."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Besici 100 liralık et satıyor. Bunun 88 lirası daha hayvanı almaya gidiyor."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Ocak'ta bu oran 71 liraydı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Besilik hayvanın kilosu Ocak'ta 419 liraydı. Ekim'de 515 oldu."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Besicinin sattığı dana etinin kilosu ise yerinde sayıyor. Ocak'ta yaklaşık 600 lira. Aralık başında da yaklaşık 600 lira."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Hayvan pahalandı, et aynı kaldı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Geriye kalan 12 liraya yem, işçi, mazot, elektrik ve kredi faizi sığmak zorunda."
+  },
+  {
+   "bolum": "donus",
+   "metin": "\"Devlet ithalat yapıyor, hayvan ucuzlar\" diyeceksin. Ucuzlamıyor."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Et ve Süt Kurumu haziranda ithal besilik sığırı satışa çıkardı. Kilosu 420 lira artı KDV."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Bu fiyat her ay üretici enflasyonu kadar zamlanıyor. Enflasyon sıfır olsa bile fiyat inmiyor."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Yani hayvanın fiyatı yalnız yukarı gidebiliyor."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Üstelik gelecek yıl için 480 bin baş sığır ithalatı planlanıyor. Yine de besicinin maliyeti düşmüyor."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Zarar eden besici ahırı küçültür. O zaman tezgâha gelen yerli et de azalır."
+  },
+  {
+   "bolum": "final",
+   "metin": "Et pahalı derler. Ama besicinin hesabında et hiç pahalanmadı."
+  }
+ ]
+}

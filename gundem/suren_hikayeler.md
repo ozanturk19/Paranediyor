@@ -1,5 +1,5 @@
 # Süren hikâyeler
-(Güncelleme: 13 Aralık 2026 16:30 TSİ; öğleden sonra: Kartal mitingi yapıldı, yeni ödeme yok. Önceki: 08:55 TSİ; sabah: Kartal buluşması günü, akaryakıtta indirim açıklanmadı)
+(Güncelleme: 14 Aralık 2026 08:55 TSİ; sabah: fon ödemelerinde Kartal sonrası yeni ödeme yok, motorinde salı gecesi indirim beklentisi resmî değil)
 
 ## Tasfiye edilen fonlar, ara ödemeler ve Tera
 - Durum: aktif
