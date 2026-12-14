@@ -1,5 +1,5 @@
 # Süren hikâyeler
-(Güncelleme: 14 Aralık 2026 08:55 TSİ; sabah: fon ödemelerinde Kartal sonrası yeni ödeme yok, motorinde salı gecesi indirim beklentisi resmî değil)
+(Güncelleme: 14 Aralık 2026 18:20 TSİ; akşam: fon etiketleri gün boyu X gündeminde, SPK'dan yeni açıklama yok; sabah: fon ödemelerinde Kartal sonrası yeni ödeme yok, motorinde salı gecesi indirim beklentisi resmî değil)
 
 ## Tasfiye edilen fonlar, ara ödemeler ve Tera
 - Durum: aktif
