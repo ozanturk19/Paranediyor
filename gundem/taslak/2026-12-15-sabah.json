@@ -1,0 +1,72 @@
+{
+ "id": "bot_20261215_asgari_masa",
+ "baslik": "Asgari ücret masası bugün toplanıyor, Türk-İş yok",
+ "tab": "Bot: asgari masa",
+ "tez": "Asgari ücreti belirleyen komisyon bugün ikinci kez toplanıyor, Türk-İş katılmıyor; her yüzde 10 zam net maaşa 2.808 lira ekliyor.",
+ "kanca": "Senin 2027 maaşın bugün bir masada konuşuluyor. O masada işçi tarafı yok.",
+ "lead_etiket": "BÜLTEN BOTU TASLAĞI",
+ "lead": "EŞİĞİ GEÇMEDİ. Mercek: gündem. Kanca türü: sahne/isim (kanca kör puan 10/10). Metin kör puanı: tur1 7/12, tur2 8/12; son hali (yinelenen Türk-İş satırları çıkarıldı, doğrulanmayan 31 Aralık ve yüzde 64 karşılaştırması çıkarıldı) puanlanmadı. Zayıf noktalar: Türk-İş vurgusu tekrarlı, metin ~120 kelime (hedefin altında), 'Asgari ücretliysen' varsayımı. Hesap: 28.075,5 x 1,10 = +2.808; x 1,35 ≈ 37.902 (hesap, açıklanmış rakam değil). 46 bin talebinin net mi brüt mü olduğu belirsiz (Sözcü). Toplantı sonucu çekimden önce kontrol edilmeli. KANCA B: 'Asgari ücrette her yüzde 10 zam, cebine 2 bin 808 lira ekler.' (rakam şoku, kör puan 7/10)",
+ "loop": {},
+ "bolum_basliklari": [],
+ "bolum_kaynaklari": {},
+ "ek_kaynaklar": [
+  {
+   "metin": "Diken: komisyon işçi olmadan toplandı",
+   "url": "https://www.diken.com.tr/asgari-ucret-komisyonu-isci-olmadan-toplandi-karar-muzakereyle-alinacakmis/"
+  },
+  {
+   "metin": "Sözcü: ikinci toplantı yarın",
+   "url": "https://www.sozcu.com.tr/asgari-ucrette-ikinci-toplanti-yarin-iste-masada-senaryolar-p389469"
+  }
+ ],
+ "satirlar": [
+  {
+   "bolum": "kanca",
+   "metin": "Senin 2027 maaşın bugün bir masada konuşuluyor."
+  },
+  {
+   "bolum": "kanca",
+   "metin": "Asgari ücreti belirleyen komisyon bugün ikinci kez toplanıyor."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Türk-İş \"komisyonun yapısı\" yüzünden masaya oturmuyor."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Yani rakam, onlar yokken belirlenecek."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Asgari ücretliysen cebine etkisini hesaplayalım. Bugünkü net maaş 28 bin 75 lira."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Her yüzde 10 zam, cebine 2 bin 808 lira ekler."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Diyelim yüzde 35 zam geldi. Maaş yaklaşık 37 bin 902 lira olur."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Bu benim hesabım. Açıklanan bir rakam değil."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Türk-İş'in talebi ise 46 bin lira ve temmuz enflasyon farkı."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Ama bu talebi söyleyecek sendika orada yok."
+  },
+  {
+   "bolum": "final",
+   "metin": "Sen de kendi maaşına bak: zam yüzde kaç gelirse cebine ne girer?"
+  },
+  {
+   "bolum": "final",
+   "metin": "Senin maaşın bugün konuşuluyor. Ve Türk-İş o masada değil."
+  }
+ ]
+}

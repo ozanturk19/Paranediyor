@@ -1,4 +1,5 @@
 # Süren hikâyeler
+(Güncelleme: 15 Aralık 2026 sabah: fon etiketleri X gündeminde (#PortfoyGuncelDegilTamAnaPara ~16 bin), yeni resmî ödeme açıklaması bulunamadı; motorin indirimi beklentisi resmî değil.)
 (Güncelleme: 14 Aralık 2026 18:20 TSİ; akşam: fon etiketleri gün boyu X gündeminde, SPK'dan yeni açıklama yok; sabah: fon ödemelerinde Kartal sonrası yeni ödeme yok, motorinde salı gecesi indirim beklentisi resmî değil)
 
 ## Tasfiye edilen fonlar, ara ödemeler ve Tera
