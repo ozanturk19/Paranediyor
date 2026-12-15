@@ -1,76 +1,47 @@
-PARA NE DİYOR? – 15 Aralık GÜNDEM
-━━━━━━━━━━━━━━━━━━━━
+# 15 Aralık 2026 AKŞAM bülteni (18:15 TSİ)
 
-BUGÜNÜN SEÇİMİ
-Asgari ücret masası bugün ikinci kez toplanıyor, Türk-İş yine yok (12/13, gündem)
-Kanca: Senin 2027 maaşın bugün bir masada konuşuluyor. O masada işçi tarafı yok. (kör puan 10/10)
-Neden bu: Bugün toplantı var; "yüzde X gelirse cebime ne girer" hesabını kimse hazır vermiyor.
-Taslak: arşivde, metin puanı 8/12 (eşiği geçmedi, zayıf noktalar notta).
-━━━━━━━━━━━━━━━━━━━━
+Öğleden sonra taslağı yok: sabahki seçimi (asgari ücret) geçen ve 11/13 üstü alan yeni konu çıkmadı (en yüksek 10/13).
 
-ÖBÜR ADAYLAR
+## Adaylar
+### 1. GÜNCELLEME: Asgari ücret ikinci toplantı (gündem) 10/13 — isim 3, cep 3, tazelik 3, boşluk 1, açı 0 — uzun potansiyeli 1
+- Ne oldu: Toplantı Çalışma Bakanlığı'nda ~1,5 saat sürdü, başkan Çalışma Genel Müdürü Oğuz Tuncay; Türk-İş katılmadı; hükümet ve TİSK vardı. Hazine ve Maliye, Ticaret ve TÜİK veri/rapor sundu. Rakam açıklanmadı (doğrulandı: Bloomberg HT).
+- Mevcut: brüt 33.030, net 28.075,50. Komisyonun toplam dört toplantı yapması öngörülüyor; hedef 31 Aralık, yürürlük 1 Ocak 2027.
+- Kulis 36-37,5 bin TL: resmî değil, arama özeti.
+- Kimsenin anlatmadığı: toplantıda ücret teklifi yok, yalnız veri; işçi tarafı yok.
+- Kaynak: https://www.bloomberght.com/asgari-ucrette-ikinci-toplanti-3797708
 
-• Hazır giyim kâr marjı yüzde 0,8 (9/13, sektör): Sektör raporuna göre 2022'den beri 382 bin kişi işini kaybetti; kâr neredeyse sıfır.
+### 2. Bütçe kasımda fazla, yıllık açık büyüdü (ters bilinen) 10/13 — isim 2, cep 2, tazelik 3, boşluk 2, açı 1 — uzun potansiyeli 2
+- Ne oldu: Kasımda fazla 143,7 milyar TL (geçen yıl 169,5); gelir +%24,6 = 1.768,2 mlr, gider +%29,9 = 1.624,5 mlr; faiz harcaması kasımda 132,3 mlr. Ocak-Kasım açık 2.177,7 mlr (geçen yıl 1.271 mlr, ~%71 artış), faiz 2.684,8 mlr, faiz dışı fazla 507 mlr (666,7'den düştü).
+- Kimsenin anlatmadığı: Manşet "fazla" ama yıl açığı büyüyor; faiz yükü açığın üstünde. (hesap: 2.684,8 − 507 ≈ 2.177,8, rakamlar tutarlı)
+- Dört soru: kazanan/kaybeden: faiz alacaklıları / vergi mükellefi; paradoks: aylık fazla, yıllık açık; hesap: faiz hariç fazla; neden şimdi: bugün açıklandı.
+- Eleyen üç: Google'da bulan öğrenir mi (faiz dışı hesap: kısmen), derdi mi (zayıf), kime gönderirim (belirsiz) → video adayı değil, kanal mesajı.
+- Kaynak (doğrulandı): https://www.cumhuriyet.com.tr/ekonomi/hazine-ve-maliye-bakanligi-acikladi-butcede-fazla-kuculdu-acik-buyudu-2565099
 
-• Trafik sigortası yönetmeliği (9/13, cüzdan): Sürücü takip sistemi olan araca ek indirim opsiyonel, acente komisyonuna üst sınır geldi; yeni tarife 1 Ocak'ta.
+### 3. Doğan Holding – Hepiyi Sigorta satışı (isim) 9/13 — isim 3, cep 1, tazelik 3, boşluk 1, açı 1 — uzun potansiyeli 2
+- Öncü Girişim (Doğan Holding) Hepiyi Sigorta'nın %65,01'ini (523.421.514 pay) 682,6 milyon dolara Avusturyalı UNIQA'ya satıyor; şirketin tamamı 1,05 milyar dolar değer. Kalan ~%19,99 (hesap: 85−65,01). SPK ve onaylar, en geç 3 ay içinde genel kurul; ayrılma hakkı fiyatı 21,58 TL. (doğrulandı: Capital)
+- Kimsenin anlatmadığı: Doğan'ın son yıllarda sattığı varlıkların listesi (Karar: "elinde avucunda ne varsa satıyor"; derlenmedi).
+- Kaynak: https://www.capital.com.tr/sirket-panosu/sirket-panosu-haberleri/avusturyali-uniqa-hepiyi-sigortanin-yuzde-6501ini-6826-milyon-dolara-satin-aliyor
 
-• Fed artırdı, teknoloji sert düştü (9/13, dünya): Güçlü dolar ve yüksek faiz beklentisi gelişen ülkelere baskı.
+### 4. Türk Finansman bono temerrüdü (korku) 9/13 — isim 1, cep 2, tazelik 3, boşluk 2, açı 1 — uzun potansiyeli 2
+- 470 milyon TL nominal, 273 gün vadeli bono (ISIN TRFTRFNA2617, 13 Mart 2026'da nitelikli yatırımcıya ihraç); anapara ve 3. kupon ödenemedi, gerekçe "mevcut finansal koşullar". EBRD hissenin %7,74'ü (doğrulandı: Bloomberg HT). Kupon dahil 521 milyon TL, 2025'te yatırım yapılabilir not, aynı gün MKK'ya göre 3 şirket (BFL Filo, Kayatur dahil): ParaMedya/MKK özeti, tek kaynak.
+- Süren bağ: Bulls Yatırım bonoları (15 Kas 982 mn, 11 Ara 710 mn).
+- Kaynak: https://www.bloomberght.com/turk-finansman-temerrude-dustu-3797607
 
-• Motorine gece indirim bekleniyor (8/13, süren): 3,50 liradan fazla, resmî değil. Brent ağustostan beri en düşükte.
+### Diğer notlar
+- Piyasa kapanışı (Yahoo 18:01 TSİ): BIST 100 10.907,73 (önceki 10.888,30, +%0,18); dolar/TL 51,26; ons (GC=F) 3.710; Brent 82,38 (önceki 84,78); gram altın hesap ~6.110.
+- Motorin/benzin: çoğu haberde gece motorine 4,82, benzine 1,74 TL indirim; resmî değil (sabah 3,50 üstü diyordu). İstanbul benzin 74,90, motorin 85,90, LPG 46,50. LPG değişmiyor.
+- ABD ÜFE kasım: yıllık %5,7 (beklenti 5,9, önceki 6,3), aylık −%0,1; çekirdek %4,9 (arama özeti). Wall Street öncesi S&P ~−%1,15 (arama özeti).
+- Sektör: TİM kasım ihracat 24,6 mlr $ (+%9,1); TZOB kasım raporu limon üretici 6,80 market 41,99 (%517,5), zeytinyağı üretici 140 market 400; fındık TMO 255 TL vs serbest 165-175 (karışık kaynak, tek bakış, aday olmadı). TYH Tekstil 13 fabrikadan 7'sini kapattı konkordato (arama özeti).
+- X trendleri: fon etiketleri (#HirsizdanAlPPFyiHemenOde, #HerFonaAnaParaTufe), ABD ÜFE, #EmekliyeBütçeAdaleti, Fındık, Çerez, Kuruyemiş.
+- Rakip: yt_rakip 12 saatte yalnız İbrahim Balsak shorts (299 izlenme); öne çıkan yok.
+- Resmî Gazete 15 Aralık: trafik sigortası tarifesi değişikliği (sabah işlendi).
 
-• Kredi kartı asgari ödeme (8/13, korku): Limite göre yüzde 20-30-40 kademeleri; 1 Ocak'taki limit-gelir uyumu tarihi tek kaynakta.
-━━━━━━━━━━━━━━━━━━━━
+## Uzun potansiyeli havuza: Bütçe faiz yükü (2), Özel sektör bono temerrüt zinciri (2).
 
-RAKİPTE NE TUTTU
+## Bu akşam
+- Gece yarısı motorin/benzin indirimi (resmî değil).
 
-• Abdulkadir Genç: "Neden her yere kafe açılıyor?" – YouTube Shorts'ta 840 bin (kanal medyanının 3,6 katı), IG'de 2,7 milyon; herkesin gördüğü çelişki (fabrika kapanıyor, kafe açılıyor). Bizim açımız: kira ve maaştan sonra kafeciye ne kalıyor.
-━━━━━━━━━━━━━━━━━━━━
-
-SÜREN HİKÂYELER
-
-• Fon mağdurları: #PortfoyGuncelDegilTamAnaPara gece X'te 16 bin civarı; yeni resmî ödeme açıklaması bulamadım.
-━━━━━━━━━━━━━━━━━━━━
-
-HAFTANIN KARIŞIMI
-Bu hafta: sektör: 2, kişi hikâyesi: 1, gündem: 1. Eksik: cüzdan, korku + net cevap, ters bilinen.
-Uzun havuza eklenen: Tekstil ve hazır giyimde kâr neden bitti, Uşak Seramik konkordato.
-━━━━━━━━━━━━━━━━━━━━
-
-TAKVİM
-
-• Bugün – Asgari ücret komisyonu ikinci toplantı (saat açıklanmadı)
-• Bugün – Kasım ayı bütçe verileri
-• Bu gece – motorinde beklenen indirim (resmî değil)
-• 1 Ocak – yeni trafik sigortası tarifeleri
-• 3 Ocak – aralık enflasyonu, emekli ve memur zammının kesin oranı
-
-
----
-# AYRINTILI ARŞİV (15 Aralık 2026 sabah)
-
-## Bugünün seçimi
-Asgari ücret masası (gündem, 12/13: tanıdık 3, cep 3, tazelik 3, boşluk 1, açı 2).
-Kancalar ve kör puanlar: (1) Çalışma Bakanlığı masası... 8/10; (2) "her yüzde 10 zam 2 bin 808 lira" 7/10; (3) "masada işçinin sesi yok" 8/10; (4) "ocakta yüzde kaç artarsa" 9/10; (5) "Senin 2027 maaşın bugün bir masada konuşuluyor. O masada işçi tarafı yok." 10/10 (kazanan, tür: sahne/isim).
-Metin kör puan: tur1 7/12, tur2 8/12; eşiği geçmedi. Taslak: gundem/taslak/2026-12-15-sabah.json
-Doğrulama: net 28.075,50 TL (Diken, açıldı); Türk-İş katılmadı, gerekçe komisyonun yapısı, talep "46 bin lira + temmuz enflasyon farkı" (Diken); ikinci toplantı 15 Aralık Salı, saat açıklanmadı (Sözcü, açıldı). 2.808 ve 37.902 = (hesap). Sonuç yok: toplantı henüz yapılmadı.
-
-## Adaylar (8)
-1. Asgari ücret masası – gündem – 12/13 – uzun potansiyeli 1.
-2. Hazır giyim kâr marjı %0,8 – sektör – 9/13 – uzun 3. TGSD raporu; %0,8 tekstil+hazır giyim+deri vergi öncesi (Ekonomist, Dünya özetleri); 382 bin istihdam kaybı Aralık 2022'den beri; işyeri 10.624-11.016 (kaynaklar çelişkili). Sayfa açılamadı (403), yalnız arama özeti. Kime gönderirim: tekstilde çalışan akrabaya.
-3. Trafik sigortası yönetmeliği – cüzdan – 9/13 – uzun 1. Sürücü takip sistemi ek indirim (%20'ye kadar, opsiyonel, 15 Aralık), acente komisyonuna üst sınır (rakam yok), hasarsızlık 8. basamak koruması ve yeni tarife 1 Ocak 2027 (Aydın Denge Haber, açıldı; Bloomberg HT başlık listesi). 12 Aralık kasko konusunun yakını.
-4. Fed artırımı, Nvidia ve teknoloji düşüşü – dünya – 9/13 – uzun 1. Apple/Amazon %3, Nvidia %5,5 (yalnız arama özeti); 668 milyar dolar taahhüt iddiası doğrulanamadı, kullanılmaz.
-5. Motorin indirimi – süren – 8/13. Brent ağustostan beri en düşük; Salı gecesi 3,50 TL+ beklenti, resmî değil.
-6. Kredi kartı asgari ödeme – korku/cüzdan – 8/13. BDDK 19 Kasım: 100 bin altı %20, 100-200 bin %30, 200 bin üstü %40 (yalnız arama özeti); 1 Ocak 2027 limit düzenlemesi tek kaynak.
-7. Zeytinyağı Nazilli – sektör – 7/13 – süren (13 Aralık'ta işlendi). Maliyet 240-280 TL, borsa ortalaması 182,28 TL (12 Aralık, Üretia, özet).
-8. Uşak Seramik konkordato, kapasite %50 – isim/sektör – 7/13 – uzun 2. 9 ayda 2,24 milyar TL net zarar (özet, tarih eski olabilir).
-Yedek (haber şart değil): "THY neden bilet fiyatını dolara bağlıyor?" (son 30 günde işlenmediği kontrol edilmedi).
-
-## Rakip radarı
-YouTube: yalnız Abdulkadir Genç okunabildi (diğerleri HTTP 503). "Neden her yere kafe açılıyor?" 12 Aralık, 840 bin (oran 3,62), ikinci sürüm 289 bin, üçüncü 80 bin. rakipler.md (14 Aralık IG): aynı konu 2,66 milyon (17,8 kat). Neden tuttu: herkesin gördüğü çelişki. Boş açı: kafe sahibinin kira+maaş sonrası kalanı. Dalga: yok.
-
-## Süren hikâyeler
-Fon mağdurları: X'te #PortfoyGuncelDegilTamAnaPara ~16 bin, #MHPfonzedeyeAnaParaSozu ~12 bin; yeni resmî ödeme bulunamadı.
-Akaryakıt: bkz. aday 5.
-
-## Takvim / açıklanınca bakılacaklar
-Asgari ücret toplantısı bugün: zam oranı açıklandı mı, Türk-İş katıldı mı, net tutar. Kasım bütçe verileri. 1 Ocak yeni trafik tarifeleri. 3 Ocak aralık enflasyonu.
+## Yarın sabah için
+1. Asgari ücret: üçüncü toplantı tarihi ve olası rakam.
+2. Motorin/benzin indirimi gerçekleşti mi, litre fiyatı.
+3. Bono temerrüt zinciri: Türk Finansman + Bulls, yatırımcı için ne anlama geliyor.

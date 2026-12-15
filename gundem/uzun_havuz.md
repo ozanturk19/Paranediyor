@@ -2,6 +2,8 @@
 Sabah rutini ekler (uzun potansiyeli 2-3), uzun masa (Pzt/Çar/Cum 11:00) seçer. Biçim: tarih | başlık | tür | neden uzun | ana kaynaklar | durum
 
 ## Açık
+2026-12-15 | Faiz yükü: bütçe fazla verir ama açık büyür | gündem açıklama | Ocak-Kasım açık 2,18 trilyon, faiz 2,68 trilyon, faiz dışı fazla 507 milyar | Hazine ve Maliye Bakanlığı, Cumhuriyet | açık
+2026-12-15 | Bono temerrütleri: Bulls'tan Türk Finansman'a | gündem açıklama | nitelikli yatırımcı bonoları, 982/710/470 milyon TL ödenmeyenler | KAP, Bloomberg HT, MKK | açık
 2026-12-14 | Besici ve ithalat: et fiyatı yerinde, hayvan pahalı | gündem açıklama | ESK ithalat politikası, UKON verileri, 2027 480 bin baş planı | UKON, ESK, TÜİK girdi endeksi | yapıldı 2026-12-14 (bot_20261214_besici_ithalat_uzun)
 2026-12-04 | İhlas Finans: güvencesiz paraya ne oldu? | ne oldu | fon krizi ödemeleriyle bağ, rakip zayıf | BDDK, TMSF, dönemin haberleri | açık
 2026-12-04 | İmar Bankası: olmayan mevduat | ne oldu | TMSF/kayyum bağı; Kadir Kuru Eki 2026 285 B (farklı açı şart) | TMSF, Yargıtay kararları | açık
