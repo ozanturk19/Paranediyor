@@ -1,43 +1,75 @@
-# Para Ne Diyor? – 16 Aralık 2026 sabah bülteni (arşiv)
+# Para Ne Diyor? – 16 Aralık 2026 akşam bülteni (arşiv, 18:15 TSİ)
 
-## Bugünün seçimi
-**Beklenen akaryakıt indirimi ÖTV artışına gitti** (12/13: isim 3, cep 3, tazelik 3, boşluk 2, açı 1; mercek gündem + cüzdan).
-- Resmi Gazete 16.12.2026 00.46, sayı 33462, karar 12131: motorin ÖTV 12 → 16,0166 TL, 95 oktan benzin 14,8277 → 16,2777 TL, 98 oktan 16,9937 TL. KDV'li etki motorinde 4,82, benzinde 1,74 TL = beklenen indirimlerin aynısı. Bakanlık: düzenleme piyasa fiyatını değiştirmeyecek şekilde (doğrulandı: Cumhuriyet, GZT; Cumhuriyet sayfası açıldı). https://www.cumhuriyet.com.tr/ekonomi/resmi-gazete-de-yayimlandi-akaryakitta-otv-artirildi-2565309
-- Açılar: (1) beklediğin indirim nereye gitti (seçildi: kayıp + tek hesap); (2) ÖTV adım adım geri geliyor, 1 Ocak'ı beklemeden yükseldi; (3) 50 litre hesabı.
-- 5 kanca ve kör puanlar (tek tur): K4 devlet/beklediğin 9; K1 "nereye gitti" 8; K2 petrol ucuzladı ama aynı 8; K5 rakam 7; K3 Resmi Gazete saat/ÖTV 5. Kazanan K4 (9/10).
-- Metin kör puanı: 9/12 (kanca 2, tek konu 2, anlaşılırlık 1, hesap 2, akış 1, son satır 1). Düzeltmeler uygulandı, yeniden puanlanmadı. Taslak: gundem/taslak/2026-12-16-sabah.json.
+Telegram'a giden metin:
 
-## 8 aday
-| # | Aday | Mercek | Puan | Uzun | Not |
-|---|---|---|---|---|---|
-|1|Akaryakıt ÖTV|gündem|12|1|yukarıda|
-|2|AB Made in EU planı, Türk otomotivi|dünya|10|3|Karar/Parlamento komiteleri 14 Aralık'ta 106 oyla kabul; AB daimi temsilcileri 16 Aralık'ta. Otomotiv ihracatı 2026 ilk 11 ay 38,59 mr $, 28,4 mr $ (%73,6) AB'ye (Karar). Ford Otosan Romanya'ya kaydırmayı değerlendiriyor (tek kaynak). https://www.karar.com/ekonomi-haberleri/gumruk-birligi-de-yetmedi-abden-turk-otomotiv-sanayisini-sarsacak-2090498|
-|3|Elektrikte 3.000 kWh yıllık sınır|cüzdan|10|1|EPDK 30 Ekim kararı: 2027 sınırı 3.000 kWh (2026: 4.000), yaklaşık 250 kWh/ay ≈ 820 TL (arama özeti, tek kaynak); aşanlar 1 Ocak veya 1 Mart tarifesine geçer. Rakip caglasekerc 302 B. Boşluk: elektrikle ısınan/kalabalık hane.|
-|4|Sigara zammı üçüncü grup|cüzdan|9|0|BAT 16 Aralık: 120-135 TL; PM 13 Aralık 125-145, JTI 15 Aralık 120-135 (Tekel Bayileri Derneği aktarımı, CNBC-e).|
-|5|Limon tarlada 6,80, markette 41,99|sektör|9|1|TZOB kasım raporu (1 Aralık): fark %517,5 (haber özetleri; TZOB sayfası açılmadı, tek tür kaynak).|
-|6|Hazır giyim ihracatı +%12,8 ama kâr marjı %0,8|ters bilinen|8|2|TİM kasım: toplam 24,6 mr $ (+%9,1), hazır giyim +%12,8 (arama özeti); TGSD marjı ve 382 bin istihdam kaybı 15 Aralık sabah girdisinden.|
-|7|Bono temerrütleri (Bulls, Türk Finansman)|korku|8|2|Endeks24: 7-11 Aralık'ta 7 şirkette 10 aracın ödemesi yapılmadı; Bulls 10 Aralık vadeli 807,7 milyon TL (arama özeti). Türk Finansman için yeni veri yok.|
-|8|Egea gidince Bursa'ya ne kalıyor|isim|8|3|Rakipten uyarlama (Tahir Elkoca 49 B, 1,7x). Üretim 30 Haziran'da bitti; 1.417.047 adet, 171 tedarikçi (Karar, özet). Yan sanayi etkisi veri yok.|
+PARA NE DİYOR? – 16 Aralık AKŞAM
+━━━━━━━━━━━━━━━━━━━━
 
-Yedek (haber şart değil): "Neden Togg hâlâ ... " yerine: "Ekmeğin içindeki devlet payı kaç lira?" yazılmadı; önerilen: **BİM'in raf fiyatı neden hep aynı görünüyor?** (30 günde işlenmedi, doğrulanmadı, fikir).
+GÜN İÇİNDE KONUŞULAN
 
-## Süren hikâye
-- Akaryakıt ÖTV: 16 Aralık artışı (yukarıda). Önceki plan 1 Ocak'ta 13,9006 TL idi (arşiv); bugünkü 16,0166 bunu aşıyor, çelişki kontrol edilmeli.
-- Asgari ücret: 15 Aralık ikinci toplantıdan rakam çıkmadı; 31 Aralık'a kadar açıklanması bekleniyor; Türk-İş talebi 46 bin (tek kaynak, net/brüt belirsiz).
-- Piyasa 15 Aralık: BIST100 10.896,56 (+%0,08), dolar/TL ~51,25, gram altın ~6.100 (kaynaklar 6.090-6.118), ons ~3.700; Fed 9 Aralık'ta %4,00-4,25'e artırdı. TCMB politika faizi %36 sabit (10 Aralık); 21 Ocak 2027 sonraki toplantı.
-- TCMB zorunlu karşılık: kredi büyümesi (%0,5 eşik) ve KMH (%1) uygulaması 31 Aralık 2026'dan 28 Ocak 2028'e uzatıldı (AA, doğrulandı).
+1. Ev fiyatı artıyor ama enflasyondan arınınca düşüyor (11/15, ters bilinen)
+Merkez Bankası: konut fiyatı kasımda yıllık %19,5 arttı, reel olarak %8,1 düştü. Yeni kiracı kirası ülkede reel %4 geriledi ama İstanbul'da yıllık %33,5 arttı (ülke %24,9).
+
+2. Sebzenin üretici fiyatı bir yılda %75 arttı (10/15, sektör)
+TÜİK kasım Tarım-ÜFE: yıllık %14,16 (ekimde %9,69). Sebze-kavun-karpuz yıllık %75,41, çok yıllık bitkisel ürünler (meyve dahil) tek ayda %11,68 düştü: aynı tarlada biri kazanıyor, öteki kaybediyor.
+
+3. GÜNCELLEME: Made in EU görüşmesi (10/15, dünya)
+Başlıklara göre AB ülkelerinin görüşmesi bir gün ertelendi; taslakta Türk otomotivi hâlâ kapsam dışı. Yatırım kararları bu belirsizliğe bakıyor.
+
+4. Borsa günü %1,73 düşüşle kapattı (8/15, gündem)
+BIST 100 10.707,79 (tek kaynak); hizmetler %2,51, bankacılık %1,09 geriledi. Seans başında 10.944'e çıkıp Avrupa'daki satışla döndü.
+
+
+## Aday ayrıntıları (sabahtan sonra çıkan / büyüyen)
+| # | Aday | Mercek | Puan (isim/cep/taze/büyük soru/boşluk/açı) | Uzun |
+|---|---|---|---|---|
+|1|Konut fiyatı nominal artıyor, reel düşüyor; kira İstanbul'da enflasyonu geçiyor|ters bilinen|11 (3/3/2/2/1/0)|2|
+|2|Tarım-ÜFE kasım: sebze %75, meyve tek ayda -%11,68|sektör|10 (3/2/2/1/1/1)|1|
+|3|GÜNCELLEME Made in EU: AB görüşmesi ertelendi|dünya|10 (sabahtaki puan)|3 (uzun taslak bugün yazıldı)|
+|4|Borsa günü %1,73 düşüşle kapattı|gündem|8|0|
+
+### 1. Konut / kira (TCMB Konut Fiyat Endeksi, kasım, 16 Aralık)
+- Rakamlar (AA sayfası açıldı, doğrulandı; https://aa.com.tr/tr/ekonomi/konut-fiyat-endeksi-kasimda-aylik-bazda-yuzde-1-3-artti/4160837): KFE aylık +%1,3, endeks 243,9; yıllık +%19,5, reel -%8,1. Yıllık: İstanbul %24,3, Ankara %19,3, İzmir %16,4; en düşük Edirne-Kırklareli-Tekirdağ %10,5. Yeni Kiracı Kira Endeksi aylık +%2,2, yıllık +%24,9, reel -%4; yıllık İstanbul %33,5, Ankara %23,3, İzmir %20,4.
+- Kimsenin anlatmadığı taraf: ülke ortalamasında kira reel düşerken İstanbul'da yıllık %33,5. (hesap: reel -%4 ve nominal %24,9'dan kira deflatörü ≈ %30; İstanbul bunun üstünde. Yöntem: 1,249/0,96. Resmî ifade değil.)
+- Dört soru: kim kazanıyor: kiracıyla ev alan; kim kaybediyor: ev satmak isteyen ve İstanbul kiracısı. Paradoks: etiket artıyor, değer düşüyor. Hesap: 1,195/0,919 ≈ 1,30 (hesap). Neden şimdi: bugün açıklandı.
+- Eleyen üç soru: (1) Google'da bulunur, hesap bağı yok → hayır; (2) birinin derdi mi: evet; (3) kime gönderirim: ev satmaya çalışan akrabaya. Büyük soru testi: "Konut fiyatları gerçekten düşüyor mu?" → 7 Aralık'ta "Ev fiyatları düşer mi? Kanarya çoktan düştü" işlendi (yapilanlar.md). Yeni gelişme yalnız yeni aylık veri, açı farkı küçük. Sonuç: taslak yok.
+- Uzun potansiyeli 2 (reel konut/kira serisi, 2000'lerden bugüne); havuza eklenmedi (bu hafta işlenmiş konuya çok yakın, uzun masa gerekirse yapilanlar.md'ye bakar).
+
+### 2. Tarım-ÜFE kasım (TÜİK, 16 Aralık)
+- Cumhuriyet sayfası açıldı (doğrulandı; https://www.cumhuriyet.com.tr/ekonomi/tuik-tarim-uretici-enflasyonunu-duyurdu-iste-fiyati-en-cok-artan-ve-dusen-urun-gruplari-2565384): aylık +%2,46, yıllık +%14,16, yılbaşından +%10,77, 12 aylık ortalama +%26,12. Ana gruplar aylık: tek yıllık bitkisel +%9,67, hayvansal +%1,96, çok yıllık bitkisel -%11,68. En yüksek yıllık: sebze-kavun-karpuz-kök ve yumru %75,41; en sert aylık düşüş: tropikal/subtropikal meyve -%24,85. Ekimde yıllık %9,69 (arama özeti, birden çok kaynak).
+- Kimsenin anlatmadığı: yıllık üretici fiyatı sabah limon örneğindeki makasla birlikte okunursa, üretici fiyatı artışı rafa aynen yansımıyor. (Aralık raf fiyat verisi bu çalışmada doğrulanmadı; Yeniçağ "tarlada 88, markette 333" yalnız arama özeti, kullanılmadı.)
+- Bağlam (arama özeti): Nazilli zeytinyağı kg 130 TL, maliyet 300 TL (13 Aralık, süren hikâye).
+- Taslak yok: büyük soru 1.
+
+### 3. Made in EU – GÜNCELLEME
+- Bigpara sayfası açıldı: COREPER I 9 Aralık'ta uzlaşamadı, 16 Aralık'a ertelendi; nihai kararın 2027'ye sarkması bekleniyor. Akşam taramasında birden çok başlık (haberler.com, sondakika, kisadalga) görüşmenin "yarına ertelendi" olduğunu yazıyor (arama özeti, saat 16:30 TSİ'den söz eden haber var; tek tek açılmadı). Taslakta Türkiye kapsam dışı; batarya dışı parça yerlilik eşiği %70 → %75 gündemde. ACEA/BCG: 14 ortak kapsanırsa araçların %59'u şartı karşılıyor, Türkiye ve Fas dışarıda kalınca %32 (bigpara).
+- Bugünkü uzun taslak (bot_20261216_made_in_eu_uzun) bu konuyu zaten kapsıyor; ek taslak yok.
+
+### 4. Piyasa kapanışı
+- BIST 100 10.707,79, -%1,73 (-188,77 puan), hacim 77,3 milyar TL; hizmetler -%2,51, sanayi -%1,11, bankacılık -%1,09 (ekoturk, tek kaynak; Yahoo 10.722,39 17:41 TSİ). Önceki kapanış 10.896,56. Seans içi 10.944,43 → 10.816,96 (arama özeti). 15 Aralık'ta bankacılık endeksi son bir yılın en düşük kapanışı (arama özeti).
+- Dolar/TL 51,28 (Yahoo), ons 3.656,6 (dünkü 3.738,1), Brent 83,83 (Yahoo; Brent 15 Aralık 83,17 ile 6 Ağustos'tan beri en düşük kapanış).
+- Gram altın hesap ≈ 6.028 (Mynet kapanış 6.012,16, arama özeti).
+- ABD Aralık bileşik PMI 51,3 (-2,4 puan, Mart'tan beri en düşük; Bloomberg HT özeti); Williams: enflasyonun 2029'a kadar %2'ye inmesini beklemiyor (arama özeti).
+
+## Diğer gün içi başlıklar (aday değil)
+- KAP: ODAŞ, Beşiktaş (1,33 milyar TL zarar), Çan2 Termik, Zedur temettü dağıtmama; Kuvva Gıda %1.349,65 bedelsiz SPK onayı (arama özeti).
+- TCMB konut fiyat endeksi dışında yurt içi veri yok; TÜİK konut satışları 17 Aralık, PPK özeti 17 Aralık (saat doğrulanmadı), ECB/BoE kararı 17 Aralık (tek kaynak).
+- Nvidia/Tesla haberleri (soruşturma, SpaceX görüşmesi) kaynaklar çelişkili; kullanılmadı.
+- X trendleri (14:48 UTC): #PPFlerSPKyaSesleniyor, #FondaHortumBugdaydaHortum, #KademeninBütçesiNerede, Made in EU, ANAPARA, PARA PİYASASI FONU, Denetimli Ehliyet Affı, Türk Malları Haftası. Fon hikâyesi sürüyor; resmî yeni ödeme açıklaması bulunamadı. Ehliyet affı teklifi 2/4058 komisyonda bekliyor (arama özeti); TBMM bütçe 7-20 Aralık.
+
+## Taslak
+Öğleden sonra taslağı yok: en yüksek yeni aday 11/15 (konut/kira) ve büyük soru zaten 7 Aralık'ta işlenmiş; 12 eşiği ve §2.0 geçilmedi.
 
 ## Rakip radarı
-- YouTube: yt_rakip.py 21 kanalın çoğunda 503; çalışanlar: Selçuk Geçer "ihale mafyası" 118 B (8,4x, siyasi), "Al sana asgari ücret" 45 B (3,2x); Barış Soydan 0,98x (Doğan Holding şoku, F-35 fiyatlaması).
-- IG (rakipler.md): caglasekerc elektrik sınırı 302 B; dantetahaurper 64 B (4,2x); tahirelkocaaaa Egea 49 B (1,7x). Dalga yok. Boş açı: kWh tavanı, elektrikle ısınan hane; Egea'nın yan sanayisi.
+yt_rakip.py (12 saat): Selçuk Geçer "30 yıl öncesine geri dönebiliriz" 8.165 izlenme (0,57x), Emrah Lafçı piyasa videosu 3.961 (0,16x). Öne çıkan yok; Telegram'a rakip bölümü yazılmadı.
 
-## Haftalık karışım
-Son 7 gün (secimler.csv): sektör 2 (biri uzun), gündem 2, kişi 1. Eksik: cüzdan, korku, isim, dünya aynası.
+## Bu akşam / yarın
+Bu akşam saatli karar yok. Yarın 17 Aralık: TCMB PPK toplantı özeti, TÜİK konut satışları (kasım), ECB ve BoE faiz kararları.
 
-## Takvim ve açıklanınca bakılacaklar
-- 16 Aralık: AB daimi temsilciler Made in EU; TBMM 2027 bütçe; TÜİK kasım tarım ÜFE.
-- 17 Aralık: PPK özeti. 31 Aralık: asgari ücret. 1 Ocak: elektrik sınırı, yeniden değerleme %27,83. 4 Ocak: aralık enflasyonu (emekli zammı %9,49 + aralık).
-- Asgari ücret açıklanınca: net/brüt, işveren maliyeti, 28.075,50 net karşılaştırması.
+## Kanal taslakları
+Ayrı dosya: gundem/2026/12/2026-12-16-kanal-aksam.md. Gönderildi.
 
-## Uzun potansiyeli
-Egea/Bursa 3, Made in EU 3, hazır giyim 2, bono 2; ÖTV 1.
+## Yarın sabah için
+1. Akaryakıt ÖTV'si indirimi yuttu (sabah seçimi): pompa fiyatı değişmedi; 1 Ocak planıyla çelişki hâlâ açık.
+2. Made in EU görüşmesi ertelendi: Türk otomotivi kapsam dışı kalırsa Egea sonrası Bursa ve Ford Otosan kararı.
+3. Konut fiyatı reel -%8,1 ama İstanbul kirası %33,5: yeni açı ancak "kim ödüyor" hesabıyla.
