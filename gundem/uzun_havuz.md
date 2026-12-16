@@ -18,4 +18,4 @@ Sabah rutini ekler (uzun potansiyeli 2-3), uzun masa (Pzt/Çar/Cum 11:00) seçer
 2026-12-15 | Tekstil ve hazır giyimde kâr neden bitti? | gündem açıklama | 382 bin istihdam kaybı, kâr marjı %0,8, kapanan işyerleri | TGSD raporu, TİM | açık
 2026-12-15 | Uşak Seramik: konkordato ve %50 küçülme | ne oldu | 9 ayda 2,24 milyar TL zarar | KAP, Uşak Seramik açıklamaları | açık
 2026-12-16 | Egea gidince Bursa'ya ne kalıyor? | ne oldu | fabrika, 171 tedarikçi, yeni modeller; Tahir Elkoca IG 49 B | Tofaş KAP, Karar, Bursa basını | açık
-2026-12-16 | Made in EU: Türk otomotivi dışarıda mı? | gündem açıklama | ihracatın %73,6'sı AB'ye; Togg, Ford Otosan | AB Parlamentosu, Karar, Ticaret Bakanlığı | açık
+2026-12-16 | Made in EU: Türk otomotivi dışarıda mı? | gündem açıklama | ihracatın %73,6'sı AB'ye; Togg, Ford Otosan | AB Parlamentosu, Karar, Ticaret Bakanlığı | yapıldı 2026-12-16 (bot_20261216_made_in_eu_uzun)

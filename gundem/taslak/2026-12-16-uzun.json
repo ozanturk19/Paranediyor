@@ -1,0 +1,611 @@
+{
+ "id": "bot_20261216_made_in_eu_uzun",
+ "tur": "uzun",
+ "baslik": "Avrupa 'Avrupalı araba' listesini yazdı, Türk arabası yok: otuz yıllık Gümrük Birliği'ne rağmen",
+ "tab": "Bot uzun: Made in EU otomotiv",
+ "tez": "Avrupa gümrüğü açık tutuyor ama devlet desteği ve ihale kapısını Avrupa'da üretilene ayırıyor; Türk otomotivi (38,6 milyar dolar ihracat) bu masanın dışında kalırsa fabrikalar Romanya gibi yerlere kayabilir.",
+ "kanca": "Avrupa'da bir Transit alana devlet destek verecek. Ama o Transit Kocaeli'de üretildiyse, bu destek gelmeyebilir.",
+ "lead_etiket": "UZUN MASA TASLAĞI",
+ "lead": "EŞİĞİ GEÇMEDİ (kör puan 2 tur: tur 1 = 6,5/10, tur 2 = 4/10; her turdan sonra öneriler uygulandı, son hâli yeniden puanlanmadı). Tür: gündem açıklama. Tahmini ~6 dk (~800 kelime). Puanlayıcının kapatma noktaları: (1) ülke listesi/yüzde 75 kuralı bölümü, (2) rakam yoğun hesap bölümü, (3) tarih/aktör sayan 'bugün ne durumda' bölümü; ilk ikisi sadeleştirildi, üçüncü kısaltıldı. Zayıf noktalar: 'cebime ne' bağı hâlâ dolaylı; 'Almanya'da Transit' sahnesi Ford'un uyarısına dayanıyor (Transit'in bazı alım desteklerini kaybedebileceği), ülke adı verilmedi. Hesap (benim): 28,4 mr $ / 11 ay = ayda yaklaşık 2,6 mr $. 'Hafif ticari araç' bu dosyada yalnız ticari araç olarak geçiyor. 16 Aralık'ta daimi temsilciler toplantısı 17 Aralık'a ertelendi (doviz.com); yayın günü 'bugün ne durumda' bölümü güncellenmeli. Önerilen arşiv görüntüleri: Avrupa Parlamentosu komite oylaması, Ford Otosan Gölcük/Kocaeli ve Craiova fabrikası, Togg Gemlik hattı, limanda araç yükleme (Bursa/Kocaeli), Bolat ve Brüksel görüşmesi. Kapak fikri: Transit + AB bayrağı rozeti üzerine kırmızı çarpı, 'AVRUPALI DEĞİL?'. Kısa türev kanca: A (sahne, Transit) kör puanlanmadı; B (paradoks) kör puan 8/10; alternatif Y (soru) 7/10.",
+ "loop": {},
+ "bolum_basliklari": {
+  "acilis": "Açılış",
+  "b1": "Avrupa neyi oyladı?",
+  "bh": "Asıl hedef kim?",
+  "b2": "Kapı kapanıyor mu?",
+  "b3": "Hesap: ne kadar para var?",
+  "b4": "Ford'un Romanya kartı",
+  "b5": "Bu hikâyenin geçmişi",
+  "b6": "Bugün ne durumda?",
+  "b7": "Benim görüşüm"
+ },
+ "bolum_kaynaklari": {
+  "b1": [
+   "AA 14 Aralık 2026 (AP komiteleri oylaması)",
+   "Turkish Minute 15 Aralık 2026"
+  ],
+  "b3": [
+   "Karar (otomotiv ihracatı 38,59 mr $, AB 28,4 mr $, %73,6)",
+   "Ticaret Gazetesi / OSD 14 Aralık (üretim, ihracat, kapasite %62, TİM %17)",
+   "OSD sürdürülebilirlik raporu (60 bin / 550 bin)"
+  ],
+  "b4": [
+   "Karar (Ford Otosan Romanya, 35 tedarikçi, Togg, Karsan, TEMSA)",
+   "Turkish Minute (Ford Transit uyarısı)"
+  ],
+  "b5": [
+   "İKV (1 Ocak 1996)",
+   "Daily Sabah (Bolat, Gümrük Birliği)",
+   "10haber/Altaylı (2025 ihracat 41,5 mr $, AB %72,5)"
+  ],
+  "b6": [
+   "Döviz.com 16 Aralık (17 Aralık'a erteleme)",
+   "AA (sonraki adımlar)"
+  ]
+ },
+ "ek_kaynaklar": [
+  {
+   "metin": "AA: AP komiteleri Made in EU düzenlemesini oyladı",
+   "url": "https://www.aa.com.tr/tr/ekonomi/ap-komiteleri-made-in-eu-duzenlemesini-oyladi/4158843"
+  },
+  {
+   "metin": "Turkish Minute: EU lawmakers leave Turkey out of Made in Europe auto incentives",
+   "url": "https://www.turkishminute.com/2026/12/15/eu-lawmakers-leave-turkey-out-of-proposed-made-in-europe-auto-incentives/"
+  },
+  {
+   "metin": "Karar: Gümrük Birliği de yetmedi",
+   "url": "https://www.karar.com/ekonomi-haberleri/gumruk-birligi-de-yetmedi-abden-turk-otomotiv-sanayisini-sarsacak-2090498"
+  },
+  {
+   "metin": "Daily Sabah: Türkiye to keep pressing for automakers' inclusion",
+   "url": "https://www.dailysabah.com/business/economy/turkiye-to-keep-pressing-for-automakers-inclusion-in-eu-industrial-law"
+  },
+  {
+   "metin": "Ticaret Gazetesi: OSD ocak-kasım 2026 verileri",
+   "url": "https://ticaretgazetesi.com.tr/2026/12/14/otomotiv-sanayii-dernegi-2026nin-ilk-11-aylik-verilerini-acikladi/"
+  },
+  {
+   "metin": "Döviz.com: Avrupa Konseyi Made in EU görüşmelerini erteledi",
+   "url": "https://haber.doviz.com/gundem-haberleri/avrupa-konseyi-made-in-eu-gorusmelerini-erteledi/969466"
+  },
+  {
+   "metin": "10haber: Altaylı, Türkiye'ye esas tehdit Made in Europe",
+   "url": "https://10haber.net/siyaset/fatih-altayli-yazdi-turkiyeye-esas-tehdit-made-in-europe-762513/"
+  }
+ ],
+ "almadiklarim": [
+  "Ford Otosan genel müdürünün 'maliyet ve süre' sözleri (yalnız arama özeti)",
+  "Togg'un teşvik dışında kalacağı (Karar: 'kalabilir'; resmi kaynak yok)",
+  "Ford Otosan 19 bin çalışan rakamı (tek kaynak)",
+  "Türkiye'nin 1996'daki otomotiv ihracatı (karşılaştırma verisi bulunamadı)",
+  "Çin'in ucuz elektrikli araç rekabeti nedeniyle yasa yapıldığı (yalnız Pekin'in 'sistematik ayrımcılık' tepkisi doğrulandı)",
+  "Toplantı tarihi: ekonomim sayfası açılamadı; erteleme yalnız doviz.com'dan"
+ ],
+ "satirlar": [
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Avrupa'da bir Transit alana devlet destek verecek."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Ama o Transit Kocaeli'de üretildiyse, bu destek gelmeyebilir."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "14 Aralık'ta üç Avrupa Parlamentosu komitesi bunu yüz altıya elli dört oyla yoluna koydu."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Türkiye'de üretilen arabalar bu sayılanların dışında kaldı."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Oysa 1996'dan beri Gümrük Birliği'ndeyiz."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Peki otuz yıl sonra neden hâlâ Avrupalı sayılmıyoruz?"
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Cevap, bazı fabrikaların Türkiye'de kalıp kalmayacağıyla ilgili."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Çünkü otomotiv, ihracatımızın en büyük kalemlerinden biri."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Önce neyin oylandığını sade anlatayım."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Avrupa Birliği'nin Sanayi Hızlandırma Yasası diye bir tasarısı var. Kısaca: Avrupa'da üretene öncelik."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Amacı, Avrupa'da fabrika kuran şirketi korumak."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Devlet destek verirken ya da kamu ihalesi açarken Avrupa'da üretilene öncelik verecek."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Arabada kural şu: bataryayı saymazsak, parçaların dörtte üçü belirlenen ülkelerden gelmek zorunda."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Bu ülkeler Avrupa Birliği, komşuları, İngiltere, Norveç ve İsviçre."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Bir de Japonya ile Güney Kore'nin parçaları sayılacak."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Türkiye ve Fas ise otomotivde bu listeye girmedi."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Buna yerli içerik şartı deniyor. Yerli, burada Avrupa demek."
+  },
+  {
+   "bolum": "bh",
+   "mod": "dış ses",
+   "metin": "Peki Avrupa bunu neden yapıyor?"
+  },
+  {
+   "bolum": "bh",
+   "mod": "dış ses",
+   "metin": "Tasarıyı hazırlayanlardan biri, kamu parasının Avrupa sanayisini kurmak için harcanması gerektiğini söyledi."
+  },
+  {
+   "bolum": "bh",
+   "mod": "dış ses",
+   "metin": "Ama tartışmanın asıl hedef Türkiye değil, Çin."
+  },
+  {
+   "bolum": "bh",
+   "mod": "dış ses",
+   "metin": "Pekin, planı bu yılın nisanında \"sistematik ayrımcılık\" diye niteledi ve karşılık vereceğini açıkladı."
+  },
+  {
+   "bolum": "bh",
+   "mod": "dış ses",
+   "metin": "Yani kural esas olarak Çin'e atılmış bir taş. Ama taş bize de çarpıyor."
+  },
+  {
+   "bolum": "bh",
+   "mod": "dış ses",
+   "metin": "Madalyonun öbür yüzü de var. Destek alan şirket, beş yıl boyunca üretimini Avrupa dışındaki ülkelere taşıyamayacak."
+  },
+  {
+   "bolum": "bh",
+   "mod": "dış ses",
+   "metin": "Taşırsa desteği geri ödeyecek."
+  },
+  {
+   "bolum": "bh",
+   "mod": "dış ses",
+   "metin": "Yani Avrupa, \"Avrupa'da kal\" diyor. Hem de parayla."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Şimdi biri diyecek ki: \"Demek Avrupa kapıyı kapattı, arabalarımız gümrükte bekleyecek.\""
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Hayır. Gümrük Birliği duruyor."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Türkiye'de üretilen araba Avrupa'ya yine vergisiz girecek."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Değişen şey, Avrupa devletlerinin cüzdanı."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Mesela bir devlet elektrikli araç alana destek verecek. O para yalnızca \"Avrupalı\" sayılan arabaya gidebilir."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Yani Türk arabası yine satılır. Ama rakibi destek alır, o almaz."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Kapı kapanmıyor. Masa bir yana eğiliyor."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Şimdi hesaba bakalım."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Otomotiv ihracatımız bu yılın ilk on bir ayında 38,6 milyar dolara ulaştı."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Bunun yüzde 73,6'sı, yani 28,4 milyar doları Avrupa Birliği'ne gitti."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Bunu ben aya böldüm: Avrupa'ya ayda yaklaşık 2,6 milyar dolarlık araba ve parça gidiyor."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Otomotiv, toplam ihracatımızın yaklaşık yüzde 17'si. Yani her yüz dolarlık satışın 17'si bu iş."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Sanayi derneğinin hesabına göre fabrikalarda doğrudan 60 bin kişi çalışıyor."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Tedarik, satış ve lojistikle birlikte bu sayı 550 binin üstüne çıkıyor."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Şimdi işin zayıf tarafına bakalım."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Otomobil ihracatı yüzde 26 azaldı. Ticari araç ihracatı ise yüzde 9 arttı."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Yani yükü artık Transit gibi ticari araçlar taşıyor. Risk de tam orada."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Üstüne fabrikalar kapasitelerinin yalnızca yüzde 62'sini kullanıyor. Yüzde 38'i boşta."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Boş hat varken yeni bir engel gelirse, ilk kapanan o hat olur."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "En net sinyal Ford'dan geldi."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Ford Otosan'ın genel müdürü 10 Aralık'ta bir şey söyledi."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Türkiye kapsam dışında kalırsa üretimin bir kısmını Romanya'ya kaydırmayı düşündüklerini söyledi."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Kasım'da da Ford'un Romanya yöneticisi, 35 Türk tedarikçiyi Romanya'da yatırıma çağırdı."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Yani konuşulan yalnız fabrika değil. Onun etrafındaki yan sanayi de."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Ford'un Kocaeli'de ürettiği elektrikli Transit'in bir modeli de bu kuralın dışında kalabilir."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Otobüs üreticileri de var. Karsan'a Romanya'dan elektrikli otobüs siparişi geldi, TEMSA ise Litvanya'ya teslimat yaptı."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Onlar da aynı kuraldan etkilenebilir."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Togg da aynı risk altında. Gemlik'te üretilen arabalar Almanya'da da satılıyor."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Bir de şu itiraz gelir: \"Bu Avrupa'nın iç işi, bana ne?\""
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Cevabım şu: üretim giderse maaş gider, vergi gider, tedarikçi de arkasından gider."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Bunların hepsi senin ve benim ödediğimiz paranın dönüp dolaştığı yer."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Bu hikâyenin bir geçmişi var."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Gümrük Birliği 1 Ocak 1996'da başladı."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Türkiye o gün Avrupa'dan gelen sanayi ürünlerindeki gümrük vergilerini kaldırdı."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Ticaret Bakanlığı bugün otomotivi bu birliğin en başarılı alanı sayıyor."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Geçen yıl otomotiv ihracatımız 41,5 milyar dolarla rekor kırdı."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Bunun yüzde 72,5'i Avrupa Birliği'ne gitti."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Yani bu bir yan gelir değil, ekonominin omurgası."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Avrupalı üreticiler de tek ses değil."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Avrupa otomobil üreticileri birliği, Türkiye gibi ülkelerde yatırım yapanların cezalandırılmasını istemiyor."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Peki 16 Aralık itibarıyla ne durumda?"
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Bu daha son söz değil. Parlamento yalnızca kendi tutumunu belirledi."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Şimdi üye ülkelerin hükümetleri kendi aralarında anlaşmaya çalışıyor. 9 Aralık'ta anlaşamadılar."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "16 Aralık için planlanan toplantı da 17 Aralık'a ertelendi."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Sonra Parlamento, üye ülkeler ve Komisyon oturup tek metin yazacak."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Türkiye'yle ilgili kısım o masada değişebilir."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Zaten Komisyonun mart ayındaki ilk taslağı Türkiye için daha yumuşaktı."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Ankara da boş durmuyor. Ticaret Bakanı Bolat Brüksel'e gitti ve otomotiv yöneticileriyle görüştü."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Cumhurbaşkanı da bu dışlamanın Avrupa'nın rekabet gücünü zayıflatacağını söyledi."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Benim görüşüm net."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Panik yok. Ama rehavet de yok."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Gümrük vergisi gelmiyor. Zarar, destek ve ihale kapısından gelebilir."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Asıl risk, şirketlerin tek tek \"Romanya daha güvenli\" demesi."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Çünkü fabrikalar tek kararla değil, böyle küçük kararlarla taşınır."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Türkiye'nin kozu belli: iki yakada da iç içe geçmiş bir tedarik zinciri."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Avrupalı üreticiler bunu biliyor."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Neden Avrupalı sayılmıyoruz? Asıl cevap burada."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Gümrük Birliği gümrüğü çözdü. Ama kimin destek alacağını çözmedi."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "O kararı Brüksel veriyor, biz de o masada oy sahibi değiliz."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Bence çözüm, şirketlerin tek tek kapı çalması değil. Sektör tek ağızdan konuşmalı."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Ford \"Romanya\" dediğinde, öbürleri de \"biz de\" demeden önce."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Otuz yıldır mallarımız Avrupa'ya vergisiz giriyor."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Ama Avrupa'nın parası hâlâ bizim fabrikamıza girmiyor."
+  }
+ ],
+ "reels_turevi": [
+  {
+   "bolum": "kanca",
+   "metin": "Avrupa'da bir Transit alana devlet destek verecek."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Ama o Transit Kocaeli'de üretildiyse, bu destek gelmeyebilir."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Avrupa Parlamentosu komiteleri bunu yüz altıya elli dört oyla yoluna koydu."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Kural şu: Avrupa'da devlet destek verirken Avrupa'da üretilene öncelik verecek."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Arabada parçaların dörtte üçü listedeki ülkelerden gelmek zorunda."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Listede Avrupa Birliği var, İngiltere var, Japonya ile Güney Kore bile var. Türkiye yok."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Şimdi biri diyecek ki: \"Demek arabalarımız gümrükte bekleyecek.\""
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Hayır. Gümrük Birliği duruyor. Araba Avrupa'ya yine vergisiz girecek."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Değişen şey, Avrupa devletlerinin cüzdanı. Rakip destek alır, biz almayız."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Kapı kapanmıyor. Masa bir yana eğiliyor."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Hesap şu: otomotiv ihracatımız on bir ayda 38,6 milyar dolar."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Bunun 28,4 milyar doları Avrupa'ya gitti."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Bunu ben aya böldüm: ayda yaklaşık 2,6 milyar dolar. Otomotiv, toplam ihracatımızın yaklaşık yüzde 17'si."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Ford Otosan da Türkiye kapsam dışında kalırsa üretimin bir kısmını Romanya'ya kaydırmayı düşündüklerini söyledi."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Fabrika giderse maaş gider, vergi gider, tedarikçi de arkasından gider."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Bu oy da son söz değil. Türkiye'yle ilgili kısım pazarlıkta değişebilir."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Benim görüşüm net. Panik yok, ama rehavet de yok."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Gümrük Birliği gümrüğü çözdü. Ama kimin destek alacağını çözmedi."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "O kararı Brüksel veriyor, biz de o masada oy sahibi değiliz."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Gümrükte Avrupalıyız. Destek masasında henüz değiliz."
+  }
+ ],
+ "kanca_b": [
+  "Türkiye'de üretilen araba Avrupa'ya vergisiz giriyor. Ama Avrupa'da 'Avrupalı' sayılmıyor. Neden?"
+ ]
+}
