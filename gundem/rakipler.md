@@ -1,26 +1,24 @@
-# Rakipler: 2026-12-14 (IG, son 72 saat)
+# Rakipler: 2026-12-16 (IG, son 72 saat)
 
-27 Reels, 8 hesap, tarama hatası yok. Rakamlar tarama anındaki değerlerdir.
-Veri uyarısı: Instagram bugün 27 videonun 19'unda izlenmeyi 0 döndürdü. Bunlarda 13 Aralık taramasındaki izlenme kullanıldı (yıldızlı satırlar). Hesap medyanları da eksik veriden etkilenmiş olabilir; "kat" sütunu yaklaşık okunmalı.
+15 Reels, 8 hesap tarandı, tarama hatası yok; abdulkadrgenc pencerede kayıt vermedi. Rakamlar tarama anındaki değerlerdir.
 Rakip videolardaki iddialar doğrulanmadı.
 
 ## TUTANLAR
 
 hesap | izlenme | medyanın X katı | kanca | neden tuttu | link
 --- | --- | --- | --- | --- | ---
-abdulkadrgenc | 2,66 milyon | 17,8 | Fabrikalar kapanırken her köşede kafe açılması | gündem + para sorusu (herkesin gördüğü çelişki); 2.000 yorum | https://www.instagram.com/reel/Dg3CoH9IFcT/
-yerinde.tarih | 1,06 milyon | 1,6 | Erkek aksesuarı olan jartiyerin kadına geçişi | kanca (ters köşe tarih sorusu) | https://www.instagram.com/reel/Dg1w4kAoFey/
-meldayucelkocaalp | 747 bin* | 4,9 | Mavi'nin 3. çeyrek kârı neden sert düştü (açıklama metninden) | isim (bilinen marka) + gündem; 2.140 yorum | https://www.instagram.com/reel/Dg3PHnGOKKV/
-dantetahaurper | 238 bin* | 1,8 | Dalga geçilen "ölü internet" teorisinin gerçek olması | kanca (komplo sanılan şey doğrulandı) + güncel veri | https://www.instagram.com/reel/Dg0Krf4A5Y0/
+caglasekerc | 302 bin | 0,84 (300 bin üstü) | Kasa benzetmesiyle açılıyor: bu senin elektrik faturan (1 kWh fazlası tarifeyi değiştiriyor) | para sorusu + gündem (2027 elektrik sınırı); 291 yorum, 2.829 beğeni | https://www.instagram.com/reel/Dg5W-yPI3PG/
+dantetahaurper | 64 bin | 4,2 | Kalabalık indirime, satıcı reklama koştu; ikisi de bilmeden (transkript yok, açıklamadan) | kanca (iki tarafı da ters köşeye alan reklam/indirim sorusu); ücretli tanıtım, yorum çok az (8) | https://www.instagram.com/reel/Dg-UCnCP1hu/
+tahirelkocaaaa | 49 bin | 1,7 | Bir devir bitti: Fiat Egea'nın üretimi durdu | isim (herkesin bildiği araba) + veda duygusu | https://www.instagram.com/reel/Dg4ZhyBISjK/
 
 ## DALGA
 
-Net bir dalga yok. Tek zayıf kesişim: hazır giyim ve sanayide sıkışma (abdulkadrgenc fabrika-kafe videosunda giyim markalarını anıyor; meldayucelkocaalp Mavi'nin kârını işliyor).
+Dalga yok: aynı konuyu işleyen iki hesap çıkmadı.
 
 ## BOŞ AÇI
 
-Kafe anlatısı "açmak kolay, para hemen geliyor" tarafında kalıyor; kira ve maaş ödendikten sonra kafe sahibine ne kaldığı ve kaç kafenin kapandığı hesaplanmıyor.
+Elektrik sınırında kimse aynı kWh tavanının elektrikle ısınan ya da kalabalık haneyi nasıl vurduğunu sormuyor (istisna olup olmadığı önce EPDK kararından doğrulanmalı).
 
 ## UZUN ADAYI
 
-"Fabrika yerine kafe açan ekonomi": sanayiden hizmete kayış, vadeli satış ile peşin tahsilat farkı, küçük lüks harcaması ve Yunanistan örneği tek hikâyede birleşir. Gerekçe: medyanın çok üstünde ilgi (iki gündür artıyor) ve kısa videoda yalnız yüzeyinden geçilen bir zincir. Videodaki rakamlar (günlük kapanan fabrika sayısı, Yunanistan'a verilen borç) kullanılmadan önce birincil kaynaktan doğrulanmalı.
+"Egea gidince Bursa'ya ne kalıyor?": bilinen bir arabanın vedasından fabrika, yan sanayi, istihdam ve otomobil dış açığına uzanan tek hikâye. Kısa videoda dış açık anlatıldı, fabrikanın ve tedarikçilerin akıbeti anlatılmadı. Üretim durdurma, yeni modellerin Fas'ta üretileceği ve videodaki adet/açık rakamları birincil kaynaktan doğrulanmalı.
