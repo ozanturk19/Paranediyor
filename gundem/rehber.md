@@ -14,6 +14,7 @@ Hedef: gerçekten izlenen ve izleten içerik. Her konuyu beş koltuktan değerle
 Kapsam (Ozan, 13 Ara): "Para varsa orada ben de varım." Geniş kitleye hitap eden kanal olacağız. Paraya dokunan her konu işlenir. Sektör derdi bir mercektir, kanalın yönü değil. Kalıba takılma.
 
 ## 1. Veri ne diyor (değiştirme; yeni dersler `gundem/dersler.md`'de)
+- **16 Ara 2026 düzeltmesi (Ozan: "konular aşırı gündelik haber"):** Aşağıdaki "son 3 günün haberi" bulgusu, sürecin haberini (toplantı yapıldı, karar çıktı, indirim gitti) değil, bir haberin açtığı BÜYÜK SORUYU anlatan videolardan geliyor. 75 günlük IG verisinde en çok izlenenler: "Devalüasyon olacak mı?" 1,12 Mn, Ağaoğlu 730 B, "Faiz ve kâr payı aynı şey mi?" 261 B (zamansız kavram sorusu!), "Neden 250 bin TL?" 80 B. Ozan'ın üretime aldığı konular: "Türkiye fakirleşiyor mu?", "Pırlanta neden değersizleşiyor?", "Gümüş uzun vadede alınır mı?", "BIST dünyanın en ucuz borsası mı?", "Doğan ailesi işten çıkmayı en iyi bilen aile mi?". Ortak noktası: herkesin merak ettiği geniş bir soru + veriyle net cevap. Bugünkü haber yalnız kapıdır.
 - Son 3 günün haberi kanal ortalamasının 1,5-1,9 katı izleniyor. Zamansız konular 0,2-0,9 kat, soyut kavram ve psikoloji konuları 0,2-0,5 kat. Tanıdık Türk marka, kişi ya da yer içeren başlık 1,1-1,7 kat.
 - Formül: tanıdık isim + bu haftanın haberi + cebe etkisi + "neden / ne olacak?" sorusu.
 - En iyilerimiz:
@@ -27,6 +28,14 @@ Kapsam (Ozan, 13 Ara): "Para varsa orada ben de varım." Geniş kitleye hitap ed
 - Takip getiren video izleyiciye işe yarar bir şey öğretir. Yalnız merak uyandıran video takip getirmez.
 - Kitle %90 erkek, 25-44 yaş. 1:45'ten uzun videolarda izleyici 17-25. saniyede çıkıyor.
 - Dünya konusu yalnız isimliyse ve Türkiye'ye köprü kuruluyorsa tutar ("Volkswagen krizi ucu bize nasıl dokunur?" rakipte 5,6 milyon izlendi). Soyut yabancı konu (Trump 340, Madoff 1,4 bin) tutmaz.
+
+## 2.0 Büyük soru testi (video adayı olmanın ön şartı; mercekten önce)
+Bir konu ancak şu üçünü geçerse VİDEO adayıdır; geçemeyen haber bültende ve yayın kanalında kalır, taslak olmaz:
+1. **Soru cümlesi:** Konu, haberin adı değil, izleyicinin kafasındaki geniş bir soru olarak yazılabiliyor mu? ("Asgari ücret masası toplandı" değil → "Zam kaç ay dayanır?"; "Akaryakıt indirimi ÖTV'ye gitti" değil → "Benzin neden hiç ucuzlamıyor?")
+2. **Bir ay sonra da izlenir mi?** Haber eskiyince video çöpe gidiyorsa konu değil, bülten maddesidir. Haber taze kanca olabilir ama cevap kalıcı olmalı.
+3. **"Bunu bilmiyordum" anı:** Cevapta, izleyicinin arkadaşına aktaracağı tek bir şaşırtıcı olgu ya da hesap var mı (uzun vadeli veri, tarih karşılaştırması, kimsenin yapmadığı hesap)?
+Süreç haberleri (toplantı yapılacak, kurul toplandı, taslak hazırlanıyor, ÖTV/zam oranı açıklandı) tek başına aday DEĞİLDİR.
+Örnek iyi konu kalıpları: "X fakirleşiyor mu?", "X neden değersizleşiyor?", "X uzun vadede alınır mı?", "X dünyanın en ucuzu mu?", "X ailesi/şirketi nasıl …?", "X olacak mı?" (devalüasyon), "X ile Y aynı şey mi?".
 
 ## 2. Yedi mercek (her çalışmada hepsinden bak)
 Her mercekten en az 1 aday çıkar. Toplam 8 aday olsun; 8. aday hangi mercekten olursa olsun, en güçlü kalan adaydır. Öğleden sonra rutini yalnız sabahtan sonra yeni çıkan ya da büyüyen konudan aday çıkarır.
@@ -48,18 +57,19 @@ Her mercekten en az 1 aday çıkar. Toplam 8 aday olsun; 8. aday hangi mercekten
 4. **Neden şimdi?** Bugün, bu hafta ya da yarın ne oluyor?
 Dört sorudan ikisi boşsa aday zayıftır; puanına yansıt.
 
-## 4. Puan (13 üzerinden; cömert olma, sıkıştırma da: iyi konu 10-12 alır)
+## 4. Puan (15 üzerinden; cömert olma, sıkıştırma da: iyi konu 10-12 alır)
 - **Tanıdık isim (0-3):**
   - 3: herkesin bildiği Türk marka, kişi, kurum, şehir ya da ürün (BİM, Aselsan, THY, Togg, SGK, emekli maaşı); herkesin ödediği kalemler (benzin, fatura, kira, ekmek); dolar, altın, borsa; herkesin bildiği yabancı isim (Apple, Tesla, Nvidia, Fed, petrol). Sektör maddesinde herkesin bildiği ürün de 3 alır (fındık, süt, zeytinyağı, beyaz eşya).
   - 2: tanınan ama herkesin bilmediği isim (Vestel, Tera, TSMC, bakır).
   - 1: kurum ya da sektör adı.
   - 0: soyut kavram ya da Türkiye'de bilinmeyen isim.
 - **Cebe etkisi (0-3):** 3 = milyonların maaşına, kirasına, birikimine doğrudan dokunuyor; 0 = hiç dokunmuyor.
-- **Tazelik (0-3):** 3 = son 24 saatte çıktı ya da hâlâ yazılıyor ya da bugün/yarın yürürlüğe giriyor; 2 = son 48 saat; 1 = bu hafta; 0 = zamansız.
+- **Tazelik (0-2):** 2 = bu hafta konuşulan bir haber konuya kapı açıyor; 1 = bu ay; 0 = kanca yok. (Tazelik yalnız kancadır; zamansız ama büyük soru 0 alsa da güçlü aday olabilir.)
+- **Büyük soru (0-3):** §2.0 testi. 3 = herkesin sorduğu geniş soru + kalıcı cevap + "bunu bilmiyordum" anı; 2 = ikisi var; 1 = yalnız haber; 0 = süreç haberi.
 - **Açıklama boşluğu (0-2):** Haberler yalnız rakam veriyor, "neden / ne olacak" cevabı yok.
 - **Bizim açımız (0-2):** Doğrulanmış, kimsenin anlatmadığı bir taraf var mı (kim kazanıyor, en son ne zaman böyle oldu, gizli rakam, şaşırtıcı bağlantı)?
 
-Ölçek: 10 ve üstü güçlü; 8-9 açısı güçlenirse aday; 7 ve altı zayıf.
+Ölçek: 12 ve üstü güçlü; 10-11 açısı güçlenirse aday; 9 ve altı zayıf. Büyük soru puanı 0-1 olan aday toplamı ne olursa olsun video adayı olmaz.
 Örnekler: taksi plakası 3+3+2+2+2=12 (189 bin); "bütün hisseler neden düşüyor" 2+3+3+2+1=11 (91 bin); TMSF "4 kapı" 1+2+2+1+1=7 (856).
 Eşitlikte sıra: bugün/yarın yürürlüğe giren, sonra rakiplerin işlemediği, sonra cebe etkisi yüksek olan.
 
@@ -68,8 +78,8 @@ Eşitlikte sıra: bugün/yarın yürürlüğe giren, sonra rakiplerin işlemedi�
 2. "Bu bilgi mi, birinin derdi mi?" Ansiklopedik bilgi elenir. Bir insanın parası, işi ya da kaygısı olmalı.
 3. "Bunu kime gönderirim?" Somut bir kişi yazılabilmeli: "fındık üreticisi amcama", "kredi kartı borcu olan arkadaşıma". Yazılamıyorsa paylaşılmaz.
 
-## 6. Haftalık karışım (ana hesapta günde 1 video, haftada 7)
-Hedef: 2 gündem, 1 sektör, 1 cüzdan, 1 korku + net cevap, 1 isim/olay, 1 deneme (dünya aynası, ters bilinen ya da yeni bir biçim).
+## 6. Haftalık karışım (16 Ara: ana hesapta haftada 4 video: Per, Cmt, Pzr, Pzt)
+Hedef: haftada 4 güçlü konu; en az 2'si büyük soru/korku + net cevap, 1 isim/şirket hikâyesi, 1 sektör ya da cüzdan. Saf gündem haberi haftada en fazla 1 ve o da §2.0'dan geçmiş olmalı. Her gün taslak çıkması gerekmez; zayıf günde taslak yazılmaz.
 - Her çalışmada `gundem/secimler.csv` dosyasının son 7 gününü oku ve hangi merceğin eksik kaldığını yaz.
 - İki aday birbirine yakınsa (en fazla 1 puan fark) eksik merceği seç.
 - `gundem/dersler.md` bir merceğin son haftalarda açıkça daha iyi tuttuğunu söylüyorsa o mercek bir adım öne alınır. Ama karışım bozulmaz: aynı mercekten haftada en fazla 3.
@@ -92,6 +102,7 @@ Hedef: 2 gündem, 1 sektör, 1 cüzdan, 1 korku + net cevap, 1 isim/olay, 1 dene
   - Kanca vaat eder, metin o vaadi hesapla öder.
 
 ## 8. Metin çerçevesi
+Metin yazımında sabah.md ADIM 3 — METİN geçerlidir; §8, §9 ve §14 ile çelişirse o kazanır. §14 konu ve fikir ilhamıdır, iskelet değildir.
 Reels taslağının iskeleti ve dili. Rakip Abdülkadir Genç analizi alttaki ayrı bölümde; bu bölümle çelişirse bu bölüm kazanır.
 - **Tek fikir.** Hikâyeyi önce tek cümleyle yaz: "kim/ne → ne oldu → neden → sana ne". Bu cümleye bağlanmayan satır çıkar, doğru olsa bile.
 - **Bir hesap.** Metnin taşıyıcısı tek bir hesaptır; izleyici onu bir kez duyunca anlar.

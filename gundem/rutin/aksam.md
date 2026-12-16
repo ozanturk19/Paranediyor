@@ -41,7 +41,7 @@ Doğrulama rehber §11.
 
 ADIM 2 — ADAYLAR: Sabahtan sonra çıkan ya da büyüyen konulardan 2-5 aday (mercekler rehber §2; sektör radarından en az 1 aday ara). Her aday için dört soru, 13'lük puan, eleyen üç soru. Sabahki seçimi geçen (puanı daha yüksek ve eleyen soruların hepsinden geçen) bir aday var mı? Her adaya "uzun potansiyeli" 0-3 ver (rehber §15); 2-3 alanları gundem/uzun_havuz.md'ye ekle.
 
-ADIM 3 — TASLAK (YALNIZ ÇOK GÜÇLÜ YENİ KONUDA): Yeni bir aday 11/13 ve üstü aldıysa VE eleyen üç sorudan geçtiyse VE sabahki seçimden farklı bir konuysa: rehber §7 (3 açı, 5 kanca), §8 (metin çerçevesi) ve §9 (kör puanlama: kanca 7/10, metin 9/12 eşiği, en fazla 2 tur) uygulanır; taslak gundem/taslak/YYYY-MM-DD-oglen.json olarak yazılır. Bu şart yoksa taslak YAZMA; arşive "Öğleden sonra taslağı yok: [neden]" yaz.
+ADIM 3 — TASLAK (YALNIZ ÇOK GÜÇLÜ YENİ KONUDA): Yeni bir aday 12/15 ve üstü aldıysa VE büyük soru testinden (rehber §2.0) ve eleyen üç sorudan geçtiyse VE sabahki seçimden farklı bir konuysa: sabah.md ADIM 3 — METİN aynen uygulanır (teslim kapısı dahil); taslak gundem/taslak/YYYY-MM-DD-oglen.json olarak yazılır. Bu şart yoksa taslak YAZMA; arşive "Öğleden sonra taslağı yok: [neden]" yaz.
 
 ADIM 4 — TELEGRAM METNİ (EN FAZLA 1800 karakter, emojisiz, tablo/markdown/link yok). Tam olarak bu düzen:
 
