@@ -1,4 +1,5 @@
 # Süren hikâyeler
+(Güncelleme: 16 Aralık 2026 sabah: motorin ÖTV'si 12'den 16,0166 TL'ye, benzin 14,8277'den 16,2777 TL'ye çıktı (Resmi Gazete 12131); beklenen 4,82 ve 1,74 TL indirim pompaya yansımayacak, Bakanlık fiyatın değişmeyeceğini söylüyor; asgari ücret ikinci toplantıdan rakam çıkmadı.)
 (Güncelleme: 15 Aralık 2026 akşam: Türk Finansman 470 milyon TL bonoyu ödeyemedi (Bulls sonrası bono zinciri); motorin/benzin indirim beklentisi büyüdü, resmî değil; fon etiketleri X'te sürüyor, resmî ödeme açıklaması yok.)
 (Güncelleme: 15 Aralık 2026 sabah: fon etiketleri X gündeminde (#PortfoyGuncelDegilTamAnaPara ~16 bin), yeni resmî ödeme açıklaması bulunamadı; motorin indirimi beklentisi resmî değil.)
 (Güncelleme: 14 Aralık 2026 18:20 TSİ; akşam: fon etiketleri gün boyu X gündeminde, SPK'dan yeni açıklama yok; sabah: fon ödemelerinde Kartal sonrası yeni ödeme yok, motorinde salı gecesi indirim beklentisi resmî değil)

@@ -1,0 +1,92 @@
+{
+ "id": "bot_20261216_akaryakit_otv",
+ "baslik": "Beklenen akaryakıt indirimi ÖTV artışına gitti",
+ "tab": "Bot: akaryakıt ÖTV",
+ "tez": "Gece yarısı ÖTV artırıldı; motorinde beklenen 4,82 TL indirim tam o kadar vergiye gitti, pompa fiyatı değişmiyor.",
+ "kanca": "Bu sabah motorinde beklediğin indirim gelmedi. Devlet o parayı gece yarısı aldı.",
+ "lead_etiket": "BÜLTEN BOTU TASLAĞI",
+ "lead": "Mercek: gündem + cüzdan. Kanca türü: korku/kayıp (kör puan 9/10). Metin kör puanı 9/12 (tur 1; düzeltmeler sonrası yeniden puanlanmadı). Zayıf noktalar: 50 litre x 4,82 = 241 TL benim hesabım; 'ağustosta sıfırlanmıştı' satırı arşiv kaynaklı (yenisafak), çekimden önce kontrol et; 'petrol ucuzlamış' ifadesi haberlerdeki 'uluslararası fiyat düşüşü' yorumuna dayanıyor; ÖTV eski tutarı benzinde 14,8277 (arşiv), motorinde 12 (Cumhuriyet). Çekimden önce pompa fiyatını kontrol et. KANCA B: 'Gece yarısı Resmi Gazete'de tek bir sayı değişti ve motorindeki 4 lira 82 kuruşluk indirim yok oldu.' (rakam şoku, kör puan yok, kanca 1 benzeri 8/10)",
+ "loop": {},
+ "bolum_basliklari": [],
+ "bolum_kaynaklari": {},
+ "ek_kaynaklar": [
+  {
+   "metin": "Cumhuriyet: Akaryakıtta ÖTV artırıldı",
+   "url": "https://www.cumhuriyet.com.tr/ekonomi/resmi-gazete-de-yayimlandi-akaryakitta-otv-artirildi-2565309"
+  },
+  {
+   "metin": "GZT: ÖTV tutarları değişti",
+   "url": "https://www.gzt.com/ekonomi/resmi-gazetede-yayimlandi-motorin-ve-benzinin-otv-tutarlari-degisti-benzin-motorin-indirim-var-mi-4289857"
+  }
+ ],
+ "satirlar": [
+  {
+   "bolum": "kanca",
+   "metin": "Bu sabah motorinde beklediğin indirim gelmedi."
+  },
+  {
+   "bolum": "kanca",
+   "metin": "Devlet o parayı gece yarısı aldı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Salı akşamından beri herkes indirim bekliyordu."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Beklenen indirim şuydu: motorinde 4 lira 82 kuruş, benzinde 1 lira 74 kuruş."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Gece Resmi Gazete'de bir karar yayımlandı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "ÖTV, benzinin ve motorinin içindeki devlet vergisi."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Motorinin ÖTV'si 12 liradan 16 liraya çıktı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Benzinin ÖTV'si de arttı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Üstüne KDV de eklenince, artış tam beklenen indirim kadar oldu."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Yani petrol ucuzlamış, ama tabelaya yansımıyor."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Hazine ve Maliye Bakanlığı da şunu söylüyor: düzenleme, pompa fiyatı değişmesin diye yapıldı."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Teknik olarak bu bir zam değil."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Ama indirim bekleyen sürücü için sonuç aynı."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Motorinin ÖTV'si ağustosta sıfırlanmıştı, adım adım geri getiriliyordu."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Bu sefer artış, indirimin tam üstüne oturdu."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Benim hesabım, açıklanmış rakam değil: 50 litrelik motorin deposunda bu fark 241 lira. Benzinde de aynı mantık işliyor."
+  },
+  {
+   "bolum": "final",
+   "metin": "Beklediğin 4 lira 82 kuruş nereye gitti? ÖTV'ye."
+  }
+ ]
+}
