@@ -207,7 +207,7 @@ PARA NE DİYOR? – [Tarih] GÜNDEM
 ━━━━━━━━━━━━━━━━━━━━
 
 BUGÜNÜN SEÇİMİ
-[Başlık] ([puan]/13, [mercek])
+[Başlık] ([puan]/15, [mercek])
 Kanca: [kazanan kanca] (kör puan [x]/10)
 Neden bu: 1 cümle (neden şimdi + kime gönderilir).
 Taslak: arşivde, metin puanı [y]/12.
@@ -215,7 +215,7 @@ Taslak: arşivde, metin puanı [y]/12.
 
 ÖBÜR ADAYLAR
 
-• [Başlık] ([puan]/13, [mercek]): 1 cümle, kimsenin anlatmadığı taraf.
+• [Başlık] ([puan]/15, [mercek]): 1 cümle, kimsenin anlatmadığı taraf.
 (en fazla 5; puana göre; en az biri sektör derdi, en az biri dünya aynası olsun)
 ━━━━━━━━━━━━━━━━━━━━
 

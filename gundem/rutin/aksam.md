@@ -50,7 +50,7 @@ PARA NE DİYOR? – [Tarih] AKŞAM
 
 GÜN İÇİNDE KONUŞULAN
 
-1. [Başlık] ([puan]/13, [mercek])
+1. [Başlık] ([puan]/15, [mercek])
 Ne oldu ve kimsenin anlatmadığı taraf: en fazla 2 cümle.
 (2-4 madde; sabahki konunun güncellemesiyse başlığın başına "GÜNCELLEME:" yaz)
 ━━━━━━━━━━━━━━━━━━━━
