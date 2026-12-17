@@ -2,6 +2,7 @@
 Sabah rutini ekler (uzun potansiyeli 2-3), uzun masa (Pzt/Çar/Cum 11:00) seçer. Biçim: tarih | başlık | tür | neden uzun | ana kaynaklar | durum
 
 ## Açık
+2026-12-17 | Tekstil makinesinde ilk kez dış ticaret fazlası: ama sebep başarı değil | gündem açıklama | 2022 açık 1,48 mr $ -> 2026 fazla 60 milyon $; 372 bin istihdam kaybı; makineler ucuza yurt dışına; tekstil kâr/istihdam havuz maddesiyle birleştirilebilir | Ekonomi Gazetesi (İTO), TİM, TÜİK | açık
 2026-12-17 | Fındıkta bol hasat, düşen gelir ve TMO'nun 250 lirası | gündem açıklama | rekolte 441→715 bin ton, fiyat 350→150, TMO alım sınırı 31 Aralık; kim kazandı/kaybetti | TÜİK, TMO, TZOB, Ticaret Borsaları | açık
 2026-12-17 | S-400 ve F-35: Türkiye'nin faturası | gündem açıklama | 2,5 mr $ + 1,4 mr $ ödeme, kaçırılan sanayi işi, yasal engel Mart 2027; resmî toplam yok | Pentagon 2019 hesabı, Medyascope, CAATSA kayıtları | açık
 2026-12-15 | Faiz yükü: bütçe fazla verir ama açık büyür | gündem açıklama | Ocak-Kasım açık 2,18 trilyon, faiz 2,68 trilyon, faiz dışı fazla 507 milyar | Hazine ve Maliye Bakanlığı, Cumhuriyet | açık
