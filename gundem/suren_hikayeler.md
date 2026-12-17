@@ -1,4 +1,5 @@
 # Süren hikâyeler
+(Güncelleme: 17 Aralık 2026 sabah: fon etiketleri X'te sürüyor (#PPFlerSPKyaSesleniyor ~14 bin), resmî yeni ödeme yok; TBMM 2027 bütçe görüşmeleri 20 Aralık'a kadar; TCMB faizi %36 sabit, PPK özeti bugün; fındıkta TMO 250 TL, piyasa ~150 TL, alım 31 Aralık'ta bitecek.)
 (Güncelleme: 16 Aralık 2026 akşam: BIST 100 %1,73 düşüşle 10.707,79 kapandı; Made in EU AB görüşmesi başlıklara göre ertelendi, Türkiye taslakta kapsam dışı; fon etiketleri (#PPFlerSPKyaSesleniyor) X'te sürüyor, resmî yeni ödeme yok; kasım konut fiyatı reel -%8,1.)
 (Güncelleme: 16 Aralık 2026 sabah: motorin ÖTV'si 12'den 16,0166 TL'ye, benzin 14,8277'den 16,2777 TL'ye çıktı (Resmi Gazete 12131); beklenen 4,82 ve 1,74 TL indirim pompaya yansımayacak, Bakanlık fiyatın değişmeyeceğini söylüyor; asgari ücret ikinci toplantıdan rakam çıkmadı.)
 (Güncelleme: 15 Aralık 2026 akşam: Türk Finansman 470 milyon TL bonoyu ödeyemedi (Bulls sonrası bono zinciri); motorin/benzin indirim beklentisi büyüdü, resmî değil; fon etiketleri X'te sürüyor, resmî ödeme açıklaması yok.)

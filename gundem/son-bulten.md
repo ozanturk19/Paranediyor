@@ -1,75 +1,79 @@
-# Para Ne Diyor? – 16 Aralık 2026 akşam bülteni (arşiv, 18:15 TSİ)
+# Para Ne Diyor? – 17 Aralık 2026 sabah bülteni (arşiv)
 
-Telegram'a giden metin:
+## Bugünün seçimi
+**Fındık bol oldu, çiftçinin eline geçen para azaldı** (11/15: isim 3, cep 2, tazelik 2, büyük soru 2, boşluk 1, açı 1; mercek sektör derdi; uzun potansiyeli 2).
+- Neden bu: dersler.md sektör derdini ve paylaşılan "kayıp + tek rakam" biçimini öne alıyor; fındık X trendlerinde (Fındık), TZOB 15 Aralık'ta TMO süresini uzatmayı istedi, TMO alımı 31 Aralık'ta bitecek. Bütçe konusuyla puan eşit; bütçe zaten uzun havuzda ve 15 Aralık öğlen bültenine girmişti.
+- Açılar: (1) bolluk geliri küçülttü, tek hesap (seçildi); (2) devletin 250 lirası ile piyasanın 150 lirası arası, kim ne kadar kaybediyor; (3) geçen yıl 350 liraydı, bu yıl ne oldu.
+- 5 kanca, kör puanlar (tek tur): D paradoks "Fındık bollaştı, çiftçi fakirleşti. Nasıl olur?" 9; C "Devlet 250'den alıyor, piyasa 150" 8; B net soru "350 liradan 150 liraya nasıl düştü?" 8; A "hasat %60 büyüdü, para azaldı" 6; E "TMO desteği 31 Aralık'ta bitiyor" 5. Kazanan D; "fakirleşti" panik dili sayılabileceği için metinde "çiftçinin eline geçen para azaldı" diye yumuşatıldı. KANCA B = B (net soru).
+- Metin kör puanı: 9/12 (kanca 2, tek konu 1, anlaşılırlık 1, doyurucu cevap 2, konuşma dili 1, son satır 2). Yeniden anlatım tezle örtüştü. Hesap/ton farkı satırları korundu; "taban fiyat", "Ziraat odaları", "kapı" ifadeleri sadeleştirildi, geçiş cümlesi eklendi; yeniden puanlanmadı. Zayıf nokta: tek konu (TMO bölümü ikinci konu gibi okunuyor).
+- Taslak: gundem/taslak/2026-12-17-sabah.json (19 satır).
 
-PARA NE DİYOR? – 16 Aralık AKŞAM
-━━━━━━━━━━━━━━━━━━━━
+### Taslak satırları
+1. Fındık bol oldu, ama çiftçinin eline geçen para azaldı. Bu nasıl olur?
+2. Fiyat bir yılda yarıdan fazla düştü.
+3. Sebep hava değil. Tam tersine, bu yıl hasat çok bol.
+4. Geçen yıl hasat küçüktü. Ülke 441 bin ton fındık topladı.
+5. Fındık az olunca fiyatı 350 liraya kadar çıktı.
+6. Bu yıl hasat yüzde 60 büyüdü. Resmî tahmin 700 bin tonun üstünde.
+7. Fındık bollaşınca fiyat düştü. Bugün piyasada kilosu 150 lira civarında.
+8. Şöyle hesaplayalım: geçen yılın bütün fındığı, o pahalı fiyattan yaklaşık 150 milyar liraydı.
+9. Bu yılınki, bugünkü fiyattan yaklaşık 100 milyar lira.
+10. Fındık yüzde 60 arttı ama çiftçinin eline geçen para yüzde 30'dan fazla azaldı.
+11. Çiftçiyi bu düşüşten kısmen devlet koruyor.
+12. Toprak Mahsulleri Ofisi, kısaca TMO, fındığı kilosu 250 liradan alıyor.
+13. Bu, piyasanın yaklaşık 100 lira üstü. Yani üretici için bir güvence.
+14. Aynı fındığı TMO'ya veren ile piyasaya veren arasında, ton başına yaklaşık 100 bin lira fark var.
+15. Çiftçilerin çatı örgütü TZOB da "TMO üreticinin en büyük umudu" diyor ve alım süresinin uzamasını istiyor.
+16. Ama bunun bir son günü var. TMO'nun alımı 31 Aralık'ta bitirmesi bekleniyor.
+17. Yani 31 Aralık'tan sonra elinde fındık kalan üretici, o 100 liralık farkı kaybedebilir.
+18. Geçen yıl herkes fındık çok pahalı diye konuşuyordu. Bu yıl ucuz diye.
+19. Yani bol hasat, bu yıl çiftçiye bolluk getirmedi.
 
-GÜN İÇİNDE KONUŞULAN
+## 8 aday
+| # | Aday | Mercek | Puan | Uzun | Not |
+|---|---|---|---|---|---|
+|1|Fındık bolluğu, fiyat 350→150, TMO 250|sektör|11 (3+2+2+2+1+1)|2|TÜİK 441→715 bin ton (%62; 1 Haziran tahmini), TMO 250 TL, piyasa ~150 TL (TZOB 15 Aralık), alım 31 Aralık'ta bitecek. Kim kazanıyor: TMO'ya satan; kaybeden: piyasaya satan, ton başına ~100 bin TL fark. Paradoks: rekor hasat, düşen gelir. Hesap (yazarın): 441 bin ton x 350 TL ≈ 154 milyar; 715 bin x 150 ≈ 107 milyar (tepe fiyat karşılaştırması). Neden şimdi: 31 Aralık. Beş koltuk: editör X trendi, muhabir 2 sayfa açıldı, avukat "fındık üreticisi amcama", kanca D 9/10, şüpheci: Google'da fiyatı bulur, hesabı bulamaz. Eleyen 3 soru: evet.|
+|2|2027 bütçesinde faiz gideri açığı aşıyor|ters bilinen|11 (2+2+2+3+1+1)|2|Endeks24: gider 27.276 mr, gelir 23.408 mr, açık 3.868 mr, faiz 3.975 mr (2026: açık 2.632, faiz 2.825*), faiz dışı fazla 107 mr (Endeks24 hesabı; Yılmaz açıklamadı). Faiz toplam giderin %14,6'sı. Genel Kurul 7-20 Aralık. Not: başka haberde gider 27.309/gelir 23.441 (küçük fark). Uzun havuzda var.|
+|3|Fed ocakta yine artırır mı|dünya|10 (3+2+1+2+1+1)|1|Fed 9 Aralık'ta %4-4,25'e artırdı; FedWatch ocak artırımı %80,4 (arama özeti); dolar endeksi 21 ayın zirvesi (106,65 ve 105,78 gibi farklı rakamlar), dolar/TL 51,3. Türkiye köprüsü (carry trade) yalnız analiz yazılarında.|
+|4|S-400 ve F-35 faturası|isim|9 (3+1+2+2+1+0)|2|Ödenen ~2,5 mr $ (S-400) + 1,4 mr $ (F-35 programı), "13 milyar dolar" hesabı yalnız yorum sitelerinde; Medyascope 14 Aralık: yasal engel en erken Mart 2027. Resmî rakam yok. X'te F-35 20 bin.|
+|5|Poşet 25 kuruştan 1,30 liraya|cüzdan|9 (3+2+2+1+1+0)|0|2019: 25 kuruş, 2025: 50 kuruş, 2026: 1 TL, 1 Ocak 2027: 1,30 TL (komisyon kararı); tebliğ 17 Aralık Resmi Gazete'de yok (BloombergHT sayfası açıldı).|
+|6|Kira tavanı|cüzdan|9 (3+3+1+1+1+0)|0|Aralık 2026 tavanı %31,13 (arama özeti, tek tür kaynak); ocak oranı 4 Ocak. Tahmin yapılmaz.|
+|7|Ocak emekli zammı hesabı|cüzdan|9 (3+3+1+1+1+0)|0|Beş aylık enflasyon farkı %9,49 diye geçiyor (arama özeti); kesin oran 4 Ocak. Tahmin içerir; bülten dışı.|
+|8|Borsa sert düştü: 8 Aralık'tan beri en düşük|gündem|7 (3+2+2+0+0+0)|0|BIST 100 %1,73 düşüşle 10.707,79 (Yahoo ve haber özeti); neden net değil.|
 
-1. Ev fiyatı artıyor ama enflasyondan arınınca düşüyor (11/15, ters bilinen)
-Merkez Bankası: konut fiyatı kasımda yıllık %19,5 arttı, reel olarak %8,1 düştü. Yeni kiracı kirası ülkede reel %4 geriledi ama İstanbul'da yıllık %33,5 arttı (ülke %24,9).
+Korku mercek: bu sabah veriyle desteklenen aday çıkmadı (TYH Tekstil Ekim haberi, 7 günden eski).
+Yedek (haber şart değil): "Fındıklı çikolatanın içindeki fındık çiftçiye kaç lira bırakıyor?" (30 günde işlenmedi, doğrulanmadı, fikir).
 
-2. Sebzenin üretici fiyatı bir yılda %75 arttı (10/15, sektör)
-TÜİK kasım Tarım-ÜFE: yıllık %14,16 (ekimde %9,69). Sebze-kavun-karpuz yıllık %75,41, çok yıllık bitkisel ürünler (meyve dahil) tek ayda %11,68 düştü: aynı tarlada biri kazanıyor, öteki kaybediyor.
-
-3. GÜNCELLEME: Made in EU görüşmesi (10/15, dünya)
-Başlıklara göre AB ülkelerinin görüşmesi bir gün ertelendi; taslakta Türk otomotivi hâlâ kapsam dışı. Yatırım kararları bu belirsizliğe bakıyor.
-
-4. Borsa günü %1,73 düşüşle kapattı (8/15, gündem)
-BIST 100 10.707,79 (tek kaynak); hizmetler %2,51, bankacılık %1,09 geriledi. Seans başında 10.944'e çıkıp Avrupa'daki satışla döndü.
-
-
-## Aday ayrıntıları (sabahtan sonra çıkan / büyüyen)
-| # | Aday | Mercek | Puan (isim/cep/taze/büyük soru/boşluk/açı) | Uzun |
-|---|---|---|---|---|
-|1|Konut fiyatı nominal artıyor, reel düşüyor; kira İstanbul'da enflasyonu geçiyor|ters bilinen|11 (3/3/2/2/1/0)|2|
-|2|Tarım-ÜFE kasım: sebze %75, meyve tek ayda -%11,68|sektör|10 (3/2/2/1/1/1)|1|
-|3|GÜNCELLEME Made in EU: AB görüşmesi ertelendi|dünya|10 (sabahtaki puan)|3 (uzun taslak bugün yazıldı)|
-|4|Borsa günü %1,73 düşüşle kapattı|gündem|8|0|
-
-### 1. Konut / kira (TCMB Konut Fiyat Endeksi, kasım, 16 Aralık)
-- Rakamlar (AA sayfası açıldı, doğrulandı; https://aa.com.tr/tr/ekonomi/konut-fiyat-endeksi-kasimda-aylik-bazda-yuzde-1-3-artti/4160837): KFE aylık +%1,3, endeks 243,9; yıllık +%19,5, reel -%8,1. Yıllık: İstanbul %24,3, Ankara %19,3, İzmir %16,4; en düşük Edirne-Kırklareli-Tekirdağ %10,5. Yeni Kiracı Kira Endeksi aylık +%2,2, yıllık +%24,9, reel -%4; yıllık İstanbul %33,5, Ankara %23,3, İzmir %20,4.
-- Kimsenin anlatmadığı taraf: ülke ortalamasında kira reel düşerken İstanbul'da yıllık %33,5. (hesap: reel -%4 ve nominal %24,9'dan kira deflatörü ≈ %30; İstanbul bunun üstünde. Yöntem: 1,249/0,96. Resmî ifade değil.)
-- Dört soru: kim kazanıyor: kiracıyla ev alan; kim kaybediyor: ev satmak isteyen ve İstanbul kiracısı. Paradoks: etiket artıyor, değer düşüyor. Hesap: 1,195/0,919 ≈ 1,30 (hesap). Neden şimdi: bugün açıklandı.
-- Eleyen üç soru: (1) Google'da bulunur, hesap bağı yok → hayır; (2) birinin derdi mi: evet; (3) kime gönderirim: ev satmaya çalışan akrabaya. Büyük soru testi: "Konut fiyatları gerçekten düşüyor mu?" → 7 Aralık'ta "Ev fiyatları düşer mi? Kanarya çoktan düştü" işlendi (yapilanlar.md). Yeni gelişme yalnız yeni aylık veri, açı farkı küçük. Sonuç: taslak yok.
-- Uzun potansiyeli 2 (reel konut/kira serisi, 2000'lerden bugüne); havuza eklenmedi (bu hafta işlenmiş konuya çok yakın, uzun masa gerekirse yapilanlar.md'ye bakar).
-
-### 2. Tarım-ÜFE kasım (TÜİK, 16 Aralık)
-- Cumhuriyet sayfası açıldı (doğrulandı; https://www.cumhuriyet.com.tr/ekonomi/tuik-tarim-uretici-enflasyonunu-duyurdu-iste-fiyati-en-cok-artan-ve-dusen-urun-gruplari-2565384): aylık +%2,46, yıllık +%14,16, yılbaşından +%10,77, 12 aylık ortalama +%26,12. Ana gruplar aylık: tek yıllık bitkisel +%9,67, hayvansal +%1,96, çok yıllık bitkisel -%11,68. En yüksek yıllık: sebze-kavun-karpuz-kök ve yumru %75,41; en sert aylık düşüş: tropikal/subtropikal meyve -%24,85. Ekimde yıllık %9,69 (arama özeti, birden çok kaynak).
-- Kimsenin anlatmadığı: yıllık üretici fiyatı sabah limon örneğindeki makasla birlikte okunursa, üretici fiyatı artışı rafa aynen yansımıyor. (Aralık raf fiyat verisi bu çalışmada doğrulanmadı; Yeniçağ "tarlada 88, markette 333" yalnız arama özeti, kullanılmadı.)
-- Bağlam (arama özeti): Nazilli zeytinyağı kg 130 TL, maliyet 300 TL (13 Aralık, süren hikâye).
-- Taslak yok: büyük soru 1.
-
-### 3. Made in EU – GÜNCELLEME
-- Bigpara sayfası açıldı: COREPER I 9 Aralık'ta uzlaşamadı, 16 Aralık'a ertelendi; nihai kararın 2027'ye sarkması bekleniyor. Akşam taramasında birden çok başlık (haberler.com, sondakika, kisadalga) görüşmenin "yarına ertelendi" olduğunu yazıyor (arama özeti, saat 16:30 TSİ'den söz eden haber var; tek tek açılmadı). Taslakta Türkiye kapsam dışı; batarya dışı parça yerlilik eşiği %70 → %75 gündemde. ACEA/BCG: 14 ortak kapsanırsa araçların %59'u şartı karşılıyor, Türkiye ve Fas dışarıda kalınca %32 (bigpara).
-- Bugünkü uzun taslak (bot_20261216_made_in_eu_uzun) bu konuyu zaten kapsıyor; ek taslak yok.
-
-### 4. Piyasa kapanışı
-- BIST 100 10.707,79, -%1,73 (-188,77 puan), hacim 77,3 milyar TL; hizmetler -%2,51, sanayi -%1,11, bankacılık -%1,09 (ekoturk, tek kaynak; Yahoo 10.722,39 17:41 TSİ). Önceki kapanış 10.896,56. Seans içi 10.944,43 → 10.816,96 (arama özeti). 15 Aralık'ta bankacılık endeksi son bir yılın en düşük kapanışı (arama özeti).
-- Dolar/TL 51,28 (Yahoo), ons 3.656,6 (dünkü 3.738,1), Brent 83,83 (Yahoo; Brent 15 Aralık 83,17 ile 6 Ağustos'tan beri en düşük kapanış).
-- Gram altın hesap ≈ 6.028 (Mynet kapanış 6.012,16, arama özeti).
-- ABD Aralık bileşik PMI 51,3 (-2,4 puan, Mart'tan beri en düşük; Bloomberg HT özeti); Williams: enflasyonun 2029'a kadar %2'ye inmesini beklemiyor (arama özeti).
-
-## Diğer gün içi başlıklar (aday değil)
-- KAP: ODAŞ, Beşiktaş (1,33 milyar TL zarar), Çan2 Termik, Zedur temettü dağıtmama; Kuvva Gıda %1.349,65 bedelsiz SPK onayı (arama özeti).
-- TCMB konut fiyat endeksi dışında yurt içi veri yok; TÜİK konut satışları 17 Aralık, PPK özeti 17 Aralık (saat doğrulanmadı), ECB/BoE kararı 17 Aralık (tek kaynak).
-- Nvidia/Tesla haberleri (soruşturma, SpaceX görüşmesi) kaynaklar çelişkili; kullanılmadı.
-- X trendleri (14:48 UTC): #PPFlerSPKyaSesleniyor, #FondaHortumBugdaydaHortum, #KademeninBütçesiNerede, Made in EU, ANAPARA, PARA PİYASASI FONU, Denetimli Ehliyet Affı, Türk Malları Haftası. Fon hikâyesi sürüyor; resmî yeni ödeme açıklaması bulunamadı. Ehliyet affı teklifi 2/4058 komisyonda bekliyor (arama özeti); TBMM bütçe 7-20 Aralık.
-
-## Taslak
-Öğleden sonra taslağı yok: en yüksek yeni aday 11/15 (konut/kira) ve büyük soru zaten 7 Aralık'ta işlenmiş; 12 eşiği ve §2.0 geçilmedi.
+## Süren hikâye gelişmeleri
+- Fon mağdurları: X'te #PPFlerSPKyaSesleniyor yaklaşık 14 bin, #AKPartiFonKriziniCozemiyor 13 bin (trends24); resmî yeni ödeme açıklaması bulunamadı.
+- Bütçe 2027: Genel Kurul görüşmeleri 7 Aralık'ta başladı, 20 Aralık Pazar'a kadar.
+- TCMB: 10 Aralık'ta politika faizi %36 sabit (Forbes Türkiye); toplantı özeti 17 Aralık'ta; sonraki toplantı 21 Ocak 2027.
+- 17 Aralık Resmi Gazete (33463): reeskont ve avans faiz oranları tebliği (oranlar PDF'de, okunmadı); doğal çiçek soğanları ihracat tebliği.
 
 ## Rakip radarı
-yt_rakip.py (12 saat): Selçuk Geçer "30 yıl öncesine geri dönebiliriz" 8.165 izlenme (0,57x), Emrah Lafçı piyasa videosu 3.961 (0,16x). Öne çıkan yok; Telegram'a rakip bölümü yazılmadı.
+- YouTube (yt_rakip.py 72 saat; 6 kanal 503 verdi): Selçuk Geçer "AL SANA ASGARİ ÜCRET" 73.354 (4,3x), "UYARMADI DEME BÜYÜK PATLAYACAK" 55.706 (3,3x), Barış Soydan "Kriz gibi | Doğan Holding şoku | Altın Sertifikası | F-35 fiyatlaması" 271.489 (1,76x). BİZ Shorts "Avrupa kapıyı kapatıyor: faturayı Bursa mı öder?" 13.347 (9,5x, kanal medyanı 1.408). Abdulkadir Genç altın analizi Shorts'ları 0,2-0,4x. İbrahim Balsak (u) 188 B (1,26x).
+- IG (rakipler.md 16 Aralık, yenisi yok): caglasekerc elektrik sınırı 302 B; tahirelkocaaaa Egea 49 B. Dalga yok. Boş açı: fındıkta kimse TMO ve rekolte hesabını kurmamış görünüyor (taranmadı, varsayım).
+- Uyarlama: Made in EU kısa videosu 9,5x tuttu; Egea/Bursa yan sanayi uzun adayı zaten havuzda.
 
-## Bu akşam / yarın
-Bu akşam saatli karar yok. Yarın 17 Aralık: TCMB PPK toplantı özeti, TÜİK konut satışları (kasım), ECB ve BoE faiz kararları.
+## Haftalık karışım
+Son 7 gün (secimler.csv + bugün): sektör 3 (biri uzun), gündem 3, dünya 1, kişi 1. Eksik: cüzdan, korku, isim.
 
-## Kanal taslakları
-Ayrı dosya: gundem/2026/12/2026-12-16-kanal-aksam.md. Gönderildi.
+## Takvim ve açıklanınca bakılacaklar
+- 17 Aralık: TCMB PPK özeti; Meclis bütçe görüşmesi.
+- 20 Aralık Pazar: bütçenin tümü oylanır.
+- 31 Aralık: TMO fındık alım bitişi (beklenti); asgari ücret.
+- 4 Ocak: aralık enflasyonu, kira tavanı, emekli zammı.
+- 21 Ocak: TCMB faiz kararı.
+- PPK özeti açılınca bak: enflasyon beklentisi, "sıkı duruş" ifadesi, ocak toplantısı sinyali.
 
-## Yarın sabah için
-1. Akaryakıt ÖTV'si indirimi yuttu (sabah seçimi): pompa fiyatı değişmedi; 1 Ocak planıyla çelişki hâlâ açık.
-2. Made in EU görüşmesi ertelendi: Türk otomotivi kapsam dışı kalırsa Egea sonrası Bursa ve Ford Otosan kararı.
-3. Konut fiyatı reel -%8,1 ama İstanbul kirası %33,5: yeni açı ancak "kim ödüyor" hesabıyla.
+## Kaynaklar (açılan sayfalar)
+- https://unyekent.com/haber/findikta-150-liralik-alarmtzobden-tmoya-sure-uzatimi-ve-destek-artisi-cagrisi-74018
+- https://unyekent.com/haber/tuikin-rekolte-tahmini-715-bin-ton-68904
+- https://ekonomi.haber7.com/ekonomi/haber/3663960-tmo-250-tl-dedi-piyasa-170-tlde-kaldi-ciftci-fiyat-kokarca-ve-yagmur-arasinda-sikisip-kaldi
+- https://www.haberlisin.com/ferrero-findik-alimina-basladi-fiyatlar-degisti
+- https://www.endeks24.com/2027-butce-teklifinde-faiz-odemesi-3-975-trilyon-lirayla-acigi-asiyor
+- https://www.bloomberght.com/resmi-gazete-de-bugun-17122026-3797963
+- Yahoo chart (BIST 100 10.707,79; dolar/TL 51,30; ons 3.698; Brent 86,4)
+
+## Uzun havuza eklenenler
+Fındık bol hasat ve TMO (2); S-400/F-35 faturası (2).

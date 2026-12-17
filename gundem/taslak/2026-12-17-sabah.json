@@ -1,0 +1,125 @@
+{
+ "id": "bot_20261217_findik_bol_hasat",
+ "baslik": "Fındık bol oldu ama çiftçinin eline geçen para azaldı: nasıl?",
+ "tab": "Bot: fındık bol hasat",
+ "tez": "Hikâye: fındık hasadı yüzde 60 büyüdü → fiyat 350 liradan 150 liraya indi → bol hasat gelire çevrilmedi → çiftçiyi TMO'nun 250 lirası tutuyor, o alım 31 Aralık'ta bitiyor. Tez: Fındıkta fiyatı hava değil bolluk belirledi; çiftçi bolluktan değil devletin tabanından kazanıyor.",
+ "kanca": "Fındık bol oldu, ama çiftçinin eline geçen para azaldı. Bu nasıl olur?",
+ "lead_etiket": "BÜLTEN BOTU TASLAĞI",
+ "lead": "Sektör derdi · paradoks kancası (kör puan 9/10; KANCA B net soru: \"Fındık fiyatı bir yılda nasıl 350 liradan 150 liraya düştü?\" 8/10) · soğuk dinleyici 9/12 (1 tur; zayıf: tek konu, TMO bölümü ayrı konu gibi; önerilen sade söz düzeltmeleri uygulandı, yeniden puanlanmadı) · HESAP olan rakamlar: 150 ve 100 milyar lira (441 bin ton x 350 TL tepe fiyat; 715 bin ton x 150 TL; tepe fiyatla bugünkü fiyat karşılaştırması, sezon ortalaması değil), ton başına 100 bin lira fark · tek kaynaklı: 350 TL geçen sezon tepe fiyatı (TZOB sözcüsü, unyekent), piyasa 150 TL (TZOB; başka siteler 150-170) · 700 bin tonun üstü: TÜİK 715 bin (1 Haziran tahmini, 441 bin geçen yıl), Bakanlık 705 bin, ihracatçı birliği 805 bin; bir haberde Bakanlık 604 bin diye geçiyor, çelişki · çekimden önce kontrol: TMO sayfası (503 verdi) ve TMO'nun alım bitiş tarihi (31 Aralık beklenti, kesin değil) ve TMO kotası/her fındığı alıp almadığı (metin bunu iddia etmiyor).",
+ "loop": {},
+ "bolum_basliklari": {
+  "kanca": "Kanca",
+  "neden": "Bolluk ve fiyat",
+  "hesap": "Hesap",
+  "tmo": "TMO ve son gün",
+  "final": "Final"
+ },
+ "bolum_kaynaklari": {
+  "neden": "TÜİK rekolte tahmini 1 Haziran 2026; TZOB 15 Aralık",
+  "hesap": "Yazarın hesabı (441 bin ton x 350 TL; 715 bin ton x 150 TL)",
+  "tmo": "Tarım ve Orman Bakanlığı / TMO 2026-27 fiyatı; TZOB 15 Aralık"
+ },
+ "ek_kaynaklar": [
+  {
+   "metin": "TZOB yönetim kurulu üyesi açıklaması 15.12.2026: TMO 250 TL, piyasa yaklaşık 150 TL, fark 80-100 TL, TMO 31 Aralık'ta alımı durduracak, geçen sezon 350 TL (sayfa açıldı)",
+   "url": "https://unyekent.com/haber/findikta-150-liralik-alarmtzobden-tmoya-sure-uzatimi-ve-destek-artisi-cagrisi-74018"
+  },
+  {
+   "metin": "TÜİK 2026 fındık rekolte tahmini 715 bin ton, 2025: 441 bin ton, artış yüzde 62, 1 Haziran 2026 (sayfa açıldı)",
+   "url": "https://unyekent.com/haber/tuikin-rekolte-tahmini-715-bin-ton-68904"
+  },
+  {
+   "metin": "Haber7 30.09.2026: TMO Giresun 255, Levant 250 TL; geçen sezon serbest piyasa 340-350 TL (sayfa açıldı)",
+   "url": "https://ekonomi.haber7.com/ekonomi/haber/3663960-tmo-250-tl-dedi-piyasa-170-tlde-kaldi-ciftci-fiyat-kokarca-ve-yagmur-arasinda-sikisip-kaldi"
+  },
+  {
+   "metin": "Haberlisin 9 Kasım: Sakarya piyasası 140-150 TL, TMO Levant 250 TL (sayfa açıldı)",
+   "url": "https://www.haberlisin.com/ferrero-findik-alimina-basladi-fiyatlar-degisti"
+  }
+ ],
+ "almadiklarim": [
+  "TMO'nun aldığı toplam ton (190-250 bin ton, yalnız arama özeti; orducu sayfası 403 verdi)",
+  "Bakanlık rekoltesi 604 bin mi 705 bin mi (çelişkili)",
+  "Fındığı bu yıl bol yapan neden (don/hava/kokarca, kaynak bulunamadı)",
+  "Ferrero'nun alım fiyatı (resmî duyuru yok)",
+  "Rekabet Kurumu soruşturması (metne girmedi, ikinci konu olurdu)"
+ ],
+ "satirlar": [
+  {
+   "bolum": "kanca",
+   "metin": "Fındık bol oldu, ama çiftçinin eline geçen para azaldı. Bu nasıl olur?"
+  },
+  {
+   "bolum": "kanca",
+   "metin": "Fiyat bir yılda yarıdan fazla düştü."
+  },
+  {
+   "bolum": "kanca",
+   "metin": "Sebep hava değil. Tam tersine, bu yıl hasat çok bol."
+  },
+  {
+   "bolum": "neden",
+   "metin": "Geçen yıl hasat küçüktü. Ülke 441 bin ton fındık topladı."
+  },
+  {
+   "bolum": "neden",
+   "metin": "Fındık az olunca fiyatı 350 liraya kadar çıktı."
+  },
+  {
+   "bolum": "neden",
+   "metin": "Bu yıl hasat yüzde 60 büyüdü. Resmî tahmin 700 bin tonun üstünde."
+  },
+  {
+   "bolum": "neden",
+   "metin": "Fındık bollaşınca fiyat düştü. Bugün piyasada kilosu 150 lira civarında."
+  },
+  {
+   "bolum": "hesap",
+   "metin": "Şöyle hesaplayalım: geçen yılın bütün fındığı, o pahalı fiyattan yaklaşık 150 milyar liraydı."
+  },
+  {
+   "bolum": "hesap",
+   "metin": "Bu yılınki, bugünkü fiyattan yaklaşık 100 milyar lira."
+  },
+  {
+   "bolum": "hesap",
+   "metin": "Fındık yüzde 60 arttı ama çiftçinin eline geçen para yüzde 30'dan fazla azaldı."
+  },
+  {
+   "bolum": "tmo",
+   "metin": "Çiftçiyi bu düşüşten kısmen devlet koruyor."
+  },
+  {
+   "bolum": "tmo",
+   "metin": "Toprak Mahsulleri Ofisi, kısaca TMO, fındığı kilosu 250 liradan alıyor."
+  },
+  {
+   "bolum": "tmo",
+   "metin": "Bu, piyasanın yaklaşık 100 lira üstü. Yani üretici için bir güvence."
+  },
+  {
+   "bolum": "tmo",
+   "metin": "Aynı fındığı TMO'ya veren ile piyasaya veren arasında, ton başına yaklaşık 100 bin lira fark var."
+  },
+  {
+   "bolum": "tmo",
+   "metin": "Çiftçilerin çatı örgütü TZOB da \"TMO üreticinin en büyük umudu\" diyor ve alım süresinin uzamasını istiyor."
+  },
+  {
+   "bolum": "tmo",
+   "metin": "Ama bunun bir son günü var. TMO'nun alımı 31 Aralık'ta bitirmesi bekleniyor."
+  },
+  {
+   "bolum": "tmo",
+   "metin": "Yani 31 Aralık'tan sonra elinde fındık kalan üretici, o 100 liralık farkı kaybedebilir."
+  },
+  {
+   "bolum": "final",
+   "metin": "Geçen yıl herkes fındık çok pahalı diye konuşuyordu. Bu yıl ucuz diye."
+  },
+  {
+   "bolum": "final",
+   "metin": "Yani bol hasat, bu yıl çiftçiye bolluk getirmedi."
+  }
+ ]
+}
