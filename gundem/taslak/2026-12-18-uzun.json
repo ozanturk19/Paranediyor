@@ -1,0 +1,484 @@
+{
+ "id": "bot_20261218_banka_batinca_uzun",
+ "tur": "uzun",
+ "baslik": "Banka batınca paran ne olur? Türkiye'nin iki cevabı: sınırsız söz, sonra sınır",
+ "tab": "Bot uzun: banka batınca",
+ "tez": "Devlet 1994'te sınırsız söz verip faturayı milli gelirin yüzde 34'üyle ödedi; bugünkü rekor 1,6 milyon liralık limit dolarla 2004'ün gerisinde.",
+ "kanca": "Bugün Resmî Gazete'de bir karar çıktı. Bankan batarsa devlet sana 1 milyon 600 bin lira ödeyecek.",
+ "lead_etiket": "UZUN MASA TASLAĞI",
+ "lead": "Tür: gündem açıklama + tarih (banka batışları). Tahmini ~6-7 dk (~800 kelime). Kör puan: uzun metin tur 1 = 7/10 (açılış 2, tek hikâye 1, anlaşılırlık 1, para/analiz 2, kapanış 1; kapatma noktası söylenmedi, riskli yer sayı yoğun 24-30); öneriler uygulandı (kronoloji 1994 → 1999 diye düzeltildi, terimler sadeleştirildi, kapanıştaki üç Ama sadeleşti), son hâli yeniden puanlanmadı. Türkçe editör önerileri uygulandı. Kısa türev kör puan tur 1 = 8/12 (9 altı); kanca A (sahne, beş banka) 5/10, kanca B (rakam 53 milyar + soru) 8/10; türev B ile açılacak şekilde yeniden yazıldı, düzeltilmiş hâli puanlanmadı. kanca_b alanındaki A'nın düzeltilmiş hâli de puanlanmadı. Zayıf noktalar: Reels türevi uzunun özeti gibi kaldı; 11 milyar dolarlık 'çıkarılan para' cümlesi BDDK raporunun Hürriyet aktarımına dayanıyor; limit '31 bin dolar' hesap (1,6 mn / 51,41), 2004 karşılığı 32.856 dolar BDDK; 4,6 mr dolar = beş bankanın BDDK tablosundaki devir zararları toplamı (hesap); 53,6 mr $ ve %34,2 BDDK resmi. Bugün Reels sabah taslağı (mevduat limiti) ile konu komşu; uzun tarihi anlatıyor. Önerilen arşiv görüntüleri: 5 Nisan 1994 dönemi haber arşivi, Resmî Gazete 18 Aralık 2026 sayfası, İmar Bankası şube kapısı 2003, TMSF binası, Adil Katılım şubesi. Kapak fikri: eski banka şubesi kapısı + büyük '1,6 MİLYON = 31 BİN $'. Konu kutusu boştu; havuzdan seçildi. Rakipte son 30 günde banka batışı uzunu yok.",
+ "loop": {},
+ "bolum_basliklari": {
+  "acilis": "Açılış",
+  "b2": "5 Nisan 1994: sınırsız söz",
+  "b1": "Bir günde beş banka",
+  "b3": "Faturayı kim ödedi?",
+  "b4": "Söz bedava değilmiş",
+  "b5": "2004: söz sınırlandı",
+  "b6": "Bugün ne durumda?",
+  "b7": "Rekor limit, küçük koruma"
+ },
+ "bolum_kaynaklari": {},
+ "ek_kaynaklar": [
+  {
+   "metin": "BDDK, Krizden İstikrara Türkiye Tecrübesi (maliyet 53,6 mr $, %34,2; devir tablosu; 1994-2004 güvence; 50 bin TL ≈ 32.856 $)",
+   "url": "https://www.bddk.org.tr/Duyuru/EkGetir/363?ekId=370"
+  },
+  {
+   "metin": "Hürriyet 4 Temmuz 2003: Fona 20 banka devredildi",
+   "url": "https://www.hurriyet.com.tr/ekonomi/fona-20-banka-devredildi-157204"
+  },
+  {
+   "metin": "Hürriyet 22 Nisan 2003: Türkiye'yi batıran hortum ligi (BDDK raporu)",
+   "url": "https://www.hurriyet.com.tr/ekonomi/turkiyeyi-batiran-hortum-ligi-141885"
+  },
+  {
+   "metin": "Milliyet, Yaman Törüner: 5 Nisan 1994 kararları",
+   "url": "https://www.milliyet.com.tr/yazarlar/yaman-toruner/5-nisan-1994-kararlari-1863180"
+  },
+  {
+   "metin": "NTV arşiv 4 Temmuz 2003: İmar Bankasına el kondu",
+   "url": "http://arsiv.ntv.com.tr/news/223048.asp"
+  },
+  {
+   "metin": "TMSF SSS: kapsam, ödeme süresi, kapsam dışı hesaplar",
+   "url": "https://www.tmsf.org.tr/tr/Tmsf/Finansman/mevduat.sss.guncel"
+  },
+  {
+   "metin": "Memurlar.net: 2027 limiti 1,6 milyon TL (Fon Kurulu 2026/880, RG 33464)",
+   "url": "https://www.memurlar.net/haber/1187579/mevduat-sigortasi-limiti-2027-de-1-6-milyon-tl-oldu.html"
+  },
+  {
+   "metin": "BirGün: Adil Katılım Bankası TMSF'ye devredildi (18 Kasım 2026)",
+   "url": "https://www.birgun.net/haber/resmi-gazete-de-yayimlandi-adil-katilim-bankasi-tmsf-ye-devredildi-747025"
+  }
+ ],
+ "almadiklarim": [
+  "1994 güvencesinin kademeleri (50→100/150 milyon lira, 6 Mayıs) kaynaklarda tutarsız; yalnız 'sınırsız, 5 Nisan 1994' alındı (Milliyet + BDDK)",
+  "İmar mudilerine ödemenin bir yıl sonra başladığı (tek kaynak Vikipedi)",
+  "IMF 47 milyar dolar ve 161 milyar dolar rakamları doğrulanamadı",
+  "Şirket hesaplarının kapsamı: TMSF SSS 'adi şirket kapsam içi', haberler 'ticari hesap dışı' diyor; metne girmedi",
+  "Kişilere atfedilen 'sahibinin çektiği' tutarlar metne girmedi (yalnız toplam 11 mr $, BDDK raporu aktarımı)",
+  "Bankaların toplam mevduatının ne kadarının limit altında olduğu bulunamadı"
+ ],
+ "satirlar": [
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Bugün Resmî Gazete'de bir karar çıktı. Bankan batarsa devlet sana 1 milyon 600 bin lira ödeyecek."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Rekor bir limit. Ama aynı rakam, dolarla bakınca 22 yıl önceki limitin bile altında."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Yani devletin sana verdiği söz büyüdü mü, küçüldü mü?"
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Cevap için Türkiye'de banka batınca ne olduğuna bakmak lazım. Çünkü bu ülke aynı soruya iki farklı cevap verdi."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Her şey 5 Nisan 1994'te başladı. Ekonomi krizdeydi ve üç bankanın bankacılık ruhsatı iptal edildi."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Hükümet insanlar bankalara koşmasın diye tek bir söz verdi. Bankalardaki bütün paraya, yani mevduata, devlet garantisi."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Üst sınır yoktu. Bin lirası olan da, bir milyar lirası olan da güvendeydi."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Bu söz geçici sanılıyordu. Yaklaşık on yıl sürdü."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Neden küçük mevduatla sınırlamadılar? Çünkü bankadan ilk kaçan her zaman büyük para olur. O kaçınca banka çöker."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Mantığı basitti. Mevduat sahibi para çekmezse, banka kapanmaz. Banka kapanmazsa kriz büyümez."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Haziran 2000'de hükümet güvenceyi kademeli kaldıracağını açıklamıştı. Kasım krizi bu planı çöpe attı."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "6 Aralık 2000'de söz yenilendi. Bankaların bütün borçları devlet güvencesinde."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Söz tutuldu mu? 21 Aralık 1999. Tek bir günde beş banka devlete geçti."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Egebank, Yurtbank, Yaşarbank, Esbank ve Sümerbank. Aynı gün, aynı karar."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Banka batınca devreye giren bir devlet kurumu var: Tasarruf Mevduatı Sigorta Fonu. Biz kısaca Fon diyeceğiz."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Fon bankayı devralıyor, borçlarını ödüyor, sonra bankayı satıyor ya da kapatıyor."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "O gün bu bankalarda parası olan biri ne yaşadı? Hiçbir şey kaybetmedi. Parası ödendi."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Beş bankanın o günkü zararını topladım. Yaklaşık 4,6 milyar dolar ediyor."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Yalnız Egebank'ın zararı 1 milyar dolardan fazlaydı. Hepsi aynı sabah devletin sırtına bindi."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Bu tek günlük hikâye değil. Aynı şey 9 Temmuz 2001'de bir daha oldu. Yine bir günde beş banka."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Ama bu söz bedava değildi."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "1997 ile 2003 arasında yirmiden fazla banka Fon'a devredildi."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Bankacılığı ayağa kaldırmanın toplam bedeli 53 milyar dolardan fazla oldu."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Bu rakam o yılların milli gelirinin yüzde 34'üne denk geliyor."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Devlet bankalarının biriktirdiği zarar 19 milyar dolar. Devralınan özel bankaların çözümü 22 milyar dolardan fazla."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "En büyük tek zarar İmar Bankası'ndan geldi. Ardından Pamukbank geliyor: 2002'de yaklaşık 3,6 milyar dolar."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Devralınan bankalar satıldı, birleştirildi ya da yeni bir bankaya aktarıldı. Hepsi ortalama 14 ayda çözüldü."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Bu parayı mevduat sahibi ödemedi. Kamu ödedi. Yani vergi veren herkes."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Mevduat sahibi uyudu, fatura herkese kesildi."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Madem herkes parasını aldı, sorun ne? Kriz sırasında başka çare de yoktu belki."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Sorunu sonradan bankaları denetleyen kurum, BDDK, kendisi yazdı: sınırsız güvence kriz bitince kaldırılmalı."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Yoksa piyasada disiplin kalmıyor. Kimse bankanın sağlamlığına bakmıyor."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Müşteri faize bakıyor, banka risk alıyor. İkisinin arkasında da devlet var."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "2003'teki raporu rakamı da verdi: batan bankalardan çıkarılan para 11 milyar dolar. Rapor bunu bankaların sahiplerinin çektiği tutar olarak listeliyor."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "En büyük dosya İmar Bankası oldu. 3 Temmuz 2003'te bankacılık ruhsatı iptal edildi."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Şubelerin kapısına asılan duyuruda mevduatın tamamının güvencede olduğu yazıyordu."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "İmar'ın faturası yaklaşık 6 milyar dolar. O 53 milyarın içinde."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Sonra işler değişti. Temmuz 2004'te sınırsız söz kalktı."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Yerine bir üst sınır kondu. Bankada 50 bin liraya kadar olan para güvencede."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "O günün kuruyla bu yaklaşık 33 bin dolar ediyordu."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Kriz bitmişti. Sınırsız sözün sebebi de bitmişti."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Buna sınırlı güvence deniyor. Devlet hepsini değil, belli bir kısmını üstleniyor."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Yani devlet sözünü küçülttü, ama silmedi."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Artık hesabı sen yapacaktın."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Banka batarsa ne kadarını alacağını devlet değil, o bankada ne kadar tuttuğun belirleyecekti."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Bugüne gelelim. 2022'de limit 200 bin liraydı. 2027'de 1 milyon 600 bin lira. Dört yılda sekiz kat."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Kâğıt üstünde müthiş. Kur şu an 51 lira civarında."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Ama dolara çevirince 1,6 milyon lira yaklaşık 31 bin dolar. Kur değişirse bu karşılık da değişir."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Yani lira değer kaybettikçe limit lira olarak arttı. Koruma dolarla yerinde saydı, hatta geriledi."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Kural basit. Limit kişi başına ve banka başına işliyor."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Aynı bankadaki bütün hesapların toplamı sayılıyor. Birikmiş faiz de dahil."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Banka kapanırsa ödeme üç ay içinde yapılıyor. Bu süre iki kez uzatılabiliyor."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Yani parana hemen ihtiyacın varsa, güvence de seni bekletebilir."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Yurt dışındaki şubelerde duran hesaplar sigortalı değil. Bankanın sahibinin kendi hesabı da değil."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "17 Kasım'da devlet Adil Katılım Bankası'nın yönetimini devraldı."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Banka açık. Hesaplar kapanmadı. Ödeme süreci başlamadı."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Bu karar, geçen aylarda patlayan yatırım fonu soruşturmasının parçası. İddialar mahkemede."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Yeni limit 1 Ocak 2027'de başlıyor. Kanundaki hesap 1 milyon 530 bin lira veriyordu."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Fonun kurulu bunu 1 milyon 600 bine çıkardı. Küçük bir ek cömertlik."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "3 milyon lirası olan biri aynı bankada ne yaşar?"
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "1,6 milyonu güvende. Kalan 1,4 milyon için banka varlıkları satıldıkça sıran geliyor."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Yani kalanı geri alıp alamayacağın, bankanın geriye ne bıraktığına bağlı."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Bu sistem küçük birikimi koruyor, büyüğünü korumuyor. 1994'teki gibi herkese her şeyi vaat etmiyor."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Bence bu sınır doğru. Çünkü sınırsız sözün bedelini milli gelirin yüzde 34'üyle ödedik."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Adil Katılım'da sürecin nasıl biteceğini henüz bilmiyoruz. Ama kural bugün yazılı."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Hangi bankaya ne kadar koyduğun, ne kadar kaybedeceğini belirliyor. Bu kural değişmedi."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Limitin üstünde paran varsa, güvence her banka için ayrı işliyor."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Bu yüzden manşetteki rekora kanma. Aynı koruma 2004'te dolarla daha yüksekti."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Rakam rekor kırdı. Koruma 2004'ün altında kaldı."
+  }
+ ],
+ "reels_turevi": [
+  {
+   "bolum": "kanca",
+   "metin": "Bankaların batması Türkiye'ye 53 milyar dolara mal oldu. Milli gelirin yüzde 34'ü."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Peki o parayı kim ödedi?"
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Her şey 5 Nisan 1994'te başladı. Devlet bankalardaki bütün mevduata garanti verdi. Üst sınır yoktu."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Bu söz geçici sanılıyordu. Yaklaşık on yıl sürdü."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Söz tuttu. 21 Aralık 1999'da tek bir günde beş banka devlete geçti. Egebank, Sümerbank ve üç banka daha."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "O gün bu bankalarda parası olan biri ne yaşadı? Hiçbir şey. Parasını aldı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Mantık basitti. Mevduat sahibi para çekmezse banka kapanmaz. Banka kapanmazsa kriz büyümez."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Devlet bankayı alıyor, borçlarını ödüyor, sonra bankayı satıyor ya da kapatıyor."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Sadece o beş bankanın o günkü zararı yaklaşık 4,6 milyar dolardı. Ve bu yalnız başlangıçtı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "1997 ile 2003 arasında yirmiden fazla banka devlete geçti. Toplam fatura 53 milyar doları aştı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Bu söz bedava değildi. Faturası sonradan geldi."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Bunu mevduat sahibi ödemedi. Kamu ödedi. Yani vergi veren herkes."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Devletin kendi kurumu bile sonradan şunu yazdı: sınırsız güvence, kriz bitince kaldırılmalı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Yoksa kimse bankanın sağlamlığına bakmaz. Banka da gönül rahatlığıyla risk alır. Çünkü arkada devlet var."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Devlet sözü Temmuz 2004'te geri çekti. Yerine bir üst sınır koydu."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Sınırsız söz verdiğin gün, faturayı da imzalamış oluyorsun."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Türkiye bu faturayı 1994'te imzaladı. 2000'lerin başında ödedi."
+  }
+ ],
+ "kanca_b": [
+  "21 Aralık 1999'da tek bir günde beş banka devlete geçti. Ama mevduat sahibi parasını aldı. Peki o parayı kim ödedi?"
+ ]
+}

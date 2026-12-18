@@ -22,5 +22,5 @@ Sabah rutini ekler (uzun potansiyeli 2-3), uzun masa (Pzt/Çar/Cum 11:00) seçer
 2026-12-15 | Uşak Seramik: konkordato ve %50 küçülme | ne oldu | 9 ayda 2,24 milyar TL zarar | KAP, Uşak Seramik açıklamaları | açık
 2026-12-16 | Egea gidince Bursa'ya ne kalıyor? | ne oldu | fabrika, 171 tedarikçi, yeni modeller; Tahir Elkoca IG 49 B | Tofaş KAP, Karar, Bursa basını | açık
 2026-12-16 | Made in EU: Türk otomotivi dışarıda mı? | gündem açıklama | ihracatın %73,6'sı AB'ye; Togg, Ford Otosan | AB Parlamentosu, Karar, Ticaret Bakanlığı | yapıldı 2026-12-16 (bot_20261216_made_in_eu_uzun)
-2026-12-18 | Banka batarsa paran ne olur? Mevduat sigortasının hikâyesi | gündem açıklama | limit 650 bin (2024, tek kaynak)→1,6 milyon (2027); İmar vb. batışlar; dolarla 31 bin | TMSF, RG 33464, memurlar.net | açık
+2026-12-18 | Banka batarsa paran ne olur? Mevduat sigortasının hikâyesi | gündem açıklama | limit 650 bin (2024, tek kaynak)→1,6 milyon (2027); İmar vb. batışlar; dolarla 31 bin | TMSF, RG 33464, memurlar.net | yapıldı 2026-12-18 (bot_20261218_banka_batinca_uzun)
 2026-12-18 | Kredi kartı borcu: dilimler, asgari ödeme, faiz | gündem açıklama | 40 bin/200 bin dilimler, %3,08-4,08 aylık, caglasekerc 1,8 mn | TCMB tebliği, memurlar.net | açık
