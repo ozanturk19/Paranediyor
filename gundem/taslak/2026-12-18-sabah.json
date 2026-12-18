@@ -1,0 +1,123 @@
+{
+ "id": "bot_20261218_mevduat_sigorta",
+ "baslik": "Bankan batarsa paran kaç liraya kadar güvende?",
+ "tab": "Bot: mevduat sigortası",
+ "tez": "Hikâye: mevduat sigortası limiti 1 Ocak'ta 1,2 milyondan 1,6 milyon liraya çıkıyor, ama limit her bankada kişi başına toplam bakiyeye işlediği için büyük para korumasız kalıyor. Tez: Limit rekor ama 31 bin dolar; küçük birikimi koruyor, büyüğünü değil.",
+ "kanca": "Bankada 3 milyon lirası olan birinin, banka battığı gün 1,4 milyonu ortada kalıyor.",
+ "lead_etiket": "BÜLTEN BOTU TASLAĞI",
+ "lead": "Korku + net cevap (gündem kapısı) · kanca türü: korku/kayıp (kanca kör puanı 9/10; C net soru 8/10, A 7, E 7, B 5) · soğuk dinleyici 9/12 (2 tur; 1. tur 8/12) · zayıf nokta: 'limit neden artırıldı' cevapsız, 11. satır dolar kıyası hafif sapma · hesap olanlar: 31 bin dolar (1,6 milyon ÷ 51,3 kur, yaklaşık), 3 milyon örneği varsayımsal · tek kaynaklı: aynı bankadaki hesapların toplanması memurlar.net ve arama özetleri, TMSF sayfası açıkça yazmıyor · çekimden önce: Resmî Gazete 33464 metninden limit ve kapsam dışı hesap listesini teyit et. · KANCA B: net soru: 'Bankan batarsa paran kaç liraya kadar güvende?' (8/10)",
+ "loop": {},
+ "bolum_basliklari": {
+  "kanca": "Kanca",
+  "cevap": "Yeni limit",
+  "kural": "Nasıl işliyor",
+  "kapsam": "Kapsam ve dolar",
+  "final": "Sonuç"
+ },
+ "bolum_kaynaklari": {
+  "cevap": "Resmî Gazete 18.12.2026, TMSF Fon Kurulu 2026/880",
+  "kural": "memurlar.net 18.12.2026",
+  "kapsam": "memurlar.net; Yahoo Finance TRY=X"
+ },
+ "ek_kaynaklar": [
+  {
+   "metin": "Mevduat sigortası limiti 2027'de 1,6 milyon TL (limit, eski limit, kapsam)",
+   "url": "https://www.memurlar.net/haber/1187579/mevduat-sigortasi-limiti-2027-de-1-6-milyon-tl-oldu.html"
+  },
+  {
+   "metin": "TMSF 1,2'den 1,6 milyon liraya çıkardı (yürürlük 1 Ocak 2027)",
+   "url": "https://www.endeks24.com/tmsf-mevduat-sigorta-limitini-1-2-milyon-liradan-1-6-milyon-liraya-cikardi"
+  },
+  {
+   "metin": "Resmi Gazete'de bugün 18.12.2026",
+   "url": "https://www.bloomberght.com/resmi-gazete-de-bugun-18122026-3798168"
+  }
+ ],
+ "almadiklarim": [
+  "Kaç hesabın limitin üstünde kaldığı: kaynak bulunamadı",
+  "Yatırım fonlarının kapsam dışı olduğu: açılan sayfada yazmıyor",
+  "2024 limiti 650 bin: tek arama özeti"
+ ],
+ "satirlar": [
+  {
+   "bolum": "kanca",
+   "metin": "Bankada 3 milyon lirası olan birinin, banka battığı gün 1,4 milyonu ortada kalıyor."
+  },
+  {
+   "bolum": "kanca",
+   "metin": "Peki bankan batarsa, paran kaç liraya kadar güvende?"
+  },
+  {
+   "bolum": "kanca",
+   "metin": "Cevap 1 Ocak'ta değişiyor: 1 milyon 600 bin lira."
+  },
+  {
+   "bolum": "cevap",
+   "metin": "Karar bu sabah Resmî Gazete'de çıktı. Şimdiki limit 1 milyon 200 bin."
+  },
+  {
+   "bolum": "cevap",
+   "metin": "Yani bir yılda 400 bin lira artmış."
+  },
+  {
+   "bolum": "cevap",
+   "metin": "Bu güvenceyi Tasarruf Mevduatı Sigorta Fonu veriyor. Devletin sigortası gibi düşün; banka batarsa paranı o ödüyor."
+  },
+  {
+   "bolum": "kural",
+   "metin": "Peki bu, paran artık tam güvende demek mi? Hayır."
+  },
+  {
+   "bolum": "kural",
+   "metin": "Çünkü limit, senin o bankadaki toplam paranın üzerinden işliyor."
+  },
+  {
+   "bolum": "kural",
+   "metin": "Aynı bankadaki vadeli, vadesiz, dövizli, ne hesabın varsa hepsi toplanıyor. Birikmiş faiz de dahil."
+  },
+  {
+   "bolum": "kural",
+   "metin": "Hesap basit: 3 milyon liran varsa, 1 milyon 600 bini güvende. Kalan 1,4 milyon ortada."
+  },
+  {
+   "bolum": "kural",
+   "metin": "Başka bankadaki paran ise ayrı sayılıyor. Her bankanın limiti ayrı işliyor."
+  },
+  {
+   "bolum": "kapsam",
+   "metin": "Bir de dolarla bakalım. 1,6 milyon lira, bugünkü kurla yaklaşık 31 bin dolar ediyor."
+  },
+  {
+   "bolum": "kapsam",
+   "metin": "Yani rekor bir limit, ama büyük para için yetmez."
+  },
+  {
+   "bolum": "kapsam",
+   "metin": "Bir şey daha var. Şirket hesapları girmiyor. Devletin parası da."
+  },
+  {
+   "bolum": "kapsam",
+   "metin": "Yurt dışındaki şubelerde olanlar da girmiyor."
+  },
+  {
+   "bolum": "final",
+   "metin": "Banka batması her gün olan bir şey değil. Bu limit zaten o nadir gün için var."
+  },
+  {
+   "bolum": "final",
+   "metin": "O gün geldiğinde fon sana en fazla bu kadarını ödüyor."
+  },
+  {
+   "bolum": "final",
+   "metin": "Bu yüzden asıl soru \"bankam batar mı?\" değil. \"Bu bankada paramın ne kadarı korumasız?\""
+  },
+  {
+   "bolum": "final",
+   "metin": "Küçük birikimi koruyor, büyüğünü değil."
+  }
+ ],
+ "kanca_b": [
+  "Bankan batarsa paran kaç liraya kadar güvende?",
+  "Bankadaki paran 1 milyon 600 binin üstündeyse, fazlasının garantisi yok."
+ ]
+}
