@@ -1,4 +1,5 @@
 # Süren hikâyeler
+(Güncelleme: 19 Aralık 2026 akşam: fon ve manipülasyon mağdurları etiketleri (#BorsaManipulasyonuMagdurlari) X te sürüyor, resmî yeni ödeme yok; asgari ücret 3. toplantı gelecek hafta, rakam yok; haftalık BIST 100 +%2,17, gram altın -%1,32.)
 (Güncelleme: 19 Aralık 2026 sabah: fon etiketi #FonlardaEksikDegilTamAnaPara X'te ~15 bin, resmî yeni ödeme yok; asgari ücret 3. toplantı 21 Aralık haftasına planlı, rakam yok; ECB faizi %2,75'e çıkardı, altın Fed artırım beklentisiyle düşüşte.)
 (Güncelleme: 18 Aralık 2026 akşam: TOBB kasım kapanan şirket 2.875 yıllık +%15,9; Made in EU Türkiye kapsam dışı sürüyor, yasalaşmadı; fon etiketleri (#PPFyiAraliktaTamOdeyin) X te sürüyor, resmî yeni ödeme yok; Alnus Yatırım a TMSF kayyım, bir özel sektör borcu itfası ödenemedi; altın Fed beklentisiyle düştü.)
 (Güncelleme: 18 Aralık 2026 sabah: mevduat sigortası limiti 1 Ocak 2027 den 1,6 milyon TL; fon etiketleri X te sürüyor, resmî yeni ödeme yok; TBMM bütçe görüşmeleri sürüyor.)
