@@ -2,6 +2,8 @@
 Sabah rutini ekler (uzun potansiyeli 2-3), uzun masa (Pzt/Çar/Cum 11:00) seçer. Biçim: tarih | başlık | tür | neden uzun | ana kaynaklar | durum
 
 ## Açık
+2026-12-19 | Altın 2026: dolarda düştü, lirada düz, alım gücünde eksi | gündem açıklama | ons -%15 (4.341→3.678), dolar +%20, gram +%2, enflasyon ~%29; Fed faiz artırım dalgası, ocak zirvesi 5 bin dolar üstü; kim kazandı/kaybetti | Yahoo, endeks24, aposto, TÜİK | açık
+2026-12-19 | Levi's ve Mavi'ye kumaş veren 73 yıllık fabrika neden kapandı? (Orta Anadolu Mensucat) | ne oldu | 1986'dan denim tedarikçisi, ~1.400-1.500 işçi, 11 Eylül üretim durdu, Mısır iddiası doğrulanmadı, kıdem tazminatı 7 Kasım; Alarko Gebze ile sanayi çizgisi | Bloomberg HT, Karar, NTV, TBMM önergesi | açık
 2026-12-17 | Tekstil makinesinde ilk kez dış ticaret fazlası: ama sebep başarı değil | gündem açıklama | 2022 açık 1,48 mr $ -> 2026 fazla 60 milyon $; 372 bin istihdam kaybı; makineler ucuza yurt dışına; tekstil kâr/istihdam havuz maddesiyle birleştirilebilir | Ekonomi Gazetesi (İTO), TİM, TÜİK | açık
 2026-12-17 | Fındıkta bol hasat, düşen gelir ve TMO'nun 250 lirası | gündem açıklama | rekolte 441→715 bin ton, fiyat 350→150, TMO alım sınırı 31 Aralık; kim kazandı/kaybetti | TÜİK, TMO, TZOB, Ticaret Borsaları | açık
 2026-12-17 | S-400 ve F-35: Türkiye'nin faturası | gündem açıklama | 2,5 mr $ + 1,4 mr $ ödeme, kaçırılan sanayi işi, yasal engel Mart 2027; resmî toplam yok | Pentagon 2019 hesabı, Medyascope, CAATSA kayıtları | açık
