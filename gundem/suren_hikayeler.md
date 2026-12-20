@@ -185,7 +185,7 @@
 
 ## Akaryakıtta kademeli ÖTV
 - Durum: aktif
-- Başlangıç: 13 Ağustos 2026 · Son gelişme: 11 Aralık 2026
+- Başlangıç: 13 Ağustos 2026 · Son gelişme: 20 Aralık 2026
 - Özet: 11606 sayılı Cumhurbaşkanı Kararı ile motorinin ÖTV'si 13 Ağustos'ta sıfırlandı ve her ay 3 TL artırılarak 1 Ocak 2027'de 13,9006 TL'ye dönecek şekilde takvime bağlandı; benzinde ÖTV 1 Kasım'da 7,90 TL'den 11,36 TL'ye çıkıyor. Dünyadaki dizel sıkışıklığı nedeniyle motorin benzinden ~20 TL pahalı; İstanbul'da 31 Ekim'de motorin 96,90, benzin 76,30 TL.
 - Zaman çizelgesi:
   - 4 Mart 2026 – 10995 sayılı CK (önceki motorin ÖTV düzenlemesi; 11606 ile bu iki motorin türü için uygulanmaz oldu) – https://www.yenisafak.com/galeri/ozgun/motorin-otv-duzenlemesi-2026-ay-ay-uygulanacak-yeni-tutarlar-belli-oldu-eylulden-sonra-fiyatlar-nasil-degisecek-4847647
@@ -258,6 +258,7 @@
   - 11 Aralık 2026 (öğleden sonra) – Brent gün içinde yüzde 4,4-4,75 düşüşle 85,89-86,2 dolara indi, ağustostan beri en düşük; 2 Aralık'ta 95,72 dolardı (hesapla dokuz günde yaklaşık yüzde 10). Neden: ABD Temsilciler Meclisi'nin İran'a operasyonu Kongre onayına bağlayan tasarısı ve İsrail'de Eisenkot hükümetinin güvenoyu alması; İran ise 1 Ocak 2027'den itibaren İsrail limanlarına uğrayan gemilere Hürmüz'ü 24 ay yasakladı. Pompada sabahki benzin zammı dışında değişiklik yok; indirim için resmî açıklama yok. – https://www.endeks24.com/brent-88-dolara-indi-washington-ve-israil-savas-risk-primini-dusurdu · https://www.cumhuriyet.com.tr/ekonomi/brent-petrolde-sert-gerileme-fiyatlar-5-ayin-en-dusugunde-2564013
   - 12 Aralık 2026 – Cumartesi pompada yeni zam/indirim haberi yok; Brent Cuma 18.30'da 84,24 dolar (doğrulandı, Bloomberg HT) – https://www.bloomberght.com/piyasa-ozeti-11-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797497
   - 13 Aralık 2026 – Pazar pompada yeni değişiklik yok: İstanbul benzin 74,90, motorin 85,90, LPG 46,50 TL; Brent Cuma kapanışında 84,24 dolar; motorinde indirim açıklanmadı, haftaya gündeme gelebileceği söyleniyor – https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-13-aralik-2026-haberi-850795
+  - 20 Aralık 2026 akşam – Motorine 22 Aralık'tan itibaren ~3 TL zam beklentisi (tek kaynak, Noktagazetesi); Hazine "zam getirmeyecek" diyor (Haberler.com); ÖTV 16 Aralık'tan beri 16,0166 TL/lt, doğrulanmadı – https://www.noktagazetesi.com.tr/turkiye-gundemi/motorine-buyuk-zam-geliyor-396593
 - Açık sorular: Aralık'taki 12 TL'lik ÖTV adımı pompaya ne kadar yansıyacak? EPDK'nın yoğunluk değeri değişikliği pompa fiyatını kalıcı olarak ne kadar etkiliyor? LPG'ye zam gelecek mi (3 Kasım iddiası doğrulanmadı)? Benzindeki 2,95 TL'lik indirimde EPDK'nın yoğunluk değişikliğinin payı ne? 2027'de eşel mobil kalkarsa petrol ve kur artışı pompaya doğrudan mı yansıyacak? Sıradaki ÖTV adımı ne zaman ve ne kadar? Petrol düşerken pompa neden zamlandı sorusu 1 Aralık'ta yanıtlandı: zammın tamamı vergi. 8 Aralık indirimi gerçekleşti (5,72 TL); 1 Ocak'taki ÖTV adımı pompaya ne kadar yansıyacak, Brent 90 doların altında kalırsa yeni indirim gelir mi? Eşel mobil 2027'de hangi tarihte kalkacak, litreye etkisi ne olacak (Şimşek 10 Aralık'ta sona ereceğini söyledi)?
 
 ## Kapananlar
