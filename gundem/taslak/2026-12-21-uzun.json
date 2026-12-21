@@ -1,0 +1,444 @@
+{
+ "id": "bot_20261221_orta_anadolu_uzun",
+ "tur": "uzun",
+ "baslik": "Levi's ve Mavi'ye kumaş veren Kayseri fabrikası neden kapandı? Kot hâlâ giyiliyor, kumaş başka yerde dokunuyor",
+ "tab": "Bot uzun: Orta Anadolu",
+ "tez": "Orta Anadolu Mensucat bilgi eksikliğinden değil, maliyet ve kur hesabına yenilerek kapandı: kot hâlâ satılıyor, kumaşı Kayseri'de dokumak hesap tutmuyor.",
+ "kanca": "Eylülde bir cuma günü, Kayseri'de bir fabrikanın makineleri durdu.",
+ "lead_etiket": "UZUN MASA TASLAĞI",
+ "lead": "Tür: ne oldu (şirket) + gündem açıklama. Tahmini ~6-7 dk (~800 kelime). Kör puan: uzun metin tur 1 = 7/10 (açılış 2, tek hikâye 1, anlaşılırlık 1, para/analiz 2, kapanış 1); kapatma noktası yok ('kapatmazdım'); en çok kopma Mısır rakamları (35-38) ve tekrarlar (100 milyon euro, müşteri listesi). Uygulanan: kur/faiz sadeleşti, 'finansman', 'yeniden yapılanma', İŞKUR açıklandı, tekrarlar silindi, kapanış 56-61 sıkıştı. Türkçe editör önerileri uygulandı. Düzeltilmiş hâli yeniden puanlanmadı. Kısa türev kör puan tur 1 = 7/12 (haber özeti gibi, ikinci son, rakam yığını); kanca X (rakam/kayıp, Kayseri 1.400 işsiz) 6/10, kanca Y (paradoks: 100'e 60, neden?) 8/10. Türev Y ile açılacak şekilde baştan yazıldı ve kısaltıldı; düzeltilmiş hâli puanlanmadı. kanca_b = X'in kot kumaşı eklenmiş hâli. Zayıf noktalar: 1935 Sümerbank, 1980'ler iflas eşiği, 1984 Dünya Bankası/70 milyon dolar, Amerikalı mühendis ve 2002 akademi TEK kaynak (Patronlar Dünyası); 5,5 milyar lira hesap (100 milyon euro x ~55); 55 milyon metre > dünya çevresi 40 bin km hesap; ayda 40 milyon lira hesap (1.400 x 28.075 net asgari); ürün başına yüzde 20 ucuz KABA hesap (yarı maliyet / 0,6-0,65 verim, yalnız işçilik+enerji); 90/115 bin TL ek ödeme tek haber (Kayseri Haber). Mısır rakamları (yarı maliyet, 100'e 60-65, yüzde 40-45) BBC Türkçe saha haberinin Karar aktarımı, sanayici beyanı; 10 puan (TGSD Narbay) ile yüzde 20 farklı ölçüler. 1.400-1.500 çalışan yerel kaynak, şirket sayı vermedi. 2018 rakamları (Daily Sabah). Önerilen gerçek arşiv görüntüleri: fabrika dışı çekimleri ve işçi çıkışı haber arşivi, Kayseri Sümerbank Bez Fabrikası, jean kumaş tezgâhı, Mavi ve Levi's mağaza dış cephesi (logo gösterme), 12 Ekim kapanış haberi görüntüleri. Kapak fikri: boş dokuma tezgâhı + '100 yerine 60 ama yine de ucuz' ya da kot kumaşı makarası + '1.400 KİŞİ'. Konu kutusu boştu; havuzdan seçildi. Rakipte son 30 günde bu konu yok (u grubunda Kamil Koç 'ne oldu' 816 B tutmuş: tür işliyor).",
+ "loop": {},
+ "bolum_basliklari": {
+  "acilis": "Açılış",
+  "b1": "Kot kumaşını sıfırdan öğrenen fabrika",
+  "b2": "Zirvedeki rakamlar",
+  "b3": "Şirket ne dedi?",
+  "b4": "Kot yerinde, fabrika yerinde değil",
+  "b5": "Kapıdan çıkan 1.400 kişi",
+  "b6": "Bugün ne durumda?",
+  "b7": "Asıl soru"
+ },
+ "bolum_kaynaklari": {},
+ "ek_kaynaklar": [
+  {
+   "metin": "Patronlar Dünyası: tarihçe (1935 Sümerbank, 1953, 1984-86 denim, 2002 akademi, 2018 rakamları)",
+   "url": "https://www.patronlardunyasi.com/levistan-wranglera-dunya-devlerine-kayseriden-denim-kumasi-ureten-orta-anadolu-73-yil-sonra-fabrikasini-kapatti"
+  },
+  {
+   "metin": "Daily Sabah 3 Ocak 2018: 55 milyon metre, 100 milyon euro ihracat, 1.500 çalışan, 300 marka",
+   "url": "https://www.dailysabah.com/business/2018/01/03/central-anatolian-firm-exports-denim-for-famous-jean-labels"
+  },
+  {
+   "metin": "NTV: şirket açıklaması, İŞKUR bildirimi 10 Eylül, kesin ve devamlı kapanış",
+   "url": "https://www.ntv.com.tr/ntvpara/73-yillik-fabrikada-uretim-durdu-tesisler-ekimde-kapanacak-1741856"
+  },
+  {
+   "metin": "Bloomberg HT 11 Eylül 2026: kapanış, müşteriler, TGSD Narbay 364 bin istihdam / 10.497 işletme / 10 puan",
+   "url": "https://www.bloomberght.com/levi-s-ve-mavi-ye-kumas-veren-73-yillik-sirket-fabrika-kapatti-3788050"
+  },
+  {
+   "metin": "Cumhuriyet: video sonrası açıklama, müşteriler",
+   "url": "https://www.cumhuriyet.com.tr/turkiye/uretim-resmen-durdu-73-yillik-turk-tekstil-fabrikasi-kapandi-2536991"
+  },
+  {
+   "metin": "Kayseri Haber 18 Kasım 2026: arabulucular, 90 bin / 115 bin TL ek ödeme, TEKSİF 6 Kasım alacaklar ödendi, erzak",
+   "url": "https://www.kayserihaber.com.tr/kayseride-73-yillik-fabrikadan-eski-iscilerine-bir-destek-daha"
+  },
+  {
+   "metin": "Karar / BBC Türkçe saha haberi: Mısır maliyet, verim, Türk yatırım payı, sektör istihdamı",
+   "url": "https://www.karar.com/guncel-haberler/tekstil-fabrikalari-neden-kapaniyor-turk-tekstil-firmalari-neden-misira-2088344"
+  },
+  {
+   "metin": "Posta: Karamancı Holding, 1.400 çalışan, 7 Kasım ödeme sözü",
+   "url": "https://www.posta.com.tr/galeri/73-yillik-sanayi-devi-kapaniyor-mu-orta-anadolu-mensucat-neden-kapandi-isci-tazminatlari-ne-zaman-yatacak-kayseri-orta-anadolu-3050357"
+  },
+  {
+   "metin": "Kayseri Haber: 1.400 çalışan, kapanış gerekçeleri",
+   "url": "https://www.kayserihaber.com.tr/dunya-markalarina-denim-kumas-uretiyordu-kayserinin-73-yillik-fabrikasi-neden-kapandi"
+  }
+ ],
+ "almadiklarim": [
+  "Orta Anadolu üretiminin Mısır'a taşındığı iddiası (TBMM soru önergesi/haber): doğrulanamadı, metinde 'doğrulanmış bilgi yok' denildi",
+  "Bahreyn tesislerinin bugünkü durumu (2018'de var; kapanış/devir bilgisi yok)",
+  "Fatih Karamancı'nın kişisel mal varlığı/villa haberi: konu dışı, kişiye yönelik, alınmadı",
+  "'Ayda 2 milyon zarar' (tek haberde, para birimi belirsiz)",
+  "Levi's'ın Avrupa'daki üç denim tedarikçisinden biri olduğu (tek kaynak)",
+  "'Genel müdür bize kapanma yok dedi' (TEKSİF aktarımı, sayfa açılamadı, yalnız arama özeti)",
+  "Denim giyim ihracatı Ocak-Haziran 2026 yüzde 19,5 düşüş (PDF okunamadı, yalnız arama özeti)",
+  "Bu yıl dolar/enflasyon rakamları (bu masada ayrıca doğrulanmadı, metne girmedi)",
+  "Tazminat tutarları ve ödemenin kesin tarihi (sendika 6 Kasım dedi, şirket 'en geç 7 Kasım' demişti; tutar yok)",
+  "Fabrika binasının akıbeti ve 1.400 kişinin yeniden istihdamı: veri yok",
+  "Kuruluş yılı 1951 (tek kaynak HaberGo) ve 1.300/1.500/2.000 işçi sayıları: 1953 ve ~1.400 alındı"
+ ],
+ "satirlar": [
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Eylülde bir cuma günü, Kayseri'de bir fabrikanın makineleri durdu."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Fabrikayla ilgili bir video internette yayılınca şirket açıklama yaptı."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Bu fabrika Levi's ve Mavi gibi markalara kot kumaşı satıyordu. Yetmiş üç yıldır oradaydı."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Dünyanın bilinen kot markalarına kumaş veren bir fabrika, neden kapanır?"
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Kot pantolonun kumaşına denim diyoruz. Fabrika onu dokuyordu."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Hikâye aslında 1935'te başlıyor. Kayseri'de devlet eliyle bir bez fabrikası açılıyor."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "O fabrika şehre işçi, usta ve mühendis yetiştiriyor. Dokumayı bilen bir kent doğuyor."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "1953'te bir grup girişimci o ustalardan güç alıp kendi fabrikasını kuruyor. Önce iplik ve düz kumaş dokuyorlar."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "1980'lerin başında şirket iflasın eşiğine gelmişti."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Çıkış yolunu kotta buldular. Levi's Avrupa'daki fabrikaları için yeni kumaşçı arıyordu. Kayseri'ye bir heyet geldi."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Sorun şuydu: eski makineler Levi's'ın istediği kaliteyi veremiyordu. Yazılanlara göre bir Dünya Bankası kaynağıyla 70 milyon dolarlık yenileme yapıldı."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Üstüne Levi's'a kumaş veren Amerikan şirketinden bir mühendis getirttiler. Kot dokumayı ona öğrettiler."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "1986'da denim dokumaya başladılar."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Öğrendiklerini saklamadılar. 2002'de kot bilgisini başkalarına öğretmek için bir akademi bile kurdular."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Sonra Mavi, Wrangler ve Diesel gibi markalar da sıraya girdi."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Yani kot kumaşını sıfırdan öğrenmiş bir fabrika."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "2018'e ait rakamlar elimde. Yılda 55 milyon metre kumaş dokuyorlardı."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Yan yana serseniz dünyanın çevresinden uzun."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Üç yüzden fazla kot markası müşteriydi. Elliden fazla ülkeye satış vardı."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Üretimin yüzde 80'i yurt dışına gidiyordu. İhracat yılda 100 milyon euroydu."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Levi's'ın yanında Mavi, Lee, Wrangler, Diesel, Replay ve Guess da müşteriydi."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Yılda 100 milyon euroluk ihracat, bugünün kuruyla yaklaşık 5,5 milyar lira eder."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "2018'de bin beş yüzden fazla kişi çalışıyordu. Kayseri'nin köklü sanayi kuruluşlarından biriydi."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Şirketin açıklaması kısa. Küresel talep zayıflamış. Borç ve işletme masrafları artmış."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Masraf kısmayı, küçülüp düzeni değiştirmeyi denemişler. Olmamış. Çalışma düzeni sürdürülemezmiş."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Süreç makineler durmadan bir gün önce başlamış. Şirket toplu işten çıkarma için devletin iş kurumuna, İŞKUR'a bildirim yapmış. Yetkili sendika TEKSİF'le de görüşülmüş."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Bu geçici bir duruş da değilmiş. Çalışanlara üretimin kesin olarak bittiği söylenmiş."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Bir ay sonra, ekimde tesisler kapandı. İşini kaybeden yaklaşık 1.400 kişi vardı."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Akla ilk gelen itiraz şu: Kot mu bitti? Herkes eşofman mı giyiyor artık?"
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Hayır. Kot giyilmeye devam ediyor. Değişen, kumaşın dokunduğu yer."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Markalar kumaşı, kaliteyi tutturan en ucuz yerden alır. Türkiye bu yarışta geride kaldı."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Sanayiciler nedenini şöyle anlatıyor: masrafları lirayla ödüyorsun, kumaşı dolarla satıyorsun. Dolar masrafın gerisinde kalınca kâr eriyor."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Tekstilcilerin birliğinden Toygar Narbay şöyle diyor: Türk ihracatçı yarışa her sabah 10 puan geriden başlıyor. Yani daha ilk adımda geride."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Mısır'a bakalım. Bir sanayiciye göre işçilik ve enerji orada Türkiye'nin yaklaşık yarısı."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Verim düşük. Türkiye'de 100 ürün yapan ekip orada 60 ila 65 ürün yapıyor."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Yine de hesap Mısır'dan yana çıkıyor. İşçilik ve enerjide ürün başına kabaca yüzde 20 ucuz."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Bugün Mısır'daki tekstilin yüzde 40-45'i Türk yatırımcının elinde. BBC Türkçe'nin saha araştırması böyle diyor."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Orta Anadolu'nun üretiminin Mısır'a taşındığı söylendi. Bunu gösteren doğrulanmış bir bilgi yok. Şirket de böyle bir şey açıklamadı."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Şimdi bir itiraz gelir: Çözüm işçiyi ucuzlatmak mı? Hayır. Türk işçisi Mısırlı kadar ucuz olmayacak, olmamalı da."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Geriye iki yol kalıyor: verimi artırmak ya da maliyeti düşürmek. Maliyetin büyük kısmı dolar kuru ve borç faizi. Kur, doların lira karşısındaki fiyatı. Faiz, borca ödediğin para. İkisi de ne fabrikanın ne işçinin elinde."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Orta Anadolu tek örnek değil. Aynı birliğe göre 2022'den bu yaza hazır giyim ve tekstilde 364 bin kişi işini kaybetti."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Peki fabrikadan çıkan 1.400 kişi ne aldı? Hikâyenin görece iyi tarafı burası."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Şirket işçilerin kıdem ve ihbar tazminatını tek seferde, en geç 7 Kasım'da yatıracağını söylemişti. Sendika alacakların kasımın başında ödendiğini açıkladı."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Arabulucular devreye girmiş. Bazı işçilere yasal haklara ek olarak 90 bin, bazılarına 115 bin lira ödenmiş."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Bu, net asgari ücretin üç ila dört katı. Kimin neden 90, kimin neden 115 bin aldığı açıklanmamış."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Sonra yönetim eski çalışanlara erzak yardımı yapmış."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Ama tazminat bir işin yerini tutmaz. Kaç kişinin yeni iş bulduğuna dair açıklanmış bir veri göremedim."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Bugün fabrika kapalı. Binanın ne olacağı açıklanmadı."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Fabrika, Karamancı ailesinin holdingine bağlı. Şirket, müşterilere, bankalara ve tedarikçilere olan borçlarını ödemeye devam edeceğini söyledi."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Şirketin 2018'de Bahreyn'de de tesisleri vardı. Onların bugünkü durumuna dair bir açıklama bulamadım."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Bu hikâyede kaybeden belli. İşini kaybeden 1.400 kişi, her yıl gelen dövizin bir kısmı ve kotun bilgisini taşıyan ustalar."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Bir de parasını hesaplayalım. 1.400 kişiye net asgari ücret verseniz bile ayda yaklaşık 40 milyon lira eder."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "O para her ay Kayseri'de kiraya, bakkala, markete gidiyordu. Şimdi gitmiyor."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Kazanan ise belli değil. Kumaş artık başka yerde dokunuyor. Kimin eline geçtiği, hangi ülkenin kazandığı açıklanmadı."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Levi's ve Mavi'nin kumaşı artık nereden aldıkları da belli değil."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Ucuz işçiyle yarışma dönemi bitti. Kayseri zaten ucuz işçiyle yarışmıyordu. Bilgiyle yarışıyordu."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Kırk yıl bilgiyle yarıştı. Yine de kapandı. Bilgi tek başına yetmedi."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Bu yüzden hikâye bir fabrikadan büyük. Şirket nedeni talep ve maliyet diye açıkladı. Sanayiciler aynı maliyetin içinde kuru ve faizi görüyor."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Kot kumaşını dokumayı öğrenmiş ustalar bir yerde iş bulur. Soru şu: o iş Türkiye'de kalacak mı?"
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Fabrika neden kapandı? Çünkü kot hâlâ satılıyor, ama kumaşı Kayseri'de dokumak artık hesap tutmuyor."
+  }
+ ],
+ "reels_turevi": [
+  {
+   "bolum": "kanca",
+   "metin": "Mısır'da bir ekip, kot kumaşında 100 yerine 60 ürün yapıyor. Türk fabrikaları yine de Mısır'a gidiyor. Neden?"
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Kayseri'de 73 yıllık bir kot kumaşı fabrikası kapandı. 1.400 kişi işsiz kaldı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Fabrika Levi's ve Mavi gibi markalara kumaş satıyordu."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "2018'de üç yüzden fazla kot markası müşterisiydi. Yıllık ihracatı 100 milyon euroydu. Yani küçük bir iş değildi."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Şirket nedenini şöyle açıkladı: talep zayıfladı, masraflar arttı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Ama kot hâlâ giyiliyor. Kumaş hâlâ dokunuyor. Sadece başka yerde."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Bir sanayiciye göre Mısır'da işçilik ve enerji, Türkiye'nin yarısı kadar."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Verim düşük. Türkiye'de 100 ürün yapan ekip orada 60 ila 65 ürün yapıyor."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Yine de hesap tutuyor. İşçilik ve enerjide ürün başına kabaca yüzde 20 ucuz."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Mısır'daki tekstil fabrikalarının yüzde 40 ila 45'i artık Türk yatırımcının elinde. BBC Türkçe'nin saha araştırması böyle diyor."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Yani fabrikalar yok olmadı. Adres değiştirdi."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Kayseri'deki fabrika 1986'da kot dokumayı öğrendi ve kırk yıl sürdürdü."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Çalışan 1.400 kişiye net asgari ücret verseniz bile ayda yaklaşık 40 milyon lira eder. O para her ay Kayseri'de harcanıyordu."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Kumaş kötü değildi. Hesap tutmadı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Kot giyilmeye devam edecek. Ama onu dokuyan bilgi artık Kayseri'de kalmıyor."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Neden Mısır? Çünkü az üreten ekip bile, ürün başına daha ucuza geliyor. Kayseri'deki fabrika bu hesaba yenildi."
+  }
+ ],
+ "kanca_b": [
+  "Kayseri'de 73 yıllık bir kot kumaşı fabrikası kapandı. 1.400 kişi işsiz kaldı. Levi's ve Mavi'ye kumaş satıyordu."
+ ]
+}
