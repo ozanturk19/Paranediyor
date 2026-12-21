@@ -1,0 +1,127 @@
+{
+ "id": "bot_20261221_kart_yapilandirma",
+ "baslik": "Kart borcunu 48 aya yapılandırırsan bankaya gerçekte ne kadar ödersin?",
+ "tab": "Bot: kart yapılandırma",
+ "tez": "Hikâye: Bankaları denetleyen kurum kart borcunu 48 aya yayma yolunu açtı → taksit küçülüyor ama faiz ve iki vergi sürüyor → 100 bin lira kabaca 220 bin lira oluyor → vade uzadıkça bankaya giden para büyüyor. Tez: Yapılandırma borcu küçültmez, taksiti küçültür; asıl bedel toplamda ödenir.",
+ "kanca": "Yüz bin liralık kart borcu yapılandırınca, 200 bin liranın üstüne çıkıyor.",
+ "lead_etiket": "BÜLTEN BOTU TASLAĞI",
+ "lead": "Cüzdan · rakam şoku (200 bin üstü) · kanca kör puanı 8/10 (A; B 7, C 7, D 6, E 6) · soğuk dinleyici 10/12 (2 tur: 9 → 10), yeniden anlatım tezle örtüştü · zayıf nokta: yapılandırma ve vade kavramı kısa açıldı, rakam yükü yüksek (13 rakam), 'fon payı' = KKDF · HESAP olan rakamlar: yüzde 3,8 aylık maliyet (2,94 x 1,30), 220 bin / 126 bin / 93 bin / 30 bin vergi (anuite hesabı; haberlerdeki tablolarla birebir tuttu; gerçek banka faizi tavandan düşük olabilir; vergi payı faiz üzerinden 2 x yüzde 15 varsayımı, resmî metin açılamadı, 4 haber kaynağı aynı) · çekimden önce kontrol: BDDK 11619 ve TCMB tebliğinin resmî metni, 'mart ortası' bitiş tarihi (karar tarihi + 3 ay = 17 Mart 2027) · KANCA B: (rakam + hesap) Aylık taksit 4 bin 600 lira görünüyor. Dört yıl sonunda ödediğin ise 220 bin lira. (kanca puanı 7/10)",
+ "loop": {},
+ "bolum_basliklari": {
+  "kanca": "Kanca",
+  "karar": "Karar",
+  "hesap": "Hesap",
+  "kiyas": "Kıyas",
+  "final": "Final"
+ },
+ "bolum_kaynaklari": {
+  "karar": "BDDK 11619 sayılı karar, 17 Aralık 2026; Resmî Gazete 18 Aralık",
+  "hesap": "TCMB tebliği (faiz tavanı yüzde 2,94); hesap: anuite, vergili aylık oran 2,94 x 1,30",
+  "kiyas": "hesap, haberlerdeki 12/24/36/48 ay tablosuyla aynı"
+ },
+ "ek_kaynaklar": [
+  {
+   "metin": "CNN Türk: BDDK karar 11619, kapsam, 3 ay başvuru, faiz tavanları (doğruladı)",
+   "url": "https://www.cnnturk.com/ekonomi/bddk-kredi-karti-yapilandirma-2026-bddk-kredi-yapilandirma-basladi-mi-ne-zaman-kredi-karti-yapilandirma-faiz-oranlari-3508755"
+  },
+  {
+   "metin": "Karar: 48 ay yapılandırma şartları, 12/24/36/48 ay tablosu, BSMV ve KKDF yüzde 15 (doğruladı)",
+   "url": "https://www.karar.com/ekonomi-haberleri/kredi-borcu-olanlar-dikkat-48-ay-yapilandirma-icin-sartlar-belli-oldu-2091444"
+  },
+  {
+   "metin": "Haberler.com: kimler başvurabilir, vade, faiz tavanı",
+   "url": "https://www.haberler.com/haber/kredi-karti-yapilandirma-faizi-ne-kadar-kimler-20537069-haberi/"
+  },
+  {
+   "metin": "HesapKurdu: 36 ve 48 ay örnek tablo (hesapla birebir tuttu)",
+   "url": "https://www.hesapkurdu.com/kredi-karti/h/yapilandirma-hesaplamasi"
+  }
+ ],
+ "almadiklarim": [
+  "Resmî Gazete ve BDDK sayfasından kararın birincil metni açılamadı (BDDK sitesi hata verdi); şartlar üç haber sitesinden çapraz doğrulandı",
+  "Bankaların fiilen uygulayacağı faiz oranı ve başvuru kanalları (her banka kendisi duyuracak)",
+  "Yapılandırma sonrası kart limiti ve asgari ödeme ayrıntıları metne alınmadı"
+ ],
+ "satirlar": [
+  {
+   "bolum": "kanca",
+   "metin": "Yüz bin liralık kart borcu yapılandırınca, 200 bin liranın üstüne çıkıyor."
+  },
+  {
+   "bolum": "kanca",
+   "metin": "Kart borcunu 48 aya bölersen, bankaya gerçekte ne kadar ödersin?"
+  },
+  {
+   "bolum": "karar",
+   "metin": "Bankaları denetleyen kurum, geçen hafta bir karar aldı."
+  },
+  {
+   "bolum": "karar",
+   "metin": "Kart borcunu ödeyemeyen, bankasına gidip borcunu 48 aya kadar yayabilecek."
+  },
+  {
+   "bolum": "karar",
+   "metin": "Yani banka borcu yeniden hesaplıyor ve daha uzun vadeye bölüyor."
+  },
+  {
+   "bolum": "hesap",
+   "metin": "Başvurular mart ortasına kadar sürüyor."
+  },
+  {
+   "bolum": "hesap",
+   "metin": "Taksit küçük görünüyor. Yüz bin liralık borçta, 48 ayda aylık 4 bin 600 lira."
+  },
+  {
+   "bolum": "hesap",
+   "metin": "Ama bu taksit borcu küçültmüyor, faturayı büyütüyor."
+  },
+  {
+   "bolum": "hesap",
+   "metin": "Çünkü borç yayıldığı sürece faiz işlemeye devam ediyor."
+  },
+  {
+   "bolum": "hesap",
+   "metin": "Bankanın isteyebileceği en yüksek faiz, ayda yüzde 3'e yakın."
+  },
+  {
+   "bolum": "hesap",
+   "metin": "Bir de devlete giden iki kesinti var. Faizin yüzde 15'i fon payı, yüzde 15'i işlem vergisi."
+  },
+  {
+   "bolum": "hesap",
+   "metin": "Bu yüzden her ay kabaca yüzde 3,8 faiz ödüyorsun."
+  },
+  {
+   "bolum": "hesap",
+   "metin": "Sonuçta 48 ayın sonunda, yüz bin lira kabaca 220 bin lira oluyor."
+  },
+  {
+   "bolum": "kiyas",
+   "metin": "Bunun yaklaşık 30 bini sadece vergi."
+  },
+  {
+   "bolum": "kiyas",
+   "metin": "Şimdi aynı borcu 12 aya bölelim. Taksit 10 bin 500 lira, toplam 126 bin lira."
+  },
+  {
+   "bolum": "kiyas",
+   "metin": "Taksit iki kattan fazla küçülüyor. Toplam ise 93 bin lira büyüyor."
+  },
+  {
+   "bolum": "kiyas",
+   "metin": "Yani aylık yük hafifledikçe, bankaya giden para ağırlaşıyor."
+  },
+  {
+   "bolum": "final",
+   "metin": "Karar, borcunu kaldıramayanlar için gerçek bir çıkış kapısı."
+  },
+  {
+   "bolum": "final",
+   "metin": "Ayda 10 bin lira ayıramıyorsan, uzun vade tek nefes alma yolun olabilir."
+  },
+  {
+   "bolum": "final",
+   "metin": "Ama nefesin bedeli belli: vade uzadıkça taksit küçülüyor, bankaya giden para büyüyor."
+  }
+ ]
+}
