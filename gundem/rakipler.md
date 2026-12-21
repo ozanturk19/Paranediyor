@@ -1,28 +1,25 @@
-# Rakipler: 2026-12-18 (IG, son 72 saat)
+# Rakipler: 2026-12-21 (IG, son 72 saat)
 
-20 Reels, 8 hesap tarandı, tarama hatası yok. Rakamlar tarama anındaki değerlerdir. Rakip videolardaki iddialar doğrulanmadı. Transkript yalnız bazı videolarda var; yoksa açıklama metninden okundu.
+18 Reels, 8 hesap tarandı, tarama hatası yok (abdulkadrgenc: pencerede Reels yok). Rakamlar tarama anındaki değerlerdir. Rakip videolardaki iddialar doğrulanmadı. Transkripti olmayan videolar açıklama metninden okundu.
 
 ## TUTANLAR
 
 hesap | izlenme | medyanın X katı | kanca | neden tuttu | link
 --- | --- | --- | --- | --- | ---
-caglasekerc | 1,19 Mn | 3,0 | Aynı banka, aynı gün: kredi %3,99, mevduat %38,75; hangisi daha pahalı? | para sorusu + gündem (kredi/mevduat faizi), yan yana kıyas | https://www.instagram.com/reel/DhDmUr9o6Ee/
-caglasekerc | 620 bin | 1,6 | 100 bin TL kredi, 6.189 TL taksit; neden borcuna yalnız 1.002 TL gitti? | para sorusu (taksidin içinde faiz mekaniği) | https://www.instagram.com/reel/Dg-ZseIIJn9/
-abdulkadrgenc | 641 bin | 5,0 | Altın yükselecek mi düşecek mi? Aralık altın analizi | konu (altın) + yön sorusu; açıklama tek satır | https://www.instagram.com/reel/DhA97C2OUZ5/
-oguzhan.guzelkaralar | 564 bin | 1,3 | A101 1,249 milyon TL'lik çanta sattı; kimse almasa da ciro nasıl çıkar? | isim (A101) + "kimse almasa" ters köşe sorusu; ikinci sürümü 362 bin | https://www.instagram.com/reel/DhDL_UtxODu/
-dantetahaurper | 472 bin | 22,6 | G20'de yapay zekâ finansı çökertir mi; asıl tehlike hepimizin aynı anda korkması (açıklamadan) | gündem (G20) + 17 Eylül'de 455 bin kişi parasına ulaşamadı yerel bağı + "sonraki videoda" merakı | https://www.instagram.com/reel/DhBLrXNufZH/
-yerinde.tarih | 365 bin | 0,5 (300 bin üstü) | E-spor turnuvası ne zaman, ödülü neydi? (PUBG İstanbul, 2000 drone) | ücretli tanıtım (#reklam); köprü formülü | https://www.instagram.com/reel/Dg-A8XOI6xb/
-dantetahaurper | 100 bin | 4,8 | Kalabalık indirime, satıcı reklama koştu; ikisi de nereye koştuğunu bilmiyordu | kanca (Kasım indirimi ters köşe); ücretli tanıtım | https://www.instagram.com/reel/Dg-UCnCP1hu/
+caglasekerc | 3,31 Mn | 8,1 | 100 bin TL mevduat 32 günde 3.397 TL faiz veriyor; gerçekte kaç TL kazandın? | para sorusu: kendi bakiyesi, vergi ve enflasyon sonrası "gerçek kazanç" | https://www.instagram.com/reel/DhIroNsoAgA/
+oguzhan.guzelkaralar | 441 bin | 1,0 (300 bin üstü) | Japonya Avrupalı sayılıyor, Türkiye sayılmıyor (açıklamadan) | gündem (AB "Made in EU") + haksızlık kancası + cebine etkisi | https://www.instagram.com/reel/DhF04R0II4P/
+dantetahaurper | 308 bin | 5,9 | Erdoğan G20'de Trump'ın solunda oturdu; 6 yıl önce aynı gün S-400 yaptırımı gelmişti (açıklamadan) | isim + tarih çakışması, dijital dolar parası, ileri tarih merakı | https://www.instagram.com/reel/DhGk3Ghh1U6/
+tahirelkocaaaa | 148 bin | 4,0 | Doğalgaz faturası düşük gelen var mı? (açıklamadan) | para sorusu: herkesin faturası, mevsim gündemi | https://www.instagram.com/reel/DhFceLyofKb/
+dantetahaurper | 100 bin | 1,9 | Lüks çantanın asıl müşterisi zengin değil, kendini güçsüz hisseden (açıklamadan) | isim (Hermès/A101) + ters köşe iddia | https://www.instagram.com/reel/DhJI1aTRmho/
 
 ## DALGA
 
-A101 Hermès çantası: oguzhan.guzelkaralar iki videoda işledi (toplam ≈926 bin). Başka hesap almadı.
-Kredi/mevduat faizi: caglasekerc iki video, ikisi de medyanın üstünde (3,0 ve 1,6 kat). Tek hesap ama art arda tuttu; konu sıcak.
+AB "Made in EU" ve Türk otomotivi: oguzhan.guzelkaralar (iki sürüm, ≈464 bin) ve meldayucelkocaalp (83 bin, medyanın 0,35 katı). Tutan sürüm "Japonya içeride, Türkiye dışarıda" kıyasıyla açılan; "kriz büyüyebilir" açılışlı sürüm 24 binde kaldı.
 
 ## BOŞ AÇI
 
-Kredi faizi videoları "taksidin içinde ne kadar faiz var" diye soruyor; kimse "mevduat faizi net kaç, vergi sonrası enflasyonun altında kalıyor mu" tarafını kendi bakiyesiyle anlatmıyor (rakamlar önce güncel banka oranlarından doğrulanmalı).
+Kredi yapılandırması konuşuldu (meldayucelkocaalp, 157 bin) ama vade 36 aya uzayınca toplamda kaç TL fazla faiz ödeneceğini kimse hesaplamadı (koşullar ve faiz oranı önce BDDK kararından doğrulanmalı).
 
 ## UZUN ADAYI
 
-"Kredi mi, mevduat mı? Aynı bankanın iki yüzü": Çağla Şeker iki videoyla 1,8 Mn topladı; aylık %3,99 kredi ile yıllık %38,75 mevduat farkını, taksit tablosunu ve vergi sonrası getiriyi adım adım açan, "senin paran" kancalı uzun anlatıma dönüşebilir. 17 Eylül'de 455 bin kişinin parasına ulaşamadığı olay da (Dante) uzun "ne oldu?" hikâyesine aday, ama önce resmî kaynaktan doğrulanmalı.
+"Kazandığını sandığın para": mevduat faizinden vergi ve enflasyon düşülünce kalan gerçek getiri, sonra aynı hesap ev ve altın için. caglasekerc kısa sürümle medyanının 8,1 katına çıktı (3,3 Mn); konu kredi/mevduat serisinden beri üst üste tutuyor. Stopaj oranı ve güncel faiz resmî kaynaktan doğrulanmalı.
