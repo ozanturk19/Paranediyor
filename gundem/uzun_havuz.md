@@ -28,3 +28,5 @@ Sabah rutini ekler (uzun potansiyeli 2-3), uzun masa (Pzt/Çar/Cum 11:00) seçer
 2026-12-18 | Banka batarsa paran ne olur? Mevduat sigortasının hikâyesi | gündem açıklama | limit 650 bin (2024, tek kaynak)→1,6 milyon (2027); İmar vb. batışlar; dolarla 31 bin | TMSF, RG 33464, memurlar.net | yapıldı 2026-12-18 (bot_20261218_banka_batinca_uzun)
 2026-12-18 | Kredi kartı borcu: dilimler, asgari ödeme, faiz | gündem açıklama | 40 bin/200 bin dilimler, %3,08-4,08 aylık, caglasekerc 1,8 mn | TCMB tebliği, memurlar.net | açık
 2026-12-20 | Kredi mi mevduat mı? Aynı bankanın iki yüzü, vergi sonrası net getiri | gündem açıklama | caglasekerc 1,8 Mn iki video; kredi yüzde 3,99 aylık, mevduat yıllık yüzde 38,75; stopaj yüzde 17,5; taksit tablosu | TCMB, banka tarifeleri, Denizbank stopaj sayfası | açık
+2026-12-22 | Bitcoin'in büyük çöküşleri: her seferinde ne oldu? | gündem açıklama | 2011'den beri çöküş zinciri, kim kaybetti; fiyat tahmini yok | yatirimx, birincil fiyat arşivi | açık
+2026-12-22 | İnegöl mobilyasına ne oldu? | gündem açıklama | ihracat düz, ithalat 651→1.050 milyon $, Irak'ta Çin | Ticaret Bakanlığı raporu, MOSFED, TÜİK | açık

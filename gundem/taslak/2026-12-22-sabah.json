@@ -1,0 +1,139 @@
+{
+ "id": "bot_20261222_mobilya_usta",
+ "baslik": "Mobilya satan Türkiye'nin ustası neden iş bekliyor?",
+ "tab": "Bot: Mobilya",
+ "tez": "Hikâye: Türk mobilyasının satışı yerinde sayarken ithalat hızla arttı, çünkü maliyetler kurdan hızlı yükseldi; bedeli atölye ve usta ödüyor. Tez: Sorun ustalık değil, fiyat; Türk mobilyası pahalılaştı.",
+ "kanca": "İnegöl'de eskiden mobilya ustası bulunmazdı.",
+ "lead_etiket": "BÜLTEN BOTU TASLAĞI",
+ "lead": "Mercek: sektör derdi · kanca: sahne/paradoks (kör puan 9/10) · soğuk dinleyici: tur 1 9/12, tur 2 10,5/12; tur 2 önerileri (Irak en büyük müşteri, sadeleştirme) sonradan uygulandı, yeniden puanlanmadı. Zayıf nokta: İnegöl kancası ve 'iş bulunamıyor' federasyon başkanının sektör için söylediği sözden; İnegöl'e özel istihdam verisi yok. Irak payı, kapasite, 500 bin, konkordato sayısı tek kaynaklı; ticaret rakamları 2025 yılına ait resmî TÜİK verisi (ithalata parça da dahil). Çekimden önce kontrol: 120'den fazla şirket rakamı. KANCA B (paradoks, 8/10): Türkiye dünyaya mobilya satıyor. Peki İnegöl'de atölyeler neden yarı yarıya boş?",
+ "loop": {},
+ "bolum_basliklari": {
+  "kanca": "Kanca",
+  "gelisme": "Ne oldu",
+  "neden": "Neden",
+  "sonuc": "Bedel",
+  "sana_ne": "Sana ne",
+  "final": "Final"
+ },
+ "bolum_kaynaklari": {
+  "kanca": "MOSFED Başkanı, Yıldırım Gazetesi, 31 Ekim 2026",
+  "gelisme": "Ticaret Bakanlığı Mobilya Sektör Raporu 2026 (TÜİK verisi)",
+  "neden": "MOSFED Başkanı, Sözcü, Şubat 2026",
+  "sonuc": "Yıldırım Gazetesi, 31 Ekim 2026",
+  "sana_ne": "Ekonomi Gazetesi, 16 Eylül 2026"
+ },
+ "ek_kaynaklar": [
+  {
+   "metin": "Ticaret Bakanlığı Mobilya Sektör Raporu: ihracat 2022 4,631 / 2025 4,583 milyar $; ithalat 651→1.050 milyon $; Çin 93→198",
+   "url": "https://ticaret.gov.tr/data/5b87000813b8761450e18d7b/Mobilya%20Sekt%C3%B6r%20Raporu.pdf"
+  },
+  {
+   "metin": "Yıldırım Gazetesi: iş bulamıyoruz sözü, kapasite yüzde 50'ler, Irak'ta Çin yüzde 52 Türkiye 41, 120'den fazla şirkete mühlet/konkordato kararı",
+   "url": "https://www.yildirimgazetesi.com/mobilyada-uretim-carklari-yavasladi-gulec-eskiden-isci-bulamiyorduk-simdi-is-bulamiyoruz"
+  },
+  {
+   "metin": "Sözcü: MOSFED 'pahalılaştık', döviz sabit enflasyon yüksek",
+   "url": "https://www.sozcu.com.tr/mobilyada-issizlik-dalgasi-kapida-p292624"
+  },
+  {
+   "metin": "Ekonomi Gazetesi: 500 bin istihdam, miktar bazında yaklaşık yüzde 10 pazar kaybı",
+   "url": "https://www.ekonomigazetesi.com/sektor-haberleri/mobilyacilar-uyardi-kayiplari-tolere-edecek-vaktimiz-kalmadi-87564"
+  }
+ ],
+ "almadiklarim": [
+  "İnegöl ihracatı 630→544 milyon $ (milletvekili iddiası)",
+  "istihdamın 2025'te yüzde 20 düştüğü (tek açıklama)",
+  "Irak'a ihracat değerinde düşüş (resmî mobilya verisinde 2025'te artış var; 2026 verisi geniş sektör grubu)",
+  "ihracat tonajı 1,3→1,2 milyon ton"
+ ],
+ "satirlar": [
+  {
+   "bolum": "kanca",
+   "metin": "İnegöl'de eskiden mobilya ustası bulunmazdı."
+  },
+  {
+   "bolum": "kanca",
+   "metin": "Şimdi o ustalara verecek iş bulunamıyor."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Ne oldu peki bizim mobilyaya?"
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Aslında hâlâ dışarıdan aldığımızdan çok daha fazla mobilya satıyoruz."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Ama satışımız büyümüyor. 2022'den beri 4 buçuk milyar dolar civarında duruyor."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Sattığımız mobilyanın ağırlığı da o yıldan beri azalmış."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Dışarıdan aldığımız mobilya ise üç yılda yüzde 60 arttı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "En çok da Çin'den alıyoruz. Oradan gelen iki katını geçmiş."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Sadece Çin de değil. İtalya'dan aldığımız mobilya da iki katına çıktı."
+  },
+  {
+   "bolum": "neden",
+   "metin": "Usta işi unutmadı. Mesele fiyat."
+  },
+  {
+   "bolum": "neden",
+   "metin": "Bizde kira, maaş ve malzeme hızla arttı. Dolar ise aynı hızla artmadı."
+  },
+  {
+   "bolum": "neden",
+   "metin": "Yurt dışındaki alıcı bize dolarla ödüyor. O yüzden bizim koltuk ona pahalı geliyor."
+  },
+  {
+   "bolum": "neden",
+   "metin": "Onların koltuğu da bize daha ucuza geliyor."
+  },
+  {
+   "bolum": "neden",
+   "metin": "Mobilya federasyonunun başkanı da aynı şeyi söylüyor: Pahalı kaldık."
+  },
+  {
+   "bolum": "neden",
+   "metin": "Firmalar bir süre zam yaparak idare etti. Başkana göre artık o da olmuyor."
+  },
+  {
+   "bolum": "sonuc",
+   "metin": "Komşu Irak en büyük mobilya müşterimiz. Ama orada bile ilk sırayı Çin almış."
+  },
+  {
+   "bolum": "sonuc",
+   "metin": "İçeride de işler kötü. Atölyeler güçlerinin ancak yüzde 50'sini kullanıyor."
+  },
+  {
+   "bolum": "sonuc",
+   "metin": "Bu yıl 120'den fazla mobilya şirketi için mahkeme borç erteleme kararı vermiş."
+  },
+  {
+   "bolum": "sonuc",
+   "metin": "Yani bu şirketler borcunu zamanında ödeyemiyor ve alacaklılardan süre istiyor."
+  },
+  {
+   "bolum": "sana_ne",
+   "metin": "Sektörde 500 bin kişi çalışıyor. Dert sadece patronların değil."
+  },
+  {
+   "bolum": "sana_ne",
+   "metin": "Evine koltuk bakarken ithali sana daha hesaplı gelebilir."
+  },
+  {
+   "bolum": "final",
+   "metin": "Ama o ucuz koltuğun öbür ucunda, İnegöl'de sipariş bekleyen bir usta var."
+  }
+ ]
+}

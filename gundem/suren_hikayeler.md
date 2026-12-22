@@ -1,4 +1,5 @@
 # Süren hikâyeler
+(Güncelleme: 22 Aralık 2026 sabah: motorine 3,19 TL zam pompaya yansıdı; fon etiketleri X'te sürüyor, yeni resmî ödeme duyurusu yok; asgari ücrette yeni resmî toplantı bilgisi yok.)
 (Güncelleme: 19 Aralık 2026 akşam: fon ve manipülasyon mağdurları etiketleri (#BorsaManipulasyonuMagdurlari) X te sürüyor, resmî yeni ödeme yok; asgari ücret 3. toplantı gelecek hafta, rakam yok; haftalık BIST 100 +%2,17, gram altın -%1,32.)
 (Güncelleme: 19 Aralık 2026 sabah: fon etiketi #FonlardaEksikDegilTamAnaPara X'te ~15 bin, resmî yeni ödeme yok; asgari ücret 3. toplantı 21 Aralık haftasına planlı, rakam yok; ECB faizi %2,75'e çıkardı, altın Fed artırım beklentisiyle düşüşte.)
 (Güncelleme: 20 Aralık 2026 sabah: asgari ücret komisyonu bu hafta üçüncü kez toplanacak, karar en geç 31 Aralık, rakam yok; emekli ek zam için 60-30-10 formülü kulis olarak dolaşıyor, resmî değil; fon etiketi #TumFonlardaTamAnaParaOde X trendinde, yeni resmî ödeme yok.)
@@ -262,6 +263,7 @@
 - Açık sorular: Aralık'taki 12 TL'lik ÖTV adımı pompaya ne kadar yansıyacak? EPDK'nın yoğunluk değeri değişikliği pompa fiyatını kalıcı olarak ne kadar etkiliyor? LPG'ye zam gelecek mi (3 Kasım iddiası doğrulanmadı)? Benzindeki 2,95 TL'lik indirimde EPDK'nın yoğunluk değişikliğinin payı ne? 2027'de eşel mobil kalkarsa petrol ve kur artışı pompaya doğrudan mı yansıyacak? Sıradaki ÖTV adımı ne zaman ve ne kadar? Petrol düşerken pompa neden zamlandı sorusu 1 Aralık'ta yanıtlandı: zammın tamamı vergi. 8 Aralık indirimi gerçekleşti (5,72 TL); 1 Ocak'taki ÖTV adımı pompaya ne kadar yansıyacak, Brent 90 doların altında kalırsa yeni indirim gelir mi? Eşel mobil 2027'de hangi tarihte kalkacak, litreye etkisi ne olacak (Şimşek 10 Aralık'ta sona ereceğini söyledi)?
   - 21 Aralık 2026 – Motorine 22 Aralık 00.01'de yaklaşık 3,15-3,19 TL zam bekleniyor (Petros ve sektör kaynakları, resmî değil); benzin ve LPG'de değişiklik beklenmiyor; İstanbul Avrupa benzin 75,00, motorin 86,00 TL; Brent yaklaşık 88 dolar (Yahoo) – https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-zam-kapida-iste-21-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-938780
   - 21 Aralık 2026 akşam – Zam beklentisi sürüyor, resmî doğrulama yok; Brent haftaya yükselişle başladı (88,8-90,5 dolar, kaynaklar çelişkili; İran gemi saldırıları, Husi haberi) – https://hibya.com/brent-petrol-altin-ve-doviz-paritelerinde-abd-pce-verileri-bekleniyor-1130982
+  - 22 Aralık 2026 – Motorine 3,19 TL zam pompaya yansıdı; İstanbul'da litre 89 TL üstü – https://www.birgun.net/haber/tabela-yeniden-degisti-motorin-fiyatlarinda-90-lira-esigi-asildi-753330
 
 ## Kapananlar
 
