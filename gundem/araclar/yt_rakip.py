@@ -16,6 +16,8 @@ KANALLAR = {  # grup: g=gündem/kısa, u=uzun/hikâye
  "Hikayesi Neydi":("UCpaNvR_JqTahPhLF3pGDotA","u"), "Gece Gelen Tarih":("UCToMn-OBzjTPFxqggK6l3YQ","u"),
  "İbrahim Balsak":("UCBqQ3pvr89_TYO-jCBSz3OQ","u"), "Kadir Kuru":("UCtc0dJZahldqXz6wJEPevDA","u"),
  "Tolga Turan":("UCvYsBU3pidOhRQVAR_IMDag","u"), "Halil İbrahim Göker":("UC5VfcMtimzCTxWZkpkaTQOA","u"),
+ "Fey":("UCXDPGKBmtGAjIaUrd7nYEOg","u"),
+ "Teknik Medya (İ. B. Demirci)":("UC2pkj5n0yudZKRU9-05PLDw","g"),
 }
 NS = {"a":"http://www.w3.org/2005/Atom","m":"http://search.yahoo.com/mrss/","yt":"http://www.youtube.com/xml/schemas/2015"}
 UA = {"User-Agent":"Mozilla/5.0"}
