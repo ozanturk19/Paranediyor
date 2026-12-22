@@ -30,3 +30,4 @@ Sabah rutini ekler (uzun potansiyeli 2-3), uzun masa (Pzt/Çar/Cum 11:00) seçer
 2026-12-20 | Kredi mi mevduat mı? Aynı bankanın iki yüzü, vergi sonrası net getiri | gündem açıklama | caglasekerc 1,8 Mn iki video; kredi yüzde 3,99 aylık, mevduat yıllık yüzde 38,75; stopaj yüzde 17,5; taksit tablosu | TCMB, banka tarifeleri, Denizbank stopaj sayfası | açık
 2026-12-22 | Bitcoin'in büyük çöküşleri: her seferinde ne oldu? | gündem açıklama | 2011'den beri çöküş zinciri, kim kaybetti; fiyat tahmini yok | yatirimx, birincil fiyat arşivi | açık
 2026-12-22 | İnegöl mobilyasına ne oldu? | gündem açıklama | ihracat düz, ithalat 651→1.050 milyon $, Irak'ta Çin | Ticaret Bakanlığı raporu, MOSFED, TÜİK | açık
+2026-12-22 | Sanayisizleşme: imalatta 283 bin iş nereye gitti? | gündem açıklama | imalat payı yüzde 22'den 16'ya (tek kaynak), Denizli, hazır giyim; kim kazandı/kaybetti | TÜİK, DSO toplantısı, Denizli Aktüel | açık
