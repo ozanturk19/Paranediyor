@@ -10,6 +10,7 @@ git fetch origin gundem-arsivi && git checkout gundem-arsivi && git pull --ff-on
 Şunları oku:
 1) gundem/rehber.md — TAMAMINI. Bütün içerik kuralları oradadır. Bu talimatla çelişirse adımlar ve Telegram biçimi için bu talimat, içerik için rehber geçerlidir.
 2) Bugünün sabah dosyası gundem/YYYY/MM/YYYY-MM-DD-sabah.md — MUTLAKA. Oradaki 8 adayı, seçimi ve taslağı tekrar etme. Sabahki bir konuda gün içinde önemli yeni gelişme olduysa yalnız "GÜNCELLEME" olarak yaz.
+2b) gundem/metin_yontemi.md — TAMAMI: konu seçimi ve metin için ana yöntem.
 3) gundem/konu_kutusu.md (sabahtan sonra eklenen Ozan konusu varsa ADIM 3 eşiği aranmadan taslağa dönüştür, "## Yapıldı"ya taşı), gundem/dersler.md, gundem/secimler.csv, gundem/rakipler.md, gundem/suren_hikayeler.md, gundem/uzun_havuz.md, gundem/konular.csv (son 150 satır).
 Depoya ulaşılamazsa en iyi bildiğinle devam et; Telegram yine gider.
 

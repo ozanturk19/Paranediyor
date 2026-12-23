@@ -9,6 +9,7 @@ Depo klasörüne geç (genelde /home/user/Paranediyor; değilse `ls /home/user` 
 git fetch origin gundem-arsivi && git checkout gundem-arsivi && git pull --ff-only origin gundem-arsivi
 Şunları oku:
 1) gundem/rehber.md — TAMAMINI. Bütün kurallar (mercekler, dört soru, puan, eleyen sorular, haftalık karışım, kanca türleri, metin çerçevesi, kör puanlama, rakip analizi, yasaklar, doğrulama, arşiv biçimleri, uzun video) oradadır. Bu talimatla çelişirse bu talimattaki adımlar ve Telegram biçimi geçerlidir; içerik kuralları için rehber geçerlidir.
+1b) gundem/metin_yontemi.md — TAMAMINI. Konu seçiminde ve metin yazımında ANA yöntem budur; başka bir kuralla çelişirse o kazanır.
 2) gundem/dersler.md (varsa): son haftaların ölçülen dersleri; tutan mercek, kanca ve iskeleti öne al.
 3) gundem/secimler.csv (varsa): son 7 günün seçimleri; hangi mercek eksik?
 4) gundem/rakipler.md (varsa): yerel rakip ajanının bu sabahki rakip verisi.
@@ -18,6 +19,7 @@ Depoya ulaşılamazsa rehber olmadan en iyi bildiğinle devam et; Telegram yine 
 ADIM 1 — TARAMA (WebSearch, mode "extended", Türkçe, sorgulara tarih ve "Türkiye" ekle, paralel):
 - Büyük soru taraması (ÖNCE bu, EN AZ 6 arama; rehber §2.0): insanların şu an kafasındaki geniş para soruları ("... mı?", "neden ...", "ne olacak"), uzun vadeli veri dönemeçleri (bir fiyatın yılların zirvesi/dibi, bir sektörün/ailenin/şirketin hikâyesindeki dönemeç), rakiplerin son 30 günde tutan konuları.
 - Gündem: 6-8 arama (bülten için; video adayı ancak §2.0 testinden geçerse). Günün başlık listeleri ("memurlar.net [tarih] önemli gündem başlıkları", "endeks24 [tarih]", "ekonomi gündemi [tarih]", "piyasalarda bugün [son işlem günü]"), yürürlüğe girenler ("[tarih] itibarıyla yürürlüğe giren", "Resmi Gazete [tarih] karar ekonomi", "[yarın] itibarıyla zam"), cep (emekli, asgari ücret, kira, akaryakıt, fatura, kredi kartı), piyasa "neden"leri (altın, dolar, Borsa İstanbul), KAP, SPK, TCMB, TÜİK, BDDK, EPDK, Rekabet Kurumu; her aktif süren hikâye için 1-2 arama.
+- Hafıza / merak kapısı (EN AZ 5 arama; metin_yontemi §1): gündemde olmayan ama herkesin hatırladığı sahne, kişi, marka, şirket ya da olay: "X'e ne oldu", "X şimdi nerede", "neden battı", "neden ortadan kayboldu"; bugünün tarihinde olanlar; eski krizlerin, bankaların, reklamların, çılgınlıkların sonrası. gundem/yapilanlar.md'de olanı tekrar önerme.
 - Sektör radarı: EN AZ 6 arama (rehber §2.2).
 - Cüzdan, korku + net cevap, isim/olay, dünya aynası, ters bilinen: her biri için EN AZ 2 arama (rehber §2).
 - X trendleri:
@@ -43,11 +45,11 @@ Para ile ilgili trendleri seç, "neden konuşuluyor" araştır; aynı hikâyenin
 - Takvim: bugün + 7 gün (TÜİK, TCMB, maaş/zam/emekli ödeme, vergi/SGK son günleri, bilançolar). En az 3 satır. Büyük açıklamalar için "açıklanınca bakılacak rakamlar".
 Doğrulama rehber §11: Telegram'a ya da taslağa girecek her rakamı en az bir sayfa AÇARAK doğrula.
 
-ADIM 2 — 8 ADAY VE SEÇİM:
-1) 7 mercekten 8 aday çıkar (her mercekten en az 1). Her aday için önce büyük soru testi (rehber §2.0: soru cümlesi + bir ay sonra izlenir mi + 'bunu bilmiyordum'), sonra dört soru, 15'lik puan (kırılımıyla), eleyen üç soru, beş koltuk satırı.
-2) secimler.csv'ye göre eksik merceği ve dersler.md'deki tutanı hesaba kat (rehber §6).
-3) En iyi 3 adaya 3'er açı; en iyi aday + en iyi açıyı seç, nedenini 1 cümleyle yaz.
-4) Seçilen açıya 5 tür kanca (net soru, korku/kayıp, rakam şoku, paradoks, sahne/isim).
+ADIM 2 — 8 ADAY, 3 KONU:
+1) 8 mercekten 8 aday çıkar (rehber §2; en az 2'si hafıza/merak kapısından, en az 3'ü gündemden). Her adayı metin_yontemi §1'deki üç soruyla ele; dört soru ve 15'lik puan yardımcıdır, hakem değildir.
+2) Ozan'ın önüne EN FAZLA 3 KONU çıkar; en az 1'i gündem dışı olsun. Zayıfsa 2 ya da 1 konu ver, sayı doldurma. Haftalık kota yok.
+3) Her konu için yaz: görünmeyen mekanizma (metin_yontemi §2), kazanan ve kaybeden, tezi, İLK İKİ CÜMLESİ, zayıf yanı. Haber başlığı konu değildir.
+4) En güçlü konuyu ADIM 3 ile taslağa çevir; nedenini 1 cümleyle yaz. Ona 3 farklı kanca yaz.
 5) Her adaya "uzun potansiyeli" 0-3 (rehber §15); 2-3 alanları ve rakiplerin u grubunda tutan konuları gundem/uzun_havuz.md'ye ekle.
 
 ADIM 3 — METİN (Reels taslağı; öğleden sonra rutini ve uzun masanın kısa türevi de bunu kullanır)
@@ -56,34 +58,8 @@ Bu adımda gazeteci gibi değil, Ozan gibi yazarsın. Tarama bitti; artık notla
 
 **§0 Kanal ne?** "Para Ne Diyor?", herkesin konuştuğu haberin arkasındaki parayı rakamla ve bir duruşla anlatır. Değeri iki şeyden gelir: "bunu bilmiyordum" bilgisi ve paranın izi. İzleyici çoğunlukla 25-44 yaşında, finansçı olmayan biri. Ozan'ın ölçüsü şu: "Sıradan bir vatandaş rahatça anlıyor mu, açılışta 'acaba ne anlatacak?' diyor mu?"
 
-**§1 Önce konu testi (yazmadan önce, arşive yaz).** Seçilen adayın üç cevabı olmalı:
-1. **"Bunu bilmiyordum" cümlesi:** İzleyicinin videodan sonra birine anlatacağı tek cümle. Yoksa konu hazır değil.
-2. **Para izi:** Kim kazanıyor, kim kaybediyor, ne kadar? Bu kişi izleyicinin kendisi, bir sektör ya da tanınan bir isim olabilir.
-3. **Geniş soru:** İzleyici soruyu duyunca "ben de merak ediyordum" der mi?
-Süreç haberi konu değildir ("komisyon toplandı", "taslak oylandı"). O sürecin cebe dokunan sonucu konudur. dersler.md'de tutmadığı yazan bir açılış ya da çerçeveyi (örnek: "15 kişilik masa") aynen tekrarlama. Üç sorudan biri boşsa aynı haberde başka bir açı ara ("başka bir yerden nasıl girerim?"). Bulamazsan sıradaki adaya geç.
-
-**§2 Tez ve tek hikâye cümlesi.** Yazmadan önce iki cümle yaz ve JSON'daki `tez` alanına koy:
-- **Hikâye:** "kim/ne → ne oldu → neden → sana ne".
-- **Tez:** Bizim yorumumuz. Tek cümle ve itiraz edilebilir olmalı. "Uzman dedi" tez değildir. Örnek: "Devalüasyon olmaz, çünkü faturası çok ağır."
-Metindeki her satır bu iki cümleye hizmet eder. Bağlanmayan satır, doğru olsa bile çıkar. Bir metin bir konudur; ikinci konu ayrı metindir.
-
-**§3 Taşıyıcı ve gövde.** Hikâyeyi bir şey taşır: bir kişi, bir hesap, bir olay ya da adım adım bir mekanizma. Diğer veriler onun içine girer, yan yana sıralanmaz.
-- **Cevap doyurucu olur.** Metin, kendi sorduğu soruyu cevaplar: ne oldu, nasıl işliyor, kim ödüyor, sana ne. Soruyu sorup üç satırla geçmek "sığ" kalır. Kısa ve dar bir hile de "hiçbir şey anlatmamış" olur. Kısaltma yönünde değil, derinlik yönünde hata yap.
-- **Kavram önce kurulur, adı sonra gelir.** Terimi kullanmadan önce sade dille anlat. "Üretici enflasyonu" diyorsan önce "fabrika çıkış fiyatlarındaki artış" de. Anlatamıyorsan terimi hiç kullanma.
-- **Her bilgi anlamıyla biter.** Dinleyici "eee?" dememeli. Yeni bir özne öncekine bağlanarak girer. İki satır arasına "çünkü / bu yüzden / ama / sonra" koyamıyorsan geçiş kopuktur.
-- **Alet çantası (kalıp değil).** Şunları metin gerçekten istiyorsa kullan, en fazla ikisini: izleyicinin itirazını onun ağzından söylemek; beklentiyi kıran bir "Hayır" anı; tarihle bugün arasında köprü; büyük rakamı tanıdık bir ölçeğe çevirmek ("bir Egea parası"); geç gelen "bunun adı…". Bu cümleleri birebir KULLANMA, çünkü artık kalıp oldular: "E kardeşim", "Şimdi biri diyecek ki", "İlk cevap şu… Asıl cevap ise…", "Cevap tek bir hesapta", "Bunun adı X." (tek başına satır olarak). İskelet etiketi ("birinci sebep", "asıl cevap") seslendirmeye girmez.
-- **Veri dozu.** Hikâyeyi taşıyan 4-7 yuvarlak rakam yeter. Gerisi lead'e ya da `ek_kaynaklar`a gider. Gün-ay künyesi, kuruş, oy sayısı, yüzde küsuratı konuşmaya girmez: "15 Ocak'ta 601 lira" değil "Ocakta 600 lira"; "21 lira 10 kuruş" değil "21 lira"; "yüzde 73,6" değil "yüzde 70'in üstü". Beklenen rakam ile gerçekleşen rakam toplanmaz.
-- **Bağlamı unutma.** Petrol, akaryakıt ya da rafineri konusunda 2026 İran savaşı ve Hürmüz bağlamı atlanmaz (Ozan, 8 Kasım). Süren hikâyelerdeki bağlam da öyle.
-
-**§4 Kanca (ilk iki satır).**
-- İlk iki satır konuyu açıkça söyler. İzleyici "Ha, bu konu mu? Dinleyeyim" der. Satır başına yaklaşık 10 kelime.
-- İki tür en iyi tutuyor: **net ve ilginç soru** ("Devalüasyon olacak mı?") ya da **korku / kayıp** ("Rekor hasat yılında zeytin dalda kalıyor."). İkisini de yaz, güçlüsünü seç; öbürü `KANCA B` olur. Rakamı zamana bölmek de işe yarar: "Bu yaz Tüpraş, dakikada 500 bin lira kâr etti."
-- Zayıf açılışlar: konuyu söylemeyen sahne (Transit'i bilmeyen için "Avrupa'da bir Transit alana…"), yumuşak soru, "Paran varsa…" kalıbı, uzun ve kipli bilgi cümlesi, rakam listesi, boş köprü ("Cevap tek bir hesapta.").
-- Kancada tek manşet rakam olur. Parça, bütünden önce gelmez.
-- Soru kelimesi vurgulu yerde durur: "bir haftada, nasıl 8 milyar dolar kaybetti?"
-- "Haberlere göre" yazılmaz; -miş kipi kullanılır ("almayı durdurmuş").
-- Kanca sonucu varsaymaz: "neden iner?" değil, "iner mi?". Kancada "yaklaşık" olmaz; aşağı yuvarlanmış rakam düz söylenir.
-- Kanca vaat eder, gövde o vaadi hesapla öder. Uydurma clickbait yok.
+**§1-§4 Yöntem: gundem/metin_yontemi.md.** Konu testi, açı, anlatım biçimi, kanca, ikinci cümle ve ölçü oradan gelir. Önce o dosyadaki 2. ve 3. adımı yap, hikâye cümlesini ve tezi JSON'daki `tez` alanına yaz, sonra metni tek seferde, bir arkadaşına anlatır gibi yaz. Aşağıdaki §5-§8 yazarken değil, metin bittikten sonra SON KONTROL için kullanılır.
+Ek notlar: Terim kullanılmadan önce sade dille kurulur. Petrol, akaryakıt ya da rafineri konusunda 2026 İran savaşı ve Hürmüz bağlamı atlanmaz. Eskiyen kalıplar kullanılmaz: "E kardeşim", "Şimdi biri diyecek ki", "Cevap tek bir hesapta", "Bunun adı X."
 
 **§5 Görüş, taraf ve sert sınırlar.**
 - Metnin bir duruşu olur. Tez gövdede ve finalde net söylenir. Ölçülü ironi ve sert retorik soru serbest. "Panik yok ama rehavet de yok", "teknik olarak zam değil ama…", "adil olalım" gibi iki tarafı dengeleyen cümle yazılmaz. Karşı argüman varsa tezin içinde, onu çürüten bir olgu olarak geçer.
@@ -94,10 +70,7 @@ Metindeki her satır bu iki cümleye hizmet eder. Bağlanmayan satır, doğru ol
   3. Uydurma yok. Metne giren her rakam en az bir sayfa açılarak doğrulanır. Yalnız arama özetine dayanan rakam metne girmez, `almadiklarim`a yazılır.
   4. Panik dili yok. Kayıp "kâğıt üstünde" gibi kipiyle verilir. Fiil rakamı çarpıtmaz (yüzde 13 düşüşe "çakıldı" denmez).
 
-**§6 Uzunluk ve satır.**
-- Hedef 200-250 kelime, 75-90 saniye. 190 kelimenin altı teslim edilmez; doldurmak için değil, cevabı doyurmak için uzat.
-- 16-24 satır. Bir satır bir cümledir, en fazla iki kısa cümle. Satır 16 kelimeyi geçmez.
-- Ortalama cümle 8-12 kelime. Kısa ama TAM cümle kur; telgraf dili ("Hayvan pahalandı, et aynı kaldı.") yok.
+**§6 Uzunluk ve satır.** metin_yontemi §5: 210-380 kelime, 80-150 saniye. Kısa ama TAM cümle; telgraf dili yok.
 
 **§7 Sesli okuma dili.** Test: Bunu bir arkadaşına sohbette böyle söyler miydin?
 - **Konuşma Türkçesi:** -mektedir → -iyor · ancak → ama · nedeniyle → yüzünden · itibarıyla → -dan beri / -da · ilgili → somut söyle · gerçekleşti → oldu · ifade etti → dedi · söz konusu → bu.
@@ -143,11 +116,14 @@ Değerlendirme:
 Sağlanmazsa JSON yazılmaz. Bültene ve arşive "Taslak yazılmadı: [tek cümle neden]" yazılır; `secimler.csv`'de metin_puani boş kalır. Zayıf bir metni "EŞİĞİ GEÇMEDİ" etiketiyle göndermek yasak: Ozan'ın önüne yalnız çekilebilir metin gider.
 
 **§11 Teslimden önce kendi denetimin (her biri evet olmalı):**
-- [ ] Konu testi üç cevabı ve `tez` alanı yazıldı. Tez itiraz edilebilir bir yorum.
+- [ ] Konu testi üç cevabı (metin_yontemi §1) ve `tez` alanı yazıldı. Tez itiraz edilebilir bir yorum.
 - [ ] İlk iki satır konuyu açıkça söylüyor; tek manşet rakam var; soru kelimesi doğru yerde.
 - [ ] Metin kendi sorduğu soruyu doyurucu cevaplıyor (ne oldu, nasıl işliyor, kim ödüyor, sana ne).
 - [ ] Her satır tek hikâyeye bağlı; ikinci konu yok.
-- [ ] 200-250 kelime (en az 190); hiçbir satır 16 kelimeyi geçmiyor.
+- [ ] 210-380 kelime; hiçbir satır 16 kelimeyi geçmiyor.
+- [ ] İkinci ve üçüncü cümle olayı büyütüyor; tanım ya da arka plan vermiyor.
+- [ ] Açılış, itiraz ve kapanış son 3 taslaktakiyle aynı kalıpta değil.
+- [ ] Metin haber özeti gibi okunmuyor; görünmeyen bir mekanizma açıyor.
 - [ ] Konuşmada 4-7 yuvarlak rakam var; gün-ay künyesi, kuruş, oy sayısı, küsurat yok.
 - [ ] Kesir, "pahalandı" türü fiil, açılmamış kısaltma ya da terim yok.
 - [ ] "Benim görüşüm", "Bence", "Bu benim hesabım", "Bu bir hesap" yok (en fazla bir bilinçli istisna).
@@ -178,7 +154,7 @@ Sağlanmazsa JSON yazılmaz. Bültene ve arşive "Taslak yazılmadı: [tek cüml
 - Satır sırası okunma sırasıdır. Aynı bölüm art arda gelir, araya başka bölüm girip yeniden dönmez.
 - Kaynak, hesap ve belirsizlik notları yalnız `lead`, `bolum_kaynaklari`, `ek_kaynaklar` ve `almadiklarim`'a yazılır, `satirlar`'a asla.
 
-**Kısa türev (uzun masa için; `reels_turevi` alanı).** Kısa türev uzun metnin özeti ya da kesiti değildir. Uzun metindeki en güçlü TEK hikâyeyi (bir kişi, bir hesap, bir dönemeç) seç ve onu yukarıdaki §1-§11'e göre kendi başına anlat. Kendi kancası, kendi doyurucu cevabı ve kendi finali olur. 200-250 kelime. Uzundaki rakam listelerini taşıma. Biçim: `"reels_turevi":[{"bolum":"kanca","metin":"…"}, …]` (liste, her öğe sözlük). `"kanca_b":["farklı türde ikinci açılış"]` (liste). Kısa türev de soğuk dinleyiciden geçer. Geçmezse `reels_turevi` alanını hiç yazma, lead'e "kısa türev yok: [neden]" ekle.
+**Kısa türev (uzun masa için; `reels_turevi` alanı).** Kısa türev uzun metnin özeti ya da kesiti değildir. Uzun metindeki en güçlü TEK hikâyeyi (bir kişi, bir hesap, bir dönemeç) seç ve onu yukarıdaki §1-§11'e göre kendi başına anlat. Kendi kancası, kendi doyurucu cevabı ve kendi finali olur. 210-380 kelime. Uzundaki rakam listelerini taşıma. Biçim: `"reels_turevi":[{"bolum":"kanca","metin":"…"}, …]` (liste, her öğe sözlük). `"kanca_b":["farklı türde ikinci açılış"]` (liste). Kısa türev de soğuk dinleyiciden geçer. Geçmezse `reels_turevi` alanını hiç yazma, lead'e "kısa türev yok: [neden]" ekle.
 
 **Ton örneği (Ozan'ın onayladığı ve kendi düzenlediği bir metin; KOPYALAMA, yoğunluğu ve sesi gör: 239 kelime, 9 rakam, tek soru, tek hikâye, etiketsiz görüş, olgudan çıkan final; poşet ve koşu bandı imgelerini tekrar kullanma):**
 > Türkiye fakirleşiyor mu? Kâğıt üstünde tam tersi.
@@ -206,17 +182,19 @@ ADIM 4 — TELEGRAM METNİ (EN FAZLA 2600 karakter, emojisiz, tablo/markdown/lin
 PARA NE DİYOR? – [Tarih] GÜNDEM
 ━━━━━━━━━━━━━━━━━━━━
 
-BUGÜNÜN SEÇİMİ
-[Başlık] ([puan]/15, [mercek])
-Kanca: [kazanan kanca] (kör puan [x]/10)
-Neden bu: 1 cümle (neden şimdi + kime gönderilir).
-Taslak: arşivde, metin puanı [y]/12.
-━━━━━━━━━━━━━━━━━━━━
+BUGÜN 3 KONU (birini seç ya da "hiçbiri" de)
 
-ÖBÜR ADAYLAR
+1. [Konu, izleyicinin sorusu gibi] ([gündem] ya da [hafıza/merak])
+İlk iki cümle: "[…]"
+Mekanizma: [görünmeyen taraf, 1 cümle]
+Kaybeden / kazanan: […]
+Zayıf yanı: […]
 
-• [Başlık] ([puan]/15, [mercek]): 1 cümle, kimsenin anlatmadığı taraf.
-(en fazla 5; puana göre; en az biri sektör derdi, en az biri dünya aynası olsun)
+2. (aynı biçim)
+
+3. (aynı biçim)
+
+Taslağı hazır olan: [numara] (metin puanı [y]/12) ya da "Taslak yazılmadı: [neden]"
 ━━━━━━━━━━━━━━━━━━━━
 
 RAKİPTE NE TUTTU
@@ -231,9 +209,8 @@ SÜREN HİKÂYELER
 (en fazla 2; yoksa bu bölümü ve üstündeki çizgiyi yazma)
 ━━━━━━━━━━━━━━━━━━━━
 
-HAFTANIN KARIŞIMI
-Bu hafta: [mercek: sayı, …]. Eksik: [mercek].
-Uzun havuza eklenen: [başlık, …] (yoksa "yok").
+UZUN HAVUZ
+Eklenen: [başlık, …] (yoksa bu bölümü ve üstündeki çizgiyi yazma)
 ━━━━━━━━━━━━━━━━━━━━
 
 TAKVİM

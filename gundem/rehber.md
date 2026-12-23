@@ -30,15 +30,13 @@ Kapsam (Ozan, 13 Ara): "Para varsa orada ben de varım." Geniş kitleye hitap ed
 - Dünya konusu yalnız isimliyse ve Türkiye'ye köprü kuruluyorsa tutar ("Volkswagen krizi ucu bize nasıl dokunur?" rakipte 5,6 milyon izlendi). Soyut yabancı konu (Trump 340, Madoff 1,4 bin) tutmaz.
 
 ## 2.0 Büyük soru testi (video adayı olmanın ön şartı; mercekten önce)
-Bir konu ancak şu üçünü geçerse VİDEO adayıdır; geçemeyen haber bültende ve yayın kanalında kalır, taslak olmaz:
-1. **Soru cümlesi:** Konu, haberin adı değil, izleyicinin kafasındaki geniş bir soru olarak yazılabiliyor mu? ("Asgari ücret masası toplandı" değil → "Zam kaç ay dayanır?"; "Akaryakıt indirimi ÖTV'ye gitti" değil → "Benzin neden hiç ucuzlamıyor?")
-2. **Bir ay sonra da izlenir mi?** Haber eskiyince video çöpe gidiyorsa konu değil, bülten maddesidir. Haber taze kanca olabilir ama cevap kalıcı olmalı.
-3. **"Bunu bilmiyordum" anı:** Cevapta, izleyicinin arkadaşına aktaracağı tek bir şaşırtıcı olgu ya da hesap var mı (uzun vadeli veri, tarih karşılaştırması, kimsenin yapmadığı hesap)?
-Süreç haberleri (toplantı yapılacak, kurul toplandı, taslak hazırlanıyor, ÖTV/zam oranı açıklandı) tek başına aday DEĞİLDİR.
-Örnek iyi konu kalıpları: "X fakirleşiyor mu?", "X neden değersizleşiyor?", "X uzun vadede alınır mı?", "X dünyanın en ucuzu mu?", "X ailesi/şirketi nasıl …?", "X olacak mı?" (devalüasyon), "X ile Y aynı şey mi?".
+Ana kural `gundem/metin_yontemi.md` §1: iki kapı (gündem, hafıza/merak) ve üç soru (durduran şey, açık soru, birine anlatılacak cümle).
+- Konu haberin adıyla değil, izleyicinin sorusuyla yazılır ("Asgari ücret masası toplandı" değil → "Zam kaç ay dayanır?").
+- Haber taze kanca olabilir ama cevap haberden uzun yaşamalı.
+- Süreç haberi (kurul toplandı, taslak hazırlanıyor) tek başına aday değildir; bültende kalır.
 
-## 2. Yedi mercek (her çalışmada hepsinden bak)
-Her mercekten en az 1 aday çıkar. Toplam 8 aday olsun; 8. aday hangi mercekten olursa olsun, en güçlü kalan adaydır. Öğleden sonra rutini yalnız sabahtan sonra yeni çıkan ya da büyüyen konudan aday çıkarır.
+## 2. Sekiz mercek (her çalışmada hepsinden bak)
+Hepsini tara, toplam 8 aday çıkar; mercek başına kota yok. Öğleden sonra rutini yalnız sabahtan sonra yeni çıkan ya da büyüyen konudan aday çıkarır.
 
 1. **Gündem:** Bugün herkesin konuştuğu haber, ama kimsenin anlatmadığı tarafıyla. Kaynak: Türkiye gündem taraması, X trendleri, Resmî Gazete, KAP, kurum kararları.
 2. **Sektör derdi (sektör radarı):** Bir sektörde, şehirde ya da meslekte para kaybeden ya da beklenmedik şekilde kazanan gerçek insanlar.
@@ -49,6 +47,8 @@ Her mercekten en az 1 aday çıkar. Toplam 8 aday olsun; 8. aday hangi mercekten
 5. **İsim / olay:** Tanıdık bir kişi, marka ya da şirketin başına gelen olay ve parası. "Ona ne oldu?" kalıbı. Soruşturma varsa yalnız olgu yazılır, suç isnadı yapılmaz.
 6. **Dünya aynası:** Dünyada olan bir şeyin Türkiye'deki izleyiciye dokunan ucu. İsimli olmalı: Apple, Nvidia, Fed, petrol, altın, AB kararı. Köprü kurulmalı: "bu sana nasıl dokunur?" Her sabah en az 1, en fazla 2.
 7. **Ters bilinen:** Herkesin doğru bildiği bir şeyi verinin tersini göstermesi. Kurgusu tez + "sen" kancasıdır, "aslında X değil Y" diye çürütme anlatısı kurulmaz (Ozan reddetti, 17 Kas). Örnek: "Dolar en çok seçim yıllarında artmadı. En çok şu yıllarda arttı:" Veri birincil kaynaktan gelmeli.
+
+8. **Hafızadaki sahne:** Gündemde olmayan ama herkesin hatırladığı ya da duyunca durduğu olay, kişi, marka. "Yazar kasa fırlatan esnafa ne oldu?" kalıbı (bir hesapta 1,36 Mn). Hatırlanan kare + cevabı bilinmeyen soru + paranın izi. Biyografi özeti ve tarih dersi değildir.
 
 ## 3. Dört soru (her aday için; arşivde yaz)
 1. **Kim kazanıyor, kim kaybediyor?** Kişi, şirket ya da şehir; mümkünse kaç kişi.
@@ -78,12 +78,9 @@ Eşitlikte sıra: bugün/yarın yürürlüğe giren, sonra rakiplerin işlemedi�
 2. "Bu bilgi mi, birinin derdi mi?" Ansiklopedik bilgi elenir. Bir insanın parası, işi ya da kaygısı olmalı.
 3. "Bunu kime gönderirim?" Somut bir kişi yazılabilmeli: "fındık üreticisi amcama", "kredi kartı borcu olan arkadaşıma". Yazılamıyorsa paylaşılmaz.
 
-## 6. Haftalık karışım (16 Ara: ana hesapta haftada 4 video: Per, Cmt, Pzr, Pzt)
-Hedef: haftada 4 güçlü konu; en az 2'si büyük soru/korku + net cevap, 1 isim/şirket hikâyesi, 1 sektör ya da cüzdan. Saf gündem haberi haftada en fazla 1 ve o da §2.0'dan geçmiş olmalı. Her gün taslak çıkması gerekmez; zayıf günde taslak yazılmaz.
-- Her çalışmada `gundem/secimler.csv` dosyasının son 7 gününü oku ve hangi merceğin eksik kaldığını yaz.
-- İki aday birbirine yakınsa (en fazla 1 puan fark) eksik merceği seç.
-- `gundem/dersler.md` bir merceğin son haftalarda açıkça daha iyi tuttuğunu söylüyorsa o mercek bir adım öne alınır. Ama karışım bozulmaz: aynı mercekten haftada en fazla 3.
-- **YouTube uzun video:** haftada EN AZ 3 (Pazartesi, Çarşamba, Cuma taslakları; §15). Karışım: 1 gündem-açıklama ("neden oluyor, bana ne"), 1 kişi/şirket "ne oldu?" hikâyesi, 1 serbest (Kriz Defteri, sektör, ters bilinen).
+## 6. Haftalık kota yok (23 Ara, Ozan)
+Her gün derine inen yeni konu aranır; "bu hafta şu türden eksik" diye konu seçilmez. En güçlü konu kazanır. `gundem/secimler.csv` yalnız tekrar etmemek için okunur: aynı açılış, aynı konu ya da aynı duygu art arda gelmesin.
+- **YouTube uzun video:** haftada EN AZ 3 (Pazartesi, Çarşamba, Cuma taslakları; §15).
 
 ## 7. Açı ve kanca
 - **Açı:** Puanı en yüksek 3 adayın her biri için 3 farklı açı yaz. Örnek açılar: kim kaybediyor, en son ne zaman böyle oldu, senin cebine hesap, paradoks, isim üzerinden. Her açıyı tek cümle yaz. En iyisini seç ve nedenini bir cümleyle söyle.
@@ -102,7 +99,7 @@ Hedef: haftada 4 güçlü konu; en az 2'si büyük soru/korku + net cevap, 1 isi
   - Kanca vaat eder, metin o vaadi hesapla öder.
 
 ## 8. Metin çerçevesi
-Metin yazımında sabah.md ADIM 3 — METİN geçerlidir; §8, §9 ve §14 ile çelişirse o kazanır. §14 konu ve fikir ilhamıdır, iskelet değildir.
+Metin yazımında `gundem/metin_yontemi.md`, sonra sabah.md ADIM 3 geçerlidir; §7, §8, §9 ve §14 ile çelişirse onlar kazanır. §14 konu ve fikir ilhamıdır, iskelet değildir.
 Reels taslağının iskeleti ve dili. Rakip Abdülkadir Genç analizi alttaki ayrı bölümde; bu bölümle çelişirse bu bölüm kazanır.
 - **Tek fikir.** Hikâyeyi önce tek cümleyle yaz: "kim/ne → ne oldu → neden → sana ne". Bu cümleye bağlanmayan satır çıkar, doğru olsa bile.
 - **Bir hesap.** Metnin taşıyıcısı tek bir hesaptır; izleyici onu bir kez duyunca anlar.
@@ -114,7 +111,7 @@ Reels taslağının iskeleti ve dili. Rakip Abdülkadir Genç analizi alttaki ay
   - Test: cümle bir nefeste söylenip bir kerede anlaşılıyor mu?
 - **Son satır kancaya döner.** Kancadaki soru ya da rakam son satırda cevabıyla ya da yeni anlamıyla geri gelir. Son satırda çağrı olmaz ("takip et", "yorumlara yaz" yok). Zekice antitez ya da öğüt aforizması olmaz.
 - **Yatırım tavsiyesi yok.** Al, sat, fiyat tahmini, "yükselecek / düşecek" yok. Görüş serbest ve net: taraf ol, "öyle de olur böyle de" kapanışı yok. Suç isnadı yok; soruşturmada yalnız olgu yazılır.
-- **Uzunluk.** Yaklaşık 180-220 kelime, 12-16 satır; ortalama cümle 9-12 kelime, en fazla 16 kelime.
+- **Uzunluk.** `metin_yontemi.md` §5: 210-380 kelime, 80-150 saniye.
 - **Dil.**
   - Günlük konuşma Türkçesi: "-mektedir" yerine "-iyor", "ancak" yerine "ama", "nedeniyle" yerine "yüzünden". Kısaltmalar tam adıyla yazılır.
   - Kesir yok ("yarıya indi" hariç). "pahalandı" yerine "fiyatı arttı".
@@ -225,7 +222,7 @@ Bizim metinlerde uygulanacak 5 şey: (1) ilk cümlede isim ya da tek tehdit/soru
 - ★ Terimi geç ver, "bunun adı" diye; videonun %50-65'i civarında. Örnekler: katma değer, Ponzi, başa baş, ruj etkisi. 12/20 videoda var.
 
 **4. Cümle**
-- Not: Onun videoları yaklaşık 470 kelime; bizim hedefimiz 180-220 kelime (§8) olarak kalır. Ondan uzunluğu değil, iki katlı cevabı, kendi seslendirdiği itirazı ve soru sıklığını alıyoruz.
+- Not: Onun videoları yaklaşık 470 kelime; bizim hedefimiz 210-380 kelimedir (metin_yontemi §5). Ondan uzunluğu değil, iki katlı cevabı, kendi seslendirdiği itirazı ve soru sıklığını alıyoruz.
 - Ortalama 9,1 kelime. Cümlelerin %27'si 5 kelime ya da daha kısa.
 - Rakam: cümle başına 0,42; rakam içeren cümle oranı %26. Hitlerle zayıflar arasında fark yok (0,46'ya 0,42). Farkı rakam değil soru yaratıyor: video başına soru hitlerde 5,9, zayıflarda 3,0.
 - Büyük rakamı tanıdık bir ölçeğe çevir. Örnekler: "Pegasus'un cirosu kadar", "tek gol tüm lig ihalesinden fazla", "sıfır bir Egea". Hitlerde 6/8.
@@ -302,7 +299,7 @@ Potansiyeli 2-3 olanları `gundem/uzun_havuz.md`'ye ekle (tarih | başlık | tü
 - **Para ve analiz unutulmaz:** kim kazandı, kim kaybetti, bugünün parasıyla ne kadar. Görüş net; yatırım tavsiyesi, suç isnadı, fiyat tahmini yok. Soruşturmadaki kişide yalnız olgu.
 - **Doğrulama:** her rakam ve tarih en az bir sayfa açılarak doğrulanır; kaynak listesi `ek_kaynaklar`a. Doğrulanmayan girmez.
 - **Kör puanlama (§9 gibi, YENİ alt ajan):** satırlar numaralı verilir; 10 üzerinden: açılış 0-2 (ilk 15 sn'de kalır mıyım?), tek hikâye 0-2, anlaşılırlık 0-2 (bilmediğim terim kaldı mı?), para/analiz 0-2, kapanış 0-2. Ayrıca: "Hangi dakikada kapatırdın, neden?" ve 3 cümlelik yeniden anlatım. 7/10 altı ya da "kapatırdım" dediği yer varsa düzelt, en fazla 2 tur. Hâlâ geçmezse yine yaz, lead başına "EŞİĞİ GEÇMEDİ".
-- **Kısa türev:** uzun metnin ilk 15 saniyesi + en güçlü bölümünden 180-220 kelimelik Reels taslağı aynı dosyada `reels_turevi` alanına yazılır (satır listesi).
+- **Kısa türev:** uzun metnin ilk 15 saniyesi + en güçlü bölümünden 210-380 kelimelik Reels taslağı aynı dosyada `reels_turevi` alanına yazılır (satır listesi).
 - **İki kanca (Trial Reels A/B):** kısa türev için FARKLI türde ikinci bir açılış (ilk 1-2 satır) `kanca_b` alanına yazılır (ör. A soru ise B rakam/iddia/sahne). İkisi de kör puanlanır; puanlar lead'e yazılır.
 - **Dosya:** `gundem/taslak/YYYY-MM-DD-uzun.json`, §12 biçimi + `"tur":"uzun"`, `bolum_basliklari` bir sözlüktür (`{"acilis":"Açılış","b1":"…"}`), her satırda `"bolum"` bu anahtarlardan biri ve `"mod":"dış ses"` (Ozan'ın kamera satırı varsa `"mod":"kamera"`). `lead`: tür, tahmini dakika, kör puan, zayıf noktalar, önerilen arşiv görüntüleri (gerçek görüntü: haber, belge, kişi fotoğrafı). **Seçmeden önce `gundem/yapilanlar.md`'ye bak:** konu (aynı kişi/şirket/olay) orada varsa seçme, sıradakine geç; yalnız büyük yeni gelişme varsa "güncelleme" diye ayrıca öner. Havuza eklerken de aynı kontrol yapılır. Seçilen madde `uzun_havuz.md`'den "yapıldı" diye işaretlenir; `secimler.csv`'ye bulten=uzun satırı eklenir.
 
