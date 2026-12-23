@@ -1,4 +1,5 @@
 # Süren hikâyeler
+(Güncelleme: 23 Aralık 2026 akşam: fon etiketleri (#ParaPiyasasiFonu99GunOldu, #455BinMagdurunAnaparası ~14 bin) X'te ilk sıralarda, yeni resmî ödeme duyurusu bulunamadı; Brent yaklaşık 88 dolara indi, pompada yeni zam ya da indirim haberi bulunamadı; asgari ücrette yeni gelişme yok.)
 (Güncelleme: 23 Aralık 2026 sabah: 2027 net asgari ücret 36.521 TL açıklandı (%30), Türk-İş yeterli bulmadı; fon etiketleri X'te sürüyor, yeni resmî ödeme duyurusu yok; Brent yaklaşık 90 dolar.)
 (Güncelleme: 22 Aralık 2026 akşam: fon etiketleri (#ParaPiyasasiFonu98GunOldu) X'te sürüyor, yeni resmî ödeme yok; asgari ücret üçüncü toplantı 16.30'da başladı, Türk-İş katılmadı, rakam henüz yok; Brent yaklaşık 91 dolar.)
 (Güncelleme: 22 Aralık 2026 sabah: motorine 3,19 TL zam pompaya yansıdı; fon etiketleri X'te sürüyor, yeni resmî ödeme duyurusu yok; asgari ücrette yeni resmî toplantı bilgisi yok.)
