@@ -1,0 +1,606 @@
+{
+ "id": "bot_20261223_asgari_eriyen_maas_uzun",
+ "tur": "uzun",
+ "baslik": "Asgari ücret zammı kaç ay dayanır?",
+ "tab": "Bot uzun: eriyen maaş",
+ "tez": "Asgari ücretin sorunu yalnız zammın oranı değil: yılda bir artıp arada düzeltilmediği için enflasyon tahmini yanlış çıkınca bedeli asgari ücretli ödüyor.",
+ "kanca": "Salı akşamı yeni asgari ücret açıklandı: 36 bin 500 lira.",
+ "lead_etiket": "UZUN MASA TASLAĞI",
+ "lead": "Tür: gündem açıklama. Tahmini ~6 dk (~830 kelime). Kör puan uzun metin: tur 1 = 8/10 (kapatma: tarih bölümü), tur 2 = 8/10 (açılış 1,5, tek hikâye 2, anlaşılırlık 1,5, para 1,5, kapanış 1,5; kapatma riski yüzde yığılan 48-54. satırlar). Tur 2 sonrası o satırlar sadeleştirildi ve Türkçe editör önerileri tur 2'den önce uygulandı; son küçük değişiklikler yeniden puanlanmadı. Zayıf noktalar: yüzde yığını (b5), Fransa ve 1936 bölümü hafif dağıtıyor, sondaki tekrar. KISA TÜREV kör puan: tur 1 8/12, tur 2 10/12 (ardından 6 küçük dil önerisi uygulandı). Kanca A (on poşet) ilk biçimi 8/10; KANCA B 'kayıp/rakam' 7/10, ajanın önerdiği sözle güncellendi, yeniden puanlanmadı. HESAP OLANLAR (TCMB aylık TÜFE ile, bizim hesabımız): 2024 ocak maaşı bugünün (Kasım 2026) fiyatıyla 38.822; 2016 ocak 21.468; 2026 ocak 34.524; Şubat-Kasım 2026 eksik 37.810 TL (ocak sepetine göre); aralık alım gücü 2024 %73,9 (on poşette 7,4), 2021 %74,7; 2016-2025 her yıl aralık ocağın altında. Asgari ücrette 2022 öncesi net tutar bekâr asgari geçim indirimi dahil. İKİNCİL/TEK KAYNAK: TCMB '%10 zam = 1 puan' BirGün aktarımı (Bloomberg HT'de %30 için 2,5-3,5 puan ile uyumlu); 8 milyon sigortalı SGK 2025, Habertürk aktarımı (asgari ücret + en çok %10 fazlası); 1936/1951 tarihçe tek sayfa. DİSK-AR'ın 2026 kayıp hesabı (64 bin TL, farklı yöntem) metne alınmadı. Fransa kuralı yıllık değil, son artıştan bu yana birikimli %2. Sabah bülteninin Reels'i de aynı gün asgari ücret (birikmiş kayıp) işliyor; kısa türev bu yüzden poşet açısından yazıldı. Önerilen gerçek arşiv görüntüleri: 22 Aralık Bakan Işıkhan açıklaması, komisyon toplantı salonu, pazar ve market kasası çekimleri, 2021 Aralık döviz/zam kuyruğu haberleri, Türk-İş açıklaması, Fransa maaş bordrosu/Paris market görüntüsü. Kapak fikri: on poşetin üçü silinmiş + 'KAÇ AY?'. Konu kutusu boştu; havuzdan seçildi (10/10). Rakipte u grubunda son 30 günde asgari ücret uzun videosu görünmedi.",
+ "loop": {},
+ "bolum_basliklari": {
+  "acilis": "Açılış",
+  "b1": "On poşetin yedisi",
+  "b2": "Bu yılın faturası",
+  "b3": "On yılda ne değişti?",
+  "b4": "Neden yıl ortasında düzeltilmiyor?",
+  "b5": "Riski kim taşıyor?",
+  "b6": "Başka yol var mı?",
+  "b7": "Bugün ne durumda?"
+ },
+ "bolum_kaynaklari": {},
+ "ek_kaynaklar": [
+  {
+   "metin": "TCMB Tüketici Fiyatları: 2016-2026 aylık ve yıllık TÜFE (hesapların temeli)",
+   "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri/Tuketici+Fiyatlari"
+  },
+  {
+   "metin": "Alomaliye: 2016-2026 net asgari ücret tutarları",
+   "url": "https://www.alomaliye.com/asgari-ucret/"
+  },
+  {
+   "metin": "AA: 2027 net 36.521, işveren maliyeti 53.170, destek 1.270'ten 2.270'e, Türk-İş toplantıda yok",
+   "url": "https://www.aa.com.tr/tr/gundem/asgari-ucret-2027-yili-icin-net-36-bin-521-lira-olarak-belirlendi/4167454"
+  },
+  {
+   "metin": "DİSK-AR Asgari Ücret Araştırması 2027: memur/emekli yılda iki kez, Fransa %2 kuralı, ara zam yok",
+   "url": "https://arastirma.disk.org.tr/wp-content/uploads/2026/12/Asgari-Ucret-2027-Rev2.pdf"
+  },
+  {
+   "metin": "Habertürk: SGK 2025, asgari ücret 6,86 milyon + %10 fazlası 1,44 milyon",
+   "url": "https://www.haberturk.com/ekonomi/iki-isciden-1i-asgari-ucretli-3929776"
+  },
+  {
+   "metin": "BirGün: TCMB hesabı, %10 zam yıllık enflasyona 0,8-1,2 puan",
+   "url": "https://www.birgun.net/haber/patrona-rekabet-isciye-tufe-hesabi-fatura-yine-emekciye-kesiliyor-751737"
+  },
+  {
+   "metin": "Bloomberg HT: %30 zam enflasyona 2,5-3,5 puan tahmini",
+   "url": "https://www.bloomberght.com/asgari-ucret-artisinin-enflasyona-etkisi-2-5-3-5-puan-olabilir-3798544"
+  },
+  {
+   "metin": "Türkiye'de İş Dünyası: 1936 kanunu, 1951 ilk tespit",
+   "url": "https://turkiyedeisdunyasi.com/gundem/kanuna-girdi-15-yil-bekledi-asgari-ucretin-bilinmeyen-hikayesi-28733"
+  },
+  {
+   "metin": "Habere Güven: Türk-İş 2027 asgari ücret açıklaması",
+   "url": "https://www.habereguven.com/turk-isten-2027-asgari-ucret-aciklamasi-bu-ucretin-kabul-edilmesi-mumkun-degildir"
+  },
+  {
+   "metin": "Türk-İş Kasım 2026 açlık sınırı 39.508 (t24)",
+   "url": "https://t24.com.tr/ekonomi/turk-is-acikladi-aclik-siniri-39-bin-508-tlye-yoksulluk-siniri-128-bin-690-tlye-yukseldi,1361603"
+  }
+ ],
+ "almadiklarim": [
+  "1974'te asgari ücretin kişi başı gelirin %80,6'sı olduğu (yalnız DİSK-AR hesabı)",
+  "DİSK-AR 2026 alım gücü kaybı 64 bin TL (farklı yöntem, yıl sonu varsayımlı)",
+  "2027 enflasyon ve alım gücü tahminleri"
+ ],
+ "satirlar": [
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Salı akşamı yeni asgari ücret açıklandı: 36 bin 500 lira."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "2024 ocağındaki maaş ise bugünün parasıyla yaklaşık 39 bin lira."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Yani yeni rakam, o maaşın gerisinde kalıyor."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Her ocakta zam geliyor. Peki bu maaş neden bir türlü yetmiyor?"
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Cevabı bulmak için son on yılın her ayını tek tek hesapladım."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "2024'e gidelim. Ocakta asgari ücret 17 bin lira oldu."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Yıl boyunca tek kuruş artmadı. Fiyatlar ise her ay arttı."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Ocakta o maaşla on poşetlik alışveriş yaptığını düşün."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Aralıkta aynı maaş ancak yedi poşet dolduruyordu."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Üç poşet yolda kayboldu. Maaş bordrosunda ise hiçbir şey değişmedi."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Kimse maaşını kesmedi. Kesinti kasada, ödeme yaparken oldu."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Bu yüzden bunu fark etmek zor. Her ay biraz daha az, hepsi bu."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Sadece o yıl da değil. Son on yıla tek tek baktım."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "On yılın onunda da aralıkta alınan maaş, ocaktakinden daha az şey aldı."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Ara zam yapılan 2022 ve 2023 yılları bile buna dahil."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "En sert örnek 2021'in sonu. Aralıkta fiyatlar bir ayda yüzde 14 sıçradı."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Ocakta alınan maaşın alım gücü, yıl sonunda yüzde 75'e indi."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Bu yıl ne oldu? Ocakta maaş 28 bin liraydı."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "O gün 28 bin liraya aldıkların, kasımda 34 bin 500 lira tuttu."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Şubattan kasıma her ay maaşın alım gücünden eksileni topladım. Yaklaşık 38 bin lira çıktı."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Bu rakam, yeni açıklanan maaşın kendisinden bile büyük."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Demek ki ilk cevap basit: maaş yılda bir artıyor, fiyatlar her ay."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Üstelik kayıp eşit dağılmıyor. Yılın başında küçük, sonunda büyük."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Ocakta rahatlıyorsun, yazın sıkışıyorsun, aralıkta hesap tutmuyor."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Sonra yeni zam geliyor ve sayaç sıfırlanıyor. Geçmiş aylar ise geri ödenmiyor."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Burada itiraz edebilirsin: \"On yıl öncesine göre durum daha iyi değil mi?\""
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Ocak maaşlarına bakarsan, haklısın."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "2016'nın ocak maaşı bugünün parasıyla 21 bin 500 lira ediyor."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Bu yılın ocak maaşı ise, yine bugünün parasıyla, 34 bin 500 lira."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Yani başlangıç çizgisi gerçekten yükselmiş. Bunu görmezden gelmek dürüst olmaz."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Ama 2024 ocağında bu başlangıç, bugünün parasıyla 39 bin liraya yakındı."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Sonra bu seviye geri indi ve yeni zam da oraya yetişemiyor."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Üstelik bu artık küçük bir kesimin maaşı değil."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Sigortalı işçilerin yaklaşık yarısı asgari ücret ya da ona çok yakın bir maaşla Sosyal Güvenlik Kurumu'na bildiriliyor."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Bu, yaklaşık 8 milyon işçi demek."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Yani ocaktaki tek bir karar, milyonlarca evin bütün yılını belirliyor."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Peki neden yıl ortasında düzeltilmiyor?"
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "En sık duyduğun cevap şu: ara zam enflasyonu artırır."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Bu boş bir iddia değil. Ücret artınca işverenin maliyeti de artıyor."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Merkez Bankası'nın hesabında ücrete yüzde 10 zam, enflasyonu yaklaşık 1 puan artırıyor."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Bak, burada etki var, ama birebir değil."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Ücrete yüzde 10 veriyorsun, fiyatlar birden yüzde 10 artmıyor."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "İşveren tarafında da hesap ağır. Yeni yılda bir işçinin aylık maliyeti, destekten önce 53 bin lira."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Küçük bir atölyede on kişi çalışıyorsa, bu her ay ciddi bir yük."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Üstelik ara zam imkânsız değil. 2022 ve 2023'ün temmuz aylarında yapıldı."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Bu uygulama 2024'te bırakıldı ve o günden beri yılda bir zam var."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Demek ki araç elde. Kullanıp kullanmamak bir tercih."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Asıl mesele başka yerde. Zam hangi sayıya bakılarak veriliyor?"
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Bir yıl geriye git. 2025'te enflasyon yüzde 31'e yakındı."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Buna karşılık asgari ücrete yüzde 27 zam yapıldı."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Çünkü gözler ileriye bakıyordu. Merkez Bankası'nın bu yıl hedefi yüzde 16'ydı."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Masadaki umut, fiyatların bundan sonra yavaşlayacağıydı."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Hedef tutmadı. Kasımda yıllık enflasyon hâlâ yüzde 30'du."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Aradaki fark için kimse dönüp ek ödeme yapmadı."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Emekli aylığı ve memur maaşı ise ocakta ve temmuzda yeniden ayarlanıyor."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Asgari ücretlinin böyle bir sigortası yok."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "İşte asıl cevap bu. Tahmin yanlış çıkarsa faturayı asgari ücretli ödüyor."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Fiyatlar beklenenden fazla artınca, maaşı veren aslında daha az ödemiş oluyor."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Kaybeden ise o maaşla kira ödeyen, pazara giden kişi."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Bu yıl zam yüzde 30, son bir yılın enflasyonu da yüzde 30."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Kulağa denk gibi geliyor. Ama yıl içinde eksik kalan para bu zammın içinde yok."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Zam senin yeni yılını koruyor, geçen yılını geri vermiyor."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Kaybolan ayların hesabı senin cebinde kalıyor."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Başka türlüsü mümkün mü? Mümkün."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Fransa'da fiyatlar yüzde 2 artınca asgari ücret kendiliğinden artıyor."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Pazarlık beklemiyor, bakan açıklaması beklemiyor."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Ekonomide buna endeksleme deniyor. Ücreti fiyata iple bağlıyorsun."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Bizde ise bu konu çok yavaş ilerledi. 1936'da çıkan bir kanun asgari ücretten söz etti."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "İlk asgari ücretin belirlenmesi için 15 yıl beklendi."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Bugün hâlâ yıl ortasında ne olacağını söyleyen bir kural yok."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Şimdi durum şu: 36 bin 500 lira ocaktan itibaren geçerli."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "İşçi tarafı, yani Türk-İş, masaya oturmadı ve rakamı kabul etmedi."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Türk-İş'in hesabıyla dört kişilik bir ailenin gıda harcaması kasımda 39 bin 500 lirayı geçti."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "İşverene işçi başına verilen devlet desteği de bin 270 liradan 2 bin 270 liraya çıktı."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Yani işverenin yükü için bir yastık düşünülmüş."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Maaşın yıl içinde erimesine karşı ise bir yastık yok."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Bu sadece asgari ücretlinin meselesi de değil."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Senin zammın asgari ücrete bakılarak veriliyorsa, aynı erime sende de var."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Çünkü kiran, market alışverişin, taksidin aynı maaştan çıkıyor."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Hepsi yıl içinde artabiliyor, maaşın ise yerinde duruyor."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Fiyatlar gelecek yıl yavaşlayabilir. O zaman kayıp da küçülür."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Ama küçülse bile, riski taşıyan yine asgari ücretli olacak."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Bence her yıl yanlış şeyi tartışıyoruz. Yüzde kaç olacağına kilitleniyoruz."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Oysa asıl soru, o yüzdenin kaç ay dayanacağı."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Yeni maaş ocakta yatınca bir nefes alacaksın."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Zammın gerçek karnesi ise aralıkta, pazar poşetinde belli olacak."
+  }
+ ],
+ "reels_turevi": [
+  {
+   "bolum": "kanca",
+   "metin": "Asgari ücret ocakta on poşet alıyordu, aralıkta yedi poşet."
+  },
+  {
+   "bolum": "kanca",
+   "metin": "2024'te tam olarak bu oldu."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Ocakta asgari ücret 17 bin lira oldu."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "O gün bu parayla on poşet alışveriş yaptığını düşün."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Aralıkta aynı parayla yedi poşet ancak doluyordu."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Kimse maaşını kesmedi. Bordroda yazan rakam hiç değişmedi."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Cebinden para çalan biri de olmadı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Ama fiyatlar her ay arttı, üç poşet kasada kaldı."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Üstelik bu o yıla özel bir şanssızlık da değil."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Son on yılın hepsine baktım."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Her sene aralıkta, maaş ocaktakinden daha az şey aldı."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Sebebi basit. Asgari ücret yılda bir artıyor, fiyatlar her ay."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Emekli aylığı ve memur maaşı temmuzda yeniden ayarlanıyor."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Asgari ücretlinin böyle bir temmuzu yok."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Yıl ortasında açık büyüyor, ocakta da kimse onu geri vermiyor."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Üstelik bu üç beş kişinin derdi de değil."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Sigortalı işçilerin yaklaşık yarısı ya asgari ücret alıyor ya da azıcık üstünü."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Fransa'da bir kural var: fiyatlar yüzde 2 artınca asgari ücret de kendiliğinden artıyor."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Kimse pazarlık beklemiyor."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Bizde yıl ortasında ne olacağını söyleyen bir kural bile yok."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Bu yüzden her ocakta yeni bir rakamı konuşuyoruz."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Ama o rakam kaç ay dayanır, onu konuşmuyoruz."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Halbuki sen o ayları yaşıyorsun."
+  },
+  {
+   "bolum": "final",
+   "metin": "Yeni maaş 36 bin 500 lira. Ocakta yatınca bir nefes alacaksın."
+  },
+  {
+   "bolum": "final",
+   "metin": "O nefesin ne kadar sürdüğünü aralıkta pazarda göreceksin."
+  }
+ ],
+ "kanca_b": [
+  "Yeni asgari ücret 36 bin 500 lira. Ama 2024 ocağındaki maaşla bundan daha fazlasını alabiliyordun."
+ ]
+}
