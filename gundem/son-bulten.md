@@ -1,83 +1,170 @@
-# 22 Aralık 2026 Salı – Akşam bülteni (ayrıntılı)
+# 23 Aralık 2026 Çarşamba – Sabah bülteni (ayrıntılı)
 
 ## Telegram metni
-PARA NE DİYOR? – 22 Aralık 2026 AKŞAM
+PARA NE DİYOR? – 23 Aralık 2026 GÜNDEM
 ━━━━━━━━━━━━━━━━━━━━
 
-GÜN İÇİNDE KONUŞULAN
-
-1. Evlerdeki altından 220 milyar dolar eridi (11/15, cüzdan)
-Şimşek'e göre altın stokunun değeri yılbaşında 745, bugün 525 milyar dolar; bunun harcamalara yansıdığını söylüyor. Dikkat: ons yılbaşından yaklaşık yüzde 16 düştü, yüzde 30'luk erimeyi tek başına açıklamıyor.
-
-2. GÜNCELLEME: Gelir uçurumu verisi çıktı (10/15, ters bilinen)
-En zengin yüzde 20'nin payı yüzde 47,6'ya indi. Ama en yoksul yüzde 20'ninki de yüzde 6,3'e geriledi.
-
-3. Denizli'den sanayi uyarısı (10/15, sektör)
-Oda başkanı küçülmenin birçok işletme için zorunluluk olabileceğini söyledi. Toplantıdaki akademisyene göre imalatta 2022'den beri 283 bin iş gitti.
-
-4. Astor iki gündür yüzde 10'a yakın düşüyor (9/15, isim)
-Şirket BIST 30, 50 ve 100 endekslerinden çıkarılacak; karar 4 Ocak'ta yürürlükte. Astor, sebebin faaliyet değil fiyat oynaklığı olduğunu savunup itiraz etti.
+BUGÜNÜN SEÇİMİ
+Yüzde 30 zam, bu yıl kaybettiğin parayı geri veriyor mu? (14/15, cüzdan)
+Kanca: Asgari ücretli bu yıl, yeni maaşından bile fazlasını enflasyona kaptırdı. (kör puan 9/10)
+Neden bu: Yeni ücret dün akşam 36.521 lira açıklandı; asgari ücretliye ve "yüzde 30 fena değil" diyene gönderilir.
+Taslak: arşivde, metin puanı 11/12.
 ━━━━━━━━━━━━━━━━━━━━
 
-BU AKŞAM
+ÖBÜR ADAYLAR
 
-• Asgari ücret üçüncü toplantı 16.30'da başladı; henüz rakam açıklanmadı
-• Yarın 10.00 – Merkez Bankası hanehalkı beklenti anketi
+• Zam kirayı karşılıyor mu? (11/15, cüzdan): Ücrete yüzde 30 geldi, aralık kira tavanı yüzde 31,13.
 
-## Adaylar (sabahtan sonra)
+• Benzin yine artar mı? (10/15, dünya): Brent yaklaşık 90 dolar; bir haftada iniş çıkış pompayı belirsiz bırakıyor.
 
-### 1. Evlerdeki altından 220 milyar dolar eridi: harcamana nasıl dokunur?
-- Mercek: cüzdan. Puan 11/15 (tanıdık 3, cebe 3, tazelik 2, büyük soru 1, boşluk 1, açı 1). Uzun potansiyeli 1.
-- Ne oldu: Şimşek, Ekonomim zirvesinde yılbaşında yaklaşık 745 milyar dolar olan altın stokunun 525 milyar dolara indiğini, servet etkisinin son çeyrekte reel ekonomiye yansıdığını söyledi.
-- Rakam ve kaynak: 745 / 525 / 220 milyar $ (sayfa açıldı: https://10haber.net/ekonomi/mehmet-simseke-gore-enflasyonda-yuzduk-yuzduk-sonuna-geldik-767067/ ; başlık teyidi Ekonomim, sayfa 403). Zirve sözleri AA: https://aa.com.tr/tr/ekonomi/bakan-simsek-2027de-dezenflasyon-hizlanacak-finansal-kosullar-daha-destekleyici-hale-gelecek/4167221
-- Kimsenin anlatmadığı taraf: Ons yılbaşından yaklaşık %16 düştü (4.341 → 3.627, hesap; 4.341 19 Aralık bültenindeki yılbaşı değeri), açıklanan erime %30. Fark açıklanmadı.
-- Dört soru: altın tutan kaybediyor, harcama kısılırsa satıcı da · herkes "altın korur" derken servet erimiş · 100 liralık altın serveti 70 liraya (Bakanın rakamından hesap, dolar bazında) · bugünkü açıklama
-- Eleyen üç soru: kısmen (rakam başlıklarda) · evet · altın biriktiren aileye
-- Taslak olmama nedeni: 12'nin altında; rakam bugün her başlıkta, altın alım gücü 19 Aralık'ta seçilmişti ve kanalda 20 Kasım'da yastık altı altını işlendi; %30 ile ons düşüşü örtüşmüyor.
+• Zara'ya kumaş veren şirket 76 günde iflasa gitti (10/15, sektör): Konkordato koruması süre dolmadan bitti.
 
-### 2. GÜNCELLEME: Gelir dağılımı verisi (sabahki 6. aday, veri çıktı)
-- Mercek: ters bilinen. Puan 10/15 (2,2,2,2,1,1). Uzun potansiyeli 1.
-- Rakam ve kaynak (sayfalar açıldı): en zengin %20 payı %47,6 (-0,4), en yoksul %20 %6,3 (-0,1), Gini 0,407, P80/P20 7,5, P90/P10 13,1 (+0,2); gelir yılı 2025. https://www.haberler.com/ekonomi/tuik-in-2026-gelir-dagilimi-verilerinde-gini-20548939-haberi/ ; https://www.sabah.com.tr/ekonomi/tuik-acikladi-turkiyede-gelirler-yuzde-455-artti-iste-2026-gelir-dagilimi-verileri-7727009
-- Kimsenin anlatmadığı taraf: İki ucun payı birden azaldı; uçtaki %10'lar arasındaki makas ise açıldı.
-- Dört soru: orta gruplar payını artırmış · eşitsizlik azaldı görünürken yoksulun payı da düştü · 100 liralık gelirin 47,6'sı en zengin beşte bire · bugün
-- Eleyen üç soru: evet · kısmen · ekonomi tartışan arkadaşa
+• Mondi kaça satılıyor, borcunu kim ödeyecek? (9/15, isim): Bedel 2,4 milyar lira; alıcı 2 milyar lirayı aşan borcu da üstleniyor.
 
-### 3. Sanayide küçülme zorunlu mu olacak? (Denizli)
+• Halk neden yüzde 43 enflasyon bekliyor? (9/15, ters bilinen): Kasım anketinde piyasanın beklentisi yaklaşık yarısı kadardı.
+━━━━━━━━━━━━━━━━━━━━
+
+RAKİPTE NE TUTTU
+(21 Aralık verisi; YouTube taraması bugün çalışmadı)
+
+• caglasekerc: 100 bin liralık mevduatın gerçek kazancı – 3,31 milyon (8,1 katı); herkes kendi parasını hesaplıyor. Bizim açımız: aynı hesap maaş için.
+
+• dantetahaurper: Erdoğan, Trump ve yaptırım tarihi – 308 bin (5,9 katı); isim ve tarih çakışması.
+
+• tahirelkocaaaa: Doğalgaz faturası düşük gelen var mı? – 148 bin (4 katı); herkesin faturası.
+━━━━━━━━━━━━━━━━━━━━
+
+SÜREN HİKÂYELER
+
+• Asgari ücret: 36.521 lira, yüzde 30 zam; Türk-İş yeterli bulmadı.
+
+• Fon mağdurları: Etiketler X gündeminde; yeni resmî ödeme duyurusu bulunamadı.
+━━━━━━━━━━━━━━━━━━━━
+
+HAFTANIN KARIŞIMI
+Bu hafta: cüzdan 2, sektör 1. Eksik: korku, isim, dünya, gündem, ters bilinen.
+Uzun havuza eklenen: Asgari ücretin 10 yıllık alım gücü.
+━━━━━━━━━━━━━━━━━━━━
+
+TAKVİM
+
+• 23 Aralık Çarşamba 10.00 – Merkez Bankası hanehalkı beklenti anketi
+
+• 24 Aralık Perşembe 14.30 – haftalık rezerv ve banka verileri
+
+• 31 Aralık – harç ve MTV oranı için son günler
+
+• 4 Ocak – aralık enflasyonu; kira tavanı ve emekli zammı
+
+## Bugünün seçimi: Yüzde 30 zam, bu yıl kaybettiğin parayı geri veriyor mu?
+- Konu testi: (1) Bunu bilmiyordum: ocaktan kasıma kadar eksik kalan para yeni aylık maaştan fazla. (2) Para izi: ücretli kaybediyor; yıl içinde sabit ücret ödeyen taraf enflasyon kadar daha az ödemiş oluyor. (3) Geniş soru: zam kaybımı kapatıyor mu?
+- Açılar: (a) birikmiş kayıp ve zammın geçmişi ödememesi (seçildi); (b) yeni ücret açlık sınırının altında; (c) geçen yılki zam bir önceki ocağa yetmemişti (metne destek oldu). Neden (a): başlıklarda yok, hesap tek cümlede.
+- Öbür güçlü adayların açıları: Kira (tavan ile zam kıyası; 30 bin kiralık hesap; kiracı-ev sahibi). Benzin (vergi payı; Hürmüz; depo hesabı).
+- Kancalar ve kör puan (tek tur): "yeni maaşından fazlasını kaptırdı" 9; "%30 zam, alabildiğin geçen ocak kadar" 8 (KANCA B); "38 bin lira sessizce" 8; "geçen ocakta markete" 7; "zam geri veriyor mu" 6.
+- Metin kör puanı: tur 1 8/12; tur 2 11/12. Tur 2 sonrası küçük sadeleştirmeler yeniden puanlanmadı.
+- Hesap yöntemi: 28.075,50 x Σ(P_ay/P_ocak - 1), şubat-kasım = 37.810 TL. Ocak sepeti kasımda 34.524 TL. Ocak 2025 ücreti ocak 2026 fiyatıyla 28.880 TL.
+- Taslak: gundem/taslak/2026-12-23-sabah.json
+
+## 8 aday
+### 1. Yüzde 30 zam, bu yıl kaybettiğin parayı geri veriyor mu?
+- Mercek: cüzdan. Puan 14/15 (tanıdık 3, cebe 3, tazelik 2, büyük soru 3, boşluk 1, açımız 2). Uzun potansiyeli 2.
+- Ne oldu: 22 Aralık akşamı 2027 net asgari ücret 36.521 TL açıklandı (%30).
+- Rakam ve kaynak: 36.521 / 28.075,50 (doğrulandı, https://www.bloomberght.com/asgari-ucret-belli-oldu-3798507); aylık TÜFE (https://hesapca.net/enflasyon-oranlari/, tek site); açlık sınırı kasım 39.508 (https://t24.com.tr/ekonomi/turk-is-acikladi-aclik-siniri-39-bin-508-tlye-yoksulluk-siniri-128-bin-690-tlye-yukseldi,1361603)
+- Kimsenin anlatmadığı taraf: Şubat-kasımda birikmiş alım gücü kaybı (yaklaşık 37.800 TL, hesap) yeni aylık ücretten büyük.
+- Dört soru (kazanan/kaybeden · paradoks · tek cümle hesap · neden şimdi): ücretli kaybediyor · %30 zam ama sepetin yalnız yaklaşık 2 bin TL üstü · 38 bin kayıp, 36,5 bin yeni maaş · dün açıklandı
+- Beş koltuk: Editör: herkes konuşuyor · Muhabir: ücret resmî, hesap bizim · İzleyici: kendi maaşı · Kanca: maaştan büyük kayıp · Şüpheci: birikmiş kaybı hesaplayan az
+- Eleyen üç soru: evet · evet · asgari ücretli kuzene
+- İzleyicinin sorusu: Zam kaybımı kapatıyor mu?
+
+### 2. Zam kirayı karşılıyor mu?
+- Mercek: cüzdan. Puan 11/15 (3,3,2,2,0,1). Uzun potansiyeli 0.
+- Ne oldu: Ücrete %30, aralık kira tavanı %31,13.
+- Rakam ve kaynak: %31,13 (doğrulandı, https://www.sozcu.com.tr/son-dakika-aralik-ayi-kira-zam-orani-belli-oldu-p386353)
+- Kimsenin anlatmadığı taraf: Kira tavanı ücret zammının üstünde.
+- Dört soru (kazanan/kaybeden · paradoks · tek cümle hesap · neden şimdi): kiracı kaybediyor · zam kiranın artış oranının altında · 30 bin kirada tavan artışı 9.339 TL · yeni ücret
+- Beş koltuk: Editör: güncel · Muhabir: TÜİK ortalaması · İzleyici: kiracı · Kanca: kira · Şüpheci: açı basit
+- Eleyen üç soru: kısmen · evet · kiracı arkadaşa
+- İzleyicinin sorusu: Zam kiraya yetiyor mu?
+
+### 3. Benzin yine artar mı? Petrol 90 doların çevresinde
+- Mercek: dünya. Puan 10/15 (3,3,2,1,0,1). Uzun potansiyeli 1.
+- Ne oldu: Hürmüz'de tanker saldırıları sonrası Brent dalgalı.
+- Rakam ve kaynak: Brent 90,54 (Yahoo BZ=F, 23 Aralık sabah; 22 Aralık 93,90 kayıtlı)
+- Kimsenin anlatmadığı taraf: Pompaya yansıma vergi ayarına da bağlı.
+- Dört soru (kazanan/kaybeden · paradoks · tek cümle hesap · neden şimdi): sürücü · - · - · saldırılar
+- Beş koltuk: Editör: sürüyor · Muhabir: tek veri · İzleyici: depo · Kanca: zayıf · Şüpheci: tahmin riski
+- Eleyen üç soru: hayır (tahmin gerektirir) · evet · sürücüye
+- İzleyicinin sorusu: Benzin artar mı?
+
+### 4. Zara'ya kumaş veren Bursa şirketi 76 günde nasıl iflas etti?
 - Mercek: sektör. Puan 10/15 (1,2,2,2,1,2). Uzun potansiyeli 2.
-- Rakam ve kaynak (sayfalar açıldı): 2022'den beri imalatta 283 bin istihdam kaybı, hazır giyim istihdamının yaklaşık üçte biri, imalat payı yaklaşık %22 → %16 (hepsi Prof. Özge Öner'in sözü, tek kaynak); Kasapoğlu'nun "küçülme zorunluluğa dönüşecek" sözü. https://www.denizliaktuel.com/denizli-sanayisinde-daralma-ve-istihdam-kaybi-uyarisi ; https://www.sondakika.com/ekonomi/haber-dso-baskani-kasapoglu-2027-icin-sanayide-kuculme-20550448/
-- Kimsenin anlatmadığı taraf: Yüksek teknolojideki büyüme kaybı kapatmıyor.
-- Dört soru: sanayi işçisi kaybediyor · üretim ülkesiyiz ama sanayinin payı düşüyor · 283 bin iş · oda toplantısı
-- Eleyen üç soru: evet · evet · Denizlili ya da fabrikada çalışan arkadaşa
+- Ne oldu: Bursa Knitted Fabric hakkında iflas kararı; haber 22 Aralık.
+- Rakam ve kaynak: 20 yılı aşkın şirket, geçici mühletten 76 gün sonra iflas (doğrulandı, https://www.birgun.net/haber/unlu-markalara-uretim-yapan-20-yillik-turk-tekstil-devi-iflas-etti-753400); müşteri listesi basın bilgisi
+- Kimsenin anlatmadığı taraf: Konkordato koruması her zaman kurtarmıyor.
+- Dört soru (kazanan/kaybeden · paradoks · tek cümle hesap · neden şimdi): çalışan ve alacaklı kaybediyor · dev markalara satış ama iflas · - · ilan yeni
+- Beş koltuk: Editör: tekstil zinciri · Muhabir: çalışan ve borç bilinmiyor · İzleyici: tanıdık markalar · Kanca: 76 gün · Şüpheci: rakam az
+- Eleyen üç soru: kısmen · evet · Bursalı tanıdığa
+- İzleyicinin sorusu: Tekstile ne oluyor?
 
-### 4. Borsanın büyük şirketi Astor neden endekslerden çıkarılıyor?
-- Mercek: isim. Puan 9/15 (2,2,2,1,1,1). Uzun potansiyeli 1. Büyük soru 1: video adayı değil.
-- Rakam ve kaynak: 21 Aralık -%9,99 (145,90), 22 Aralık -%9,94 (131,40) (Yahoo); BIST 30/50/100 ve Likit Banka Dışı 10'dan çıkarma, Ana Pazar'a geçiş, yürürlük 4 Ocak 2027; itiraz. https://tr.investing.com/news/stock-market-news/bist-30dan-ckarlan-astor-10-dustu-analistler-154-potansiyel-goruyor-4201546 ; https://ekonomi.haber7.com/ekonomi/haber/3687007-astor-enerji-hisselerinde-sert-dusus-4-endeksten-cikarilma-kararina-sirketten-itiraz
-- Kimsenin anlatmadığı taraf: Endeks fonları kural gereği satmak zorunda kalıyor (satışın ne kadarı fonlardan, bilinmiyor). Gerekçe olarak oynaklık şirketin açıklaması.
-- Dört soru: hisseyi tutan kaybediyor · satışlar büyürken çıkarılan şirket · iki günde yaklaşık %19 (hesap) · 4 Ocak
-- Eleyen üç soru: kısmen · evet · hisseyi alan arkadaşa
+### 5. Mondi kaça satılıyor?
+- Mercek: isim. Puan 9/15 (2,1,1,2,1,2). Uzun potansiyeli 2.
+- Ne oldu: TMSF Mondi'yi satışa çıkardı; ihale 2 Şubat 2027.
+- Rakam ve kaynak: 2,4 milyar TL muhammen, toplam borç 2,06 milyar TL (doğrulandı, https://www.haberler.com/ekonomi/tmsf-mondi-mobilya-paylarini-2-milyar-400-milyon-20455841-haberi/). Haber Kasım tarihli: 48 saatten eski.
+- Kimsenin anlatmadığı taraf: Alıcı bedelin yanında borçları da ödüyor.
+- Dört soru (kazanan/kaybeden · paradoks · tek cümle hesap · neden şimdi): Hazine · - · bedel + borç · ihale yaklaşıyor
+- Beş koltuk: Editör: eski haber · Muhabir: AA kaynaklı · İzleyici: marka · Kanca: fiyat · Şüpheci: taze değil
+- Eleyen üç soru: evet · kısmen · mobilya alacak arkadaşa
+- İzleyicinin sorusu: Mondi'ye ne oldu?
 
-## Taslak
-Öğleden sonra taslağı yok: sabahki seçimi (12/15) geçen ve 12 eşiğine ulaşan yeni aday çıkmadı (en yüksek altın serveti 11/15; rakam her başlıkta, konu yakın zamanda işlendi).
+### 6. Halk neden yüzde 43 enflasyon bekliyor?
+- Mercek: ters bilinen. Puan 9/15 (2,2,1,2,1,1). Uzun potansiyeli 1.
+- Ne oldu: Kasım anketinde hanehalkı 12 ay beklentisi %43,24; piyasa %24.
+- Rakam ve kaynak: %43,24 ve %24,04 (doğrulandı, https://paratic.com/hanehalkinin-12-ay-sonrasi-enflasyon-beklentisi-yuzde-43-24e-indi/)
+- Kimsenin anlatmadığı taraf: İki beklenti arasında yaklaşık iki kat fark; aralık verisi bugün 10.00.
+- Dört soru (kazanan/kaybeden · paradoks · tek cümle hesap · neden şimdi): - · aynı ülke, iki ayrı enflasyon · - · bugün
+- Beş koltuk: Editör: veri günü · Muhabir: TCMB anketi · İzleyici: kendi beklentisi · Kanca: iki kat · Şüpheci: açıklama zayıf
+- Eleyen üç soru: kısmen · kısmen · ekonomi tartışan arkadaşa
+- İzleyicinin sorusu: Kim haklı çıkar?
 
-## Piyasa (22 Aralık)
-BIST 100 10.937,94 (-%1,44; önceki 11.098; Yahoo son veri, kapanış haberi henüz yoktu); dolar/TL 51,46; euro/TL 55,15; ons 3.627; Brent 90,91; gram ~6.000 (hesap).
+### 7. Çiğ süt maliyetin altında: güncelleme
+- Mercek: sektör. Puan 9/15 (3,2,1,1,1,1). Uzun potansiyeli 1.
+- Ne oldu: TÜSEDAD kasım maliyeti 30,70 TL; tavsiye fiyatı 1 Mayıs'tan beri 24,30.
+- Rakam ve kaynak: 30,70 / 24,30 (doğrulandı, https://www.sabirgazetesi.com/cig-sutun-litre-maliyeti-30-70-tlye-cikti-tusedad-aralik-2026; dernek hesabı)
+- Kimsenin anlatmadığı taraf: Ozan'ın Metinler'inde süt taslağı var; yalnız güncelleme.
+- Dört soru (kazanan/kaybeden · paradoks · tek cümle hesap · neden şimdi): süt üreticisi kaybediyor · - · litrede 6,40 açık · konsey kararı bekleniyor
+- Beş koltuk: Editör: bekleyen karar · Muhabir: tek dernek · İzleyici: süt · Kanca: 6,40 · Şüpheci: tekrar
+- Eleyen üç soru: hayır (tekrar) · evet · üreticiye
+- İzleyicinin sorusu: Süt zamlanacak mı?
 
-## Diğer notlar
-- Asgari ücret: üçüncü toplantı 16.30'da başladı, bülten saatinde sonuç yoktu.
-- ABD Conference Board tüketici güveni 10,2 puan düşüp 92,2 (sayfa açıldı: https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html).
-- Şimşek: AB'de Türkiye dışlanırsa "B planı" (AA).
-- Resmî Gazete 33468: ilaç fiyatlandırma tebliği; mükerrer ya da vergi kararı bulunamadı.
+### 8. Fon mağdurlarının parası ne olacak? (süren hikâye)
+- Mercek: korku. Puan 8/15 (2,2,1,1,1,1). Uzun potansiyeli 1.
+- Ne oldu: X etiketleri sürüyor (#PortfoyDegeriDegilTamAnaPara); yeni resmî duyuru bulunamadı.
+- Rakam ve kaynak: 444.995 kişiye 200 milyar TL (Şimşek, 12 Aralık; önceki bültende doğrulandı)
+- Kimsenin anlatmadığı taraf: Tam alamayanların hesabı.
+- Dört soru (kazanan/kaybeden · paradoks · tek cümle hesap · neden şimdi): yatırımcı · - · - · etiketler
+- Beş koltuk: Editör: sürüyor · Muhabir: yeni veri yok · İzleyici: mağdur · Kanca: eski · Şüpheci: tekrar
+- Eleyen üç soru: hayır · evet · fon alan arkadaşa
+- İzleyicinin sorusu: Paramı alacak mıyım?
+
+## Süren hikâye gelişmeleri
+- Asgari ücret: 2027 net 36.521 TL; destek 2.270 TL; Türk-İş üçüncü toplantıda yoktu, yeterli bulmadı.
+- Fon: yeni resmî ödeme duyurusu bulunamadı; etiketler sürüyor.
+- Akaryakıt: Brent yaklaşık 90 dolar.
 
 ## Rakip radarı
-YouTube son 12 saat: oranı 1,5 üstü ya da 100 bin üstü video yok (Melda Yücel 0,6x en yüksek). X: #ParaPiyasasiFonu98GunOldu, #PortfoyDegeriDegilTamAnaPara, #borsadahırsızlarvar, Asgari Ücret Tespit Komisyonu.
+YouTube taraması bugün iki-üç denemede de 23 kanalın tamamında HTTP 503 verdi; yalnız rakipler.md (21 Aralık) kullanıldı.
+- caglasekerc, mevduatın gerçek kazancı: 3,31 Mn (8,1 kat). Kendi parasını hesaplama. Boş açı: ücretin gerçek kaybı. Uyarlama: bugünkü seçim.
+- dantetahaurper, G20 ve yaptırım tarihi: 308 bin (5,9 kat). İsim + tarih. Bize uyarlama yok.
+- tahirelkocaaaa, doğalgaz faturası: 148 bin (4 kat). Fatura sorusu; boş açı: destek eşiğinin hesabı.
 
-## Bu akşam
-Asgari ücret toplantısı açıklaması; yarın 10.00 TCMB hanehalkı beklenti anketi.
+## Haftalık karışım
+Bu hafta: cüzdan 2, sektör 1. Eksik: korku, isim, dünya, gündem, ters bilinen.
 
-## Uzun potansiyeli
-Sanayisizleşme (283 bin iş) 2: havuza eklendi.
+## Takvim ve açıklanınca bakılacak rakamlar
+- 23 Aralık 10.00 hanehalkı beklenti anketi (12 ay enflasyon; kasım 43,24).
+- 24 Aralık 14.30 rezerv ve BDDK haftalık veri (kart borcu, mevduat).
+- 31 Aralık harç/MTV oranı; TMO fındık alımı biter.
+- 4 Ocak aralık enflasyonu (bugünkü hesabı güncelle).
 
-## Yarın sabah için (gün boyu en iyi 3)
-1. Mobilya satan Türkiye'nin ustası neden iş bekliyor? (sabah seçimi, 12/15).
-2. Evlerdeki altından 220 milyar dolar eridi: önce %30 ile ons düşüşü arasındaki fark çözülmeli.
-3. Harç ve vergi zammı yüzde 27,83 mü olacak? (sabah adayı, 11/15).
+## Yedek: haber şart değil
+"Yazar kasa fırlatan esnafa ne oldu?" (rakipten uyarlama; doğrulama yapılmadı).

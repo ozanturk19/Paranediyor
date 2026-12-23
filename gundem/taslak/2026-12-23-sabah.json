@@ -1,0 +1,122 @@
+{
+ "id": "bot_20261223_asgari_kayip",
+ "baslik": "Yüzde 30 zam, bu yıl kaybettiğin parayı geri veriyor mu?",
+ "tab": "Bot: zam neyi geri veriyor",
+ "tez": "Hikâye: asgari ücretli → bu yıl maaşı sabit kaldı, fiyatlar her ay arttı → kasıma kadar yeni maaştan fazlasını kaybetti → zam bunu ödemiyor. Tez: Yılda bir yapılan zam kaybı telafi etmiyor, yalnız başlangıca yaklaştırıyor.",
+ "kanca": "Asgari ücretli bu yıl, yeni maaşından bile fazlasını enflasyona kaptırdı.",
+ "lead_etiket": "BÜLTEN BOTU TASLAĞI",
+ "lead": "Cüzdan · korku/kayıp · soğuk dinleyici 11/12 (2 tur; ilk tur 8/12), kanca 9/10 · Zayıf nokta: geçen yıl bölümü kulakta en zor kısım; son tur sonrası önerilen sadeleştirmeler yeniden puanlanmadı. · HESAP (bizim): 38 bin = 28.075 liralık ocak sepetinin şubat-kasım aylık fiyatlarıyla ek maliyetlerinin toplamı (37.810); 34.500 = ocak sepeti kasım fiyatıyla (34.524); geçen yıl: 22.104 x 1,3065 (ocak 2026 yıllık TÜFE) = 28.880 > 28.075. Ocak sepeti = o ayki maaşın tamamı. Aylık TÜFE tablosu tek siteden (hesapca.net), yılbaşından toplam %28,94 Forbes ile tutuyor. · Çekimden önce: resmî brüt/net tutar ve Resmî Gazete kararı. · KANCA B: Maaşına yüzde 30 zam geldi. Alabildiğin ise neredeyse geçen ocaktaki kadar. (8/10)",
+ "loop": {},
+ "bolum_basliklari": {
+  "kanca": "Kanca",
+  "hesap": "Kaybın hesabı",
+  "zam": "Zam neyi getiriyor",
+  "gecen": "Geçen yıl",
+  "final": "Final"
+ },
+ "bolum_kaynaklari": {
+  "hesap": "TÜİK aylık TÜFE 2026; asgari ücret 28.075,50",
+  "zam": "Bloomberg HT, 22 Aralık 2026",
+  "gecen": "TÜİK yıllık TÜFE Ocak 2026 %30,65"
+ },
+ "ek_kaynaklar": [
+  {
+   "metin": "Bloomberg HT: 2027 net asgari ücret 36.521, önceki 28.075,50, artış %30",
+   "url": "https://www.bloomberght.com/asgari-ucret-belli-oldu-3798507"
+  },
+  {
+   "metin": "hesapca.net: 2025-2026 aylık ve yıllık TÜFE tablosu",
+   "url": "https://hesapca.net/enflasyon-oranlari/"
+  },
+  {
+   "metin": "Forbes Türkiye: kasım TÜFE yılbaşından %28,94, yıllık %30,08",
+   "url": "https://www.forbes.com.tr/ekonomi/kasim-ayi-enflasyonu-yuzde-1-11-yillik-enflasyon-yuzde-30-08-oldu"
+  },
+  {
+   "metin": "Kadim Hukuk: 2025 net 22.104,67; 2026 zammı %27",
+   "url": "https://kadimhukuk.com.tr/?p=27597"
+  },
+  {
+   "metin": "Euronews: SGK 2025, yaklaşık 6,9 milyon asgari ücretli (metne girmedi)",
+   "url": "https://tr.euronews.com/2026/12/22/2027-yilinda-asgari-ucret-36521-tl-olarak-belirlendi"
+  }
+ ],
+ "almadiklarim": [
+  "2027 brüt ücret ve işsizlik/GSS tutarları (yalnız arama özeti)",
+  "Aralık enflasyonu tahmini"
+ ],
+ "satirlar": [
+  {
+   "bolum": "kanca",
+   "metin": "Asgari ücretli bu yıl, yeni maaşından bile fazlasını enflasyona kaptırdı."
+  },
+  {
+   "bolum": "kanca",
+   "metin": "Peki yüzde 30 zam bu parayı geri veriyor mu? Hayır."
+  },
+  {
+   "bolum": "hesap",
+   "metin": "Hesap şöyle. Ocakta maaşını aldın ve o parayla bir ayı bir şekilde çevirdin."
+  },
+  {
+   "bolum": "hesap",
+   "metin": "Şubatta aynı şeyleri almak için biraz daha fazla para vermen gerekti."
+  },
+  {
+   "bolum": "hesap",
+   "metin": "Sonra fiyatlar her ay yeniden arttı. Maaşın ise ocaktan beri aynı kaldı."
+  },
+  {
+   "bolum": "hesap",
+   "metin": "Her ay eksik kalan parayı kasıma kadar topla. Yaklaşık 38 bin lira ediyor."
+  },
+  {
+   "bolum": "hesap",
+   "metin": "Yeni maaş ise 36 bin 500 lira. Yani kaybın, bir aylık yeni maaştan bile fazla."
+  },
+  {
+   "bolum": "zam",
+   "metin": "Zam bunu ödemiyor, çünkü geçmiş aylara bakmıyor. Sadece bundan sonraki maaşın yükseliyor."
+  },
+  {
+   "bolum": "zam",
+   "metin": "Peki yeni maaş ileriye doğru ne kadar rahatlatıyor?"
+  },
+  {
+   "bolum": "zam",
+   "metin": "Geçen ocakta yaptığın alışveriş, bugün yaklaşık 34 bin 500 lira tutuyor."
+  },
+  {
+   "bolum": "zam",
+   "metin": "Yeni maaşın bunun yalnızca 2 bin lira üstünde."
+  },
+  {
+   "bolum": "zam",
+   "metin": "Üstelik bu aralık ile önümüzdeki ocağın fiyat artışı daha hesaba girmedi."
+  },
+  {
+   "bolum": "zam",
+   "metin": "O iki ayda fiyatlar yine artarsa, bu küçük fazlalık da azalacak."
+  },
+  {
+   "bolum": "gecen",
+   "metin": "Bu ilk kez de olmuyor. Geçen ocakta da asgari ücrete yüzde 27 zam yapılmıştı."
+  },
+  {
+   "bolum": "gecen",
+   "metin": "Ama o zam gelene kadarki bir yılda fiyatlar daha da çok artmıştı."
+  },
+  {
+   "bolum": "gecen",
+   "metin": "Yani zamlı maaşla, daha ilk ayda, bir yıl öncekinden az şey alabiliyordun."
+  },
+  {
+   "bolum": "final",
+   "metin": "Asgari ücretli değilsen de, yılda bir zam alıyorsan durum aynı."
+  },
+  {
+   "bolum": "final",
+   "metin": "Zam seni fiyatlara yeniden yaklaştırıyor. Arada kaybettiğin parayı ise kimse geri vermiyor."
+  }
+ ]
+}
