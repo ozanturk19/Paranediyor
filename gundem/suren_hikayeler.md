@@ -1,4 +1,5 @@
 # Süren hikâyeler
+(Güncelleme: 24 Aralık 2026 sabah: benzine 2,40 TL zam, İstanbul 77,40 TL; fon etiketleri X'te ilk sıralarda, yeni resmî ödeme duyurusu yok; emekli ve SPK maddelerini içeren teklif imzaya açıldı; Brent yaklaşık 88 dolar.)
 (Güncelleme: 23 Aralık 2026 akşam: fon etiketleri (#ParaPiyasasiFonu99GunOldu, #455BinMagdurunAnaparası ~14 bin) X'te ilk sıralarda, yeni resmî ödeme duyurusu bulunamadı; Brent yaklaşık 88 dolara indi, pompada yeni zam ya da indirim haberi bulunamadı; asgari ücrette yeni gelişme yok.)
 (Güncelleme: 23 Aralık 2026 sabah: 2027 net asgari ücret 36.521 TL açıklandı (%30), Türk-İş yeterli bulmadı; fon etiketleri X'te sürüyor, yeni resmî ödeme duyurusu yok; Brent yaklaşık 90 dolar.)
 (Güncelleme: 22 Aralık 2026 akşam: fon etiketleri (#ParaPiyasasiFonu98GunOldu) X'te sürüyor, yeni resmî ödeme yok; asgari ücret üçüncü toplantı 16.30'da başladı, Türk-İş katılmadı, rakam henüz yok; Brent yaklaşık 91 dolar.)
@@ -100,6 +101,7 @@
   - 13 Aralık 2026 – Saat 13.00'te İstanbul Kartal'da FOMADER "Büyük İstanbul Buluşması"; talep tam anapara + TÜFE farkı; İzmir'den ~100 kişi; X'te #Aralik13KartalMeydanindayiz 26,2 bin, #DohTlyThfTp2DfiTamAnaParaOde 16,4 bin tweet – https://www.cumhuriyet.com.tr/turkiye/fon-magdurlarindan-iktidara-adalet-cagrisi-2563943
 - Açık sorular: 250 bin TL sınırı nereden çıktı, kalan para ne zaman ve hangi oranda ödenecek? Ara ödeme alanların katılma payları ne olacak? Tera Yatırım için alacaklılar cetveli ne zaman ilan edilecek? Olağanüstü tasfiyedeki dokuz fonda kalan ödeme ne zaman? Net tutarı sıfır sayılan 10.680 kişi itiraz edebilecek mi? Mevduat stopajı ne zaman, kaç puan inecek? 30 Kasım'da yeniden açılan 26 fonda ilk gün ne kadar çıkış olacak, bu fonlarda kaç yatırımcı var?
   - 13 Aralık 2026 öğleden sonra – Kartal mitingi yapıldı (13.00; bir haberde ~3 bin kişi, tek kaynak); talepler tam anapara + enflasyon farkı, yeni resmî açıklama yok. X'te #FonzedeKartalMeydanda 22,1 bin tweet, 1. sıra – https://cumhuriyet.com.tr/turkiye/fon-magdurlari-istanbul-da-bir-araya-geldi-kartal-da-hak-arama-mitingi-2564513
+  - 24 Aralık 2026 – Yeni resmî ödeme duyurusu bulunamadı; X'te #455BinMagdurunAnaparası (skor 728, 15 saat), #FONihanetinde99GünOldu; SPK maddelerini de içeren yaklaşık 10 maddelik teklif 23 Aralık'ta milletvekili imzasına açıldı – https://www.endeks24.com/emekli-ayligi-icin-kanun-teklifi-imzaya-acildi-spk-dahil-yaklasik-10-madde
 
 ## Fon soruşturması
 - Durum: aktif
@@ -267,6 +269,7 @@
   - 21 Aralık 2026 – Motorine 22 Aralık 00.01'de yaklaşık 3,15-3,19 TL zam bekleniyor (Petros ve sektör kaynakları, resmî değil); benzin ve LPG'de değişiklik beklenmiyor; İstanbul Avrupa benzin 75,00, motorin 86,00 TL; Brent yaklaşık 88 dolar (Yahoo) – https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-zam-kapida-iste-21-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-938780
   - 21 Aralık 2026 akşam – Zam beklentisi sürüyor, resmî doğrulama yok; Brent haftaya yükselişle başladı (88,8-90,5 dolar, kaynaklar çelişkili; İran gemi saldırıları, Husi haberi) – https://hibya.com/brent-petrol-altin-ve-doviz-paritelerinde-abd-pce-verileri-bekleniyor-1130982
   - 22 Aralık 2026 – Motorine 3,19 TL zam pompaya yansıdı; İstanbul'da litre 89 TL üstü – https://www.birgun.net/haber/tabela-yeniden-degisti-motorin-fiyatlarinda-90-lira-esigi-asildi-753330
+  - 24 Aralık 2026 – Benzine 2,40 TL zam; İstanbul benzin 77,40, motorin 89,20 TL – https://www.diken.com.tr/benzine-zam-geldi-guncel-akaryakit-fiyatlari-15/
 
 ## Kapananlar
 

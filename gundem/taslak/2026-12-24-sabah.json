@@ -1,0 +1,168 @@
+{
+ "id": "bot_20261224_70_milyon_bilet",
+ "baslik": "70 milyon liralık yılbaşı biletinin sahibi neden parayı almadı?",
+ "tab": "Bot: 70 milyonluk bilet",
+ "tez": "Hikâye: 2018 yılbaşı biletine 70 milyon çıktı → bir adam 'benimdi, kaybettim' dedi → kanun kişiye değil bilete ödediği için para devlete kaldı → geçen yılın biletlerinin süresi de 31 Aralık'ta doluyor. Tez: Sahibi çıkmayan ikramiyenin devlete kalması yanlış; o parayı bilet alanlar koydu.",
+ "kanca": "Yılbaşı biletine 70 milyon lira çıktı. Parayı almaya kimse gelmedi.",
+ "lead_etiket": "BÜLTEN BOTU TASLAĞI",
+ "lead": "Hafızadaki sahne · sahne/paradoks kancası (kanca 10/10) · soğuk dinleyici 9/12 (2 tur: 9 → 9, yeniden anlatım tuttu) · Zayıf nokta: devlet görüşü hikâyeden kısa bir sapma gibi duyulabilir; ikinci turdan sonra bu bölüm kısaltıldı ve birkaç satır sadeleştirildi, yeniden puanlanmadı. · HESAP: 680 milyon = 70 milyon ÷ 5,29 × 51,62 (dolar üzerinden, enflasyon hesabı değil). · Bileti kaybettiğini söyleyen kişinin anlattığı yalnız kendi iddiası; davanın sonucu bulunamadı. · 'Kural hâlâ aynı' biletin gösterilmesi ve bir yıllık süre için; 2023'ten beri değişen dağıtım garantisi satılmayan biletlerle ilgili. · Çekimden önce: 31 Aralık'tan önce yayınlanmalı, sonra final eskir. · KANCA B: Üsküdar'da bir seyyar satıcı, 70 milyon liralık bileti sattı. Alan kişi hâlâ ortada yok. (9/10)",
+ "loop": {},
+ "bolum_basliklari": {
+  "kanca": "Kanca",
+  "sahibi": "Bilet benim diyen adam",
+  "kural": "Kâğıt kazanıyor",
+  "devlet": "Para kime kaldı",
+  "izmir": "28 gün kala",
+  "final": "Final"
+ },
+ "bolum_kaynaklari": {
+  "kanca": "AA, 31 Aralık 2019; Yahoo kur",
+  "sahibi": "AA ve Vatan, 31 Aralık 2019; Diken, 23 Kasım 2019",
+  "kural": "320 sayılı KHK, madde 50",
+  "devlet": "AA, 31 Aralık 2019",
+  "izmir": "NTV, 3 Aralık 2020",
+  "final": "Cumhuriyet; Alas Hukuk, 20 Aralık 2026"
+ },
+ "ek_kaynaklar": [
+  {
+   "metin": "Milli Piyango KHK 320, madde 50: bilet hamiline aittir, ibraz şart, bir yıl süre",
+   "url": "https://www.mevzuat.gov.tr/MevzuatMetin/4.5.320.pdf"
+  },
+  {
+   "metin": "AA, 31 Aralık 2019: 70 milyon lira zaman aşımına uğradı, sayaç, Hazine'ye devir",
+   "url": "https://www.aa.com.tr/tr/turkiye/70-milyon-liralik-yilbasi-ikramiyesi-zaman-asimina-ugradi/1688848"
+  },
+  {
+   "metin": "Vatan, 31 Aralık 2019: biletin Üsküdar'da seyyar bayide satıldığı",
+   "url": "https://www.gazetevatan.com/ekonomi/2019-milli-piyango-yilbasi-buyuk-ikramiyesi-70-milyon-hazineye-devretti-1293296"
+  },
+  {
+   "metin": "Diken, 23 Kasım 2019: bileti kaybettiğini söyleyen kişi, 39 gün, ödül, dava",
+   "url": "https://www.diken.com.tr/70-milyonluk-piyango-bana-cikti-diyen-adam-bilet-kayboldu-getirene-odul-var/"
+  },
+  {
+   "metin": "NTV, 3 Aralık 2020: İzmir'deki talihli, 20 milyon, 28 gün",
+   "url": "https://www.ntv.com.tr/ekonomi/milli-piyango-yilbasi-cekilisinin-son-talihlisi-zaman-asimina-28-gun-kala-ortaya-cikti,kavd1am2Zk-tA_m2cd0jKw"
+  },
+  {
+   "metin": "Takvim, 15 Aralık 2026: son 12 çekiliş, 70 milyonun sahibi çıkmadı",
+   "url": "https://www.takvim.com.tr/galeri/yasam/yilbasi-buyuk-ikramiyesi-yil-yil-hangi-illere-cikti-50-milyondan-1-milyar-liraya-12-cekilisin-talihli-sehirleri"
+  },
+  {
+   "metin": "Alas Hukuk, 20 Aralık 2026: 31 Aralık 2025 çekilişinin süresi 31 Aralık 2026'da doluyor",
+   "url": "https://alas.av.tr/sans-oyunlari-ikramiye-zaman-asimi-yirtik-bilet-iddaa-suresi/"
+  },
+  {
+   "metin": "Cumhuriyet: 2027 büyük ikramiyesi 1 milyar TL",
+   "url": "https://www.cumhuriyet.com.tr/ekonomi/2027-milli-piyango-yilbasi-bilet-fiyatlari-belli-oldu-buyuk-ikramiye-1-milyar-tl-2554925"
+  },
+  {
+   "metin": "Yahoo Finance: dolar/TL 31 Aralık 2018 yaklaşık 5,29; 24 Aralık 2026 yaklaşık 51,62",
+   "url": "https://finance.yahoo.com/quote/TRY=X/"
+  }
+ ],
+ "almadiklarim": [
+  "Bileti kaybettiğini söyleyen kişinin davasının sonucu (bulunamadı)",
+  "Temmuz 2019'da telefonla arayıp bileti bulduğunu söyleyen ikinci kişi (Sözcü; başvuru yapmadı, hikâyeyi dağıtıyor)",
+  "Satılmayan çeyrekler yüzünden 2021 ve 2022'de talihliye gitmeyen toplam 165 milyon lira (ikinci konu açıyor)",
+  "Büyük ikramiyede yaklaşık yüzde 20 vergi (ikinci konu açıyor)"
+ ],
+ "satirlar": [
+  {
+   "bolum": "kanca",
+   "metin": "Yılbaşı biletine 70 milyon lira çıktı. Parayı almaya kimse gelmedi."
+  },
+  {
+   "bolum": "kanca",
+   "metin": "Üstelik o bilet satılmıştı. Yani bir yerlerde bir sahibi vardı."
+  },
+  {
+   "bolum": "kanca",
+   "metin": "O günün 70 milyonu, dolarla hesaplarsan bugün yaklaşık 680 milyon lira."
+  },
+  {
+   "bolum": "sahibi",
+   "metin": "2018'in son gecesiydi. Bileti Üsküdar'da bir seyyar satıcı satmıştı."
+  },
+  {
+   "bolum": "sahibi",
+   "metin": "Milli Piyango, sahibi çıksın diye internet sitesine geri sayım koydu."
+  },
+  {
+   "bolum": "sahibi",
+   "metin": "Çünkü ikramiyeyi almak için sadece bir yılın var."
+  },
+  {
+   "bolum": "sahibi",
+   "metin": "Bitmesine 39 gün kala bir adam ortaya çıktı."
+  },
+  {
+   "bolum": "sahibi",
+   "metin": "\"O bilet benim\" dedi. \"Üstüne adımı yazdım, imzamı attım. Ama evde kayboldu.\""
+  },
+  {
+   "bolum": "sahibi",
+   "metin": "Bileti getirene ödül vereceğini söyledi. İş mahkemeye kadar gitti."
+  },
+  {
+   "bolum": "kural",
+   "metin": "Diyelim ki doğru söylüyordu. Bilet olmadan parayı alabilir miydi? Hayır."
+  },
+  {
+   "bolum": "kural",
+   "metin": "Kanun çok net: bilet kimin elindeyse, para onun."
+  },
+  {
+   "bolum": "kural",
+   "metin": "\"Kaybettim\" desen de fark etmiyor. Bileti göstermezsen parayı vermiyorlar."
+  },
+  {
+   "bolum": "kural",
+   "metin": "Yani piyangoda parayı sen kazanmıyorsun. Kâğıt kazanıyor."
+  },
+  {
+   "bolum": "kural",
+   "metin": "Bileti sormaları normal. Yoksa ertesi sabah bin kişi \"o bilet benim\" derdi."
+  },
+  {
+   "bolum": "devlet",
+   "metin": "Davanın sonucunu haberlerde bulamadım. Ama o bilet hiç ortaya çıkmadı."
+  },
+  {
+   "bolum": "devlet",
+   "metin": "Bir yıl doldu ve 70 milyon lira devlete kaldı."
+  },
+  {
+   "bolum": "devlet",
+   "metin": "Bu düzen yanlış. O parayı devlet koymadı, bilet alanlar koydu."
+  },
+  {
+   "bolum": "izmir",
+   "metin": "Bir yıl sonra İzmir'de biri, 20 milyon lirayı az kalsın böyle kaçırıyordu."
+  },
+  {
+   "bolum": "izmir",
+   "metin": "Eski kira sözleşmesini arıyordu. Dosyadan, aldığını bile unuttuğu bir bilet çıktı."
+  },
+  {
+   "bolum": "izmir",
+   "metin": "Kazandığını öğrendiğinde, parayı almak için sadece 28 günü kalmıştı."
+  },
+  {
+   "bolum": "final",
+   "metin": "Bu yılbaşı büyük ikramiye 1 milyar lira. Kural hâlâ aynı."
+  },
+  {
+   "bolum": "final",
+   "metin": "31 Aralık gecesi herkes yeni biletine bakacak."
+  },
+  {
+   "bolum": "final",
+   "metin": "Ama geçen yılbaşından biletin kaldıysa, onun bir yılı da o gün doluyor."
+  },
+  {
+   "bolum": "final",
+   "metin": "Ertesi sabah o bilet, sadece bir kâğıt parçası."
+  }
+ ]
+}
