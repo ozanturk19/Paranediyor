@@ -1,4 +1,5 @@
 # Süren hikâyeler
+(Güncelleme: 24 Aralık 2026 akşam: fon etiketleri 100. günde X'te ilk sıralarda (#OzgurOzelFonzedeninYaninda ~17 bin, #FonVurgununda100gun ~14 bin), yeni resmî ödeme duyurusu bulunamadı; pompada yeni zam ya da indirim haberi bulunamadı, Brent yaklaşık 88 dolar.)
 (Güncelleme: 24 Aralık 2026 sabah: benzine 2,40 TL zam, İstanbul 77,40 TL; fon etiketleri X'te ilk sıralarda, yeni resmî ödeme duyurusu yok; emekli ve SPK maddelerini içeren teklif imzaya açıldı; Brent yaklaşık 88 dolar.)
 (Güncelleme: 23 Aralık 2026 akşam: fon etiketleri (#ParaPiyasasiFonu99GunOldu, #455BinMagdurunAnaparası ~14 bin) X'te ilk sıralarda, yeni resmî ödeme duyurusu bulunamadı; Brent yaklaşık 88 dolara indi, pompada yeni zam ya da indirim haberi bulunamadı; asgari ücrette yeni gelişme yok.)
 (Güncelleme: 23 Aralık 2026 sabah: 2027 net asgari ücret 36.521 TL açıklandı (%30), Türk-İş yeterli bulmadı; fon etiketleri X'te sürüyor, yeni resmî ödeme duyurusu yok; Brent yaklaşık 90 dolar.)

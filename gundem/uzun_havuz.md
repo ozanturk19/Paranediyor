@@ -2,12 +2,13 @@
 Sabah rutini ekler (uzun potansiyeli 2-3), uzun masa (Pzt/Çar/Cum 11:00) seçer. Biçim: tarih | başlık | tür | neden uzun | ana kaynaklar | durum
 
 ## Açık
+2026-12-24 | Koçtaş'ın İngiliz ortağı 26 yıl sonra neden çıktı? | ne oldu | Kingfisher payını defterinde sıfırladı (19 milyon sterlin), 1955'ten bugüne, İzmir mağaza kapanışları (yalnız arama özeti); şirketin kendi zararı bulunmalı | Kingfisher raporları, Koç Holding, KAP | açık
 2026-12-23 | Saat&Saat: vitrindeki İsviçre markasının sahibi olan Türk şirketi (Maurice Lacroix) | ne oldu | 17 milyon frank bedel, 33 milyon frank yıllık satış, istenen ilk fiyat 50 milyon (CEO), 1994'ten halka arza; markanın kâr/zararı bulunmalı | KAP, DKSH, Habertürk, Endeks24 | açık
 2026-12-21 | Kredi kartı faizinde devlet payı: yapılandırma, tavan, KKDF ve BSMV | gündem açıklama | BDDK 11619, faiz tavanı yüzde 2,94, 100 bin TL 12 ayda 126 bin, 48 ayda 220 bin; vergi payı ~32 bin; rakip boş açı | BDDK, TCMB tebliği, CNN Türk, Karar | açık
 2026-12-19 | Altın 2026: dolarda düştü, lirada düz, alım gücünde eksi | gündem açıklama | ons -%15 (4.341→3.678), dolar +%20, gram +%2, enflasyon ~%29; Fed faiz artırım dalgası, ocak zirvesi 5 bin dolar üstü; kim kazandı/kaybetti | Yahoo, endeks24, aposto, TÜİK | açık
 2026-12-19 | Levi's ve Mavi'ye kumaş veren 73 yıllık fabrika neden kapandı? (Orta Anadolu Mensucat) | ne oldu | 1986'dan denim tedarikçisi, ~1.400-1.500 işçi, 11 Eylül üretim durdu, Mısır iddiası doğrulanmadı, kıdem tazminatı 7 Kasım; Alarko Gebze ile sanayi çizgisi | Bloomberg HT, Karar, NTV, TBMM önergesi | yapıldı 2026-12-21 (bot_20261221_orta_anadolu_uzun)
 2026-12-17 | Fındıkta bol hasat, düşen gelir ve TMO'nun 250 lirası | gündem açıklama | rekolte 441→715 bin ton, fiyat 350→150, TMO alım sınırı 31 Aralık; kim kazandı/kaybetti | TÜİK, TMO, TZOB, Ticaret Borsaları | açık
-2026-12-17 | S-400 ve F-35: Türkiye'nin faturası | gündem açıklama | 2,5 mr $ + 1,4 mr $ ödeme, kaçırılan sanayi işi, yasal engel Mart 2027; resmî toplam yok | Pentagon 2019 hesabı, Medyascope, CAATSA kayıtları | açık
+2026-12-17 | S-400 ve F-35: Türkiye'nin faturası | gündem açıklama | 2,5 mr $ + 1,4 mr $ ödeme, kaçırılan sanayi işi, yasal engel Mart 2027; resmî toplam yok; 24 Aralık'ta MSB devir sürecini başlattı, Rusya onayı şartı (kısa taslak yazıldı) | Pentagon 2019 hesabı, Medyascope, CAATSA kayıtları | açık
 2026-12-15 | Faiz yükü: bütçe fazla verir ama açık büyür | gündem açıklama | Ocak-Kasım açık 2,18 trilyon, faiz 2,68 trilyon, faiz dışı fazla 507 milyar | Hazine ve Maliye Bakanlığı, Cumhuriyet | açık
 2026-12-15 | Bono temerrütleri: Bulls'tan Türk Finansman'a | gündem açıklama | nitelikli yatırımcı bonoları, 982/710/470 milyon TL ödenmeyenler | KAP, Bloomberg HT, MKK | açık
 2026-12-14 | Besici ve ithalat: et fiyatı yerinde, hayvan pahalı | gündem açıklama | ESK ithalat politikası, UKON verileri, 2027 480 bin baş planı | UKON, ESK, TÜİK girdi endeksi | yapıldı 2026-12-14 (bot_20261214_besici_ithalat_uzun)

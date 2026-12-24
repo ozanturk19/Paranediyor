@@ -1,0 +1,150 @@
+{
+ "id": "bot_20261224_s400_izin",
+ "baslik": "Kendi füzemizi satmak için neden Rusya'dan izin istiyoruz?",
+ "tab": "Bot: S-400 izni",
+ "tez": "Hikâye: Rusya'dan füze aldık → Amerika parasını ödediğimiz uçakları vermedi → şimdi füzeyi elden çıkarıyoruz ama Rusya'nın onayı gerekiyor. Tez: Kaybettiren fiyat değil, satarken izin istemeyi kabul etmek.",
+ "kanca": "Bizim için üretilen altı savaş uçağı, yedi yıldır Amerika'da bir hangarda bekliyor.",
+ "lead_etiket": "BÜLTEN BOTU TASLAĞI",
+ "lead": "İsim/olay · sahne kancası (kanca 10/10) · soğuk dinleyici 9/12 (2 tur: 7 → 9, yeniden anlatım tuttu). İkinci turdan sonra Endonezya satırı çıkarıldı, birkaç satır konuşma diline çekildi; son hali yeniden puanlanmadı. · Zayıf nokta: füzenin neden aktif kullanılmadığı açıklanmıyor; izleyicinin cebine doğrudan hesap yok. · HESAP: 4 milyar dolara yakın = 2,5 + 1,4. 2,5 milyar sözleşme bedeli; yüzde 55'i Rus kredisiydi, bugüne kadar fiilen ne ödendiği açıklanmadı. · Tek kaynaklı: 'aktif olarak kullanamadık' (Şarkul Avsat). Rusya'nın onay verip vermediği belli değil; basında 'prensipte onay' haberi var. · Çekimden önce: alıcı ülke ya da Rusya'nın onayı açıklandı mı, bak. · KANCA B: S-400 füzelerini elden çıkarıyoruz. Ama satmak için Rusya'nın izni gerekiyor. (9/10)",
+ "loop": {},
+ "bolum_basliklari": {
+  "kanca": "Kanca",
+  "alis": "İki alışveriş",
+  "izin": "Rusya'nın izni",
+  "pazarlik": "Zayıf pazarlık",
+  "gorus": "Görüş",
+  "final": "Final"
+ },
+ "bolum_kaynaklari": {
+  "kanca": "Mepa News; Şarkul Avsat",
+  "alis": "Bianet; Mepa News; Şarkul Avsat",
+  "izin": "Şarkul Avsat; Mepa News",
+  "pazarlik": "MSB basın toplantısı, 24 Aralık 2026"
+ },
+ "ek_kaynaklar": [
+  {
+   "metin": "Evrensel, 24 Aralık 2026: MSB açıklaması; alıcı, bedel ve tarih yok",
+   "url": "https://www.evrensel.net/haber/6015369/msb-den-f-35-ve-caatsa-aciklamasi-s-400-lerin-sahipliginden-cikma-sureci-basladi"
+  },
+  {
+   "metin": "Milliyet, 24 Aralık 2026: MSB açıklamasının metni",
+   "url": "https://www.milliyet.com.tr/gundem/son-dakika-s-400ler-icin-devir-sureci-basladi-msbden-f-35-ve-caatsa-aciklamasi-7729486"
+  },
+  {
+   "metin": "Şarkul Avsat: 2,5 milyar dolar, devirde Moskova'nın onayı şartı, aktif kullanılamadığı",
+   "url": "https://turkish.aawsat.com/d%C3%BCnya/t%C3%BCrkiye/5353136-trump-erdo%C4%9Fan-g%C3%B6r%C3%BC%C5%9Fmesi-t%C3%BCrkiyenin-s-400-sisteminin-gelece%C4%9Fine-ili%C5%9Fkin"
+  },
+  {
+   "metin": "Mepa News: Rusya'nın açık onayı ve dost ülke şartı",
+   "url": "https://www.mepanews.com/turkiye-s-400leri-elinden-cikarabilecek-mi-81120h.htm"
+  },
+  {
+   "metin": "Mepa News: F-35'ten Temmuz 2019'da çıkarılma, 1,4 milyar dolar, altı uçak",
+   "url": "https://www.mepanews.com/s-400ler-turkiyeye-ne-kazandirdi-ne-kaybettirdi-81115h.htm"
+  },
+  {
+   "metin": "Mepa News: altı uçak hangarda, ABD'nin sır sızması gerekçesi",
+   "url": "https://www.mepanews.com/turkiye-icin-uretilen-f-35ler-7-yil-sonra-yeniden-gundemde-80121h.htm"
+  },
+  {
+   "metin": "Bianet: 2,5 milyar dolar, kredi payı, 1,3-1,4 milyar dolar F-35 ödemesi",
+   "url": "https://bianet.org/haber/f-35-ve-s-400lerde-3-9-milyar-dolarlik-hesap-yurttasa-ve-kalkinmaya-degil-silaha-321395"
+  }
+ ],
+ "almadiklarim": [
+  "Alıcının Endonezya olduğu (Bloomberg, adı verilmeyen kaynak; Endonezya Savunma Bakanlığı yalanladı)",
+  "Rusya'nın prensipte onay verdiği (doğrulanmadı)",
+  "Türk şirketlerinin 9 milyar dolarlık iş kaybı (öngörü, gerçekleşmiş kayıp değil)",
+  "Yaptırımların 20 milyar dolarlık etkisi (tahmin)"
+ ],
+ "satirlar": [
+  {
+   "bolum": "kanca",
+   "metin": "Bizim için üretilen altı savaş uçağı, yedi yıldır Amerika'da bir hangarda bekliyor."
+  },
+  {
+   "bolum": "kanca",
+   "metin": "Sebebi, Rusya'dan aldığımız S-400 füzeleri. Şimdi o füzeleri elden çıkarıyoruz."
+  },
+  {
+   "bolum": "kanca",
+   "metin": "Ama kendi füzemizi satmak için de Rusya'nın onayı gerekiyor."
+  },
+  {
+   "bolum": "kanca",
+   "metin": "İki tarafa da para verdik, ikisinin de eline bakıyoruz. Nasıl oldu bu?"
+  },
+  {
+   "bolum": "alis",
+   "metin": "2017'de Rusya'yla anlaştık. Füzelerin bedeli 2,5 milyar dolardı."
+  },
+  {
+   "bolum": "alis",
+   "metin": "O sırada Amerika'nın F-35 uçağına da ortaktık. Ona da 1,4 milyar dolar ödedik."
+  },
+  {
+   "bolum": "alis",
+   "metin": "2019'da füzeler geldi. Amerika aynı ay bizi uçak projesinden çıkardı."
+  },
+  {
+   "bolum": "alis",
+   "metin": "Dedi ki, bu füze o uçağın yanında durursa, uçağın sırları Rusya'ya gidebilir."
+  },
+  {
+   "bolum": "alis",
+   "metin": "Sonra bir de yaptırım koydu. Füzeler geldi ama aktif olarak kullanamadık."
+  },
+  {
+   "bolum": "alis",
+   "metin": "Yani 4 milyar dolara yakın bir işe girdik. Elimizde çalışan ne füze var, ne uçak."
+  },
+  {
+   "bolum": "izin",
+   "metin": "\"Sat füzeyi, al uçağı\" diyeceksin. Amerika'nın istediği de bu zaten."
+  },
+  {
+   "bolum": "izin",
+   "metin": "Ama bu iş araba satmaya benzemiyor. Aldığın galeri, arabanı kime sattığına karışamaz."
+  },
+  {
+   "bolum": "izin",
+   "metin": "Silahta karışıyor. Çünkü Rusya, füzesinin kimin eline geçeceğini bilmek istiyor."
+  },
+  {
+   "bolum": "izin",
+   "metin": "Bu yüzden sözleşmede şart var: Rusya onay vermeden başka ülkeye veremiyorsun."
+  },
+  {
+   "bolum": "izin",
+   "metin": "Bir de Rusya, alan ülke kendi dostu olsun istiyor."
+  },
+  {
+   "bolum": "pazarlik",
+   "metin": "Savunma Bakanlığı bugün, füzeleri elden çıkarma sürecini başlattığını söyledi. Kime, kaça? Onu söylemedi."
+  },
+  {
+   "bolum": "pazarlik",
+   "metin": "Düşün, pazarlığa oturuyorsun. Karşındaki, satmak zorunda olduğunu biliyor."
+  },
+  {
+   "bolum": "pazarlik",
+   "metin": "Üstelik alıcıyı da tek başına seçemiyorsun. Böyle pazarlıkta fiyatı sen belirleyemezsin."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Biz füzeyi pahalıya aldığımız için kaybetmedik. Satarken izin istemeyi kabul ettiğimiz için kaybettik."
+  },
+  {
+   "bolum": "final",
+   "metin": "Füzeler gidince sıra uçağa gelecek. Bu sefer Amerika'yla masaya oturacağız."
+  },
+  {
+   "bolum": "final",
+   "metin": "Herkes o gün uçağın fiyatını soracak."
+  },
+  {
+   "bolum": "final",
+   "metin": "Ben önce şuna bakacağım: parasını verdiğimiz uçakta son sözü kim söyleyecek?"
+  }
+ ]
+}
