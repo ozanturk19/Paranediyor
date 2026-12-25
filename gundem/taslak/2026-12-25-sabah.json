@@ -1,0 +1,146 @@
+{
+ "id": "bot_20261225_gazete_kuponu",
+ "baslik": "Gazeteler kuponla televizyon verecek parayı nereden buluyordu?",
+ "tab": "Bot: gazete kuponu",
+ "tez": "Hikâye: İşsiz bir adam televizyonunu satıp kuponla televizyon veren gazeteye abone oldu → her gün kuponlu gazeteye fazladan para ödedi → kuponlar bitti, televizyon gelmedi. Tez: Kuponla verilen hediye değildi; okur gazeteye faizsiz ve güvencesiz borç veriyordu.",
+ "kanca": "Kütahya'da işsiz bir adam, evindeki televizyonu sattı. Parasıyla gazeteye abone oldu.",
+ "lead_etiket": "BÜLTEN BOTU TASLAĞI",
+ "lead": "Hafızadaki sahne · sahne kancası (kanca 9/10) · soğuk dinleyici 10/12 (2 tur: 7 → 10; yeniden anlatım tuttu; 2. turdan sonra sıra ve birkaç satır sadeleşti, yeniden puanlanmadı) · Zayıf nokta: bugüne bağlanan bir olay yok, konu tamamen hafıza. · HESAP: 110 bin = 150 bin - 40 bin (1997 baharı, Hürriyet ve Milliyet; eski lira). Farkın televizyonun parası olduğu bizim yorumumuz; Bakanlık fiyat artışını o sırada inceliyordu. · İki katı: Sabah, 3 Mart'ta 90 bin, mayıs başına kadar kuponlu 200 bin. · TEK KAYNAK: Kütahya mektubu, on binlerce kişi ve 45 milyonluk karar, Hürriyet'te 3 Mart 1998 tarihli Emin Çölaşan yazısından; yazar rakip gazetedendi. · Gazete Akşam'dı (o dönemki sahipleri); metinde bilerek adı yok, bugünkü sahibi farklı. Ceza davasının sonucu doğrulanmadı, suç isnadı yazma. · Çekimden önce: 'on binlerce' için ikinci kaynak ve kampanyanın görselleri. · KANCA B: Gazeteler bir zamanlar kuponla televizyon veriyordu. Parayı nereden buluyorlardı? (7/10)",
+ "loop": {},
+ "bolum_basliklari": {
+  "kanca": "Kanca",
+  "para": "Parayı kim ödüyordu",
+  "borc": "Ters taksit",
+  "gelmedi": "Televizyon gelmeyince",
+  "final": "Final"
+ },
+ "bolum_kaynaklari": {
+  "kanca": "Hürriyet, 3 Mart 1998",
+  "para": "TBMM tutanağı, 14 Mayıs 1997",
+  "borc": "TBMM tutanağı, 14 Mayıs 1997; Hürriyet, 3 Mart 1998",
+  "gelmedi": "TBMM tutanakları, 1997 ve 1998; Hürriyet, 3 Mart 1998",
+  "final": "Hürriyet, 3 Mart 1998"
+ },
+ "ek_kaynaklar": [
+  {
+   "metin": "TBMM tutanağı 14 Mayıs 1997: kampanya listesi, eski kampanyalarda teminat olmadığı",
+   "url": "https://www5.tbmm.gov.tr//develop/owa/Tutanak_B_SD.birlesim_baslangic_yazici?P4=237&P5=B&page1=57&page2=57"
+  },
+  {
+   "metin": "TBMM tutanağı 14 Mayıs 1997, devamı: 40 bin / 150 bin ve 200 bin liralık fiyatlar",
+   "url": "https://www5.tbmm.gov.tr//develop/owa/Tutanak_B_SD.birlesim_baslangic_yazici?P4=237&P5=B&page1=58&page2=58"
+  },
+  {
+   "metin": "Hürriyet, 3 Mart 1998: Kütahya mektubu, gazetenin savunması, mahkeme kararı",
+   "url": "https://www.hurriyet.com.tr/ilicaklarin-promosyonu-39008505"
+  },
+  {
+   "metin": "TBMM tutanağı, 1998 sonu: 4226 sayılı Kanun, Anayasa Mahkemesi ve mahkeme kararı",
+   "url": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak20230120/20/4/39/5cc4591c-0f69-4f47-99ca-1d0f773810e3.html"
+  }
+ ],
+ "almadiklarim": [
+  "Kampanyada verilen toplam televizyon sayısı (güvenilir kaynak yok)",
+  "Ceza soruşturmasının sonucu (doğrulanamadı)",
+  "Ansiklopedi kampanyalarından sonra satışların 200-300 bine düşmesi (ikinci konu açıyor)",
+  "Bugün günde 807 bin gazete satılması (ikinci konu açıyor)"
+ ],
+ "satirlar": [
+  {
+   "bolum": "kanca",
+   "metin": "Kütahya'da işsiz bir adam, evindeki televizyonu sattı. Parasıyla gazeteye abone oldu."
+  },
+  {
+   "bolum": "kanca",
+   "metin": "Çünkü gazete, kupon biriktirene yeni televizyon verecekti. Kuponlar bitti, televizyon gelmedi."
+  },
+  {
+   "bolum": "kanca",
+   "metin": "Bir tek o da değil. Aynı gazeteden televizyon bekleyen on binlerce kişi vardı."
+  },
+  {
+   "bolum": "para",
+   "metin": "90'larda insanlar gazeteyi haber için değil, hediye için alıyordu. Bisiklet, tencere, buzdolabı..."
+  },
+  {
+   "bolum": "para",
+   "metin": "Peki bir gazete, bu kadar televizyonun parasını nereden buluyordu?"
+  },
+  {
+   "bolum": "para",
+   "metin": "Senden. Televizyonun parasını, her sabah bayide sen ödüyordun."
+  },
+  {
+   "bolum": "para",
+   "metin": "1997'de büyük gazeteler iki fiyata satılıyordu. Kuponsuzu 40 bin lira, kuponlusu 150 bin."
+  },
+  {
+   "bolum": "para",
+   "metin": "Neredeyse dört katı. Aradaki 110 bin lira, sana hediye diye anlatılan televizyonun parasıydı."
+  },
+  {
+   "bolum": "borc",
+   "metin": "Taksitle alsan, televizyon ilk gün evine gelir. Parasını sonra ödersin."
+  },
+  {
+   "bolum": "borc",
+   "metin": "Burada tam tersi. Parayı aylarca önden veriyorsun, televizyonu en sonda bekliyorsun."
+  },
+  {
+   "bolum": "borc",
+   "metin": "Yani hediye almıyordun. Gazeteye her gün borç veriyordun."
+  },
+  {
+   "bolum": "borc",
+   "metin": "Bir de yolun ortasında zam geliyordu. Bir gazete, kuponlu fiyatını iki ayda iki katına çıkardı."
+  },
+  {
+   "bolum": "borc",
+   "metin": "Bırakabilir misin? Aylardır kupon kesmişsin. Bıraktığın gün hepsi çöp."
+  },
+  {
+   "bolum": "borc",
+   "metin": "Bazısı yarıda bıraktı. Kütahya'daki adam, boğazından kısıp sonuna kadar gitti."
+  },
+  {
+   "bolum": "gelmedi",
+   "metin": "Peki gazete televizyonu vermezse ne olacaktı? Bu kampanya için gazeteden güvence bile alınmamıştı."
+  },
+  {
+   "bolum": "gelmedi",
+   "metin": "Televizyonlar gecikince gazete, rakiplerini suçladı. \"Gazetemizin dağıtımını durdurdular\" dedi."
+  },
+  {
+   "bolum": "gelmedi",
+   "metin": "Ama kuponların parası çoktan ödenmişti."
+  },
+  {
+   "bolum": "gelmedi",
+   "metin": "Televizyonunu alamayanlar dava açtı. Bir davada mahkeme gazeteye dedi ki:"
+  },
+  {
+   "bolum": "gelmedi",
+   "metin": "Ya televizyonu ver, ya da parası olarak 45 milyon lira öde."
+  },
+  {
+   "bolum": "gelmedi",
+   "metin": "Bu iş kanunla da yasaklandı. Gazete sana kitap verebilir, ama televizyon veremez."
+  },
+  {
+   "bolum": "final",
+   "metin": "Kütahya'daki adam televizyonunu aldı mı, bulamadım. Elimizde sadece bir köşe yazarına yazdığı mektup var."
+  },
+  {
+   "bolum": "final",
+   "metin": "Mektupta \"Hakkımızı kim koruyacaktır?\" diye soruyor."
+  },
+  {
+   "bolum": "final",
+   "metin": "O adam bedava televizyon istemiyordu ki. Parasını her gün, peşin peşin ödemişti."
+  },
+  {
+   "bolum": "final",
+   "metin": "Evindeki televizyonu satıp, bir gazeteye borç vermişti."
+  }
+ ]
+}
