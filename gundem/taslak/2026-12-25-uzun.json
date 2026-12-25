@@ -1,0 +1,451 @@
+{
+ "id": "bot_20261225_koctas_uzun",
+ "tur": "uzun",
+ "baslik": "Koçtaş'a ne oldu? 600 mağaza hedefinden 145'e",
+ "tab": "Bot uzun: Koçtaş",
+ "tez": "Koçtaş'ı küçülten ortağının gidişi değil, düşük faiz günlerinde kurulan hızlı büyümeydi: faiz fırlayınca paranın maliyeti mağazaların kârını aştı.",
+ "kanca": "Koçtaş, 2025'te 600 mağazaya ulaşacağını söylemişti. O yılı 145 mağazayla kapattı.",
+ "lead_etiket": "UZUN MASA TASLAĞI",
+ "lead": "Tür: ne oldu (şirket). Tahmini 6-7 dk (809 kelime). Kör puan uzun metin: tur 1 = 8/10, tur 2 = 7,5/10 (açılış 1,5 · tek hikâye 1,5 · anlaşılırlık 1,5 · para 1,5 · kapanış 1,5). İki okur da kapatmazdı; en riskli yer b6'nın başı (1999 sahnesi). Tur 2 ve Türkçe editör önerileri sonrası düzeltildi, son hali yeniden puanlanmadı. KISA TÜREV YOK: iki turda da 8/12 aldı (eşik 9); okurlar ortaklık haberini ikinci konu gibi duydu, finali yarım buldu. Denenen açılışlar: 'Koçtaş 2025'te 600 mağaza olacaktı, 145'te kaldı' 7/10; Bodrum'daki 400. mağaza sahnesi 7/10. SEÇİM: konu kutusu boştu; havuzdan 9/10 (merak 2, para 3, belge 2, zaman 2). Rakip uzun grubunda son 30 günde Koçtaş yok; Melda Yücel'in kısası 389 bin. HESAP OLANLAR: 100 liraya 107 lira = finansman gideri 32 / faaliyet kârı 30 milyon sterlin (2023, şirketin tamamı); haftada iki mağaza = (400-145) / 124 hafta; 19 milyon sterlin x 66 = yaklaşık 1,25 milyar TL (25 Aralık kuru). DİKKAT: 'Paranın kirası' raporda net finansman gideri; bunun ne kadarı kredi faizi, ne kadarı taksit ya da kira kaynaklı, açıklanmıyor. Bu yüzden metinde 'Koçtaş borçla açtı' denmedi. Kapanışların asıl sebebinin finansman yükü olduğu bizim yorumumuz; şirket satış, personel ve tahsilat maliyeti ile enflasyon muhasebesini sayıyor. 400 (şirket, Ağustos 2023) ile 368 (Kingfisher, Aralık 2023) farklı kaynak. Haberlerdeki '350'den fazla mağaza' eski bilgi. 900 kişi tam zamanlı kadro karşılığı. TEK KAYNAK: özel jet sahnesi, İzmir kapanışları (yerel basın). ÇEKİMDEN ÖNCE: Rekabet Kurulu kararı çıktı mı; Çakıroğlu genel kurulda emekli olacak, hâlâ CEO mu? Önerilen gerçek görüntüler: Bodrum 400. mağaza açılışı, kapanan Koçtaş Fix vitrini, Bornova ilk mağaza (1996), 2000 imza töreni, Kingfisher raporundaki 145 satırı, 2005 Hürriyet röportajı. Kapak: kepengi yarı inik mahalle dükkânı + '400'DEN 145'E'.",
+ "loop": {},
+ "bolum_basliklari": {
+  "acilis": "Açılış",
+  "b1": "400. mağaza",
+  "b2": "İlk açıklama: satışlar",
+  "b3": "Nalburun hesabı",
+  "b4": "100 lira kâr, 107 lira masraf",
+  "b5": "İngilizlerin sildiği para",
+  "b6": "Koç neden alıyor?",
+  "b7": "Bugün ne durumda?",
+  "b8": "Fatura kime kaldı?"
+ },
+ "bolum_kaynaklari": {
+  "b1": "AA 2023, Capital 2021, Kingfisher 2022/23",
+  "b2": "Kingfisher 2024/25",
+  "b3": "TCMB",
+  "b4": "Kingfisher 2024/25, Koçtaş tablosu",
+  "b5": "Kingfisher 2025/26, Karar, Milliyet",
+  "b6": "Patronlar Dünyası, Hürriyet 2005, Sözcü",
+  "b7": "Kingfisher, Koç Holding 2025, Ekometre"
+ },
+ "ek_kaynaklar": [
+  {
+   "metin": "Kingfisher duyurusu 23 Aralık 2026: yüzde 50 payın devri, Rekabet Kurulu şartı",
+   "url": "https://www.kingfisher.com/media/news/2026/kingfisher-agrees-transfer-of-its-interest-in-koctas-to-koc-holding"
+  },
+  {
+   "metin": "Kingfisher 2025/26 faaliyet raporu: 145 mağaza (31 Ocak 2026), 19 milyon sterlin değer düşüşü, pay sıfır, 2024/25 sermaye katkısı 19 milyon, Romanya çıkışı",
+   "url": "https://www.kingfisher.com/~/media/Files/K/Kingfisher-Plc/Universal/investors/result-reports-presentation/2026/2526-annual-report-and-accounts.pdf"
+  },
+  {
+   "metin": "Kingfisher 2024/25 faaliyet raporu: Koçtaş tablosu (2023 faaliyet kârı 30, finansman gideri 32 milyon sterlin; 2024 zarar 18, finansman 28), 106 net kapanış, yaklaşık 900 kadro, 262 mağaza",
+   "url": "https://www.kingfisher.com/~/media/Files/K/Kingfisher-Plc/Universal/investors/result-reports-presentation/2025/Kingfisher-Annual-Report-2024-25.pdf"
+  },
+  {
+   "metin": "Kingfisher 2023/24 sonuçları: 368 mağaza, kâr artışının büyük kısmı enflasyon muhasebesi",
+   "url": "https://www.kingfisher.com/~/media/Files/K/Kingfisher-Plc/Universal/investors/result-reports-presentation/2024/20240325-2023-24-full-year-results-rns-part-1.pdf"
+  },
+  {
+   "metin": "Kingfisher 2022/23 faaliyet raporu: 2022'de 129 açılış, 355 mağaza",
+   "url": "https://www.kingfisher.com/content/dam/kingfisher/Corporate/Documents/Other/2023/Kingfisher-plc-Annual-Report-2022-23.pdf.downloadasset.pdf"
+  },
+  {
+   "metin": "Koç Holding 2025 faaliyet raporu: 40 ilde 145 mağaza, 2 binden fazla pazaryeri satıcısı",
+   "url": "https://news-content.foreks.com/attachments/kap/4028328c9c81f417019c904726276a70.pdf"
+  },
+  {
+   "metin": "Capital, 8 Ocak 2021: 2025'te 600 mağaza hedefi, ayda 10 Fix açılışı",
+   "url": "https://www.capital.com.tr/sirket-panosu/sirket-panosu-haberleri/2021de-100-yeni-magaza-acacak"
+  },
+  {
+   "metin": "AA, 12 Ağustos 2023: Bodrum'da 400. mağaza (47 büyük, 353 Fix)",
+   "url": "https://www.aa.com.tr/tr/isdunyasi/perakende/koctas-400-magazasini-hizmete-acti/681864"
+  },
+  {
+   "metin": "Patronlar Dünyası, 24 Aralık 2026: 1999 özel jet ziyareti, 2000 imzası (Köşe Taşları kitabından)",
+   "url": "https://patronlardunyasi.com/mustafa-kocun-b-q-ceosunu-ozel-jetle-getirip-kurdugu-koctas-kingfisher-ortakligi-26-yil-sonra-bitiyor-hikayesi-ise-unutulmuyor"
+  },
+  {
+   "metin": "Hürriyet, 10 Ekim 2005: Levent Çakıroğlu röportajı, 5 mağaza, 5 yılda 35 hedefi",
+   "url": "https://www.hurriyet.com.tr/yazarlar/nurten-erk-tosuner/6-milyar-euro-luk-pazarda-ev-gelistirmek-icin-yayilacagiz-3355478"
+  },
+  {
+   "metin": "Sözcü: Koç Holding açıklaması, Çakıroğlu'nun teşekkürü",
+   "url": "https://www.sozcu.com.tr/26-yillik-ingiliz-ortakligi-sona-eriyor-koc-holding-koctas-in-tamamini-aliyor-p393023"
+  },
+  {
+   "metin": "TCMB 2025 Para Politikası metni: faiz Haziran 2023'te 8,5'ten Mart 2024'te 50'ye",
+   "url": "https://alomaliye.com/wp-content/uploads/2024/12/tcmb-2025-para-politikasi.pdf"
+  },
+  {
+   "metin": "TCMB tüketici fiyatları: Haziran 2023 yıllık enflasyon yüzde 38",
+   "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri/Tuketici+Fiyatlari"
+  },
+  {
+   "metin": "Karar: Praktiker'in 9 mağazayı kapatma kararı (2013)",
+   "url": "https://www.karar.com/ekonomi-haberleri/yapi-market-devi-praktikere-ne-oldu-bir-devrin-sonu-2027465"
+  },
+  {
+   "metin": "Milliyet, 12 Şubat 2014: Leroy Merlin 40 mağaza hedefi, 2 mağaza",
+   "url": "https://www.milliyet.com.tr/ekonomi/yapi-devleri-de-gidiyor-1835458"
+  },
+  {
+   "metin": "Ekometre: 2026'nın ilk üç ayında İzmir'de 5 mağaza kapanışı",
+   "url": "https://www.ekometre.com/ekonomi/koctas-magazalarini-bir-bir-kapatiyor-335740"
+  }
+ ],
+ "almadiklarim": [
+  "Türkiye genelinde 350'den fazla mağaza (haberlerdeki eski sayı, iki ortağın raporu 145 diyor)",
+  "Koçtaş'ın lira cirosu ve net zararı (açık kaynakta bulunamadı)",
+  "Tekzen'in iflas ettiği (kaynaklar çelişkili, mahkeme sonucu bulunamadı)",
+  "Bauhaus'un 10 şubesiyle daha sağlam olduğu (mali verisi yok)",
+  "2000'deki ortaklığın bedeli ve bugünkü devrin fiyatı (açıklanmadı)"
+ ],
+ "satirlar": [
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Koçtaş, 2025'te 600 mağazaya ulaşacağını söylemişti. O yılı 145 mağazayla kapattı."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Bu hafta da 26 yıllık İngiliz ortağı şirketten çıkacağını açıkladı. Onun elindeki yarıyı Koç Holding alıyor."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Mahallendeki Koçtaş neden bir sabah kapandı? İki ortağın raporlarını açıp baktım."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Şaşırdım. İşler bozulmaya başladığında mağazalar hâlâ kâr yazıyormuş."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "2023'ün ağustosunda Bodrum'da bir Koçtaş açıldı. Şirketin 400. mağazasıydı."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Çoğu büyük mağaza değildi. Mahalle arasındaki küçük dükkânlardı, adı Koçtaş Fix."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Musluk contası, ampul, bir kutu boya. Arabaya binmeden alıp dönüyordun."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Bu dükkânlar salgında çok işe yaradı. Şirket ayda 10 tanesini açar hâle geldi."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Hız gittikçe arttı. Sadece 2022'de 129 yeni mağaza açtılar. Neredeyse üç günde bir açılış demek."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "600 hedefi salgın günlerinde konulmuştu. Bu hıza bakınca hayal gibi durmuyordu."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Sonra film geriye sardı. 400 mağazadan 145 mağazaya inildi."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Bodrum'daki o açılıştan sonra, her hafta ortalama iki mağaza eksildi."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "İlk akla gelen sebep şu: millet para harcamıyor, satışlar düştü."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Bunda doğruluk payı var. İngiliz ortak da 2024'te satışların zorlandığını yazıyor."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Yüksek enflasyon ve faiz müşteriyi kıstı. Çalışan maaşları da mağazanın masrafını artırdı."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "O yıl 106 mağaza eksildi. Yaklaşık 900 kişilik iş de yok oldu."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Ama bir önceki yılın hesabı bu açıklamaya uymuyor."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "2023'te Koçtaş'ın mağazacılık işi zarar etmiyordu. Kâğıt üstünde kâr yazıyordu."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Buna rağmen yıl sonunda elde kâr kalmadı. Peki o para nereye gitti?"
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Bir nalbur düşün. Dükkânı açmak için önce rafı dolduracak, kirayı verecek."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Matkap rafta üç ay bekler. Müşteri de onu taksitle alır."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Nalbur parayı bugün harcar, aylar sonra geri toplar. Arada başkasının parasıyla idare eder."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Faiz düşükken bu bekleyiş ucuzdur. Açtığın her yeni dükkân sana büyüme gibi görünür."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "2023'ün haziranına yüzde 8,5 faizle girdik. Dokuz ay sonra Merkez Bankası'nın faizi yüzde 50 olmuştu."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Bodrum'daki 400. mağaza açıldığında, o faiz artışı başlayalı iki ay olmuştu."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Şirket gaza basarken yol yokuşa dönmüştü."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Bir mağazayı açmaya karar verdiğin gün ile kapıyı açtığın gün aynı değil."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Kirayı ucuz para günlerinde hesaplıyorsun, faturayı pahalı para günlerinde ödüyorsun."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "İngilizlerin raporunda bu yokuşun faturası var. Hesap şöyle:"
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "2023'te mağazalar 100 lira kâr yazdıysa, paranın kirası 107 lira tuttu."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Paranın kirası dediğim, başkasının parasını kullanmanın bedeli. Raporlarda adı finansman gideri."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Mağaza bütün yıl çalıştı, kazandığı bu masrafa yetmedi."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Üstelik o kârın bir kısmı kasaya giren para değildi. Enflasyon yüzünden kâğıtta öyle görünüyordu."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Mahallendeki dükkânın kepengini indiren asıl şey bu. Raf dolu, kasa çalışıyor, ama paranın kirası kârdan büyük."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Ertesi yıl satışlar da zorlanınca mağazacılık işi zarara döndü. Paranın kirası ise yerinde duruyordu."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Bu durumda her dükkân için aynı soru sorulur: açık kalması mı pahalı, kapanması mı?"
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Küçük dükkânda bu soru daha da serttir. Ampul ve contayla dükkânın kirasını çıkarmak kolay değil."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Cevap iki yılda iki yüzden fazla mağazada \"kapat\" çıktı."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Hikâyenin en acı satırı İngilizlerin defterinde."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "2024'te Koçtaş'a 19 milyon sterlin yeni sermaye koydular. Bugünkü kurla 1 milyar liradan fazla."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Ertesi yıl 19 milyon sterlini zarar yazdılar. Kendi hesaplarında Koçtaş'taki paylarının değeri artık sıfırdı."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Bir yıl ne kadar para koydularsa, ertesi yıl o kadarını sildiler."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "\"İngilizler zaten küçülüyor, her yerden çıkıyorlar\" diyebilirsin. Romanya'dan da geçen yıl çıktılar, doğru."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Ama Türkiye'de bu filmi ilk yaşayan onlar değil."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Alman Praktiker dokuz mağazasını kapatma kararıyla gitti. Fransız Leroy Merlin 40 mağaza hedefledi, ikide kaldı."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Peki herkes giderken Koç neden öbür yarıyı da alıyor?"
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Cevap için ortaklığın başladığı güne dönelim. 1999'un şubatında Mustafa Koç, bir İngiliz yöneticiyi özel jetle Türkiye'ye getiriyor."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Bir günde Antalya ve İzmir'de üç mağaza geziyorlar. Bir yıl sonra imzalar atılıyor."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "2005'te Koçtaş'ın yalnızca beş mağazası var. Başında da genç bir müdür: Levent Çakıroğlu."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "O günkü hedefi beş yılda 35 mağaza."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Aynı Çakıroğlu bugün Koç Holding'in en tepesinde. Bu hafta İngilizlere teşekkür eden de o."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Yani İngilizler için Türkiye, haritadaki ülkelerden biriydi. Koç için ise tabelada kendi adı yazıyor."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Birinin çıkıp gidebildiği yerden, öteki o kadar kolay çıkamıyor."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Bugün durum ne? Koçtaş'ın kapanacağına dair bir karar yok."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Devir için Rekabet Kurulu'nun onayı bekleniyor. Satış fiyatını iki taraf da açıklamadı."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Geçen yıl aynı mağazaların satışı yeniden artıya geçti. Zarar da küçüldü, ama bitmedi."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Bu yılın ilk aylarında İzmir'de beş mağazanın daha kapandığı yazıldı. Koçtaş'ın ilk mağazası da İzmir'deydi."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Şirket artık yeni dükkândan çok internete yükleniyor. Orada başka satıcıların malını da satıyor."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Bunun mantığı açık: başkasının malı satılırken rafı sen doldurmuyorsun."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Paran aylarca bir matkabın içinde beklemiyor. 2025 sonunda sitede iki binden fazla satıcı vardı."
+  },
+  {
+   "bolum": "b8",
+   "mod": "dış ses",
+   "metin": "Bu işte kaybedenler belli. İşi yok olan yüzlerce çalışan ve parasını silen İngiliz ortak."
+  },
+  {
+   "bolum": "b8",
+   "mod": "dış ses",
+   "metin": "Kazanan ise dükkânı açan değil, o yıllarda parasını yüksek faizle kullandıran oldu."
+  },
+  {
+   "bolum": "b8",
+   "mod": "dış ses",
+   "metin": "Koçtaş, ortağı gidiyor diye bu hâle gelmedi. Bu hâle geldiği için ortağı gidiyor."
+  },
+  {
+   "bolum": "b8",
+   "mod": "dış ses",
+   "metin": "\"Faizin bu kadar artacağını kim bilebilirdi?\" denebilir. Kimse tam bilemezdi."
+  },
+  {
+   "bolum": "b8",
+   "mod": "dış ses",
+   "metin": "Ama yüzde 8,5 faizin enflasyonun çok altında olduğunu herkes görüyordu. Böyle ucuz para sonsuza kadar sürmez."
+  },
+  {
+   "bolum": "b8",
+   "mod": "dış ses",
+   "metin": "Asıl hata, para hep ucuz kalacakmış gibi 600 mağaza hedeflemekti."
+  },
+  {
+   "bolum": "b8",
+   "mod": "dış ses",
+   "metin": "Bu yalnız Koç'un derdi de değil. İkinci şubesini krediyle açan her esnaf aynı hesabın içinde."
+  },
+  {
+   "bolum": "b8",
+   "mod": "dış ses",
+   "metin": "Dükkânın kalabalık olabilir, rafın dolu olabilir. Ay sonunda paranın kirası kârını geçiyorsa, büyüdükçe küçülürsün."
+  },
+  {
+   "bolum": "b8",
+   "mod": "dış ses",
+   "metin": "Koçtaş bunu 400 mağazayla öğrendi. Şimdi 145 mağazayla ve tek başına yeniden deneyecek."
+  }
+ ]
+}

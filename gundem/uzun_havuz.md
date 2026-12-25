@@ -2,7 +2,7 @@
 Sabah rutini ekler (uzun potansiyeli 2-3), uzun masa (Pzt/Çar/Cum 11:00) seçer. Biçim: tarih | başlık | tür | neden uzun | ana kaynaklar | durum
 
 ## Açık
-2026-12-24 | Koçtaş'ın İngiliz ortağı 26 yıl sonra neden çıktı? | ne oldu | Kingfisher payını defterinde sıfırladı (19 milyon sterlin), 1955'ten bugüne, İzmir mağaza kapanışları (yalnız arama özeti); şirketin kendi zararı bulunmalı | Kingfisher raporları, Koç Holding, KAP | açık
+2026-12-24 | Koçtaş'ın İngiliz ortağı 26 yıl sonra neden çıktı? | ne oldu | Kingfisher payını defterinde sıfırladı (19 milyon sterlin), 1955'ten bugüne, İzmir mağaza kapanışları (yalnız arama özeti); şirketin kendi zararı bulunmalı | Kingfisher raporları, Koç Holding, KAP | yapıldı 2026-12-25 (bot_20261225_koctas_uzun)
 2026-12-23 | Saat&Saat: vitrindeki İsviçre markasının sahibi olan Türk şirketi (Maurice Lacroix) | ne oldu | 17 milyon frank bedel, 33 milyon frank yıllık satış, istenen ilk fiyat 50 milyon (CEO), 1994'ten halka arza; markanın kâr/zararı bulunmalı | KAP, DKSH, Habertürk, Endeks24 | açık
 2026-12-21 | Kredi kartı faizinde devlet payı: yapılandırma, tavan, KKDF ve BSMV | gündem açıklama | BDDK 11619, faiz tavanı yüzde 2,94, 100 bin TL 12 ayda 126 bin, 48 ayda 220 bin; vergi payı ~32 bin; rakip boş açı | BDDK, TCMB tebliği, CNN Türk, Karar | açık
 2026-12-19 | Altın 2026: dolarda düştü, lirada düz, alım gücünde eksi | gündem açıklama | ons -%15 (4.341→3.678), dolar +%20, gram +%2, enflasyon ~%29; Fed faiz artırım dalgası, ocak zirvesi 5 bin dolar üstü; kim kazandı/kaybetti | Yahoo, endeks24, aposto, TÜİK | açık
