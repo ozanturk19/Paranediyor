@@ -1,4 +1,5 @@
 # Süren hikâyeler
+(Güncelleme: 25 Aralık 2026 akşam: fon etiketleri X'te ilk sıralarda (#PPFMevduattirOyalamaOde, #TamAnaParaYoksaSandik ~14 bin), yeni resmî ödeme duyurusu bulunamadı; pompada yeni zam ya da indirim haberi bulunamadı; emekli düzenlemesinde Şimşek en önemli ölçütün prim gün sayısı olduğunu söyledi, rakam yok.)
 (Güncelleme: 25 Aralık 2026 sabah: fon etiketleri 100. günde X'te ilk sıralarda (#OzgurOzelFonzedeninYaninda ~23 bin, #FonVurgununda100gun ~21 bin), yeni resmî ödeme duyurusu bulunamadı; pompada değişiklik yok, İstanbul benzin 77,40, motorin 89,20 TL, Brent yaklaşık 88 dolar.)
 (Güncelleme: 24 Aralık 2026 akşam: fon etiketleri 100. günde X'te ilk sıralarda (#OzgurOzelFonzedeninYaninda ~17 bin, #FonVurgununda100gun ~14 bin), yeni resmî ödeme duyurusu bulunamadı; pompada yeni zam ya da indirim haberi bulunamadı, Brent yaklaşık 88 dolar.)
 (Güncelleme: 24 Aralık 2026 sabah: benzine 2,40 TL zam, İstanbul 77,40 TL; fon etiketleri X'te ilk sıralarda, yeni resmî ödeme duyurusu yok; emekli ve SPK maddelerini içeren teklif imzaya açıldı; Brent yaklaşık 88 dolar.)
@@ -104,6 +105,7 @@
 - Açık sorular: 250 bin TL sınırı nereden çıktı, kalan para ne zaman ve hangi oranda ödenecek? Ara ödeme alanların katılma payları ne olacak? Tera Yatırım için alacaklılar cetveli ne zaman ilan edilecek? Olağanüstü tasfiyedeki dokuz fonda kalan ödeme ne zaman? Net tutarı sıfır sayılan 10.680 kişi itiraz edebilecek mi? Mevduat stopajı ne zaman, kaç puan inecek? 30 Kasım'da yeniden açılan 26 fonda ilk gün ne kadar çıkış olacak, bu fonlarda kaç yatırımcı var?
   - 13 Aralık 2026 öğleden sonra – Kartal mitingi yapıldı (13.00; bir haberde ~3 bin kişi, tek kaynak); talepler tam anapara + enflasyon farkı, yeni resmî açıklama yok. X'te #FonzedeKartalMeydanda 22,1 bin tweet, 1. sıra – https://cumhuriyet.com.tr/turkiye/fon-magdurlari-istanbul-da-bir-araya-geldi-kartal-da-hak-arama-mitingi-2564513
   - 24 Aralık 2026 – Yeni resmî ödeme duyurusu bulunamadı; X'te #455BinMagdurunAnaparası (skor 728, 15 saat), #FONihanetinde99GünOldu; SPK maddelerini de içeren yaklaşık 10 maddelik teklif 23 Aralık'ta milletvekili imzasına açıldı – https://www.endeks24.com/emekli-ayligi-icin-kanun-teklifi-imzaya-acildi-spk-dahil-yaklasik-10-madde
+  - 25 Aralık 2026 – Yeni resmî ödeme duyurusu bulunamadı; X'te #PPFMevduattirOyalamaOde 1. sırada, #TamAnaParaYoksaSandik 14,3 bin – https://getdaytrends.com/turkey/
 
 ## Fon soruşturması
 - Durum: aktif
