@@ -1,0 +1,158 @@
+{
+ "id": "bot_20261226_panda_dolap",
+ "baslik": "Panda dondurmaya ne oldu? Cevap bakkalın dolabında",
+ "tab": "Bot: Panda dolap",
+ "tez": "Hikâye: Panda 40 bin dolapla büyürken bakkalların tek dolabını bedavaya Algida doldurdu → müşteri dolapta ne varsa onu aldı → Panda markasını satmak zorunda kaldı. Tez: Panda'yı Algida yendi ama Rekabet Kurumu dolap kuralını 13 yıl geç koyduğu için maç adil olmadı.",
+ "kanca": "Panda dondurması, bakkalın önündeki bir dolap yüzünden kayboldu.",
+ "lead_etiket": "BÜLTEN BOTU TASLAĞI",
+ "lead": "Hafızadaki marka · iddia kancası (kanca 9/10) · soğuk dinleyici 9/12 (1. tur, yeniden anlatım tuttu). DİKKAT: genişletilmiş ikinci sürüm 8/12 aldı; bu yüzden 1. tur metnine dönüldü, takılan satırlar düzeltildi, 'neden açmadılar' satırı eklendi. Bu son hali yeniden puanlanmadı. · Zayıf nokta: 2008-2021 arasındaki kural bölümü tarih yoğun; Panda'nın kendi 40 bin dolabının neden yetmediği tam anlatılmıyor. · HESAP: 13 yıl = 2021 - 2008. '100 dükkânın 14'ü' = yüzde 14,3 (Kurumun 2.000 noktalık anketi). Yüzde 73 dükkân sahiplerinin müşteri hakkındaki cevabı (72,7). 'En çok söylenen neden' yüzde 26,3. · YORUM: 'dolap yüzünden kayboldu' ve 'hakem geç kaldı' bizim tezimiz. 2008'de Kurul dolaba dokunmama gerekçesi olarak bakkalların yüzde 70'inin rakip ürün koymayacağını söylemesini gösterdi; yorumlarda itiraz gelirse cevap bu. · TEK KAYNAK: 40 bin dolap ve ikinci fabrika, şirket sahibinin 2008 röportajı. Markanın satıldığı Kurul kararında yazıyor; kime ve ne zaman satıldığı bulunamadı. Bazı siteler Panda'nın hâlâ az sayıda yerde satıldığını yazıyor. · 2026 soruşturması sürüyor, ihlal kararı yok; suç isnadı yapma. · Çekimden önce: soruşturma sonuçlandı mı, Panda markası bugün kimde, bak. · KANCA B: Panda dondurması nereye kayboldu? Cevabı bakkalın önündeki dolapta. (8/10)",
+ "loop": {},
+ "bolum_basliklari": {
+  "kanca": "Kanca",
+  "yukselis": "Panda büyürken",
+  "dolap": "Dolap nasıl kazandırıyor",
+  "devlet": "Kural geç geldi",
+  "gorus": "Görüş",
+  "final": "Final"
+ },
+ "bolum_kaynaklari": {
+  "yukselis": "Rekabet Kurulu 08-33/421-147 (15.05.2008); Hürriyet, Vedat Bahar röportajı (2008)",
+  "dolap": "Rekabet Kurulu 21-15/190-80 (18.03.2021) ve 26-15/434-162 (22.04.2026)",
+  "devlet": "Rekabet Kurulu 2008, 2021 ve 2026 kararları",
+  "final": "Rekabet Kurumu, 2026 geçici tedbir"
+ },
+ "ek_kaynaklar": [
+  {
+   "metin": "Rekabet Kurulu 2026 kararı: yüzde 72,7, yüzde 14,3, yüzde 26,3, tek dolap yüzde 83,7, Panda'nın pazardan çıkıp markasını satması",
+   "url": "https://www.rekabet.gov.tr/Karar?kararId=245c6184-2bb5-4dc9-b45d-29f0686acef9"
+  },
+  {
+   "metin": "Rekabet Kurulu 2021 kararı: tek dolap sorunu, yer ve elektrik, yüzde 30 kuralı, Panda'nın görüşü",
+   "url": "https://www.rekabet.gov.tr/Karar?kararId=88304185-0aa9-4758-b654-09ebd5fd24a0"
+  },
+  {
+   "metin": "Rekabet Kurulu 2008 kararı: 'sadece Algida sat' şartı yasaklandı, dolap kuralına dokunulmadı, Panda ülke çapında ilk",
+   "url": "https://www.rekabet.gov.tr/Karar?kararId=7fef5058-5ee2-4825-ad41-ed89ff572a9e"
+  },
+  {
+   "metin": "Hürriyet: 40 bin dolap, 50 milyon dolarlık ikinci fabrika planı",
+   "url": "https://www.hurriyet.com.tr/kelebek/50-milyon-dolara-fabrika-kuracak-panda-kapasiteyi-ikiye-katlayacak-9245297"
+  },
+  {
+   "metin": "Rekabet Kurumu: 2026 kuralı, boş kalma şartı ve etiket",
+   "url": "https://haber.rekabet.gov.tr/haber/dondurma-dolaplarinda-yeni-donem-magnum-dondurma-hakkinda-sorusturma-acildi"
+  }
+ ],
+ "almadiklarim": [
+  "Panda'nın yıllara göre pazar payı: kaynaklar çelişiyor (Hürriyet yüzde 25, Kurul kararında daha düşük aralıklar)",
+  "Panda'yı kimin satın aldığı: doğrulanamadı",
+  "1989'daki hijyen haberi: yalnız Ekşi Şeyler'de görüldü",
+  "2021'deki 480 milyon liralık ceza: doğrulandı ama dolaptan çok indirimler ve Getir sözleşmesiyle ilgili, karışmasın diye alınmadı"
+ ],
+ "satirlar": [
+  {
+   "bolum": "kanca",
+   "metin": "Panda dondurması, bakkalın önündeki bir dolap yüzünden kayboldu."
+  },
+  {
+   "bolum": "kanca",
+   "metin": "O dolap Panda'nın değildi, rakibinindi. Bakkala da bedavaya verilmişti."
+  },
+  {
+   "bolum": "yukselis",
+   "metin": "Panda 1984'te çıktı. Fabrikada yapılıp Türkiye'nin her yerinde satılan ilk dondurmaydı."
+  },
+  {
+   "bolum": "yukselis",
+   "metin": "2008'de 40 bin dolabı vardı. Sahibi ikinci fabrikayı kurmaya hazırlanıyordu."
+  },
+  {
+   "bolum": "yukselis",
+   "metin": "Batacak bir şirkete benzemiyordu. Peki ne oldu?"
+  },
+  {
+   "bolum": "dolap",
+   "metin": "Karşısında Algida vardı. Algida da Unilever'in, yani dünya devi bir şirketin."
+  },
+  {
+   "bolum": "dolap",
+   "metin": "Algida bakkala dolabı bedava veriyordu. Ama içine sadece kendi dondurmasını koyduruyordu."
+  },
+  {
+   "bolum": "dolap",
+   "metin": "Bakkal dediğin küçücük yer. İkinci dolabı nereye koyacak, elektriğini nasıl ödeyecek?"
+  },
+  {
+   "bolum": "dolap",
+   "metin": "O yüzden çoğu dükkânda tek dolap var. Dolap kiminse, dondurmayı o satıyor."
+  },
+  {
+   "bolum": "dolap",
+   "metin": "Diyelim ki girdin, Panda sordun. Yok. Ne yapıyorsun?"
+  },
+  {
+   "bolum": "dolap",
+   "metin": "Rekabet Kurumu bunu bakkallara sormuş. Yüzde 73'ü, \"Müşteri dolapta ne varsa onu alıyor\" demiş."
+  },
+  {
+   "bolum": "dolap",
+   "metin": "Görmediğin dondurmayı istemiyorsun. Zamanla da unutuyorsun."
+  },
+  {
+   "bolum": "devlet",
+   "metin": "Devlet bunu görmedi mi? Gördü. Hem de 2008'de."
+  },
+  {
+   "bolum": "devlet",
+   "metin": "Rekabet Kurumu o yıl Algida'ya, \"Bakkala sadece beni sat diyemezsin\" dedi."
+  },
+  {
+   "bolum": "devlet",
+   "metin": "Ama dolaba dokunmadı. Bakkal yine rakibin dondurmasını o dolaba koyamıyordu."
+  },
+  {
+   "bolum": "devlet",
+   "metin": "Dolaba ancak 2021'de sıra geldi. Küçük dükkânda tek dolap varsa, yüzde 30'una rakip de girebilecekti."
+  },
+  {
+   "bolum": "devlet",
+   "metin": "Ama Algida dolabı olan 100 dükkânın sadece 14'ünde, dolaba başka marka girdi."
+  },
+  {
+   "bolum": "devlet",
+   "metin": "Bakkalların en çok söylediği neden şu: Algida daha iyi teklif veriyor."
+  },
+  {
+   "bolum": "devlet",
+   "metin": "Yeni kural Panda'yı kurtaramadı. Panda sonunda markasını satmak zorunda kaldı."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "\"Dolabın parasını Algida verdi, istediğini koyar\" diyebilirsin."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Ama dükkânda tek dolaplık yer varsa, dolabı kapan dükkânı da kapmış oluyor."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Panda'yı Algida yendi. Ama hakem de düdüğü 13 yıl geç çaldı."
+  },
+  {
+   "bolum": "final",
+   "metin": "Bu yıl Algida'ya yeni bir soruşturma açıldı. Bir de yeni kural geldi."
+  },
+  {
+   "bolum": "final",
+   "metin": "Dolabın o yüzde 30'u boş dursa bile, Algida oraya kendi dondurmasını koyamayacak."
+  },
+  {
+   "bolum": "final",
+   "metin": "Üstüne de bir etiket yapışacak: \"Bu alan rakip ürünlere ayrılmıştır.\""
+  },
+  {
+   "bolum": "final",
+   "metin": "O yer Panda'ya 2008'de lazımdı."
+  }
+ ]
+}
