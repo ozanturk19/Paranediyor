@@ -1,4 +1,5 @@
 # Süren hikâyeler
+(Güncelleme: 26 Aralık 2026 akşam: fon etiketleri X'te ilk sıralarda (#TamAnaParaHisseSerbestFonlara ~12 bin, #PPFMevduattirAraliktaOde), yeni resmî ödeme duyurusu bulunamadı; pompada değişiklik yok; Endonezya S-400 alımını yeniden yalanladı.)
 (Güncelleme: 26 Aralık 2026 sabah: fon etiketleri X'te üst sıralarda (#TamAnaParaYoksaSandik ~18 bin), yeni resmî ödeme duyurusu bulunamadı; pompada yeni zam ya da indirim bilgisi bulunamadı; emekli ek zammı yasalaşmadı, Meclis 5 Ocak'ta açılıyor.)
 (Güncelleme: 25 Aralık 2026 akşam: fon etiketleri X'te ilk sıralarda (#PPFMevduattirOyalamaOde, #TamAnaParaYoksaSandik ~14 bin), yeni resmî ödeme duyurusu bulunamadı; pompada yeni zam ya da indirim haberi bulunamadı; emekli düzenlemesinde Şimşek en önemli ölçütün prim gün sayısı olduğunu söyledi, rakam yok.)
 (Güncelleme: 25 Aralık 2026 sabah: fon etiketleri 100. günde X'te ilk sıralarda (#OzgurOzelFonzedeninYaninda ~23 bin, #FonVurgununda100gun ~21 bin), yeni resmî ödeme duyurusu bulunamadı; pompada değişiklik yok, İstanbul benzin 77,40, motorin 89,20 TL, Brent yaklaşık 88 dolar.)
