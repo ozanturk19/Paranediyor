@@ -1,4 +1,5 @@
 # Süren hikâyeler
+(Güncelleme: 27 Aralık 2026 sabah: eski Takasbank Genel Müdürü Yunus Arıncı ve Ertan Aydın ev hapsi şartıyla, Alper Öztürk ve Mustafa Aksu adli kontrolle tahliye edildi; fon etiketleri X'te ilk sıralarda (#FonzedeicerideHirsizDisarida ~20 bin), yeni resmî ödeme duyurusu bulunamadı; pompada değişiklik yok.)
 (Güncelleme: 26 Aralık 2026 akşam: fon etiketleri X'te ilk sıralarda (#TamAnaParaHisseSerbestFonlara ~12 bin, #PPFMevduattirAraliktaOde), yeni resmî ödeme duyurusu bulunamadı; pompada değişiklik yok; Endonezya S-400 alımını yeniden yalanladı.)
 (Güncelleme: 26 Aralık 2026 sabah: fon etiketleri X'te üst sıralarda (#TamAnaParaYoksaSandik ~18 bin), yeni resmî ödeme duyurusu bulunamadı; pompada yeni zam ya da indirim bilgisi bulunamadı; emekli ek zammı yasalaşmadı, Meclis 5 Ocak'ta açılıyor.)
 (Güncelleme: 25 Aralık 2026 akşam: fon etiketleri X'te ilk sıralarda (#PPFMevduattirOyalamaOde, #TamAnaParaYoksaSandik ~14 bin), yeni resmî ödeme duyurusu bulunamadı; pompada yeni zam ya da indirim haberi bulunamadı; emekli düzenlemesinde Şimşek en önemli ölçütün prim gün sayısı olduğunu söyledi, rakam yok.)
@@ -111,7 +112,7 @@
 
 ## Fon soruşturması
 - Durum: aktif
-- Başlangıç: 18 Eylül 2026 (ilk tutuklamalar) · Son gelişme: 11 Aralık 2026
+- Başlangıç: 18 Eylül 2026 (ilk tutuklamalar) · Son gelişme: 26 Aralık 2026
 - Özet: İstanbul Cumhuriyet Başsavcılığı'nın yürüttüğü fon soruşturmasında tutuklu sayısı 27 Ekim'de 120'ye ulaştı; aralarında Pusula Holding'den Serdar Turhan, Tera Yatırım Holding'den Emre Tezmen, eski Türkiye Sigorta Genel Müdürü Taha Çakmak ve İnan Altınbaş var. 31 Ekim akşamı Borsa İstanbul Genel Müdürü Korkmaz Enes Ergun "örgüt üyeliği" ve "rüşvet" iddiasıyla gözaltına alındı. Soruşturma düzenleyicilere de uzanıyor: BDDK Başkanı Kavcıoğlu hakkındaki iddiaları BDDK yalanladı.
 - Zaman çizelgesi:
   - 18-22 Eylül 2026 – Serdar Turhan (Pusula Holding) ve Emre Tezmen (Tera Yatırım Holding) tutuklandı – https://www.ekonomim.com/ekonomi/borsa-istanbul-genel-muduru-korkmaz-enes-ergun-gozaltina-alindi-haberi-928288
@@ -193,6 +194,7 @@
   - 10 Aralık 2026 – Yeni gözaltı ya da iddianame yok; Kavcıoğlu'nun ifadesi hâlâ alınmadı, itiraz süresinin son günü 11 Aralık (yalnız arama özeti). – https://kronos42.news/fon-vurgunu-sorusturmasinda-kritik-soru-kavcioglunun-ifadesi-neden-hala-alinmadi/
   - 11 Aralık 2026 – Sermaye Piyasası Kanunu değişiklik teklifinde sona gelindi, ocak başında Meclis'e gelmesi planlanıyor: SPK, MASAK, MKK, Borsa İstanbul ve Takasbank yöneticilerine görevi kötüye kullanma ve denetim sorumluluğunu ihlalde 6 yıla kadar hapis öngörülüyor (doğrulandı, Memurlar.net). Kavcıoğlu'nun itiraz süresi bugün doluyor; Danıştay'a başvurup başvurmadığı açıklanmadı (yalnız arama özeti). Yeni gözaltı ya da iddianame yok – https://www.memurlar.net/haber/1186859/sermaye-piyasalarinda-yeni-donem-kamu-yoneticilerine-hapis-yaptirimi-geliyor.html
   - 11 Aralık 2026 (öğleden sonra) – Kavcıoğlu'nun itiraz süresinin son günü; Danıştay'a başvuruya dair haber bulunamadı. Yeni gözaltı ya da tutuklama yok. – (arama; kaynak bulunamadı)
+  - 26 Aralık 2026 – Dört tahliye haberi: Yunus Arıncı ve Ertan Aydın ev hapsi; Alper Öztürk ve Mustafa Aksu yurt dışı yasağı ve imza şartı – https://www.sozcu.com.tr/fon-sorusturmasinda-yunus-arinci-ertan-aydin-ve-alper-ozturk-e-adli-kontrolle-tahliye-p393889
 - Açık sorular: Bolat, Albayrak Grubu ve Türk Reasürans Özlale'nin iddialarına ne yanıt verecek? Yeni BDDK Başkanı Bağır ilk iş olarak ne yapacak? İddianame ne zaman çıkacak? Kavcıoğlu için soruşturma izni çıktı (26 Kasım): iddialar ne, ifadeye ne zaman çağrılacak? Diğer dört BDDK yöneticisi için izin verilecek mi? Erişah Arıcan görevde kalacak mı? Basına yansıyan 108 kişilik listeyi savcılık doğrulayacak mı, listedekilerin kazancı mağdurlara ödemede kullanılacak mı? Tedbir konulan mal varlıkları mağdurlara ödemede kullanılacak mı? Adil Katılım Bankası tasfiye mi edilecek, satılacak mı; mevduat sahipleri ne yaşayacak? Serdar Altınbaş ne zaman iade edilecek, Altınbaş ailesinin mal varlığı ödemelerde kullanılacak mı? Gildencrest üzerinden yurt dışında kalan 4,1 milyar TL geri getirilebilecek mi? Turhan'ın İngiltere'deki 29,2 milyon sterlini ne zaman dönecek, giden 2,55 milyar TL ile arasındaki fark nerede?
 
 ## Akaryakıtta kademeli ÖTV
