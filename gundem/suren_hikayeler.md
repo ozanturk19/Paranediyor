@@ -1,4 +1,5 @@
 # Süren hikâyeler
+(Güncelleme: 27 Aralık 2026 akşam: fon etiketleri X'te ilk sıralarda (#VakitFonzedeyeOdemeVakti ~15 bin, #FonzedeReiseOfkeli ~12 bin), yeni resmî ödeme duyurusu bulunamadı; pompada değişiklik yok; Bulls Yatırım, Kayatur ve Uşak Seramik 25 Aralık bono ödemelerini yapamadı.)
 (Güncelleme: 27 Aralık 2026 sabah: eski Takasbank Genel Müdürü Yunus Arıncı ve Ertan Aydın ev hapsi şartıyla, Alper Öztürk ve Mustafa Aksu adli kontrolle tahliye edildi; fon etiketleri X'te ilk sıralarda (#FonzedeicerideHirsizDisarida ~20 bin), yeni resmî ödeme duyurusu bulunamadı; pompada değişiklik yok.)
 (Güncelleme: 26 Aralık 2026 akşam: fon etiketleri X'te ilk sıralarda (#TamAnaParaHisseSerbestFonlara ~12 bin, #PPFMevduattirAraliktaOde), yeni resmî ödeme duyurusu bulunamadı; pompada değişiklik yok; Endonezya S-400 alımını yeniden yalanladı.)
 (Güncelleme: 26 Aralık 2026 sabah: fon etiketleri X'te üst sıralarda (#TamAnaParaYoksaSandik ~18 bin), yeni resmî ödeme duyurusu bulunamadı; pompada yeni zam ya da indirim bilgisi bulunamadı; emekli ek zammı yasalaşmadı, Meclis 5 Ocak'ta açılıyor.)
@@ -109,6 +110,7 @@
   - 13 Aralık 2026 öğleden sonra – Kartal mitingi yapıldı (13.00; bir haberde ~3 bin kişi, tek kaynak); talepler tam anapara + enflasyon farkı, yeni resmî açıklama yok. X'te #FonzedeKartalMeydanda 22,1 bin tweet, 1. sıra – https://cumhuriyet.com.tr/turkiye/fon-magdurlari-istanbul-da-bir-araya-geldi-kartal-da-hak-arama-mitingi-2564513
   - 24 Aralık 2026 – Yeni resmî ödeme duyurusu bulunamadı; X'te #455BinMagdurunAnaparası (skor 728, 15 saat), #FONihanetinde99GünOldu; SPK maddelerini de içeren yaklaşık 10 maddelik teklif 23 Aralık'ta milletvekili imzasına açıldı – https://www.endeks24.com/emekli-ayligi-icin-kanun-teklifi-imzaya-acildi-spk-dahil-yaklasik-10-madde
   - 25 Aralık 2026 – Yeni resmî ödeme duyurusu bulunamadı; X'te #PPFMevduattirOyalamaOde 1. sırada, #TamAnaParaYoksaSandik 14,3 bin – https://getdaytrends.com/turkey/
+  - 27 Aralık 2026 – Yeni resmî ödeme duyurusu bulunamadı; X'te #VakitFonzedeyeOdemeVakti ~15 bin – https://getdaytrends.com/turkey/
 
 ## Fon soruşturması
 - Durum: aktif
