@@ -15,6 +15,76 @@ Etiketler: mercek (rehber §2), kanca türü (rehber §7), iskelet.
   - 3-6: kişi ve olay haberleri. Çok izlenseler de az paylaşılıyor.
   - 5'in altı: genel bilgi.
 - **Takip:** 1.000 izlenmede 4-7 takip, "varlık sorusu + net cevap" videolarından geliyor. Viral haber 1-2 takip getiriyor (7 Ara analizi).
+- **Genel bilgi ve genel rakam açılışı geçiliyor (3 hafta üst üste, 7-27 Aralık):** altın tonu %52,8, kişi başı gelir %53,3, maaş-tuz %55,7, İslam dünyası sıralaması %65,5, gümüş döngüsü %64,2, piyango rekoru %59,3. Hiçbiri 10 bini belirgin biçimde aşmadı. Rakam ancak bir kişinin, yerin ya da nesnenin başına gelen olaya bağlanınca kancaya girer.
+
+## Hafta 2026-12-27 (21–27 Aralık)
+(D) = deneme videosu (takipçi olmayanlara gösterilir); izlenmesi ana hesapla birebir kıyaslanmaz. Ölçüm: 27 Ara 21:00 civarı.
+
+| Tarih | Video (kanca başı) | Mercek | Kanca türü | İzlenme | Geçme % | Paylaşım/1000 | Kayıt/1000 |
+|---|---|---|---|---|---|---|---|
+| 25.12 | Devletin Antalya'da bir mandalina bahçesi var… (D) | sektör derdi | sahne (yer + nesne) | **402.013** | **27,7** | 9,0 | 2,5 |
+| 25.12 | Sovyetler Birliği çökünce İstanbul'da bir semt nasıl zengin oldu? | tarih | soru | 48.111 | **27,7** | 11,3 | 5,5 |
+| 23.12 | TP2 uzun anlatım: "16 Eylül akşamı, saat 8'i 28 geçiyor…" (D) | senin paran | sahne (saat) | 16.779 | 34,8 | 21,2 | **8,9** |
+| 25.12 | Şimşek mandalinaya isyan etti: "Bunu açıklayamazsınız" | gündem açıklama | isim (+ söz) | 15.928 | 42,1 | 27,8 | 6,6 |
+| 26.12 | Saat&Saat: "Piyangodan 1 milyar çıksa İsviçre'den saat markası alabilir misin?" (D) | kişi hikâyesi (şirket) | soru | 15.029 | 39,0 | 16,7 | 4,3 |
+| 27.12 | LC Waikiki mağazanın içine kafe açtı… * | gündem açıklama (şirket) | isim | 10.118 | 44,8 | 9,7 | 2,1 |
+| 22.12 | Gümüş uzun vadede alınır mı? | varlık sorusu | soru | 10.031 | 64,2 | 3,6 | 3,0 |
+| 23.12 | Asgari ücret yüzde 30 arttı. Yükü kim taşıyacak: patron mu, sen mi? | senin paran | soru | 8.593 | 39,8 | **36,9** | 6,1 |
+| 24.12 | Restoranlar dolu, pazar bomboş. Hangisi gerçek? | senin paran | soru (paradoks) | 8.291 | 42,3 | 7,4 | 2,9 |
+| 23.12 | Ekranı olmayan bileklik, 10 milyar dolar (Whoop) (D) | kişi hikâyesi (şirket) | rakam | 7.348 | 40,2 | 6,4 | 5,0 |
+| 21.12 | Türkiye, İslam dünyasının en büyük ekonomisi… (yatay video) | gündem açıklama | iddia (sıralama) | 3.201 | 65,5 | 0,9 | 2,8 |
+| 22.12 | Türkiye'ye yerleşen biri, yurt dışından kazan… (D) | gündem açıklama (vergi) | iddia | 2.627 | 50,1 | 0,4 | 0,8 |
+| 26.12 | Maaş eve yetmiyor ama restoranlarda boş masa yok (klon ses) (D) | senin paran | iddia (paradoks) | 2.418 | 43,6 | 4,1 | 2,5 |
+| 24.12 | TP2 kısa: "Riski 7 üzerinden 2 yazan bir fon…" (D) | senin paran | soru (rakamlı) | 2.341 | 52,8 | 0,4 | 0,9 |
+| 22.12 | Net asgari ücret 28 bin lira. Dört kişilik bi… (kafeler) (D) | senin paran | rakam | 1.865 | 44,0 | 1,1 | 1,1 |
+| 24.12 | Milli Piyango 1 milyar: gerçekten rekor mu? (D) | gündem açıklama | rakam | 1.826 | 59,3 | 10,4 | 1,6 |
+| 25.12 | Sovyetler… aynı ses, yatay sürüm (D) | tarih | soru | 1.319 | 44,4 | 10,6 | 7,6 |
+| 24.12 | "Dolu restoran refahın değil, vazgeçmenin fotoğrafı" (D) | senin paran | iddia (aforizma) | 1.262 | 54,7 | 0,0 | 0,8 |
+
+\* Yaklaşık 10 saatlik; sayı değişir. Ders çıkarılmayanlar: S-400 izni (D, 358 izlenme, 2 saatlik), köprü hesabı (D, 215), LC Waikiki klon (D, 123).
+
+**Bu haftanın 3 dersi**
+1. **Gerçek bir yer ya da nesneyle açılan para hikâyesi tuttu.** Mandalina: 402 bin, geçme %27,7, ortalama 43 sn, 3.615 paylaşım (adet olarak haftanın en çoğu). Laleli: 48 bin, aynı geçme, ortalama 59 sn, yalnız 2 yorum; yani yorum gelmemesi zayıflık değil. **Geçen haftanın "dar ürün paradoksunu açma" notunu düzeltir:** fındık fiyat kıyasıyla açıldı (%49,6, 8 bin), mandalina "devletin bahçesi var, altı kez satışa çıktı" diye açıldı. İkisi de tarım ürünü; görünen fark konu değil, açılışta görülebilen yer ve satılamayan mal.
+2. **Aynı konuda açılış sonucu değiştirdi (iki doğal deney).** TP2: olay anıyla açılan sürüm %34,8 geçme ve 21,2 paylaşım, rakamlı soruyla açılan kısa sürüm %52,8 ve 0,4 (ikisi de deneme). Restoran: çelişkiyle açılan sürüm %43,6 ve ortalama 16 sn, sonucu baştan söyleyen aforizma %54,7 ve 8 sn (ikisi de deneme). Sınır: TP2 kısa 10 saat sonra çıktı ve daha kısa, restoranda ses de farklıydı; tek değişken açılış değil.
+3. **Genel sıralama, rakam ve "alınır mı" soruları geçildi; yüksek paylaşım oranı da tek başına yetmedi.** İslam dünyası sıralaması %65,5, gümüş %64,2, piyango %59,3; hepsi 10 bin ve altı (sıralama videosu ayrıca yataydı). Asgari ücret haftanın en yüksek paylaşım oranını aldı (36,9) ama 8,6 bin kaldı; Şimşek 27,8 ile 15,9 bin. İzleyen gönderiyor, ama geçme %40 civarında kalınca video büyümüyor. İkisinde de içerik değil ilk 3 saniye iyileşmeli.
+
+**Bot seçimi ile yayın karşılaştırması:** `secimler.csv`'de bu hafta seçilenlerden yalnız S-400 izni (24.12 öğlen) yayınlandı; 2 saatlik, henüz ölçülemez. Aynı gündeme denk gelen iki konu farklı açıyla çıktı: asgari ücret (bot "kaybı geri veriyor mu", yayın "yükü kim taşıyacak") ve yılbaşı piyangosu (bot "sahipsiz 70 milyon", yayın "altınla rekor mu"). Piyangoda yayınlanan rakam açısı geçildi; botun sahneli açısı denenmedi. Saat&Saat 23.12 öğlen bülteninin 3. adayıydı ve 16,7 paylaşım aldı: öğlen bülteninin alt sıralarındaki şirket haberleri de değerli. İnegöl mobilya, Orta Anadolu kumaş, Koçtaş, kupon-televizyon ve Panda yayınlanmadı.
+
+**Ozan konularının ortak özelliği:** Konu kaynağı düzenli tutulmuyor. Notlarda Ozan'dan geldiği yazan restoran/kafe serisi (1,3–8,3 bin) ve LC Waikiki (10 bin, yeni) bu hafta öne çıkmadı; "Ozan'ın konuları daha iyi gitti" denemez. Mandalina ve Laleli'nin kaynağı kayıtlı değil. Bot haftanın en iyilerinin şu ortak özelliklerini arasın:
+- Haritada gösterilebilen bir yer ya da elde tutulan bir nesne (bahçe, semt, mağaza, saat).
+- Başı ve sonu olan para akışı: kim aldı, kim satamadı, para nereye gitti.
+- İlk cümlede tuhaf ama gerçek bir durum ("devletin mandalina bahçesi var"); açıklama ya da sıralama değil.
+
+**Gelecek hafta dene**
+- En az iki metni yer ya da nesne sahnesiyle aç; hedef geçme < %35, ortalama izlenme > 40 sn. İnegöl ve Panda taslakları bu ölçüye uyuyor.
+- Paylaşımı yüksek asgari ücret metnini yalnız ilk iki cümlesini değiştirerek deneme videosunda sına: soru yerine atölye sahnesi. Hedef geçme < %35.
+- Kafe/restoran serisine ara ver ya da yeni bir yer/nesne bul: bu hafta dört sürümün hiçbiri 10 bini geçmedi.
+
+**Rutin için öncelik:** yer/nesne taşıyan sektör ve tarih hikâyesi öne; tarih merceği, içinde para akışı ve tanıdık bir yer varsa aday olur (Laleli), kelime kökeni gibi bilgi aday olmaz (maaş-tuz). Genel sıralama, rekor ve "X alınır mı" soruları geri sıraya.
+
+### YouTube uzun (son 60 gün, 27 Ara ölçümü)
+| Yayın | Video | Süre | İzlenme | Ort. izlenme % | 30. sn | En sert erken düşüş |
+|---|---|---|---|---|---|---|
+| 27.12 | Türk Telekom kimin? | 11:30 | 35 (canlı sayaç) | veri yok | veri yok | veri yok |
+| 24.12 | Şimşek mandalinaya isyan etti | 5:58 | 300 (canlı sayaç; analiz 67) | 31 | %52 | 0:07-0:21 |
+| 15.12 | Kemal Derviş kimdi? | 6:12 | 190 | 46 | %62 | 0:15-0:19 |
+| 12.12 | Faiz mi, dolar mı? | 5:45 | 235 | 36 | %60 | 0:17-0:21 |
+| 09.12 | Egea bitti, Tofaş lider oldu | 5:51 | 821 | 42 | %54 | 0:14-0:18 |
+| 06.12 | Togg'a ne oldu? | 5:56 | 4.295 | **51** | **%66** | 0:14-0:18 |
+| 04.12 | Seçimden sonra 4 karar | 8:42 | 191 | 43 | %59 | 0:05-0:10 |
+| 20.11 | Altın eridi | 8:37 | 120 | 44 | %63 | 0:05-0:10 |
+
+Togg dışındaki eğriler az izleyiciye dayanıyor (Şimşek 67); yön gösterir, kanıt değildir.
+
+1. **Ne tuttu:** Hâlâ yalnız Togg ("X'e ne oldu?" + üç gün önceki olay ilk cümlede). Aynı mandalina konusu Instagram'da 402 bin ve 16 bin alırken YouTube uzunu 300'de kaldı, izleyicisinin çoğu abone (67'nin 50'si). Bir konunun kısada tutması uzunu kendiliğinden taşımadı.
+2. **En sert düşüş, hikâyeden "program sunumuna" geçilen satırda** (geçen hafta bulunamayan metinlere alt yazı dosyalarından bakıldı):
+   - Togg 0:15: "Peki iki dev grup neden çıktı?" ile başlayan üç soru.
+   - Tofaş 0:14-0:19: "Arada ne oldu, kim kazandı, kim kaybetti? Gelin, hikâyeyi en başından anlatayım."
+   - Faiz-dolar 0:15-0:20: "Bugün üç soruyu konuşacağız…"
+   - Şimşek 0:07-0:21, %100'den %48'e: "Aslında açıklaması var, kendisi söyledi" ve ardından Bakan'ın soyut "fiyatlama davranışı" sözü; cevap (2021) 0:25'e kadar bekletildi.
+   - Derviş farklı: düşüş 0:15'te "enflasyonu yüzde 68'den tek haneye indirecek reçete" satırında, gündem listesinden önce.
+
+**Uzun masa bir sonraki metinde:** "Bugün üç şeyi konuşacağız", soru listesi ve "en başından anlatayım" satırlarını kaldır. 0:10-0:20 arasına ilk cevabı ya da yeni bir sahneyi koy (Şimşek'te "dolar üç ayda 8 buçuktan 18 liraya çıktı" gibi). Alıntı soyutsa ilk 30 saniyeye alma. Telekom'da bu liste yok ve doğrudan olayla açılıyor: gelecek hafta 0:10-0:20 düşüşünü Togg ile kıyasla.
 
 ## Hafta 2026-12-20 (14–20 Aralık)
 | Tarih | Video (kanca başı) | Mercek | Kanca türü | İzlenme | Geçme % | Paylaşım/1000 | Kayıt/1000 |
