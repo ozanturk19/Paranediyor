@@ -312,6 +312,7 @@ Potansiyeli 2-3 olanları `gundem/uzun_havuz.md`'ye ekle (tarih | başlık | tü
 - İstenen ton: sıcak ve merak uyandıran başlık, sade maddeler. Güzel örnekler: "Yılın son pazarından notlar", "Günün özeti", "Haftaya başlarken", "Yılın bitmesine dört işlem günü".
 - Her madde TEK satır, TEK bilgi, 🔸 ile başlar, mümkünse 90 karakteri geçmez: "ne oldu" + rakam. Örnek: "🔸 Elektrikte destek sınırı 1 Ocak'ta iniyor." Gerekirse hemen altına bir "▫️" satırıyla "kime ne değişiyor".
 - MADDELER ARASINDA MUTLAKA BİR BOŞ SATIR. Başlıktan sonra, maddeler arasında, anket seçeneklerinden önce ve bölümler arasında boş satır bırakılır; metin dip dibe olmaz. ("▫️" satırı ait olduğu maddenin hemen altında kalır.)
+- HABER DEĞERİ: her madde insanın işine yarayan ya da "bunu bilmiyordum" dedirten bir şey olur. "Zam yok", "değişiklik yok", "sabit kaldı" haber DEĞİLDİR, yazılmaz. Madde dolmuyorsa daha az madde yazılır.
 - Günlük konuşulan Türkçe: "aylık enflasyon", "yıllık enflasyon" ("bir ayda/bir yılda" yok). Kesir yok, rakam yuvarlanır, doğrulanamayan rakam yazılmaz.
 - Tavsiye/tahmin/hedef fiyat yok; suç isnadı yok; ölüm, kaza, asayiş haberi yok. Link, hashtag, çağrı yok. Emoji: başlıkta en fazla 1, ayrıca yalnız 🔸 ▫️.
 
@@ -322,6 +323,14 @@ Potansiyeli 2-3 olanları `gundem/uzun_havuz.md`'ye ekle (tarih | başlık | tü
 ### 16.3 Akşam (prefix /tmp/kanal_aksam)
 1) GÜNÜN ÖZETİ: başlık ("Günün özeti 📊" ya da güne özel) + en fazla 5 🔸 haber + "Kapanış" altında BIST 100 (puan, günlük yüzde), dolar/TL, gram altın, ons altın ya da Brent. Hafta sonu/tatilde kapanış yerine haftanın özeti.
 2) BİLİYOR MUYDUNUZ?: başlık satırı "Biliyor muydunuz?" + tek ilginç haber, 2-3 cümle; özettekiyle aynı olmasın.
+
+### 16.5 Gün sonu hikâyesi dosyası (akşam bülteni yazar; 19:30'da otomatik videoya döner, 20:30'da Instagram'da YAYINLANIR)
+Dosya: gundem/hikaye/YYYY-MM-DD.json. Yalnız JSON:
+{"tarih":"YYYY-MM-DD","baslik":"Günün özeti","maddeler":[{"metin":"...","tema":"elektrik","kaynak":"https://..."}]}
+- 3 ya da 4 madde. Her metin TEK cümle, en çok 62 karakter, sade Türkçe, rakamlar doğrulanmış; kaynak linki zorunlu.
+- 16.1 kuralları aynen geçerli. Kişi adı, soruşturma, suç, ölüm, kaza, şirket övgüsü yok. İnsanlar doğrudan izleyeceği için emin olunmayan madde yazılmaz.
+- En güçlü madde ilk sırada. Başlık kısa (en çok 30 karakter): "Günün özeti", "Haftaya başlarken", "Yılın son pazarından notlar".
+- tema (arka plan) şunlardan biri: elektrik, kafe, akaryakit, altin, doviz, borsa, market, butce, konut, banka, gece.
 
 ### 16.4 Veri
 Yahoo chart JSON (`curl -sSL -A "Mozilla/5.0" "https://query1.finance.yahoo.com/v8/finance/chart/SEMBOL?range=5d&interval=1d"`; XU100.IS, TRY=X, EURTRY=X, GC=F, BZ=F), olmazsa bigpara/doviz.com. Gram altın = ons × dolar/TL ÷ 31,1035 → "yaklaşık".

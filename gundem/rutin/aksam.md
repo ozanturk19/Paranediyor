@@ -83,6 +83,8 @@ ADIM 5b — YAYIN KANALI TASLAKLARI (rehber §16, akşam: GÜNÜN ÖZETİ + BİL
 for i in 0 1 2 9; do F=/tmp/kanal_aksam_$i.txt; FLAG=/tmp/kanal_gonderildi_$(TZ=Europe/Istanbul date +%F)_aksam_$i; [ -s $F ] || continue; N=$(wc -m < $F); if [ -e $FLAG ]; then echo "$i ZATEN GONDERILDI"; elif [ "$N" -gt 2800 ]; then echo "$i COK UZUN ($N) - KISALT"; else curl -sS -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" --data-urlencode "text@$F" --data-urlencode "disable_web_page_preview=true" | grep -q '"ok":true' && touch $FLAG && echo "$i GONDERILDI ($N)" || echo "$i GONDERIM HATASI"; fi; sleep 1; done
 Bu komut, bültenin tek gönderim kuralının izinli istisnasıdır; yalnız hata verenleri aynı komutla tekrar dene. Kanal metinlerini arşive ayrıca gundem/YYYY/MM/YYYY-MM-DD-kanal-aksam.md olarak koy. Token'ı asla yazdırma.
 
+ADIM 5c — GÜN SONU HİKÂYESİ (rehber §16.5, her gün ZORUNLU): gundem/hikaye/YYYY-MM-DD.json dosyasını yaz (3-4 madde, her biri en çok 62 karakter, doğrulanmış, kaynak linkli; sabah ve akşamın en değerlileri). Telegram'a gönderme. ADIM 6'daki push'a bu dosyayı da ekle; push 19:00'dan önce bitmiş olmalı.
+
 ADIM 6 — ARŞİV VE PUSH (her gün mutlaka; rehber §12):
 1) gundem/YYYY/MM/YYYY-MM-DD-oglen.md: ayrıntılı bülten (her aday: mercek, puan kırılımı, uzun potansiyeli, ne oldu, doğrulanmış rakamlar + linkler, kimsenin anlatmadığı taraf, dört soru, eleyen üç soru; taslak varsa açılar, 5 kanca, kör puan turları; rakip radarı; bu akşam). En sonda "Yarın sabah için": gün boyunca (sabah + öğleden sonra) en iyi 3 konu, her biri 1 cümle.
 2) gundem/son-bulten.md (üzerine yaz).
