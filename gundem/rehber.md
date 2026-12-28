@@ -326,11 +326,21 @@ Potansiyeli 2-3 olanları `gundem/uzun_havuz.md`'ye ekle (tarih | başlık | tü
 
 ### 16.5 Gün sonu hikâyesi dosyası (akşam bülteni yazar; 19:30'da otomatik videoya döner, 20:30'da Instagram'da YAYINLANIR)
 Dosya: gundem/hikaye/YYYY-MM-DD.json. Yalnız JSON:
-{"tarih":"YYYY-MM-DD","baslik":"Günün özeti","maddeler":[{"metin":"...","tema":"elektrik","kaynak":"https://..."}]}
-- 3 ya da 4 madde. Her metin TEK cümle, en çok 62 karakter, sade Türkçe, rakamlar doğrulanmış; kaynak linki zorunlu.
+{"tarih":"YYYY-MM-DD","baslik":"Günün özeti","maddeler":[{"metin":"...","aciklama":"(yalnız terim varsa, en çok 45 karakter)","tema":"elektrik","kaynak":"https://...","kaynak2":"https://... (başka site)"}]}
+- 3 ya da 4 madde. Her metin TEK cümle, en çok 62 karakter, sade Türkçe, rakamlar doğrulanmış; İKİ kaynak linki zorunlu (16.6). Video üretilirken makine iki sayfayı da açar: yayın tarihi bulunmayan, 15 günden eski olan ya da maddedeki rakamı içermeyen kaynak maddeyi düşürür.
 - 16.1 kuralları aynen geçerli. Kişi adı, soruşturma, suç, ölüm, kaza, şirket övgüsü yok. İnsanlar doğrudan izleyeceği için emin olunmayan madde yazılmaz.
 - En güçlü madde ilk sırada. Başlık kısa (en çok 30 karakter): "Günün özeti", "Haftaya başlarken", "Yılın son pazarından notlar".
 - tema (arka plan) şunlardan biri: elektrik, kafe, akaryakit, altin, doviz, borsa, market, butce, konut, banka, gece.
+
+### 16.6 ÜÇ KONTROL (28 Ara 2026, Ozan: "şakası yok bu işin") — kanal metni VE hikâye dosyası için
+Bir bülten, Aralık 2025 tarihli bir haberi 2026 haberi diye taşıdı. Bu bir daha olmayacak.
+1. TARİH: her kaynak sayfayı AÇ, yayın tarihini YILIYLA oku. Arama özetine, başlığa, URL'ye güvenme. Haber güncel değilse (15 günden eski) kaynak sayılmaz; aynı bilgiyi güncel sayfadan bul, bulamazsan maddeyi at.
+2. İKİ KAYNAK: her rakam ve tarih iki AYRI sitede doğrulanır; mümkünse biri resmî (Resmî Gazete, TÜİK, TCMB, SPK, KAP, bakanlık). Aynı ajans metnini kopyalayan iki site tek kaynaktır; aynı tek siteden üç madde alma alışkanlığı yapma.
+3. ÇÜRÜTME: metin bitince YENİ bir alt ajana yalnız madde cümlelerini ve bugünün tarihini ver (kaynaklarını verme): "Her cümleyi kendi aramanla çürütmeye çalış; yıl, tarih, rakam, 'en yüksek/en düşük/ilk' iddiaları yanlış ya da eski mi?" Şüphe kalan madde çıkar ya da düzelir. Sonucu `_9` Notlar'a tek satır yaz.
+Emin olunmayan madde yazılmaz; eksik madde yanlış maddeden iyidir.
+
+### 16.7 Terimi açıkla
+Konuyu bilmeyen biri okuyacak. Maddede herkesin bilmediği bir terim ya da eşik varsa (askerlik borçlanması, mevduat sigortası, güven endeksi, ÖTV, stopaj…) birkaç kelimeyle açıkla: kanal metninde hemen altındaki "▫️" satırında, hikâye dosyasında "aciklama" alanında. Örnek: "Askerlik süresini emekliliğe saydırmak." / "Banka batarsa güvencede olan para." / "100'ün altı: kötümserlik ağır basıyor." Herkesin bildiği şeye açıklama yazılmaz. Açıklama da doğru olmak zorunda; yorum içermez.
 
 ### 16.4 Veri
 Yahoo chart JSON (`curl -sSL -A "Mozilla/5.0" "https://query1.finance.yahoo.com/v8/finance/chart/SEMBOL?range=5d&interval=1d"`; XU100.IS, TRY=X, EURTRY=X, GC=F, BZ=F), olmazsa bigpara/doviz.com. Gram altın = ons × dolar/TL ÷ 31,1035 → "yaklaşık".
