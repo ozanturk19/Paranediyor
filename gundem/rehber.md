@@ -304,9 +304,24 @@ Potansiyeli 2-3 olanları `gundem/uzun_havuz.md`'ye ekle (tarih | başlık | tü
 - **Dosya:** `gundem/taslak/YYYY-MM-DD-uzun.json`, §12 biçimi + `"tur":"uzun"`, `bolum_basliklari` bir sözlüktür (`{"acilis":"Açılış","b1":"…"}`), her satırda `"bolum"` bu anahtarlardan biri ve `"mod":"dış ses"` (Ozan'ın kamera satırı varsa `"mod":"kamera"`). `lead`: tür, tahmini dakika, kör puan, zayıf noktalar, önerilen arşiv görüntüleri (gerçek görüntü: haber, belge, kişi fotoğrafı). **Seçmeden önce `gundem/yapilanlar.md`'ye bak:** konu (aynı kişi/şirket/olay) orada varsa seçme, sıradakine geç; yalnız büyük yeni gelişme varsa "güncelleme" diye ayrıca öner. Havuza eklerken de aynı kontrol yapılır. Seçilen madde `uzun_havuz.md`'den "yapıldı" diye işaretlenir; `secimler.csv`'ye bulten=uzun satırı eklenir.
 
 ## 16. Instagram yayın kanalı ("Piyasadan Haberler") taslakları
-13 Ara 2026'dan beri ayrı rutin yok; sabah ve akşam bülteni aynı taramadan yazar (ek arama yalnız eksik rakam için).
-- Ozan her mesajı telefonda kopyalayıp kanala yapıştırır: HER kanal mesajı ayrı Telegram mesajıdır ve içinde YALNIZ kanala gidecek metin olur (başlık/saat etiketi/açıklama yok). Dosyalar: `_0` kısa bilgi satırı (kanala gitmez, ör. "Sabah taslakları, 14 Ara: 1) 09:30 güne başlarken 2) 13:00 anket"), `_1`, `_2` kanal metinleri, `_9` "Notlar (kanala gitmez):" en fazla 3 satır kaynak/çıkarılan.
-- Kısa: en fazla 3 madde ya da 2-3 cümle. Ozan'ın ağzından ("bence", "bugün dikkatimi çeken"), "sen" hitabı. Emoji en fazla 1-2. Link, hashtag, çağrı yok. Tavsiye/tahmin/hedef fiyat yok; suç isnadı yok. Rakam yuvarlanır, kesir yok, doğrulanamayan rakam yazılmaz.
-- Veri: Yahoo chart JSON (`curl -sSL -A "Mozilla/5.0" "https://query1.finance.yahoo.com/v8/finance/chart/SEMBOL?range=5d&interval=1d"`; XU100.IS, TRY=X, EURTRY=X, GC=F, BZ=F), olmazsa bigpara/doviz.com. Gram altın = ons × dolar/TL ÷ 31,1035 → "yaklaşık".
-- **Sabah (prefix /tmp/kanal_sabah):** 1) GÜNE BAŞLARKEN (09:30): doğal açılış satırı + gece/sabahın cebe dokunan en önemli 3 gelişmesi (tek satır, "ne oldu, neden önemli") + doğrulanmışsa "Bugün takvimde:" satırı. Hafta sonu: yürürlüğe giren düzenleme + dünyadan büyük gelişme. 2) ANKET (13:00): günün konusuna bağlı tek soru, ilk satırda; 2-4 kısa seçenek ayrı satırlarda; al-sat/hedef yok. "Neden bu soru:" Notlar'a.
-- **Akşam (prefix /tmp/kanal_aksam):** 1) GÜN KAPANIŞI: tek satır başlık + 4 satır (BIST 100 puan + günlük yüzde, dolar/TL, gram altın, ons altın ya da Brent) + "Bugün dikkatimi çeken:" tek cümle (hareketin nedeni ya da günün haberi). Hafta sonu/tatilde kapanış yerine haftanın özeti. 2) GÜNÜN DEĞERLİ HABERİ: "bunu bilmiyordum" dedirten tek haber, 2-3 cümle; kapanıştakiyle aynı olmasın.
+13 Ara 2026'dan beri ayrı rutin yok; sabah ve akşam bülteni aynı taramadan yazar (ek arama yalnız eksik rakam için). 28 Ara 2026'dan beri dil ve biçim aşağıdaki gibidir (Ozan).
+- Ozan her mesajı telefonda kopyalayıp kanala ve mesaj grubuna yapıştırır: HER kanal mesajı ayrı Telegram mesajıdır ve içinde YALNIZ kanala gidecek metin olur (başlık/saat etiketi/açıklama yok). Dosyalar: `_0` kısa bilgi satırı (kanala gitmez), `_1`, `_2` kanal metinleri, `_9` "Notlar (kanala gitmez):" en fazla 3 satır kaynak/çıkarılan.
+
+### 16.1 Dil ve görünüm
+- Genel haber dili. BEN DİLİ YOK: "bence", "dikkatimi çeken", "bilmiyordum", "bana göre" yazılmaz. Yorum ve yargı cümlesi yok; "asıl soru şu" diye bitirilmez.
+- İstenen ton: sıcak ve merak uyandıran başlık, sade maddeler. Güzel örnekler: "Yılın son pazarından notlar", "Günün özeti", "Haftaya başlarken", "Yılın bitmesine dört işlem günü".
+- Her madde TEK satır, TEK bilgi, 🔸 ile başlar, mümkünse 90 karakteri geçmez: "ne oldu" + rakam. Örnek: "🔸 Elektrikte destek sınırı 1 Ocak'ta iniyor." Gerekirse hemen altına bir "▫️" satırıyla "kime ne değişiyor".
+- MADDELER ARASINDA MUTLAKA BİR BOŞ SATIR. Başlıktan sonra, maddeler arasında, anket seçeneklerinden önce ve bölümler arasında boş satır bırakılır; metin dip dibe olmaz. ("▫️" satırı ait olduğu maddenin hemen altında kalır.)
+- Günlük konuşulan Türkçe: "aylık enflasyon", "yıllık enflasyon" ("bir ayda/bir yılda" yok). Kesir yok, rakam yuvarlanır, doğrulanamayan rakam yazılmaz.
+- Tavsiye/tahmin/hedef fiyat yok; suç isnadı yok; ölüm, kaza, asayiş haberi yok. Link, hashtag, çağrı yok. Emoji: başlıkta en fazla 1, ayrıca yalnız 🔸 ▫️.
+
+### 16.2 Sabah (prefix /tmp/kanal_sabah)
+1) GÜNE BAŞLARKEN (09:30): güne özel başlık satırı ("Haftaya başlarken ☕", "Yılın son pazarından notlar ☕") + cebe dokunan en önemli 3 gelişme (🔸) + doğrulanmışsa "Bugün takvimde:" satırı. Hafta sonu: yürürlüğe giren düzenleme + dünyadan büyük gelişme.
+2) ANKET (13:00): günün konusuna bağlı tek soru, ilk satırda; 2-4 kısa seçenek ayrı satırlarda; al-sat/hedef yok. "Neden bu soru:" Notlar'a.
+
+### 16.3 Akşam (prefix /tmp/kanal_aksam)
+1) GÜNÜN ÖZETİ: başlık ("Günün özeti 📊" ya da güne özel) + en fazla 5 🔸 haber + "Kapanış" altında BIST 100 (puan, günlük yüzde), dolar/TL, gram altın, ons altın ya da Brent. Hafta sonu/tatilde kapanış yerine haftanın özeti.
+2) BİLİYOR MUYDUNUZ?: başlık satırı "Biliyor muydunuz?" + tek ilginç haber, 2-3 cümle; özettekiyle aynı olmasın.
+
+### 16.4 Veri
+Yahoo chart JSON (`curl -sSL -A "Mozilla/5.0" "https://query1.finance.yahoo.com/v8/finance/chart/SEMBOL?range=5d&interval=1d"`; XU100.IS, TRY=X, EURTRY=X, GC=F, BZ=F), olmazsa bigpara/doviz.com. Gram altın = ons × dolar/TL ÷ 31,1035 → "yaklaşık".
