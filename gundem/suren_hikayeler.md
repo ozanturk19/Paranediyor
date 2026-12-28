@@ -1,4 +1,5 @@
 # Süren hikâyeler
+(Güncelleme: 28 Aralık 2026 sabah: fon etiketleri X'te ilk sıralarda (#VakitFonzedeyeOdemeVakti ~20 bin, #FonzedeReiseOfkeli ~15 bin), yeni resmî ödeme duyurusu bulunamadı; pompada değişiklik yok.)
 (Güncelleme: 27 Aralık 2026 akşam: fon etiketleri X'te ilk sıralarda (#VakitFonzedeyeOdemeVakti ~15 bin, #FonzedeReiseOfkeli ~12 bin), yeni resmî ödeme duyurusu bulunamadı; pompada değişiklik yok; Bulls Yatırım, Kayatur ve Uşak Seramik 25 Aralık bono ödemelerini yapamadı.)
 (Güncelleme: 27 Aralık 2026 sabah: eski Takasbank Genel Müdürü Yunus Arıncı ve Ertan Aydın ev hapsi şartıyla, Alper Öztürk ve Mustafa Aksu adli kontrolle tahliye edildi; fon etiketleri X'te ilk sıralarda (#FonzedeicerideHirsizDisarida ~20 bin), yeni resmî ödeme duyurusu bulunamadı; pompada değişiklik yok.)
 (Güncelleme: 26 Aralık 2026 akşam: fon etiketleri X'te ilk sıralarda (#TamAnaParaHisseSerbestFonlara ~12 bin, #PPFMevduattirAraliktaOde), yeni resmî ödeme duyurusu bulunamadı; pompada değişiklik yok; Endonezya S-400 alımını yeniden yalanladı.)

@@ -1,0 +1,146 @@
+{
+ "id": "bot_20261228_askerlik_borclanmasi",
+ "baslik": "Askerliğin fiyatı neden iki katını geçti?",
+ "tab": "Bot: askerlik borçlanması",
+ "tez": "Asgari ücret zammı yalnız maaşı değil, devletin sattığı prim gününü de zamlandırıyor; bir de oran yükselince fiyat iki yılda maaştan çok daha hızlı arttı.",
+ "kanca": "İki yıl önce 18 aylık askerliğini emekliliğe saydırmak 150 bin liraydı.",
+ "lead_etiket": "BÜLTEN BOTU TASLAĞI",
+ "lead": "Mercek: cüzdan · kanca: rakam şoku · soğuk dinleyici 10/12 (2 tur; ilk tur 7/12), açılış K2 8/10 · zayıf nokta: 'yüzde/oran' satırları dikkat istiyor; emeklilik etkisi kişiye göre değişiyor · hesap: 348.025 = 540 gün x 644,49 (alt sınır); tutarlar en düşük kazançtan · tutarlar ve başvuru tarihi kuralı haber sitelerinden, resmî SGK sayfası açılamadı · çekimden önce kontrol: SGK/e-Devlet'te başvuru tarihi kuralı; video perşembeden (31 Aralık) sonra çekilmesin · KANCA B (kör kanca puanı 7/10, seçilen açılış 8/10): \"Cuma sabahı askerliğinin fiyatı 80 bin lira artıyor. Askerliği yıllar önce yapmış olsan bile.\"",
+ "loop": {},
+ "bolum_basliklari": {
+  "kanca": "Kanca",
+  "sistem": "Borçlanma ne",
+  "neden": "Fiyat neden arttı",
+  "sana_ne": "Sana ne",
+  "final": "Final"
+ },
+ "bolum_kaynaklari": {
+  "kanca": "Endeks24, Sözcü (25 Aralık 2025)",
+  "neden": "Endeks24, Sözcü",
+  "sana_ne": "Endeks24, Referans Gazetesi, Hesapkurdu, Habertürk"
+ },
+ "ek_kaynaklar": [
+  {
+   "metin": "2026 ve 2027 tutarları, oran 32'den 45'e, başvuru tarihi kuralı",
+   "url": "https://www.endeks24.com/askerlik-borclanmasina-yeni-yil-zammi-18-ayin-bedeli-en-az-348-bin-lira"
+  },
+  {
+   "metin": "2025 tutarı 149.791 TL",
+   "url": "https://www.sozcu.com.tr/emekli-olacaklar-icin-son-haftaya-girildi-1-gun-gec-basvuran-117-bin-tl-daha-fazla-odeyecek-p278253"
+  },
+  {
+   "metin": "31 Aralık başvurusu, 1 ay ödeme süresi",
+   "url": "https://www.referansgazetesi.com.tr/sgk-borclanmasinda-31-aralika-dikkat-2027-askerlik-ve-dogum-borclanmasi-ne-kadar-olacak"
+  },
+  {
+   "metin": "Sigorta başlangıcına etkisi askerliğin zamanına göre",
+   "url": "https://www.hesapkurdu.com/emekli/rehber/askerlik-borclanmasi"
+  }
+ ],
+ "almadiklarim": [
+  "Borçlanmanın emekliliği kaç gün öne çekeceği (kişiye göre)",
+  "BirGün tablosundaki toplamlar (kendi içinde tutarsız)"
+ ],
+ "satirlar": [
+  {
+   "bolum": "kanca",
+   "metin": "İki yıl önce 18 aylık askerliğini emekliliğe saydırmak 150 bin liraydı."
+  },
+  {
+   "bolum": "kanca",
+   "metin": "Cuma günü aynı askerliğin fiyatı 348 bin lira oluyor."
+  },
+  {
+   "bolum": "kanca",
+   "metin": "Askerlik aynı, gün sayısı aynı, ama fiyat iki katını geçiyor."
+  },
+  {
+   "bolum": "sistem",
+   "metin": "Sistemin adı askerlik borçlanması: askerde geçen günleri sonradan sigortana yazdırıyorsun."
+  },
+  {
+   "bolum": "sistem",
+   "metin": "Parasını sen ödüyorsun, devlet de o günleri prim günü sayıyor."
+  },
+  {
+   "bolum": "neden",
+   "metin": "Peki aynı günlerin fiyatı nasıl bu kadar arttı?"
+  },
+  {
+   "bolum": "neden",
+   "metin": "Çünkü bu fiyatı iki şey belirliyor."
+  },
+  {
+   "bolum": "neden",
+   "metin": "Biri asgari ücret. Devlet her gün için asgari ücretin belli bir yüzdesini istiyor."
+  },
+  {
+   "bolum": "neden",
+   "metin": "Asgari ücret artınca, askerliğinin fiyatı da kendiliğinden artıyor."
+  },
+  {
+   "bolum": "neden",
+   "metin": "Öbürünü pek konuşan olmadı: o yüzdenin kaç olduğu."
+  },
+  {
+   "bolum": "neden",
+   "metin": "Bir kanun, bu oranı yüzde 32'den yüzde 45'e çıkardı."
+  },
+  {
+   "bolum": "neden",
+   "metin": "Geçen ocakta hem asgari ücret hem oran aynı gece arttı."
+  },
+  {
+   "bolum": "neden",
+   "metin": "Fiyat da 150 binden 268 bine fırladı."
+  },
+  {
+   "bolum": "neden",
+   "metin": "Bu ocakta asgari ücret yine artıyor ve 268 bin, 348 bine çıkıyor."
+  },
+  {
+   "bolum": "neden",
+   "metin": "Yani askerliğin fiyatı, asgari ücretten çok daha hızlı arttı."
+  },
+  {
+   "bolum": "sana_ne",
+   "metin": "Bir de şu var, çok kişi bilmiyor."
+  },
+  {
+   "bolum": "sana_ne",
+   "metin": "Eski fiyat için paranı yetiştirmen gerekmiyor, başvurunu yetiştirmen yetiyor."
+  },
+  {
+   "bolum": "sana_ne",
+   "metin": "Bu perşembe akşamına kadar başvuran, ocakta ödese de 268 bin ödüyor."
+  },
+  {
+   "bolum": "sana_ne",
+   "metin": "Sosyal Güvenlik Kurumu ne kadar ödeyeceğini söylüyor, sonra sana bir ay veriyor."
+  },
+  {
+   "bolum": "sana_ne",
+   "metin": "O bir ayda ödemezsen başvurun düşüyor."
+  },
+  {
+   "bolum": "sana_ne",
+   "metin": "Ama bu parayı veren herkes aynı şeyi almıyor."
+  },
+  {
+   "bolum": "sana_ne",
+   "metin": "Sigortaya askerlikten sonra girdiysen, sigorta başlangıcın geriye gidebiliyor."
+  },
+  {
+   "bolum": "sana_ne",
+   "metin": "Sigortan askerlikten önce başladıysa, başlangıç aynı kalıyor, sadece gün sayın artıyor."
+  },
+  {
+   "bolum": "final",
+   "metin": "Asgari ücret zammını maaş haberi diye izledik."
+  },
+  {
+   "bolum": "final",
+   "metin": "Meğer aynı rakam, devletin sana sattığı günlerin de fiyat etiketiymiş."
+  }
+ ]
+}
