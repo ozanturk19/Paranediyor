@@ -1,0 +1,517 @@
+{
+ "id": "bot_20261228_piyango_uzun",
+ "tur": "uzun",
+ "baslik": "Yılbaşı biletine verdiğin para kime gidiyor?",
+ "tab": "Bot uzun: Piyango parası",
+ "tez": "Yılbaşı biletinde hangi numara çıkarsa çıksın devletin payı baştan bellidir; bu kadar büyük bir kasanın hesabı herkesin önünde olmalı.",
+ "kanca": "2020'nin son gecesi büyük ikramiye 100 milyon lira diye açıklandı.",
+ "lead_etiket": "UZUN MASA TASLAĞI",
+ "lead": "ÇARŞAMBA AKŞAMINA KADAR YAYINLANMALI (çekiliş 31 Aralık Perşembe; sonra finali eskir). Tür: gündem açıklama. Tahmini 6-7 dk (804 kelime). Kör puan uzun metin: tur 1 = 6,5/10 (kapatma yeri: kanun ve oran yığını), tur 2 = 8/10 (açılış 2 · tek hikâye 1 · anlaşılırlık 1 · para 2 · kapanış 2), kapatmazdı. Tur 2 ve Türkçe editör düzeltmeleri sonrası yeniden puanlanmadı. Zayıf noktalar: tarih bölümünde (b5) dikkat düşebilir; dolar kıyası ve unutulan bilet yan yol gibi duyulabilir. KISA TÜREV YOK: soğuk dinleyicide iki turda da 8/12 aldı (eşik 9); son satır zayıf bulundu. Denenen açılışlar: 'Büyük ikramiye 100 milyon diye açıklandı, kazanana 25 milyon verdiler' 7-8/10; 'Bir adam numarayı tutturdu, 100 milyon yerine 25 milyon aldı' 9/10 (elle kısa çekersen bunu kullan). SEÇİM: konu kutusu boştu; havuzdan 10/10 (merak 3, para 3, belge 2, zaman 2). Rakip uzun grubunda son 30 günde piyango yok. 24 Aralık'ta yazılan 70 milyon Reels taslağı bu metinde bir bölüm. HESAP OLANLAR: 10 milyon numara (7 haneden ve 2 milyon amortiden; resmî teyit yok); yüzde 58 = 5,8/10 milyar, bütün biletler satılırsa; 10'da 7 boş; 875 milyon = 75 milyon/7,37 ve 90 milyon/13,29 dolar, x 51,65 (enflasyon hesabı değil); 50 milyon = 21 milyon dolar, 1 milyar = 19 milyon dolar; 90 milyon = 120-30. DİKKAT: 'para üç çeyrek satılmadığı için ödenmedi' doğru; 90 milyonun nereye yazıldığı ayrıca açıklanmadı. 'Ben rakamları bulamadım' satırı: satış adedi ve piyango vergisi aramalarda çıkmadı; çekimden önce TVF raporuna bakarsan güçlenir. Sisal sözleşme şartları 2019 teklifi. AA sayfası önceki çalışmada açılmıştı; NTV ve diğerleri bugün açıldı. Önerilen gerçek görüntüler: Nimet Abla kuyruğu, 31 Aralık çekiliş küresi, 2020 ve 2021 sonuç haberleri, KHK madde 50 sayfası, 5602 madde 4, 1926 Tayyare Piyangosu bileti, Sayıştay rapor kapağı. Kapak: dört parçalı temsilî bilet, üç parçası boş + '75 MİLYON KİMDE?'.",
+ "loop": {},
+ "bolum_basliklari": {
+  "acilis": "Açılış",
+  "b1": "Gişe ve 100 liranın hesabı",
+  "b2": "10 numaradan kaçı kazanıyor?",
+  "b3": "Satılmayan bilet",
+  "b4": "Sahibi gelmeyen ikramiye",
+  "b5": "100 yıllık düzen",
+  "b6": "Paran nereye gidiyor?",
+  "b7": "Bileti kim satıyor, kim denetliyor?",
+  "b8": "Kazanandan da",
+  "b9": "Perşembe gecesi"
+ },
+ "bolum_kaynaklari": {
+  "acilis": "Cumhuriyet 2021",
+  "b1": "Uzmanpara, Cumhuriyet 2026",
+  "b2": "Vatan ikramiye tablosu, Habertürk, Yahoo",
+  "b3": "Diken 2022, Habertürk, Sözcü 2025",
+  "b4": "AA, Diken, NTV, KHK 320",
+  "b5": "THK, 5602",
+  "b6": "5602 sayılı Kanun",
+  "b7": "AA 2019, Sayıştay haberleri",
+  "b8": "Nirvana Haber"
+ },
+ "ek_kaynaklar": [
+  {
+   "metin": "Cumhuriyet: 2027 yılbaşı bilet fiyatları, 1 milyar büyük ikramiye, 5,796 milyar toplam, dağıtım garantisi",
+   "url": "https://www.cumhuriyet.com.tr/ekonomi/2027-milli-piyango-yilbasi-bilet-fiyatlari-belli-oldu-buyuk-ikramiye-1-milyar-tl-2554925"
+  },
+  {
+   "metin": "Vatan: 2027 ikramiye tablosu (2.947.276 kazanan, 2.000.000 amorti)",
+   "url": "https://www.gazetevatan.com/galeri/milli-piyango-2027-buyuk-ikramiyesi-ne-kadar-ceyrek-yarim-ve-tam-bilete-kac-tl-cikacak-2481235"
+  },
+  {
+   "metin": "Milliyet Uzmanpara, 18 Aralık 2026: Nimet Abla gişesi",
+   "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/nimet-abla-gisesinde-milli-piyango-yogunlugu-50-yildir-boyle-bir-talep-gormedim-7724165"
+  },
+  {
+   "metin": "Cumhuriyet, 1 Ocak 2021: dört çeyrekten üçü satılmadı, 75 milyon Varlık Fonu'na",
+   "url": "https://www.cumhuriyet.com.tr/haber/buyuk-ikramiyenin-ciktigi-4-biletten-ucu-satilmadi-75-milyon-varlik-fonuna-kaldi-1802942"
+  },
+  {
+   "metin": "Diken, 1 Ocak 2022: büyük ikramiyede dört çeyrekten biri satılmıştı",
+   "url": "https://www.diken.com.tr/satilmayan-biletlere-cikan-ikramiye-twitteri-kizdirdi-kazanan-yine-tupcu-oldu/"
+  },
+  {
+   "metin": "Habertürk: yıl yıl büyük ikramiye (2015: 50 milyon; 2022: 120 milyon, 30 milyonu ödendi; tamamı dağıtım 2023'ten)",
+   "url": "https://www.haberturk.com/bilgi/foto/yilbasi-buyuk-ikramiyesi-yil-yil-hangi-illere-ve-hangi-numaralara-cikti-istanbul-7-kez-listede-yer-aldi-3935137"
+  },
+  {
+   "metin": "Sözcü, 31 Aralık 2025: yeniden çekiliş, 800 milyon üçe bölündü",
+   "url": "https://www.sozcu.com.tr/yilbasi-cekilisinde-buyuk-ikramiye-kazanan-numara-belli-oldu-milli-piyango-sonuclari-sorgulama-p280131"
+  },
+  {
+   "metin": "AA, 31 Aralık 2019: 70 milyon zaman aşımına uğradı",
+   "url": "https://www.aa.com.tr/tr/turkiye/70-milyon-liralik-yilbasi-ikramiyesi-zaman-asimina-ugradi/1688848"
+  },
+  {
+   "metin": "Diken, 23 Kasım 2019: bileti kaybettiğini söyleyen kişi",
+   "url": "https://www.diken.com.tr/70-milyonluk-piyango-bana-cikti-diyen-adam-bilet-kayboldu-getirene-odul-var/"
+  },
+  {
+   "metin": "NTV: İzmir'de 20 milyon, 28 gün kala",
+   "url": "https://www.ntv.com.tr/ekonomi/milli-piyango-yilbasi-cekilisinin-son-talihlisi-zaman-asimina-28-gun-kala-ortaya-cikti,kavd1am2Zk-tA_m2cd0jKw"
+  },
+  {
+   "metin": "320 sayılı KHK, madde 50: bilet hamiline, ibraz şart, bir yıl",
+   "url": "https://www.mevzuat.gov.tr/MevzuatMetin/4.5.320.pdf"
+  },
+  {
+   "metin": "THK: 1926 Tayyare Piyangosu, ilk çekiliş, 1939 devri",
+   "url": "https://thk.org.tr/turk_tayyare_cemiyeti"
+  },
+  {
+   "metin": "5602 sayılı Kanun: hasılat tanımı, yüzde 40-93 ikramiye (59→83→93), yüzde 10 vergi, kamu payı, 2022'den beri Varlık Fonu, 1971 tarihli 1473 sayılı kanun atfı",
+   "url": "https://mevzuat.gov.tr/MevzuatMetin/1.5.5602.pdf"
+  },
+  {
+   "metin": "AA, 9 Ağustos 2019: Sisal-Şans teklifi, bayi dahil yüzde 9,5",
+   "url": "https://www.aa.com.tr/tr/turkiye/milli-piyango-ihalesi-sonuclandi/1553750"
+  },
+  {
+   "metin": "Sayıştay 2025 raporu haberi: denetim yönetmeliği yok, ilk denetim Nisan 2026",
+   "url": "https://boldmedya.com/2026/12/25/demiroren-ortakligindaki-sans-oyunlarina-5-yil-8-ay-sonra-denetim/"
+  },
+  {
+   "metin": "Aynı bulgunun ikinci haberi",
+   "url": "https://yurtsever.org.tr/2026/sayistay-raporu-ortaya-cikardi-milli-piyango-cekilisleri-denetlenmiyor-569060/"
+  },
+  {
+   "metin": "Nirvana Haber: yüzde 20 veraset ve intikal vergisi, 66.935 TL istisna",
+   "url": "https://nirvanahaber.com/haber/milli-piyango-yilbasi-2027-vergi-ikramiye"
+  },
+  {
+   "metin": "Yahoo Finance dolar/TL: 31.12.2014 2,32; 31.12.2020 7,37; 31.12.2021 13,29; 28.12.2026 51,65",
+   "url": "https://finance.yahoo.com/quote/TRY=X/"
+  }
+ ],
+ "almadiklarim": [
+  "100 yerine KDV dahil kalem kalem dağılım: oranlar bulunamadı",
+  "Yılbaşı bileti satış adedi: bulunamadı",
+  "Kamuya aktarılan dolar tutarları (yalnız arama özeti, sayfa 403)",
+  "Sahipsiz ikramiyelerin yıllık toplamı: bulunamadı",
+  "'400 milyon zarar devlete ödetildi' iddiası: yalanlanmış, alınmadı"
+ ],
+ "satirlar": [
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "2020'nin son gecesi büyük ikramiye 100 milyon lira diye açıklandı."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Kazanan numaradan yalnızca bir çeyrek bilet satılmıştı. Sahibi 25 milyon aldı."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Kalan 75 milyon lira devlette kaldı."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Peki yılbaşında bilete verdiğin para aslında kime gidiyor?"
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "İkramiye tablosuna ve kanun maddelerine baktım. Cevap biletin üstünde yazmıyor."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "İstanbul'daki ünlü Nimet Abla gişesinin önünde bu ay uzun kuyruk var."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Gişeyi 50 yıldır işleten Nimet Özden, böylesini hiç görmediğini söylüyor."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Anlattığına göre artık dörtten az çeyrek alan kalmamış. Kişi başı en az 1.000 lira."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Bu yılbaşı tam bilet 1.000 lira, büyük ikramiye 1 milyar lira."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Numaralar yedi haneli. Ortada 10 milyon farklı numara var."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Hepsi tam bilet olarak satılırsa kasaya 10 milyar lira girer."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Açıklanan toplam ikramiye ise yaklaşık 5 milyar 800 milyon lira."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Demek ki her 100 liranın 58'i ikramiye olarak geri dönüyor. Gerisi dönmüyor."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "\"Ama yaklaşık 3 milyon numaraya ikramiye çıkıyor\" diyebilirsin. Doğru."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Yalnız bunun 2 milyonu amorti. Orada sadece bilet paranı geri alıyorsun."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "10 numaradan 7'sine hiçbir şey çıkmıyor. 2'sinde yalnızca paranı geri alıyorsun."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Sana gerçekten para kazandıran numaralar, 10'da 1 bile değil."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "1 milyarı tutturma şansın ise 10 milyonda bir."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "1 milyar kulağa dev geliyor. Peki gerçekten o kadar büyük mü?"
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "2014'ün son gecesi büyük ikramiye 50 milyon liraydı. Bu, o günkü kurla 21 milyon dolardı."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Bu yılki 1 milyar ise yaklaşık 19 milyon dolar ediyor."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Rakam 20 katına çıktı ama dolarla bakınca ikramiye biraz küçüldü."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Baştaki 2020 gecesine dönelim. Bir yıl sonra ne oldu?"
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Büyük ikramiye 120 milyondu. Yine tek çeyrek satılmıştı. Sahibine 30 milyon ödendi."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "2020 ve 2021'in son gecelerinde toplam 165 milyon lira kimseye ödenmedi, çünkü o çeyrekler satılmamıştı."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Dolar üzerinden hesaplarsan bu, bugünün parasıyla yaklaşık 875 milyon lira."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "2022'nin son gecesinden itibaren kural değişti. Büyük ikramiyenin tamamı artık dağıtılıyor."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Geçen yıl 800 milyon, satılan üç çeyreğin sahipleri arasında bölündü."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Üstelik ilk çekilen numara satılmamıştı. Satılmış bir bilete çıkana kadar çekiliş sürdü."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Bu iyi bir adım. Ama \"mutlaka dağıtılacak\" sözü yalnız büyük ikramiye için verildi."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Bileti satılmış ama parası alınmamış ikramiyeler de var."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "2018'in son gecesi satılmış bir bilete 70 milyon lira çıktı. Sahibi hiç gelmedi."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Bir adam \"o bilet benimdi, kaybettim\" dedi. Ama kanun çok net."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Bilet kimin elindeyse para onun. Bileti gösteremezsen ödeme yok."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Bir yıl dolunca o 70 milyon devlete gelir yazıldı."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "2019'un son gecesinden sonra İzmir'de biri, 20 milyonu az kalsın kaçırıyordu."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Eski kira sözleşmesini ararken dosyadan bilet çıktı. Bileti aldığını tamamen unutmuştu."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Sürenin dolmasına 28 gün kalmıştı."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Geçen yılbaşından kalma biletin varsa, süre yeni çekilişle aynı gün, bu perşembe doluyor. Cüzdanına bak."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Çünkü bir yılı dolan bilet, ertesi sabah sadece bir kâğıt parçası."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Bu işin kökü de ilginç. Piyangonun amacı başta talih dağıtmak değildi."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "1926'da piyango hakkı Tayyare Cemiyeti'ne, yani bugünkü Türk Hava Kurumu'na verildi."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Havacılığa para lazımdı. İnsanlar bilet aldı, gelir bu işe aktı."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "1939'da Milli Piyango İdaresi kuruldu. Devlet bu işi kendi eline aldı."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "100 yıldır bu düzende değişmeyen bir şey var. Biletten devlete pay kalıyor."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Peki ikramiyeye dönmeyen para nereye gidiyor?"
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Dört çeyrek aldın, 1.000 lira verdin diyelim."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Bütün biletler satılırsa bunun ortalama 580 lirası oyunculara döner."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Kalan 420 lira hiçbir oyuncuya gitmez. O paranın yolculuğu şöyle."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Önce Katma Değer Vergisi ayrılıyor. Sonra şans oyunları vergisi, yüzde 10."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Ardından bayinin, işletmecinin ve diğer giderlerin payı çıkıyor."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Bilete ödediğin para tek bir cebe girmiyor. Sıra sıra paylaşılıyor."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "En sonda kalana kanunda \"kamu payı\" deniyor."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Eskiden bu para bütçeye girerdi. Oradan yurtlara ve savunma sanayisine de pay ayrılırdı."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "2022'den beri Milli Piyango'da kamu payı Türkiye Varlık Fonu'na yazılıyor."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Bu fon, devletin şirketlerini ve varlıklarını topladığı yer."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Sahibi gelmeyen ikramiye de bu hesabın içinde kalıyor."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "İkramiyenin payı da sabit değil. Kanun çok geniş bir aralık bırakıyor."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Milli Piyango bir yıllık satışın yüzde 40'ını da dağıtabilir, yüzde 93'ünü de."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Tavan eskiden yüzde 59'du. 2018'de 83'e, 2023'te 93'e çıkarıldı."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Yani sana ne döneceğine oyunun kurallarını yazan karar veriyor."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Biletleri artık devlet kendisi satmıyor. 2019'da ihale yapıldı."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "İşi 10 yıllığına Demirören ile İtalyan Sisal'in ortaklığı aldı."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Ortaklığın istediği pay, bayininki dahil, satışın yüzde 9,5'iydi."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Devletin hesaplarını inceleyen Sayıştay'ın son raporunda bir uyarı var."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Milli Piyango İdaresi'nin bileti satan şirketi denetleme yetkisi bulunuyor."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Ama denetimin nasıl yapılacağını anlatan yönetmelik hâlâ çıkmadı."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Şirket işe 2020'de başladı. İlk denetim ise ancak bu yılın nisanında başladı."
+  },
+  {
+   "bolum": "b8",
+   "mod": "dış ses",
+   "metin": "Diyelim bütün bu kesintilerden sonra 1 milyar sana çıktı. Hepsi senin mi?"
+  },
+  {
+   "bolum": "b8",
+   "mod": "dış ses",
+   "metin": "Hayır. Büyük ikramiyeden yaklaşık 200 milyon lira veraset ve intikal vergisi kesiliyor."
+  },
+  {
+   "bolum": "b8",
+   "mod": "dış ses",
+   "metin": "Eline yaklaşık 800 milyon lira geçiyor."
+  },
+  {
+   "bolum": "b8",
+   "mod": "dış ses",
+   "metin": "Devlet bilet satılırken payını alıyor, kazanınca bir daha alıyor."
+  },
+  {
+   "bolum": "b8",
+   "mod": "dış ses",
+   "metin": "Küçük ikramiyede durum farklı. Yaklaşık 67 bin liraya kadar bu vergi kesilmiyor."
+  },
+  {
+   "bolum": "b9",
+   "mod": "dış ses",
+   "metin": "\"Kimse zorla bilet aldırmıyor\" diyeceksin. Haklısın, ben de kimseye karışmam."
+  },
+  {
+   "bolum": "b9",
+   "mod": "dış ses",
+   "metin": "250 liraya üç gün hayal kurmak herkesin kendi kararı."
+  },
+  {
+   "bolum": "b9",
+   "mod": "dış ses",
+   "metin": "Benim itirazım başka. Bu kadar büyük bir kasanın hesabı herkesin önünde olmalı."
+  },
+  {
+   "bolum": "b9",
+   "mod": "dış ses",
+   "metin": "Kaç bilet satıldı, ne kadar vergi çıktı, fona ne kaldı?"
+  },
+  {
+   "bolum": "b9",
+   "mod": "dış ses",
+   "metin": "Büyük ikramiyeyi ezbere biliyoruz. Ben bu rakamları aradım ama bulamadım."
+  },
+  {
+   "bolum": "b9",
+   "mod": "dış ses",
+   "metin": "Perşembe gecesi bir numara çekilecek. Kime çıkacağını kimse bilmiyor."
+  },
+  {
+   "bolum": "b9",
+   "mod": "dış ses",
+   "metin": "Kasaya pay kalacağı ise şimdiden belli."
+  }
+ ]
+}
