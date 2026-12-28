@@ -1,4 +1,5 @@
 # Süren hikâyeler
+(Güncelleme: 28 Aralık 2026 akşam: SPK (25 Aralık verisi) 123 fonda 199,5 milyar TL ödendiğini açıkladı; 9 fon ve 4 fonda 250 bin TL altı kalan alacaklar için son tarih 31 Aralık.)
 (Güncelleme: 28 Aralık 2026 sabah: fon etiketleri X'te ilk sıralarda (#VakitFonzedeyeOdemeVakti ~20 bin, #FonzedeReiseOfkeli ~15 bin), yeni resmî ödeme duyurusu bulunamadı; pompada değişiklik yok.)
 (Güncelleme: 27 Aralık 2026 akşam: fon etiketleri X'te ilk sıralarda (#VakitFonzedeyeOdemeVakti ~15 bin, #FonzedeReiseOfkeli ~12 bin), yeni resmî ödeme duyurusu bulunamadı; pompada değişiklik yok; Bulls Yatırım, Kayatur ve Uşak Seramik 25 Aralık bono ödemelerini yapamadı.)
 (Güncelleme: 27 Aralık 2026 sabah: eski Takasbank Genel Müdürü Yunus Arıncı ve Ertan Aydın ev hapsi şartıyla, Alper Öztürk ve Mustafa Aksu adli kontrolle tahliye edildi; fon etiketleri X'te ilk sıralarda (#FonzedeicerideHirsizDisarida ~20 bin), yeni resmî ödeme duyurusu bulunamadı; pompada değişiklik yok.)
@@ -27,7 +28,7 @@
 
 ## Tasfiye edilen fonlar, ara ödemeler ve Tera
 - Durum: aktif
-- Başlangıç: 15 Eylül 2026 · Son gelişme: 11 Aralık 2026
+- Başlangıç: 15 Eylül 2026 · Son gelişme: 28 Aralık 2026
 - Özet: Pusula Portföy'ün 15 Eylül'de bazı fonlarda katılma payı iadesinde temerrüt açıklamasıyla başlayan krizde SPK fonları tasfiyeye aldı. Olağanüstü tasfiyedeki 7 fonun (Atlas, Pusula, Tera Portföy kurucu) 235.705 yatırımcısına 29,3 milyar TL'lik ilk ara ödeme 30 Ekim'de başladı; 1 milyon TL'ye kadar ödeme beklenirken hesaplara en fazla 250 bin TL yattı. Ayrıca Tera Yatırım Menkul Değerler'in izinleri 27 Ekim'de iptal edildi, yatırımcı tazmini Yatırımcı Tazmin Merkezi'ne (YTM) geçti.
 - Zaman çizelgesi:
   - 15 Eylül 2026 – Pusula Portföy KAP'ta kurucusu olduğu bazı fonların katılma payı iade ödemelerinde temerrüt oluştuğunu duyurdu (sonraki haberlere göre iki para piyasası fonu) – https://www.ekonomim.com/ekonomi/pusula-portfoy-fonlari-temerrude-dustu-haberi-918387
@@ -107,6 +108,7 @@
   - 11 Aralık 2026 (öğleden sonra) – Yeni resmî açıklama ya da ödeme duyurusu yok. X'te #KartalMeydanindayiz13Aralikta skor 620 (13 saat), #FonTlyDohThfDfiTp2TmvTamOde skor 565 (12 saat), #PPFleriKimlerSoyduAciklayin 286, #FonHIRSIZlarıParamıVersin 267; anlık listede #FondaTamAnaParaOdeBitsinBuis 1. sırada. 13 Aralık Kartal çağrısı sürüyor. Ayrı not: Kontrolmatik 100 milyon TL'lik tahvilinin 4 Aralık kuponunu ödeyemediğini KAP'a bildirdi (fon hikâyesinin parçası değil). – https://getdaytrends.com/turkey/
   - 12 Aralık 2026 – Yeni resmî açıklama yok; X'te #FondaTamAnaParaOdeBitsinBuis skor 736 (15 saat), #KartalMeydanindayizAralik13 skor 677 (14 saat); 13 Aralık Pazar Kartal çağrısı sürüyor – https://getdaytrends.com/turkey/
   - 13 Aralık 2026 – Saat 13.00'te İstanbul Kartal'da FOMADER "Büyük İstanbul Buluşması"; talep tam anapara + TÜFE farkı; İzmir'den ~100 kişi; X'te #Aralik13KartalMeydanindayiz 26,2 bin, #DohTlyThfTp2DfiTamAnaParaOde 16,4 bin tweet – https://www.cumhuriyet.com.tr/turkiye/fon-magdurlarindan-iktidara-adalet-cagrisi-2563943
+  - 28 Aralık 2026 – SPK: 123 fonda 444.995 yatırımcıya 199,5 milyar TL ödendi; 4 fonda kalanı 250 bin TL ve altı olanlara ödeme 31 Aralık'a kadar – https://www.haberturk.com/ekonomi/spk-dan-fon-aciklamasi-199-5-milyar-tl-odeme-yapildi-3938326
 - Açık sorular: 250 bin TL sınırı nereden çıktı, kalan para ne zaman ve hangi oranda ödenecek? Ara ödeme alanların katılma payları ne olacak? Tera Yatırım için alacaklılar cetveli ne zaman ilan edilecek? Olağanüstü tasfiyedeki dokuz fonda kalan ödeme ne zaman? Net tutarı sıfır sayılan 10.680 kişi itiraz edebilecek mi? Mevduat stopajı ne zaman, kaç puan inecek? 30 Kasım'da yeniden açılan 26 fonda ilk gün ne kadar çıkış olacak, bu fonlarda kaç yatırımcı var?
   - 13 Aralık 2026 öğleden sonra – Kartal mitingi yapıldı (13.00; bir haberde ~3 bin kişi, tek kaynak); talepler tam anapara + enflasyon farkı, yeni resmî açıklama yok. X'te #FonzedeKartalMeydanda 22,1 bin tweet, 1. sıra – https://cumhuriyet.com.tr/turkiye/fon-magdurlari-istanbul-da-bir-araya-geldi-kartal-da-hak-arama-mitingi-2564513
   - 24 Aralık 2026 – Yeni resmî ödeme duyurusu bulunamadı; X'te #455BinMagdurunAnaparası (skor 728, 15 saat), #FONihanetinde99GünOldu; SPK maddelerini de içeren yaklaşık 10 maddelik teklif 23 Aralık'ta milletvekili imzasına açıldı – https://www.endeks24.com/emekli-ayligi-icin-kanun-teklifi-imzaya-acildi-spk-dahil-yaklasik-10-madde
