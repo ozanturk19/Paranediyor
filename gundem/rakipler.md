@@ -1,29 +1,27 @@
-# Rakipler: 2026-12-25 (IG, son 72 saat)
+# Rakipler: 2026-12-28 (IG, son 72 saat)
 
-26 Reels, 10 hesap tarandı, tarama hatası yok (teknikmedya: pencerede Reels yok). Rakamlar tarama anındaki değerlerdir; 24 Aralık videoları henüz yeni. Rakip videolardaki iddialar doğrulanmadı. Transkripti olmayan videolar açıklama metninden okundu; "neden tuttu" sütunu yorumdur.
+17 Reels, 10 hesap tarandı, tarama hatası yok (caglasekerc ve teknikmedya: pencerede Reels kaydı yok). Rakamlar tarama anındaki değerlerdir; 27 Aralık videoları henüz yeni. Rakip videolardaki iddialar doğrulanmadı. Tutanlardan yalnız yerinde.tarih videolarının transkripti var; diğer kancalar açıklama metninden. "Neden tuttu" sütunu yorumdur.
 
 ## TUTANLAR
 
 hesap | izlenme | medyanın X katı | kanca | neden tuttu | link
 --- | --- | --- | --- | --- | ---
-caglasekerc | 997 bin | 2,4 | 50 bin lira maaş, yüzde 30 fiyat artışı: yüzde 20 zam gerçekten zam mı | para sorusu + gündem: tek maaş örneği, izleyici kendi bordrosuna uyguluyor (23 Aralık'ta 684 bindi, hâlâ yürüyor) | https://www.instagram.com/reel/DhQeV3RIjdR/
-abdulkadrgenc | 469 bin | 4,9 | Nike, cevaplanmayan bir mail yüzünden Messi'yi kaçırdı (açıklamadan; reklam iş birliği) | isim + küçük hata, büyük kayıp; izlenme ücretli destekli olabilir, ölçü sayma | https://www.instagram.com/reel/DhSu37QBpez/
-meldayucelkocaalp | 428 bin | 1,7 | Mevduattan konuta ne zaman geçilir, ev almak mı kirada kalıp biriktirmek mi (açıklamadan) | para sorusu: elinde birikimi olanın kararı, uzman cevabı | https://www.instagram.com/reel/DhR8Xxbuq-M/
-yerinde.tarih | 413 bin | 0,6 (300 bin üstü) | Futbol ekonomisini büyüten yıldızlar değil, Belçika alt liginden bir oyuncu | kanca: ters köşe + isim, ardından kişi hikâyesi (Bosman) | https://www.instagram.com/reel/DhPryV0o6K5/
-meldayucelkocaalp | 389 bin | 1,6 | Koçtaş'ta 26 yıllık ortaklık bitti, İngiliz ortak çekildi (açıklamadan) | isim + gündem: herkesin bildiği marka, "neden gitti" merakı | https://www.instagram.com/reel/DhTeTU-ud_F/
-oguzhan.guzelkaralar | 373 bin | 0,8 (300 bin üstü) | Yeni asgari ücret, 2027 sonundaki dolar kurunu da söylüyor (açıklamadan) | gündem + para sorusu: herkesin gördüğü rakamdan dolar tahmini | https://www.instagram.com/reel/DhSRbqwoOce/
-abdulkadrgenc | 306 bin | 3,2 | Ev işlerine ömrün ne kadarı gidiyor (açıklamadan; reklam iş birliği) | gündelik soru; izlenme ücretli destekli olabilir, ölçü sayma | https://www.instagram.com/reel/DhP_aLLB-HP/
-teknikmedya01 | 289 bin | 3,0 | Kurtlar Vadisi göndermeli borsa/yabancı yatırımcı esprisi (açıklamadan; içerik tam okunamadı) | isim: tanıdık dizi; beğeni oranı yüksek (11 bin) | https://www.instagram.com/reel/DhS5o4aIiSR/
+tahirelkocaaaa | 239 bin | 7,4 | Evini satıp altın alan adam ne durumda (açıklamadan) | para sorusu + tanıdık karar: tek kişinin hamlesi gerçek veriyle hesaplanıyor, izleyici sonucu merak ediyor | https://www.instagram.com/reel/Dhap9AtoHe5/
+dantetahaurper | 367 bin | 5,4 | Asgari ücret zammının bir kazananı var, o da maaşı alan değil (açıklamadan) | kanca: gizli kazanan + adalet duygusu (tüketim vergisi ile borsa kazancı kıyası); yorum yüksek (735) | https://www.instagram.com/reel/DhZxFDzJ-Qn/
+oguzhan.guzelkaralar | 900 bin | 1,8 | Altın düşerken Trump ne istiyor (açıklamadan) | gündem + isim: herkesin sorduğu düşüş, tek bir kişinin isteğine bağlanıyor | https://www.instagram.com/reel/DhX7jyURuL7/
+yerinde.tarih | 810 bin | 1,2 (300 bin üstü) | Avrupalıların parası mı yoktu da kule merdivenlerini daracık yaptılar | kanca: gündelik merak sorusu, cevap savunma mantığı | https://www.instagram.com/reel/DhXkY_GIunK/
+yerinde.tarih | 572 bin | 0,8 (300 bin üstü) | Elon Musk'ın çocuğuna verdiği kodlu isim, Mehmet Akif'in adıyla nasıl buluşuyor | isim: iki uzak kişi arasında köprü | https://www.instagram.com/reel/Dhc0egKoAW_/
 
 ## DALGA
 
-- **Asgari ücret (36.521 lira):** 4 hesap. caglasekerc (997 bin; ikinci video "senin enflasyonun kaç" 260 bin, 0,6 katı), oguzhan.guzelkaralar (373 bin, dolar bağı), abdulkadrgenc (aynı "gerçek artış kaç lira" sorusu üç ayrı sürüm: 98 bin, 43 bin, 18 bin), dantetahaurper (iki video, yeni yüklenmiş, ölçü için erken). Karar sonrası yüklenen "gerçek zam ne kadar" videoları şimdilik karar öncesindeki örneğin gerisinde; aynı hesabı tekrarlamak kalabalığa girmek olur.
-- **2027'de dolar kaç lira:** oguzhan.guzelkaralar (373 bin; aynı konunun ikinci sürümü 40 bin) ve meldayucelkocaalp (178 bin, 0,7 katı; hanehalkı beklenti anketi).
+- **Altın düşüşü:** oguzhan.guzelkaralar (900 bin; aynı gün ikinci sürüm 56 bin) ve tahirelkocaaaa (239 bin). İkisi de tutanda; biri Fed/Trump tarafından, öbürü ev satan kişinin kaybı tarafından anlattı.
+- **Asgari ücret:** dantetahaurper (367 bin; 25 Aralık'tan sonraki ana konusu) ve tahirelkocaaaa (aynı "gerçek zam" hesabı iki kez, 1,8 bin ve 1,2 bin). Düz "enflasyondan sonra ne kaldı" hesabı bu pencerede tutmadı; "kim kazanıyor" açısı tuttu.
+- **Kahve parası:** abdulkadrgenc (latte kimin cebine; 181 bin, 1,4 katı, ikinci yükleme 62 bin) ve meldayucelkocaalp (hazır giyim zinciri mağazaya kafe açıyor; 245 bin, 0,8 katı).
 
 ## BOŞ AÇI
 
-Taranan videolarda zam hep çalışanın cebinden anlatıldı; o maaşı ödeyecek küçük esnafın kasasında ne olduğu ve bunun hangi fiyata, ne zaman yansıyacağı işlenmedi.
+Altının düşüşü elinde altın olanın kazancı ya da kaybı olarak anlatıldı; altın borcu ödeyecek ya da düğün için altın alacak olanın hesabı işlenmedi.
 
 ## UZUN ADAYI
 
-Koçtaş'tan İngiliz ortağın çıkışı: 26 yıllık ortaklık nasıl kuruldu, neden bitti, Türkiye'den çekilen diğer yabancı perakendecilerle ortak yanı ne. Bilinen marka + "neden gittiler" sorusu kısa sürümde medyanın 1,6 katına çıktı; aile, para ve perakende tarihi uzun formatı taşır. Ortaklık tarihi, pay oranı ve satış bedeli KAP'tan doğrulanmalı.
+"Evini satıp altın alan mı kazandı, evde kalan mı": kısa sürümü küçük bir hesapta medyanın 7,4 katına çıktı. Konut fiyatı, gram altın ve kirayı birkaç dönem üzerinden kıyaslamak uzun formatı taşır. Rakamlar TCMB konut fiyat endeksi ve gram altın serisinden doğrulanmalı.
