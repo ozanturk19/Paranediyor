@@ -1,73 +1,115 @@
-# 28 Aralık 2026 Pazartesi – Akşam bülteni (ayrıntılı)
+# 29 Aralık 2026 Salı – Sabah bülteni (ayrıntılı)
 
 ## Telegram metni
-PARA NE DİYOR? – 28 Aralık 2026 AKŞAM
+PARA NE DİYOR? – 29 Aralık 2026 Salı GÜNDEM
 ━━━━━━━━━━━━━━━━━━━━
 
-GÜN İÇİNDE KONUŞULAN
+BUGÜN 2 KONU (birini seç ya da "hiçbiri" de)
 
-1. Vestel banka borcunu nasıl erteliyor? (11/15, isim)
-Banka kredileri 2041'e yayılıyor, ilk iki yıl anapara ve faiz ödenmeyecek; sözleşme imza aşamasında. Az anlatılan: eylül sonunda 102 milyarlık kredinin 67 milyarı bir yıldan kısa vadeliydi.
+1. Yıl sonunda topladığımız fişlerin parası nereye gitti? (hafıza/merak)
+İlk iki cümle: "Yıl sonunda salonda fiş sayılan geceleri hatırlıyor musun? O zarftan asgari ücretliye bir maaştan fazla para çıkıyordu."
+Mekanizma: Fiş iadesi maaşla büyüyordu, yerine gelen indirim asgari ücretten hesaplandı.
+Kaybeden / kazanan: İyi maaşlı ve 2007 fişleri kaybetti, bekâr asgari ücretli kazandı.
+Zayıf yanı: Rakamlar eski lirayla; 25 yaş altı zarfı hatırlamaz.
 
-2. GÜNCELLEME: Fon ödemelerinde 31 Aralık (9/15, süren hikâye)
-SPK'ya göre 123 fonda 199,5 milyar lira ödendi. Dört fonda yıl sonuna kadar ödenecekler, kalan alacağı 250 bin lirayı geçmeyenler.
+2. Espressolab'ı kim aldı, kurucular neden kaldı? (merak, satış 9 Aralık)
+İlk iki cümle: "Espressolab'ın yüzde 70'i artık Abu Dabili bir şirketin. Kurucular ise masadan kalkmadı."
+Mekanizma: Yüzde 70 için 102 milyon dolar ödendi, kalan yüzde 30 kurucularda ve mevcut ortaklarda.
+Kaybeden / kazanan: Hisse satan ortaklar nakde döndü, alıcı tanınan bir zincirin kontrolünü aldı.
+Zayıf yanı: Haber 3 haftalık, son kafe videoları zayıf gitti.
 
-3. ABD Küba'yı vurdu, petrol neden sıçramadı? (9/15, dünya aynası)
-Brent 88 dolar civarında, neredeyse aynı yerde. Küba petrol satan değil, alan bir ülke.
-
-4. Ekonomik güven yılın en düşüğünde (8/15, gündem)
-Endeks 98,4'ten 95,9'a indi. En sert düşüş perakendecide: yüzde 4,8.
+Taslağı hazır olan: 1 (metin puanı 9/12)
 ━━━━━━━━━━━━━━━━━━━━
 
-RAKİPTE BUGÜN
+RAKİPTE NE TUTTU
 
-• Selçuk Geçer: Gram altın bu yıl enflasyona yenildi – 11 bin (6 kat); "güvenli liman" beklentisini ters çeviriyor.
+• Tahir Elkoca: Evini satıp altın alan adam ne durumda – 239 bin (7,4 kat); tek kişinin kararı gerçek hesapla izleniyor. Bizim açımız: tek bir kişinin hesabıyla anlat.
 
-**Öğleden sonra taslağı yok:** yeni adayların en yükseği 11/15; 12 eşiği aşılmadı, sabahki seçim (askerlik borçlanması, 12) geçilmedi.
+• Dante Taha Urper: Asgari ücret zammının gizli kazananı – 367 bin (5,4 kat); adalet duygusu ve "kim kazanıyor" sorusu.
+
+• Oğuzhan Güzelkaralar: Altın düşerken Trump ne istiyor – 900 bin (1,8 kat); herkesin sorusu tek isme bağlanmış.
+━━━━━━━━━━━━━━━━━━━━
+
+SÜREN HİKÂYELER
+
+• Fon ödemeleri: Dört fonda kalan alacağı 250 bin lirayı geçmeyenlere ödeme en geç 31 Aralık'ta.
+━━━━━━━━━━━━━━━━━━━━
+
+UZUN HAVUZ
+Eklenen: Fiş zarfından vergi istisnasına, Espressolab nasıl büyüdü ve satıldı
+━━━━━━━━━━━━━━━━━━━━
+
+TAKVİM
+
+• 29 Aralık 10.00 – TÜİK yoksulluk ve yaşam koşulları; 14.00 BDDK banka verileri
+
+• 30 Aralık 10.00 – Kasım işsizlik verisi
+
+• 31 Aralık – Kasım dış ticaret; askerlik borçlanması, çiftçi kaydı ve fon ödemesinde son gün
+
+• 4 Ocak 10.00 – Aralık enflasyonu
+
+## Bugünün seçimi
+**Fiş zarfı.** En güçlü aday: herkesin hatırladığı sahne, kimin kazanıp kimin kaybettiği belgeli, yıl sonu tam zamanı.
+Açılar: (1) kim kazandı kim kaybetti (seçildi), (2) 2007'nin boşa giden fişleri, (3) bugün bordroda neye dönüştü.
+Kancalar ve kör puan (10): soru "salonda fiş sayılan geceler" 7; iddia "zarf dolusu fiş topluyordun" 6; "2007 fişleri ödenmedi" 9.
+Metin: 1. tur 9/12 (tam metin 'Y' açılışıyla), 2. tur 9/10'luk açılışla denendi, 8/12. 1. tur sürümü önerilerle teslim edildi (bir satır çıkarıldı: sahte fiş uyarısı). En yüksek kanca bu yüzden KANCA B'ye yazıldı.
+Taslak: gundem/taslak/2026-12-29-sabah.json
 
 ## Adaylar
 
-### 1. Vestel banka borcunu nasıl erteliyor?
-- Mercek: isim. Puan 11/15 (tanıdık 2, cebe 1, tazelik 2, büyük soru 3, boşluk 1, açımız 2). Uzun potansiyeli 3.
-- Ne oldu: banka kredileri 2041 vadeli yapılandırılıyor, ilk iki yıl anapara ve faiz yok; 28 Aralık'ta sözleşme imza süreci başladı (imza tamamlanmadı). Başvuru 26 Haziran (5411, geçici 32. madde).
-- Rakamlar (sayfa açıldı): 30 Eylül konsolide banka kredisi ~102 milyar TL (Endeks24 hesabı), 67 milyarı 1 yıldan kısa; 9 ay net zarar 17,6 milyar TL; 500 milyon dolarlık tahvil vadesi 2029→2035, faiz %9,75→%4; Fitch 18 Aralık CCC. https://www.endeks24.com/vestel-in-banka-borcunda-vade-2041-e-uzuyor-ilk-iki-yil-odeme-yok
-- Kimsenin anlatmadığı taraf: önce tahvil sahipleri, şimdi bankalar; bekleyen taraf alacaklılar.
-- Dört soru: alacaklı bekliyor, şirket nefes alıyor · evlerdeki marka, borçta 15 yıl erteleme · 102 milyarın 67'si kısa vadeli · imza süreci bugün
-- Beş koltuk: Editör: bugün · Muhabir: KAP metni açılmadı, tek site açıldı · İzleyici: "garantim ne olacak?" (cevap yok, yazılmadı) · Kanca: iyi · Şüpheci: 8 Kasım'da tahvil videomuz var, yeni olan banka ayağı
-- Eleyen üç soru: hesap ve bağlantı var · şirketin ve alacaklının derdi · Vestel'de çalışan ya da hissesi olan arkadaşa
+### 1. Yıl sonunda topladığımız fişlerin parası nereye gitti?
+- Mercek: hafızadaki sahne. Puan 13/15 (tanıdık 3, cebe 2, tazelik 1, büyük soru 3, boşluk 2, açımız 2). Uzun 2 (para akışı var; dönem görüntüsü ve toplam rakamlar aranmalı).
+- Ne oldu: ücretli vergi iadesi 5615 sayılı Kanunla 1 Ocak 2007'den geçerli kalktı; AGİ 2008'de başladı; 2022'de AGİ yerine asgari ücret istisnası geldi.
+- Rakamlar: 2006 asgari net 380,46 YTL, belge 5.416,2, iade 396,97; net 2.000 için iade 1.454,83 (https://www.milliyet.com.tr/ekonomi/vergi-iadesi-son-kez-dolduruluyor-184220). AGİ 2008 bekâr 547,56 yıllık (https://www.alomaliye.com/2008/10/13/asgari-gecim-indirimi-ile-ilgili-20-soru-20-cevap/). 2027 gelir vergisi istisnası 5.478,17 (https://www.ey.com/tr_tr/insights/tax/2027-asgari-ucret). AYM ret (https://www.alomaliye.com/2010/04/28/anayasa-mahkemesi-karari-e-200744-5615-sayili-kanun-hk/).
+- Anlatılmayan taraf: eşit indirim, maaşı yüksek bekâra kayıp yazdı.
+- Dört soru: iyi maaşlı kaybetti, asgari ücretli kazandı · fiş derdi bitti ama 2007 boşa · 1.500 yerine 550 · yıl sonu.
+- Beş koltuk: Editör: aralık = fiş zarfı ayı · Muhabir: iade tablosu tek kaynak · İzleyici: "annem toplardı" · Kanca: sahne · Şüpheci: 2007'nin boşa gittiğini az kişi bilir.
+- Eleyen: hesap var · insanların parası · anne babaya gönderilir.
+- İzleyicinin sorusu: O fiş parası şimdi nerede?
 
-### 2. GÜNCELLEME: Fon ödemelerinde 31 Aralık
-- Mercek: süren hikâye. Puan 9/15 (1,2,2,1,1,2). Uzun potansiyeli 2 (konu zaten süren hikâye).
-- SPK (veri 25 Aralık): 123/131 fon, 444.995 yatırımcı, 199,5 milyar TL; tamamını alan 401.747. 9 fonun tasfiyesi ve 4 fonda (Tera Hisse, Tera Dördüncü Hisse Serbest, Pusula Para Piyasası Katılım, Atlas Katılım Hisse Serbest) kalanı 250 bin TL ve altı olanlara ödeme en geç 31 Aralık. https://www.haberturk.com/ekonomi/spk-dan-fon-aciklamasi-199-5-milyar-tl-odeme-yapildi-3938326
-- Dört soru: küçük yatırımcı alıyor, büyük alacaklı bekliyor · ödendi denirken kalan var · 250 bin sınırı · 31 Aralık
-- Eleyen: kısmen · derdi · fonda parası kalan yakına
+### 2. Espressolab'ı kim aldı?
+- Mercek: isim (merak). Puan 10/15 (2,1,1,2,2,2). Uzun 2 (2014'ten 24 ülkeye; para analizi açılmalı).
+- MAIR Group yüzde 70'i yaklaşık 102,6 milyon dolara aldı, 9 Aralık; kurucular ve mevcut ortaklar yüzde 30. https://ekonomi.haber7.com/ekonomi/haber/3683447-espressolabin-yuzde-70i-baeli-sirkete-satildi-iste-odenen-rakam · https://www.milligazete.com.tr/espressolab-yeni-sahibi-kim-kimin-oldu-yuzde-kaci-satildi-mair-group-ne-kadar-odedi
+- Anlatılmayan taraf: satış bedelinden kimin ne aldığı. Dört soru: satan ortaklar kazandı · kafe videoları zayıf ama alıcı para veriyor · %100 için kabaca 147 milyon dolar (hesap) · 3 hafta önce.
+- Beş koltuk: Editör: eski · Muhabir: iki site · İzleyici: tanıyor · Kanca: orta · Şüpheci: haber yayıldı. Eleyen: bağlantı zayıf · kısmen · kahve seven arkadaşa. Soru: Neden sattılar? (cevap yok)
 
-### 3. ABD Küba'yı vurdu, petrol neden sıçramadı?
-- Mercek: dünya aynası. Puan 9/15 (3,1,2,1,1,1). Uzun potansiyeli 1.
-- Havana'da askerî tesis ve tersane vuruldu; Küba kalan diplomatik bağı kesti; Brent 88,23 (yaklaşık yatay), ABD çip hisseleri düşüşte (çip yasası haberi). https://www.kcra.com/article/stocks-us-cuba-strike/74801357
-- Kimsenin anlatmadığı taraf: Küba net petrol ithalatçısı (arama özeti; rakamları doğrulanmadı).
+### 3. TYH Tekstil 13 fabrikadan 7'sini neden kapattı?
+- Mercek: sektör derdi. Puan 9/15 (1,2,2,2,1,1). Uzun 2. 26 Ekim haberi: 6.900 çalışan 1.900'e (tek site açıldı) https://ekonomi.haber7.com/ekonomi/haber/3670152-tekstil-sirketi-konkordato-ilan-etti-7-fabrika-kapandi-5-bin-isci-cikarildi ; Ordu fabrikası 17 Aralık sonrası kapandı, Keşan için sendika iddiası (arama özeti).
+- Anlatılmayan taraf: işçi alacakları. Dört soru: işçi kaybediyor · - · 5 bin kişi · mahkeme sonrası. Beş koltuk: tekrar riski (15 Kasım giyim videosu). Eleyen: dertli · tekstilcilere. Soru: Alacaklar ne olacak?
 
-### 4. Ekonomik güven yılın en düşüğünde
-- Mercek: gündem. Puan 8/15 (1,1,2,1,1,2). Uzun 0.
-- 98,4 → 95,9; perakende 113,6 → 108,2; reel kesim 101,3 → 97,5. https://www.endeks24.com/ekonomik-guven-endeksi-aralikta-95-9-a-indi-2026-nin-en-dusuk-duzeyi
+### 4. Elektrik destek sınırı 1 Ocak'ta iniyor
+- Mercek: cüzdan. Puan 10/15 (3,3,2,1,0,1). Uzun 0. 4.000→3.000 kWh, aşanlar kademeli geçiyor. https://www.birgun.net/haber/elektrik-faturalarinda-yeni-donem-1-ocak-ta-baslayacak-milyonlarca-abone-destek-kapsami-disinda-kalacak-754306 · https://www.cumhuriyet.com.tr/ekonomi/milyonlarca-aboneyi-ilgilendiren-elektrik-karari-1-ocak-ta-basliyor-iste-fatura-siniri-ve-destekten-cikis-takvimi-2568406
+- 27 Aralık'ta işlendi; yeni gelişme yok. Dört soru: yüksek tüketen öder. Eleyen: bilinen haber.
 
-### 5. Sektör radarı: TYH Tekstil Ordu fabrikası
-- Mercek: sektör derdi. Puan 8/15. Yaklaşık 350 işçinin alacağı ödenmemiş; tarih ve rakamlar yalnız arama özeti, Telegram'a alınmadı.
+### 5. Zeytinyağı ucuzladı, üretici zeytini toplayacak mı?
+- Mercek: sektör. Puan 9/15 (3,1,1,1,1,2). Uzun 1. Arama özeti: Nazilli'de 270-280 TL'den 130 TL'ye (tek, doğrulanmadı). 29 Kasım "zeytin dalda" videosu var. Eleyen: tekrar.
 
-## Rakip radarı (YouTube, 12 saat)
-- Selçuk Geçer: "Gram altın bu yıl enflasyona yenildi" 11,4 bin, 6,3 kat; beklenti tersine. https://youtu.be/PPB5JodI4D8
-- Selçuk Geçer: "Dolar 90, altın 11 bin" 7,2 bin, 4 kat (tahmin videosu, bize uymaz).
-- Halil İbrahim Göker: Küba videosu 27,6 bin (yeni, hızlı açılıyor).
-- BİZ: Türk Telekom 4,2 bin, 2,8 kat.
-- Abdulkadir Genç: latte bölüm 2, henüz yeni.
+### 6. Fon ödemelerinde 31 Aralık (süren)
+- Puan 8/15. SPK: 123 fonda 199,5 milyar TL; dört fonda kalanı 250 bin ve altı olanlara en geç 31 Aralık. https://spk.gov.tr/duyurular/basin-duyurulari/2026/bilgilendirme_28122026 · Uzun 2.
 
-## Piyasa (18.17)
-BIST 100 11.049,32 (-%0,2); dolar/TL 51,64; ons ~3.606; gram ~5.990 (hesap); Brent ~88. Kaynak: Yahoo.
+### 7. ABD-Küba: petrol neden sıçramadı?
+- Dünya aynası. Puan 7/15. Brent ~89 (Yahoo 88,98). Dün işlendi. Uzun 1.
 
-## Bu akşam
-Saati doğrulanmış karar ya da veri bulunamadı.
+### 8. Beyaz eşyada ihracat kaybı
+- Sektör. Puan 8/15. Ocak-kasım ihracat yüzde 15 düşüş (arama özeti, Dünya). Yapılanlar'da var. Uzun 1.
 
-## Yarın sabah için
-1. Askerlik borçlanması: 31 Aralık'tan önce yayınlanmalı, taslak hazır.
-2. Vestel: 15 yıla yayılan borç; imza ve KAP metni kontrol edilsin.
-3. Bernardo: ihale sonucu bulunursa hafıza konusu olarak güçlü.
+## Süren hikâye gelişmeleri
+Fon: etiketler X'te ilk sıralarda (#FondaTalanAkPartideYalan ~22 bin); SPK 28 Aralık bilgilendirmesi. Akaryakıt: yeni değişiklik bilgisi yok.
+
+## Rakip radarı
+rakipler.md (28 Aralık, IG): Tahir Elkoca 239 bin (7,4x) https://www.instagram.com/reel/Dhap9AtoHe5/ · Dante 367 bin (5,4x) https://www.instagram.com/reel/DhZxFDzJ-Qn/ · Güzelkaralar 900 bin (1,8x) https://www.instagram.com/reel/DhX7jyURuL7/ . Boş açı: altın borcu olanın hesabı (28 Aralık'ta aday oldu).
+YouTube radarı: 14 kanal 503 verdi; okunanlarda rakipten güçlü video yok. Bizim: Laleli 14 bin (10x), Türk Telekom 13 bin (9,4x): "yer/şirket + nasıl" tutuyor.
+Dalga: altın düşüşü ve asgari ücret.
+
+## Haftalık karışım
+Kota yok. Son seçimler askerlik, piyango, KEY, Panda: bugünkü yine hafıza ama duygu farklı (zarf/bordro).
+
+## Takvim ve açıklanınca bakılacak rakamlar
+- 29 Aralık 10.00 yoksulluk (yoksulluk oranı, maddi yoksunluk), 14.00 BDDK kasım (takipteki alacak)
+- 30 Aralık 10.00 işsizlik (atıl işgücü)
+- 31 Aralık dış ticaret; son günler: askerlik borçlanması, ÇKS, fon ödemesi
+- 4 Ocak 10.00 TÜFE ve Yİ-ÜFE (ÖTV ayarı)
+
+## Yedek: haber şart değil
+"Kayseri'nin 73 yıllık kot fabrikası" işlendi; bu yüzden: "Bakkaldaki Salat yağı neden kaybolmuştu?" (yalnız arama özeti: 1990 sonunda üretim durdu, 2013'te döndü; doğrulanmalı).

@@ -1,0 +1,161 @@
+{
+ "id": "bot_20261229_fis_zarfi",
+ "baslik": "Yıl sonunda topladığımız fişlerin parası nereye gitti?",
+ "tab": "Bot: fiş zarfı",
+ "tez": "Fiş zarfı kaldırılınca zahmet bitti, ama 2007 fişleri boşa gitti ve herkese asgari ücretten hesaplanan indirim iyi maaşlıya kaybettirdi.",
+ "kanca": "Yıl sonunda salonda fiş sayılan geceleri hatırlıyor musun?",
+ "lead_etiket": "BÜLTEN BOTU TASLAĞI",
+ "lead": "Hafıza kapısı · sahne/anı sorusu · soğuk dinleyici 9/12 (1. tur, kanca 2/2), yeniden anlatım tuttu; o turun satır önerileri uygulandı. 2. turda paradoks açılışlı deneme 8/12 aldı ve kullanılmadı. Zayıf nokta: eski lira (YTL) rakamları; 25 yaş altı zarfı hatırlamaz. Hesap: 4.600 = 380,46 x 12; 5.400 = 5.416 YTL belge; 400 = 397; 1.500 = 1.455 (2006 harcaması); 550 = 547,56 (2008, bekâr AGİ); 'iyi maaş' karşılaştırması 2006 iadesi ile 2008 AGİ'si arasında, bekâr için; 5.500 = 5.478,17 (2027 ocak gelir vergisi istisnası, damga hariç). Tek kaynaklı: iade tablosu (Milliyet). Unakıtan sözü TBMM tutanağından. Çekimden önce tek kontrol: eski bir bordroda ya da fiş zarfında görüntü bul. KANCA B: 2007'de biriktirilen fişlerin karşılığında tek kuruş ödenmedi. (kanca puanı 9/10; A: 7/10)",
+ "loop": {},
+ "bolum_basliklari": {
+  "kanca": "Kanca",
+  "zarf": "Fiş zarfı",
+  "donus": "Zarf kalkıyor",
+  "ayrinti": "İki ayrıntı",
+  "gorus": "Görüş",
+  "final": "Bugün"
+ },
+ "bolum_kaynaklari": {
+  "zarf": "Milliyet, 6 Ocak 2007",
+  "donus": "TBMM tutanağı, 2007; Hürriyet, 31 Mart 2007",
+  "ayrinti": "Hürriyet 2007; Anayasa Mahkemesi E.2007/44; Alomaliye 2008",
+  "final": "EY Türkiye, 2027 asgari ücret"
+ },
+ "ek_kaynaklar": [
+  {
+   "metin": "Milliyet: 2006 iade oranları ve maaşa göre tablo",
+   "url": "https://www.milliyet.com.tr/ekonomi/vergi-iadesi-son-kez-dolduruluyor-184220"
+  },
+  {
+   "metin": "TBMM tutanağı: Unakıtan'ın gerekçesi, 2007 kaybı tartışması",
+   "url": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak20230120/22/5/70/2dae0501-008d-461b-a0bf-136f6b9ef7a2.html"
+  },
+  {
+   "metin": "Hürriyet: yılbaşından geçerli kaldırma, AGİ 2008",
+   "url": "https://www.hurriyet.com.tr/vergi-iadesi-kalkti-simdi-ne-olacak-6239919"
+  },
+  {
+   "metin": "AYM kararı: iptal istemi oy birliğiyle ret",
+   "url": "https://www.alomaliye.com/2010/04/28/anayasa-mahkemesi-karari-e-200744-5615-sayili-kanun-hk/"
+  },
+  {
+   "metin": "Alomaliye: 2008 AGİ 547,56 TL; 2007'de uygulama yok",
+   "url": "https://www.alomaliye.com/2008/10/13/asgari-gecim-indirimi-ile-ilgili-20-soru-20-cevap/"
+  },
+  {
+   "metin": "EY: 2027 gelir vergisi istisnası 5.478,17 TL",
+   "url": "https://www.ey.com/tr_tr/insights/tax/2027-asgari-ucret"
+  }
+ ],
+ "almadiklarim": [
+  "2006'da toplam iade 2,5 milyar YTL (yalnız muhalefet konuşması)",
+  "Zarflara başkasının fişinin konduğu (yalnız arama özeti)",
+  "AGİ'nin devlete 500 milyon YTL kazandıracağı hesabı (yalnız arama özeti)"
+ ],
+ "satirlar": [
+  {
+   "bolum": "kanca",
+   "metin": "Yıl sonunda salonda fiş sayılan geceleri hatırlıyor musun?"
+  },
+  {
+   "bolum": "zarf",
+   "metin": "O zarftan asgari ücretliye bir maaştan fazla para çıkıyordu."
+  },
+  {
+   "bolum": "zarf",
+   "metin": "Adı vergi iadesiydi: fiş topluyor, paranın küçük bir kısmını geri alıyordun."
+  },
+  {
+   "bolum": "zarf",
+   "metin": "Ama hepsini alman için maaşından çok fiş toplaman lazımdı."
+  },
+  {
+   "bolum": "zarf",
+   "metin": "2006'da asgari ücretlinin eline yılda yaklaşık 4.600 lira geçiyordu."
+  },
+  {
+   "bolum": "zarf",
+   "metin": "Ondan 5.400 liralık fiş isteniyor, geriye 400 lira kadar veriliyordu."
+  },
+  {
+   "bolum": "zarf",
+   "metin": "Maaşın yükseldikçe zarf kalınlaşıyor, geri gelen para da büyüyordu."
+  },
+  {
+   "bolum": "zarf",
+   "metin": "Ayda 2 bin lira alan biri, yılda yaklaşık 1.500 lira geri alıyordu."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Sonra 2007 baharında Meclis bu zarf işini bitirdi."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Maliye Bakanı Kemal Unakıtan, ücretlileri bu eziyetten kurtardıklarını söyledi."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Yerine asgari geçim indirimi geldi: maaş vergisinden kendiliğinden düşülen bir miktar."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Kulağa harika geliyor. Ama iki ayrıntı vardı."
+  },
+  {
+   "bolum": "ayrinti",
+   "metin": "Birincisi, fiş parasını 2007'nin başından itibaren sildiler."
+  },
+  {
+   "bolum": "ayrinti",
+   "metin": "Yeni indirim ise 2008'de başladı."
+  },
+  {
+   "bolum": "ayrinti",
+   "metin": "Yani 2007'de biriktirilen fişlerin karşılığında tek kuruş ödenmedi."
+  },
+  {
+   "bolum": "ayrinti",
+   "metin": "Muhalefet bunu mahkemeye götürdü. Anayasa Mahkemesi itirazı oy birliğiyle reddetti."
+  },
+  {
+   "bolum": "ayrinti",
+   "metin": "İkincisi, yeni indirim maaşınla birlikte büyümüyordu."
+  },
+  {
+   "bolum": "ayrinti",
+   "metin": "Kim ne kazanırsa kazansın, asgari ücret üzerinden hesaplanıyordu."
+  },
+  {
+   "bolum": "ayrinti",
+   "metin": "Bekâr asgari ücretli kârlı çıktı: yılda 550 lira kadar aldı."
+  },
+  {
+   "bolum": "ayrinti",
+   "metin": "Ayda 2 bin lira alan bekâr da aynı 550 lirada kaldı."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Oysa zarfla 1.500 lira alıyordu."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Fiş derdi bitti, ama faturayı iyi maaş alan ödedi."
+  },
+  {
+   "bolum": "final",
+   "metin": "Peki o indirim bugün nerede? 2022'de o da kalktı."
+  },
+  {
+   "bolum": "final",
+   "metin": "Yerine, maaşın asgari ücret kadarlık kısmından vergi almama kuralı geldi."
+  },
+  {
+   "bolum": "final",
+   "metin": "Ocakta bu, ayda yaklaşık 5.500 lira gelir vergisi kesilmiyor demek."
+  },
+  {
+   "bolum": "final",
+   "metin": "Ve bunun için tek bir fiş bile göstermen gerekmiyor."
+  }
+ ]
+}

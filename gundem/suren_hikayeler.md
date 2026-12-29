@@ -1,4 +1,5 @@
 # Süren hikâyeler
+(Güncelleme: 29 Aralık 2026 sabah: fon etiketleri X'te üst sıralarda (#FondaTalanAkPartideYalan ~22 bin); yeni ödeme duyurusu yok, dört fonda kalanı 250 bin TL ve altı olanlar için son tarih 31 Aralık.)
 (Güncelleme: 28 Aralık 2026 akşam: SPK (25 Aralık verisi) 123 fonda 199,5 milyar TL ödendiğini açıkladı; 9 fon ve 4 fonda 250 bin TL altı kalan alacaklar için son tarih 31 Aralık.)
 (Güncelleme: 28 Aralık 2026 sabah: fon etiketleri X'te ilk sıralarda (#VakitFonzedeyeOdemeVakti ~20 bin, #FonzedeReiseOfkeli ~15 bin), yeni resmî ödeme duyurusu bulunamadı; pompada değişiklik yok.)
 (Güncelleme: 27 Aralık 2026 akşam: fon etiketleri X'te ilk sıralarda (#VakitFonzedeyeOdemeVakti ~15 bin, #FonzedeReiseOfkeli ~12 bin), yeni resmî ödeme duyurusu bulunamadı; pompada değişiklik yok; Bulls Yatırım, Kayatur ve Uşak Seramik 25 Aralık bono ödemelerini yapamadı.)
