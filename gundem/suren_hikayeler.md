@@ -1,4 +1,5 @@
 # Süren hikâyeler
+(Güncelleme: 29 Aralık 2026 akşam: fon etiketleri X'te üstte (#SpkPPFyeBuHaftaOdemeYap, #ReisFonzedeyeSesVerArtik ~11 bin), yeni resmî ödeme duyurusu bulunamadı; ocakta akaryakıt ÖTV otomatik artışının yapılmaması planlanıyor (resmî değil); BIST 100 yüzde 3,9 yükselişle 11.476.)
 (Güncelleme: 29 Aralık 2026 sabah: fon etiketleri X'te üst sıralarda (#FondaTalanAkPartideYalan ~22 bin); yeni ödeme duyurusu yok, dört fonda kalanı 250 bin TL ve altı olanlar için son tarih 31 Aralık.)
 (Güncelleme: 28 Aralık 2026 akşam: SPK (25 Aralık verisi) 123 fonda 199,5 milyar TL ödendiğini açıkladı; 9 fon ve 4 fonda 250 bin TL altı kalan alacaklar için son tarih 31 Aralık.)
 (Güncelleme: 28 Aralık 2026 sabah: fon etiketleri X'te ilk sıralarda (#VakitFonzedeyeOdemeVakti ~20 bin, #FonzedeReiseOfkeli ~15 bin), yeni resmî ödeme duyurusu bulunamadı; pompada değişiklik yok.)
