@@ -1,0 +1,153 @@
+{
+ "id": "bot_20261230_alti_sifir",
+ "baslik": "Attığımız altı sıfır geri mi geliyor?",
+ "tab": "Bot: altı sıfır",
+ "tez": "2005'te paradan altı sıfır atıldı, fiyatlar o günden beri yaklaşık 40 katına çıktı. Tez: sıfır silmek parayı güçlendirmiyor; enflasyon düşük tutulmazsa sıfır etikette geri geliyor ve bedelini en çok lirayı kenarda tutan ödüyor.",
+ "kanca": "Cebindeki 200 lira, aslında 2005'in 5 lirası.",
+ "lead_etiket": "BÜLTEN BOTU TASLAĞI",
+ "lead": "Mercek: hafıza/merak (yılbaşı kapısı) · kanca türü: rakam şoku · soğuk dinleyici: 1. tur 9/12, yapılan değişikliklerle 2. tur 8/12; bu sürüm 1. turda 9 alan metne iki turun satır önerileri işlenerek kuruldu, yeniden puanlanmadı. Kanca puanı 9/10. Zayıf nokta: rakam yoğun (özellikle 13-16. satırlar); asgari ücret kıyası ikinci konu gibi duyulabilir. 200 lira daha önce banknot ve para arzı videolarında geçti, açı farklı. Hesap: 100×4530,7/114,49=3.957 lira (TCMB hesaplayıcı, Ocak 2005-Kasım 2026); 200 lira ≈ 2005'in 5,05 lirası; Ocak 2005-Ocak 2021 100→448; asgari ücret 350,15×39,6≈13.860, bugün 28.075,50 (yaklaşık 2 kat; 2005'te ayrıca fişle vergi iadesi vardı, fark biraz daha küçük olabilir). Asgari ücretin 2005 rakamı tek açılmış sayfadan. Çekimden önce kontrol: 4 Ocak enflasyonu açıklanınca 'geçen ay' ifadesi 'kasımda' yapılmalı. KANCA B: 1 Ocak 2005'te paradan altı sıfır attık. Kaç tanesi geri geldi? (8/10)",
+ "loop": {},
+ "bolum_basliklari": {
+  "kanca": "Kanca",
+  "sifir": "Altı sıfır",
+  "hesap": "Hesap",
+  "donus": "Dönüş",
+  "kim_odedi": "Kim ödedi",
+  "final": "Final"
+ },
+ "bolum_kaynaklari": {
+  "kanca": "TCMB enflasyon hesaplayıcı; TCMB emisyon grupları",
+  "sifir": "Hürriyet 20.01.2004",
+  "hesap": "TCMB enflasyon hesaplayıcı, Ocak 2005-Kasım 2026",
+  "donus": "TCMB enflasyon hesaplayıcı",
+  "kim_odedi": "yerelsen.org.tr asgari ücret tablosu; TCMB emisyon grupları"
+ },
+ "ek_kaynaklar": [
+  {
+   "metin": "TCMB enflasyon hesaplayıcı: 100 lira Ocak 2005 → 3.957,29 lira Kasım 2026",
+   "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri/Enflasyon+Hesaplayicisi"
+  },
+  {
+   "metin": "TCMB emisyon grupları: 2005 serisinde en büyük 100 YTL, değiştirme süresi 31.12.2019'da doldu",
+   "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%20TR/Main%20Menu/Banknotlar/Cumhuriyet%20Donemi%20Banknotlari/Emisyon%20Gruplari"
+  },
+  {
+   "metin": "Hürriyet: altı sıfır 1 Ocak 2005, en büyük para 100 YTL",
+   "url": "https://www.hurriyet.com.tr/gundem/yeni-turk-lirasi-2005te-piyasada-38559443"
+  },
+  {
+   "metin": "Asgari ücret 1 Ocak 2005 net 350,15",
+   "url": "https://yerelsen.org.tr/index.php/yillara-gore-asgari-ucret-1998-2016/"
+  }
+ ],
+ "almadiklarim": [
+  "Dolar ve altının 2005'ten bugüne artışı (metin tek hikâye kalsın diye)",
+  "2005 ekmek ve benzin fiyatları (kaynaklar çelişkili)"
+ ],
+ "satirlar": [
+  {
+   "bolum": "kanca",
+   "metin": "Cebindeki 200 lira, aslında 2005'in 5 lirası."
+  },
+  {
+   "bolum": "kanca",
+   "metin": "O yıl en büyük banknotumuz 100 liraydı."
+  },
+  {
+   "bolum": "kanca",
+   "metin": "Bugün aynı alışverişe yirmi tane 200'lük lazım."
+  },
+  {
+   "bolum": "sifir",
+   "metin": "Bir de o yılbaşında paramızdan altı sıfır atmıştık."
+  },
+  {
+   "bolum": "sifir",
+   "metin": "Cüzdan inceldi, fiyat etiketleri kısaldı."
+  },
+  {
+   "bolum": "sifir",
+   "metin": "Lira, uzun zaman sonra yeniden ciddi bir paraya benziyordu."
+  },
+  {
+   "bolum": "sifir",
+   "metin": "Ama sıfır silmek, fiyat artışını durdurmuyor. Sadece sayıyı kısaltıyor."
+  },
+  {
+   "bolum": "sifir",
+   "metin": "Fiyatı artıran sebep yerinde duruyorsa, etiket yine uzamaya başlıyor."
+  },
+  {
+   "bolum": "hesap",
+   "metin": "Merkez Bankası'nın rakamlarıyla bakalım."
+  },
+  {
+   "bolum": "hesap",
+   "metin": "2005 başında 100 lira tutan bir alışveriş düşün."
+  },
+  {
+   "bolum": "hesap",
+   "metin": "Aynı alışveriş geçen ay yaklaşık 4 bin lira tutuyordu."
+  },
+  {
+   "bolum": "hesap",
+   "metin": "O gün 1 liraya aldığın şeyi, şimdi 40 liraya alıyorsun."
+  },
+  {
+   "bolum": "hesap",
+   "metin": "Attığımız sıfırlardan biri, fiyatlarda çoktan geri geldi."
+  },
+  {
+   "bolum": "donus",
+   "metin": "En tuhafı, bunun ne zaman olduğu."
+  },
+  {
+   "bolum": "donus",
+   "metin": "İlk 16 yılda o 100 liralık alışveriş 450 liraya çıktı."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Sonraki altı yılda ise 450 lira, 4 bine dayandı."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Neden mi? Son yıllarda enflasyon çok yüksek kaldı."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Her yeni artış da bir öncekinin üstüne bindi."
+  },
+  {
+   "bolum": "kim_odedi",
+   "metin": "Peki maaşlar geride mi kaldı? Asgari ücrette tam tersi oldu."
+  },
+  {
+   "bolum": "kim_odedi",
+   "metin": "Bugünkü asgari ücretle, 2005'tekinin kabaca iki katı alışveriş yapılıyor."
+  },
+  {
+   "bolum": "kim_odedi",
+   "metin": "En çok da parasını lira olarak kenarda tutan yandı."
+  },
+  {
+   "bolum": "kim_odedi",
+   "metin": "Bankadaki paraya hiç değilse faiz yazıyor, çekmecedekine hiçbir şey yazmıyor."
+  },
+  {
+   "bolum": "kim_odedi",
+   "metin": "O yıl çekmeceye koyduğun para, alım gücünün neredeyse tamamını kaybetti."
+  },
+  {
+   "bolum": "kim_odedi",
+   "metin": "O eski banknotu Merkez Bankası artık geri de almıyor, süresi doldu."
+  },
+  {
+   "bolum": "final",
+   "metin": "Paradan sıfır atmak bir gecelik iş."
+  },
+  {
+   "bolum": "final",
+   "metin": "Enflasyonu düşük tutamazsan, o sıfır fiyat etiketinde geri geliyor."
+  }
+ ]
+}

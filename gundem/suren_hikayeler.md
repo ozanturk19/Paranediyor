@@ -1,4 +1,5 @@
 # Süren hikâyeler
+(Güncelleme: 30 Aralık 2026 sabah: SPK 29 Aralık kararı: 131 fonun 97'sinde tasfiye tamam, 12 fon 31 Aralık'ta son aşamaya geçiyor, kapalı 69 fonun 29'u yeniden açılacak; serbest fonlarda yoğunlaşma muafiyeti BIST 100'e genişletildi.)
 (Güncelleme: 29 Aralık 2026 akşam: fon etiketleri X'te üstte (#SpkPPFyeBuHaftaOdemeYap, #ReisFonzedeyeSesVerArtik ~11 bin), yeni resmî ödeme duyurusu bulunamadı; ocakta akaryakıt ÖTV otomatik artışının yapılmaması planlanıyor (resmî değil); BIST 100 yüzde 3,9 yükselişle 11.476.)
 (Güncelleme: 29 Aralık 2026 sabah: fon etiketleri X'te üst sıralarda (#FondaTalanAkPartideYalan ~22 bin); yeni ödeme duyurusu yok, dört fonda kalanı 250 bin TL ve altı olanlar için son tarih 31 Aralık.)
 (Güncelleme: 28 Aralık 2026 akşam: SPK (25 Aralık verisi) 123 fonda 199,5 milyar TL ödendiğini açıkladı; 9 fon ve 4 fonda 250 bin TL altı kalan alacaklar için son tarih 31 Aralık.)
@@ -116,6 +117,8 @@
   - 24 Aralık 2026 – Yeni resmî ödeme duyurusu bulunamadı; X'te #455BinMagdurunAnaparası (skor 728, 15 saat), #FONihanetinde99GünOldu; SPK maddelerini de içeren yaklaşık 10 maddelik teklif 23 Aralık'ta milletvekili imzasına açıldı – https://www.endeks24.com/emekli-ayligi-icin-kanun-teklifi-imzaya-acildi-spk-dahil-yaklasik-10-madde
   - 25 Aralık 2026 – Yeni resmî ödeme duyurusu bulunamadı; X'te #PPFMevduattirOyalamaOde 1. sırada, #TamAnaParaYoksaSandik 14,3 bin – https://getdaytrends.com/turkey/
   - 27 Aralık 2026 – Yeni resmî ödeme duyurusu bulunamadı; X'te #VakitFonzedeyeOdemeVakti ~15 bin – https://getdaytrends.com/turkey/
+
+- 2026-12-29 – SPK: 97 fon tasfiyesi tamam, 12 fon 31 Aralık'ta son aşama, 29 fon yeniden açılacak; serbest fon muafiyeti BIST 100'e. https://www.dha.com.tr/ekonomi/spkdan-yatirim-fonlari-ve-sirketlerin-ortaklik-yapisina-iliskin-yeni-duzenleme-3009283
 
 ## Fon soruşturması
 - Durum: aktif
