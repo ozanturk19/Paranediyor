@@ -1,0 +1,660 @@
+{
+ "id": "bot_20261230_key_parasi_uzun",
+ "tur": "uzun",
+ "baslik": "Annenin babanın KEY parası nereye gitti?",
+ "tab": "Bot uzun: KEY parası",
+ "tez": "KEY parasını biri bir gecede götürmedi; donan aylık tutar, enflasyon ve uzun bekleyiş eritti, kalan arsa payı da enflasyonun gerisinde kaldı.",
+ "kanca": "Temmuz 2008. Ziraat Bankası şubelerinin önünde insanlar sıraya giriyor.",
+ "lead_etiket": "UZUN MASA TASLAĞI",
+ "lead": "Tür: ne oldu (hafıza). Tahmini 7-8 dk (yaklaşık 850 kelime). Kör puan 7/10 (tek tur; 'kapatmazdım', en zayıf yer şirketin bugünkü hali); öneriler ve Türkçe editör okuması sonrası yeniden puanlanmadı. Zayıf noktalar: 8 dk hedefinin alt sınırında; arsa-hisse kısmı tek dinleyişte yoğun; 1995'te neden durdurulduğunun gerekçesi bulunamadı. Hesap olanlar: 19 ve 2 dolar (yıllık ortalama kur), 'üç asgari ücret bile değil', 396 milyon -> 1,81 milyar 4,6 kat, fiyatlar yaklaşık 5 kat (2000-2008 ortası TÜFE), bir milyar doların altı, 3.366 lira sendikanın hesabı (en çok ödenen 1.391, yarısından az). Metindeki yorum: 'aylık tutar donunca yatıranların yükü hafifledi'. 6 lira toplamı tek kaynak (sendika). Kısa türev: soğuk dinleyici 10/12 (tek tur; sonrasında öneriler ve ödeme ayrıntısı satırları eklendi, yeniden puanlanmadı). Kanca A 7/10, kanca B 9/10 (B daha güçlü; kullanılırsa 1 liranın en küçük alacak olduğunu yorumda belirt). Arşiv görüntüsü: 2008 Ziraat KEY kuyruğu haber görüntüsü, 27 Temmuz 2008 Resmi Gazete listesi, 3320 sayılı Kanun metni, 1990'ların bordrosu, Emlak Bankası tabelası. Kapak: eski bir bordro ve 1 lira, yazı: EV PARASI?",
+ "loop": {},
+ "bolum_basliklari": {
+  "acilis": "Açılış",
+  "b1": "KEY neydi",
+  "b2": "80 bin lirada donan ev parası",
+  "b3": "Para arsaya dönüyor",
+  "b4": "Yirmi yıl sonra gişede",
+  "b5": "Ama maaşımdan kesilmedi ki",
+  "b6": "Parayı ne yedi",
+  "b7": "Şirket bugün ne durumda",
+  "b8": "Benim vardığım sonuç"
+ },
+ "bolum_kaynaklari": {
+  "acilis": "Ziraat Bankası açıklaması ve haberler, Temmuz 2008",
+  "b1": "3320 sayılı Kanun",
+  "b2": "3320 sayılı Kanun, Türk Eğitim-Sen, kur ve enflasyon tabloları",
+  "b3": "Emlak Konut izahnamesi, TBMM raporu",
+  "b4": "5664 sayılı Kanun, TBMM raporu, Emlak Konut raporu",
+  "b5": "TBMM raporu",
+  "b6": "Emlak Konut izahnamesi, hesap",
+  "b7": "Emlak Konut sunumu Kasım 2026, izahname, 5664 sayılı Kanun",
+  "b8": "yorum"
+ },
+ "ek_kaynaklar": [
+  {
+   "metin": "3320 sayılı Kanun: kapsam, aylık tutarlar, beş kat yetkisi, faiz, 180 ay, 75 m2",
+   "url": "https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc070/kanuntbmmc070/kanuntbmmc07003320.pdf"
+  },
+  {
+   "metin": "5664 sayılı Kanun: nema, nakit ya da hisse, beş yıl sonra Hazine'ye",
+   "url": "https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc091/kanuntbmmc091/kanuntbmmc09105664.pdf"
+  },
+  {
+   "metin": "TBMM Plan ve Bütçe raporu: 1996 kanunu, sağlıksız listeler, düşük faiz, maaştan kesinti olmadığı",
+   "url": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D22/Y4/T1/DosyaKomisyonRaporunuVerdi/2f72fb58-9461-4047-bf0d-cd06e989ce58.htm"
+  },
+  {
+   "metin": "Emlak Konut izahnamesi: 395,75 milyon, 1,81 milyar (1,314 milyarı Hazine), halka arz, davalar",
+   "url": "https://www.emlakkonut.com.tr/images/uploads/original/57925a2eef9a45d6a49234ede982e86d.pdf"
+  },
+  {
+   "metin": "Emlak Konut raporu: 365 kişi hisse istedi",
+   "url": "https://www.emlakkonut.com.tr/images/uploads/original/081822b55e804e35a6f34c02fe3b9091.pdf"
+  },
+  {
+   "metin": "Türk Eğitim-Sen: 960 bin yıllık, toplam 6,156 YTL, 3.366 YTL enflasyon hesabı",
+   "url": "https://turkegitimsen.org.tr/10-soruda-key/"
+  },
+  {
+   "metin": "Ziraat açıklaması: 8,5 milyon kişi, dilimler, 1-1.391 YTL",
+   "url": "https://www.ordukentgazetesi.com/guncel-siyaset/keyde-28-temmuza-gun-atildi-3423h"
+  },
+  {
+   "metin": "Ödemelerin ilk günü ve banka kuyrukları",
+   "url": "https://www.ordukentgazetesi.com/guncel-siyaset/key-cilesi-3588h"
+  },
+  {
+   "metin": "2008 net asgari ücret 503,26 TL",
+   "url": "https://finans.mynet.com/haber/detay/ekonomi/2008-asgari-ucreti-asgari-ucret-2008-de-ne-kadardi/475415/"
+  },
+  {
+   "metin": "Yıllara göre enflasyon (1994, 2000-2008)",
+   "url": "https://www.alomaliye.com/2025/07/04/yillara-gore-enflasyon-oranlari/"
+  },
+  {
+   "metin": "Yıllık ortalama dolar kuru (1991, 1995, 1999)",
+   "url": "https://www.birgun.net/haber/son-75-yilin-dolar-kuru-nedir-dolar-ne-kadar-yukseldi-yillara-gore-ortalama-dolar-tl-kuru-nedir-551588"
+  },
+  {
+   "metin": "Emlak Konut yatırımcı sunumu Kasım 2026: NAD 231,8 milyar TL, TOKİ %49,3",
+   "url": "https://yatirimciiliskileri.emlakkonut.com.tr/public/pdf/EKGYO_Yatirimci_Sunumu_Kasim2026_TR.pdf"
+  }
+ ],
+ "almadiklarim": [
+  "265 bin kişinin yardımı konut için kullandığı (tek kaynak)",
+  "Devredilen arsaların değerinin yüksek gösterildiği iddiası",
+  "Kurumlara ödenen komisyon tutarı",
+  "Bugün hâlâ alınabilecek KEY alacağı olup olmadığı (ek listeler için güncel bilgi yok)",
+  "1995'te yardımın durdurulma gerekçesi",
+  "Açılan davaların sonucu"
+ ],
+ "satirlar": [
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Temmuz 2008. Ziraat Bankası şubelerinin önünde insanlar sıraya giriyor."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Yıllar önce adlarına yatırılan ev parasını almaya gelmişler."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Listede sekiz buçuk milyon kişi var."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Kimisinin alacağı 1391 lira. Kimisinin alacağı ise yalnız 1 lira."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Bunların 3 milyon 800 binine en fazla 50 lira çıkıyor."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "O listede belki senin annen ya da baban da vardı."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Ev parası nasıl oldu da harçlığa döndü?"
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Bunun adı Konut Edindirme Yardımı'ydı, kısaca KEY. Kanunu 1986'da çıktı."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Kuralı basitti. Çalışıyorsan ya da emekliysen, adına her ay para yatırılacaktı."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Memurlar, emekliler ve en az on işçili iş yerlerinde çalışanlar kapsamdaydı."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Devletten konut almış olanlar ve evi olan emekliler ise dışarıdaydı."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Parayı işveren ya da emeklilik kurumu yatırıyordu. Senin elinden geçmiyordu."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Para, Emlak Bankası'nda bir hesapta birikecekti. Günü gelince ev alacaktın."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Kanun, biriken paraya faiz işletileceğini de söylüyordu."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Yardım en fazla 180 ay, yani 15 yıl sürecekti."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Parayı ancak 75 metrekareyi geçmeyen bir ev için kullanabiliyordun."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Şartlar dardı ve milyonlarca kişiden çok azı bunu başardı."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Geri kalan milyonlar için hesapta yalnız bir kayıt vardı."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "O kayıt, günün birinde paraya dönecekti. O günün ne zaman geleceğini kimse bilmiyordu."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Asıl sorun aylık tutardaydı."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "1987'de ilk altı ay için tutar ayda 3.500 liraydı."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Tutar basamak basamak yükselecek, en üstte 16 bin lira olacaktı."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Aylık tutar yıllar içinde arttı ve 80 bin liraya kadar çıktı."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Sonra orada kaldı. Yıllarca."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Neden? Hükümet bu tutarları en fazla beş katına çıkarabiliyordu."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "80 bin lira, o tavanın ta kendisiydi. Tavanı aşmak için yeni kanun gerekiyordu."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "O kanun gelmedi. Fiyatlar ise bekleyemedi. Yalnız 1994'te yüzde 125 arttı."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "1991'de 80 bin lira yaklaşık 19 dolardı."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "1995'te aynı 80 bin lira, 2 dolar bile etmiyordu."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Hesapta rakam büyüyor gibiydi. O rakamla alınabilen şey ise küçülüyordu."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Dokuz yıl boyunca parası tam yatan kişi adına toplam 6 milyon eski lira yatmıştı."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Bugünkü yazımla 6 lira. Faiz ve arsa payı buna sonradan eklenecekti."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "1995 bitince, yeni bir kanunla yardım tamamen durduruldu."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Ama biriken para geri verilmedi. On beş yıllık plan dokuzuncu yılda yarıda kaldı."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Cevabın yarısı burada: ev parası küçücük kaldı, çünkü tutar dondu."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Peki biriken paraya ne oldu? Hemen ödenmedi."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "1999'da hükümet başka bir yol seçti."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Emlak Bankası'nın elinde arsalar ve binalar vardı."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Biriken para değerinde gayrimenkul, Emlak Konut adlı şirkete aktarıldı."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Sana da bu şirketten hisse verilecekti."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Bugünkü yazımla, gayrimenkullerin değeri yaklaşık 396 milyon liraydı."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Bu, milyonlarca insanın birikimiydi, faizi de içindeydi."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Milyonlarca kişinin toplam birikimi, o günkü kurla bir milyar dolar bile değildi."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Mecliste, bu hesaplara verilen faizin düşük olduğu da söylendi."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Bir sendikaya göre paraya işletilen faiz, fiyat artışının çok gerisinde kalmıştı."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Sonra bekleme başladı. Listeler eksikti, kimin ne alacağı bile belli değildi."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Meclis raporu bunu açıkça yazıyor: kurumlar listeleri sağlıklı tutmamıştı."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Hesapların bir kısmı kişi adına bile değil, parayı yatıran kurum adına tutulmuştu."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Devlet, kime ne kadar borçlu olduğunu yıllarca toparlayamadı."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Yeni kanun ancak 2007'de çıktı. Sana bir seçim hakkı tanındı."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Para yatmaya başlayalı tam yirmi yıl olmuştu."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Ya nakit alacaktın ya da şirketin hissesini."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Hisse isteyen kaç kişi çıktı dersin? 365."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Milyonlar nakdi seçti. Ödemeler Temmuz 2008'de başladı."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Herkes kimlik numarasının son iki hanesine göre belirlenen günde bankaya gitti."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Dağılım çarpıcıydı. 3 milyon 800 bin kişi en alt dilimdeydi."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Bir milyondan fazla kişi ise bin liranın üzerinde para aldı."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Aradaki fark, adına kaç yıl ve hangi dönemde para yattığından geliyordu."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Parası dokuz yıl eksiksiz yatırılan biri, en fazla 1391 lira aldı."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Bir kamu sendikası o günlerde başka bir hesap yaptı."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Aynı para yalnız enflasyonla büyütülseydi, yaklaşık 3.400 lira ederdi."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "En çok alan bile, o hesabın yarısına ulaşamadı."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "O sırada net asgari ücret 503 liraydı."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Yani dokuz yıllık ev parası, üç asgari ücret bile etmedi."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Burada bir itiraz gelebilir. Bu para zaten maaşımdan kesilmedi ki, diyebilirsin."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Doğru, işveren yatırıyordu. Ama senin adına yatıyordu ve senin hakkındı."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Üstelik en büyük işverenlerimizden biri de devlettir."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Aylık tutar donunca, parayı yatıranların yükü de her yıl hafifledi."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Peki paranı arsalar mı yuttu? Ben hesaba bakınca öyle görmüyorum."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Arsaların karşılığında 2008'de yaklaşık 1,8 milyar lira ödendi."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Bunun yaklaşık 1,3 milyarı devletin kasasından, yani Hazine'den geldi."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Nakdi alan, şirketteki payından vazgeçmiş oldu."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "O 396 milyon, nakde dönerken 4,6 katına çıktı."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Fiyatlar ise aynı dönemde yaklaşık 5 katına çıktı."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Arsa payı büyüdü ama enflasyonun biraz gerisinde kaldı."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Büyük kayıp daha önce yaşanmıştı."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Para donmuş tutarla yattı, sonra enflasyonun içinde bekledi."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Küçülen bir parayı sonradan arsaya bağlasan da büyütemezsin."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Bugün o şirket hâlâ ayakta. Adı Emlak Konut."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "2010'da borsaya açıldı."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Bugün Türkiye'nin en büyük gayrimenkul şirketlerinden biri."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Şirket, borçlar düşülünce varlıklarını 230 milyar liranın üstünde gösteriyor."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Bunun hepsi KEY arsalarından gelmiyor. Şirket sonradan yeni arsalar da aldı."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Şirketin yaklaşık yarısı hâlâ TOKİ'nin, yani devletin."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Parasını az bulanlar şirkete yüzlerce dava açtı."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "İstenen tutarlar 100 ile 1.500 lira arasındaydı."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Parasını hiç almayanlar için de kapı büyük ölçüde kapandı."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Kanuna göre, ilan edilen parayı beş yıl içinde almayanın hakkı Hazine'ye geçti."
+  },
+  {
+   "bolum": "b8",
+   "mod": "dış ses",
+   "metin": "Benim vardığım sonuç gayet sade."
+  },
+  {
+   "bolum": "b8",
+   "mod": "dış ses",
+   "metin": "KEY'de parayı bir gecede kimse alıp götürmedi."
+  },
+  {
+   "bolum": "b8",
+   "mod": "dış ses",
+   "metin": "Onu donmuş bir tutar, yüksek enflasyon ve uzun bir bekleyiş eritti."
+  },
+  {
+   "bolum": "b8",
+   "mod": "dış ses",
+   "metin": "Sana bir birikim sözü veriliyorsa, iki şeye bak."
+  },
+  {
+   "bolum": "b8",
+   "mod": "dış ses",
+   "metin": "O tutar kendiliğinden artıyor mu? Ve sen ona ne zaman dokunabiliyorsun?"
+  },
+  {
+   "bolum": "b8",
+   "mod": "dış ses",
+   "metin": "Annenle babanın KEY'inde ikisinin de cevabı kötüydü."
+  }
+ ],
+ "reels_turevi": [
+  {
+   "bolum": "kanca",
+   "metin": "Annenin babanın adına yatan ev parası, dört yılda 19 dolardan 2 dolara indi."
+  },
+  {
+   "bolum": "kanca",
+   "metin": "Üstelik lira olarak tek kuruş bile eksilmemişti."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Adı KEY'di, 1987'de başladı. Maaşın dışında, senin adına biriken bir paraydı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Devlet memurun, işveren işçinin adına her ay para yatıracaktı. Birikince ev alınacaktı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Tutar birkaç yıl yükseldi ve ayda 80 bin liraya çıktı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Sonra yıllarca orada kaldı."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Neden? Kanun daha fazlasına izin vermiyordu."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Hükümet, ilk belirlenen tutarı en fazla beş katına çıkarabiliyordu."
+  },
+  {
+   "bolum": "donus",
+   "metin": "80 bin lira işte o tavanın ta kendisiydi."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Aşmak için yeni bir kanun gerekiyordu. O kanun hiç gelmedi."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Fiyatlar ise beklemedi. Yalnız 1994'te yüzde 125 arttı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "1995 sonunda yardım tamamen durduruldu."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Biriken para 1999'da arsa ve bina olarak bir şirkete aktarıldı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Listeler yıllarca toparlanamadı. Parayı alman ise 2008'i buldu."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Sana iki yol sunuldu: nakit ya da şirketin hissesi."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Hisse isteyen yalnız 365 kişi oldu. Gerisi bankaya gitti."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Listede sekiz buçuk milyon kişi vardı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Belki annenle baban da o kuyruktaydı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "3 milyon 800 bin kişiye en fazla 50 lira çıktı."
+  },
+  {
+   "bolum": "final",
+   "metin": "Dokuz yıl parası hiç aksamadan yatan biri, en fazla 1391 lira aldı."
+  },
+  {
+   "bolum": "final",
+   "metin": "O sırada net asgari ücret 503 liraydı. Dokuz yılın karşılığı, üç maaş bile değildi."
+  },
+  {
+   "bolum": "final",
+   "metin": "Bu parayı kimse bir gecede götürmedi."
+  },
+  {
+   "bolum": "final",
+   "metin": "Onu donan tutar, enflasyon ve o uzun bekleyiş yedi."
+  }
+ ],
+ "kanca_b": [
+  "Sekiz buçuk milyon kişi ev parasını almaya gitti. Kimine 1 lira çıktı."
+ ]
+}
