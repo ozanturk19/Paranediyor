@@ -310,18 +310,18 @@ Potansiyeli 2-3 olanları `gundem/uzun_havuz.md`'ye ekle (tarih | başlık | tü
 ### 16.1 Dil ve görünüm
 - Genel haber dili. BEN DİLİ YOK: "bence", "dikkatimi çeken", "bilmiyordum", "bana göre" yazılmaz. Yorum ve yargı cümlesi yok; "asıl soru şu" diye bitirilmez.
 - İstenen ton: sıcak ve merak uyandıran başlık, sade maddeler. Güzel örnekler: "Yılın son pazarından notlar", "Günün özeti", "Haftaya başlarken", "Yılın bitmesine dört işlem günü".
-- Her madde TEK satır, TEK bilgi, 🔸 ile başlar, mümkünse 90 karakteri geçmez: "ne oldu" + rakam. Örnek: "🔸 Elektrikte destek sınırı 1 Ocak'ta iniyor." Gerekirse hemen altına bir "▫️" satırıyla "kime ne değişiyor".
+- Her madde TEK satır, TEK bilgi, 🟢 ile başlar, mümkünse 90 karakteri geçmez: "ne oldu" + rakam. Örnek: "🟢 Elektrikte destek sınırı 1 Ocak'ta iniyor." Gerekirse hemen altına bir "▫️" satırıyla "kime ne değişiyor".
 - MADDELER ARASINDA MUTLAKA BİR BOŞ SATIR. Başlıktan sonra, maddeler arasında, anket seçeneklerinden önce ve bölümler arasında boş satır bırakılır; metin dip dibe olmaz. ("▫️" satırı ait olduğu maddenin hemen altında kalır.)
 - HABER DEĞERİ: her madde insanın işine yarayan ya da "bunu bilmiyordum" dedirten bir şey olur. "Zam yok", "değişiklik yok", "sabit kaldı" haber DEĞİLDİR, yazılmaz. Madde dolmuyorsa daha az madde yazılır.
 - Günlük konuşulan Türkçe: "aylık enflasyon", "yıllık enflasyon" ("bir ayda/bir yılda" yok). Kesir yok, rakam yuvarlanır, doğrulanamayan rakam yazılmaz.
-- Tavsiye/tahmin/hedef fiyat yok; suç isnadı yok; ölüm, kaza, asayiş haberi yok. Link, hashtag, çağrı yok. Emoji: başlıkta en fazla 1, ayrıca yalnız 🔸 ▫️.
+- Tavsiye/tahmin/hedef fiyat yok; suç isnadı yok; ölüm, kaza, asayiş haberi yok. Link, hashtag, çağrı yok. Emoji: başlıkta en fazla 1, ayrıca yalnız 🟢 ▫️.
 
 ### 16.2 Sabah (prefix /tmp/kanal_sabah)
-1) GÜNE BAŞLARKEN (09:30): güne özel başlık satırı ("Haftaya başlarken ☕", "Yılın son pazarından notlar ☕") + cebe dokunan en önemli 3 gelişme (🔸) + doğrulanmışsa "Bugün takvimde:" satırı. Hafta sonu: yürürlüğe giren düzenleme + dünyadan büyük gelişme.
+1) GÜNE BAŞLARKEN (09:30): güne özel başlık satırı ("Haftaya başlarken ☕", "Yılın son pazarından notlar ☕") + cebe dokunan en önemli 3 gelişme (🟢) + doğrulanmışsa "Bugün takvimde:" satırı. Hafta sonu: yürürlüğe giren düzenleme + dünyadan büyük gelişme.
 2) ANKET (13:00): günün konusuna bağlı tek soru, ilk satırda; 2-4 kısa seçenek ayrı satırlarda; al-sat/hedef yok. "Neden bu soru:" Notlar'a.
 
 ### 16.3 Akşam (prefix /tmp/kanal_aksam)
-1) GÜNÜN ÖZETİ: başlık ("Günün özeti 📊" ya da güne özel) + en fazla 5 🔸 haber + "Kapanış" altında BIST 100 (puan, günlük yüzde), dolar/TL, gram altın, ons altın ya da Brent. Hafta sonu/tatilde kapanış yerine haftanın özeti.
+1) GÜNÜN ÖZETİ: başlık ("Günün özeti 📊" ya da güne özel) + en fazla 5 🟢 haber + "Kapanış" altında BIST 100 (puan, günlük yüzde), dolar/TL, gram altın, ons altın ya da Brent. Hafta sonu/tatilde kapanış yerine haftanın özeti.
 2) BİLİYOR MUYDUNUZ?: başlık satırı "Biliyor muydunuz?" + tek ilginç haber, 2-3 cümle; özettekiyle aynı olmasın.
 
 ### 16.5 Gün sonu hikâyesi dosyası (akşam bülteni yazar; 19:30'da otomatik videoya döner, 20:30'da Instagram'da YAYINLANIR)
