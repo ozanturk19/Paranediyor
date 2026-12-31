@@ -1,0 +1,136 @@
+{
+ "id": "bot_20261231_yilin_karnesi",
+ "baslik": "Ocakta altına yatan 100 bin lira bugün ne oldu?",
+ "tab": "Bot: yılın karnesi",
+ "tez": "2026'da altın TL'de yerinde saydı (dünyada düştü, dolar yükseldi), dolar ve borsa da enflasyonun gerisinde kaldı. Tez: rakamın aynı kalması paranın korunduğu anlamına gelmiyor; yılın kazananı en az konuşulan seçenek oldu.",
+ "kanca": "Ocakta altın rekor kırarken yatırdığın 100 bin lira, bugün 77 bin.",
+ "lead_etiket": "BÜLTEN BOTU TASLAĞI",
+ "lead": "Mercek: cüzdan / yılın karnesi · kanca türü: rakam şoku (kör puan 9/10) · soğuk dinleyici 9/12 → 10/12 (2 tur; 2. turdan sonra yapılan küçük satır eklemeleri yeniden puanlanmadı) · zayıf nokta: konu başka yerlerde de 'yılın karnesi' olarak işleniyor; altın bölümü dinleyiciye küçük bir ara yol gibi geliyor · hesap: rekorda 100 bin = 5.981,59 / 7.809 (spot, gün içi zirve; kuyumcu fiyatı daha yüksekti, kayıp daha büyük olur); yılbaşında = gram yaklaşık yatay; dolar 42,95→51,83; BIST 11.261→11.762; ons 4.341→3.603 (vadeli) · tek kaynaklı: mevduat yaklaşık yüzde 36 net (Haber7, 25 Aralık civarı; TÜİK kasım yıllık verisi mevduatın enflasyonu geçtiğini doğruluyor) · Aralık enflasyonu henüz açıklanmadı (4 Ocak); 'yaklaşık yüzde 30' kasım yıllık 30,08'e dayanıyor · çekimden önce kontrol: 4 Ocak'ta yayınlanacaksa enflasyon rakamı · geçmiş getiri anlatımıdır, tavsiye gibi okunmasın · KANCA B: Bu yıla 100 bin liralık altınla girdiysen, bugün elinde yine 100 bin lira var. (kör puan 8/10)",
+ "loop": {},
+ "bolum_basliklari": {
+  "kanca": "Kanca",
+  "gelisme": "Karne",
+  "donus": "Altının sırrı ve kazanan",
+  "final": "Final"
+ },
+ "bolum_kaynaklari": {
+  "gelisme": "Bloomberg HT, Turkinform, Yahoo Finance, TÜİK kasım enflasyonu",
+  "donus": "Yahoo Finance; Haber7; Forbes Türkiye (TÜİK reel getiri)"
+ },
+ "ek_kaynaklar": [
+  {
+   "metin": "29 Ocak gram altın zirvesi 7.809 TL",
+   "url": "https://turkinform.com.tr/gram-altin-rekordan-yuzde-24-dustu-dolar-kaybi-azaltti"
+  },
+  {
+   "metin": "31 Aralık gram altın 5.981,59 TL",
+   "url": "https://www.bloomberght.com/altin/gram-altin"
+  },
+  {
+   "metin": "Mevduat yaklaşık %36 net, dolar ~%20, gram altın ~%1,4 (25 Aralık)",
+   "url": "https://ekonomi.haber7.com/ekonomi/haber/3688332-yatirimcinin-2026-karnesi-aciklandi-altin-dolar-borsa-ve-mevduat-yarisinda-kim-kazandi"
+  },
+  {
+   "metin": "TÜİK kasım yıllık reel getiri: mevduat +%2,14 (TÜFE)",
+   "url": "https://www.forbes.com.tr/para-yatirim/kasim-ayinda-en-yuksek-reel-getiri-mevduat-faizinde-gerceklesti"
+  },
+  {
+   "metin": "Kasım yıllık TÜFE 30,08",
+   "url": "https://www.forbes.com.tr/ekonomi/kasim-ayi-enflasyonu-yuzde-1-11-yillik-enflasyon-yuzde-30-08-oldu"
+  },
+  {
+   "metin": "BIST 100 yıl sonu 11.762",
+   "url": "https://www.borsagundem.com.tr/borsa-ve-viop-yilin-son-seansini-2yi-asan-artisla-kapatti"
+  }
+ ],
+ "almadiklarim": [
+  "Gümüş ve euro karnesi (tek konuyu dağıttığı için çıkarıldı)",
+  "Altının dünyada düşüşünün tek nedeni faiz: piyasa yorumu, başka etkenler de var"
+ ],
+ "satirlar": [
+  {
+   "bolum": "kanca",
+   "metin": "Ocakta altın rekor kırarken yatırdığın 100 bin lira, bugün 77 bin."
+  },
+  {
+   "bolum": "kanca",
+   "metin": "Yılbaşında alsan da durum parlak değil: elinde hâlâ aşağı yukarı 100 bin lira var."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Kayıp yok gibi duruyor, ama fiyatlar bir yılda yaklaşık yüzde 30 arttı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Yani cebindeki rakam duruyor, ama markette aynı arabayı artık dolduramıyor."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Peki altından kaçıp dolar alsaydın? Elinde 121 bin lira olurdu, yine yetmiyor."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Dolar arttı, ama market fiyatları ondan da çok daha hızlı koştu."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Borsada en büyük 100 şirkete yatırsaydın 104 bin olurdu. O da yetmiyor."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Asıl tuhaf olan, altının kendisi."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Dünyada altının dolar fiyatı bu yıl yüzde 17 düştü."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Çünkü faizler yükseliyor, altın ise sana faiz vermiyor."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Parasını faize koyabilen, altında beklemek istemiyor."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Ama sen bu düşüşü ekranda görmedin, çünkü aynı sürede dolar lira karşısında yükseldi."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Dolar yukarı, altın aşağı gitti. Senin ekranındaki rakam da yerinde saydı."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Yıl sana sakin göründü, ama paran her ay biraz daha az şey aldı."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Peki bu yarışı geçen hiç mi yok? Var."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Kazanan ise en sıkıcı olan: bankadaki vadeli hesap."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Altının rekorunu herkes konuştu. Vadeli hesap ise sessizce işledi."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Vergisi kesildikten sonra 100 bin lira, yaklaşık 136 bin oldu."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Yani fiyatları geçen, en az konuştuğumuz seçenek oldu."
+  },
+  {
+   "bolum": "final",
+   "metin": "Bu yılın dersi şu: rakamın aynı kalması, paranın yerinde durduğu anlamına gelmiyor."
+  },
+  {
+   "bolum": "final",
+   "metin": "Yerinde saymak için bile yüzde 30 kazanman gerekiyordu."
+  }
+ ]
+}
