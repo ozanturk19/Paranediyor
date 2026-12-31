@@ -1,0 +1,144 @@
+{
+ "id": "bot_20261231_cekmecedeki_mark",
+ "baslik": "Çekmecedeki Alman markı hâlâ para eder mi?",
+ "tab": "Bot: eski mark",
+ "tez": "Euro 25 yaşına basarken Almanya eski markı hâlâ süresiz bozuyor, Fransa süre koyup kalan frankı devlete yazdı. Tez: eski paranın para mı kâğıt mı olduğunu yaşı değil, basan ülkenin kararı belirliyor; süre koyan ülkede unutanın parası devlete kalıyor.",
+ "kanca": "Dedenden kalan Alman markı bugün hâlâ para eder mi?",
+ "lead_etiket": "BÜLTEN BOTU TASLAĞI",
+ "lead": "Mercek: hafızadaki sahne · kanca türü: net soru (kör puan 8/10) · soğuk dinleyici 10/12 (1 tur, önerilen düzeltmeler uygulandı) · zayıf nokta: Almanya'nın kapıyı neden açık tuttuğu anlatılmıyor; konu yalnız evinde mark olan ya da gurbetçi akrabası olanlara doğrudan dokunuyor · hesap: 100 mark = 51,13 euro; TL karşılığı 31.12 sabahı euro/TL 54,89 ile yaklaşık 2.800 lira; 'bu yıl 50 milyon' = 12,13 milyar (31.12.2025) eksi 12,08 milyar (30.11.2026), 11 aylık fark · çekimden önce kontrol: euro/TL güncel kuru · KANCA B: Aynı çekmecede iki eski banknot: biri para, öteki sadece kâğıt. (kör puan 8/10)",
+ "loop": {},
+ "bolum_basliklari": {
+  "kanca": "Kanca",
+  "gelisme": "Açık kalan kapı",
+  "donus": "Her ülke böyle değil",
+  "final": "Final"
+ },
+ "bolum_kaynaklari": {
+  "gelisme": "Deutsche Bundesbank; netz-trends.de 14.12.2026; Weser-Kurier 16.01.2026",
+  "donus": "AB resmî sayfası (ulusal para değişimi); Connexion France"
+ },
+ "ek_kaynaklar": [
+  {
+   "metin": "Bundesbank: DM süresiz ve ücretsiz, şubede ya da Mainz'e postayla",
+   "url": "https://www.bundesbank.de/en/tasks/cash-management/dm-banknotes-and-coins/-/exchanging-dm-for-euro-616928"
+  },
+  {
+   "metin": "30.11.2026 itibarıyla 12,08 milyar mark bozdurulmamış",
+   "url": "https://www.netz-trends.de/euro-bargeld-dmark-umtausch-dezember-2026/"
+  },
+  {
+   "metin": "2025 sonunda 12,13 milyar mark; normal bankalar almıyor",
+   "url": "https://www.weser-kurier.de/bremen/wirtschaft/bundesbank-bilanz-deutsche-horten-weiter-ihre-d-mark-doc844obom9upi17ki5n3b0"
+  },
+  {
+   "metin": "Ülke ülke son tarihler (Fransa 2012, İtalya 2011, Hollanda 2032)",
+   "url": "https://european-union.europa.eu/institutions-law-budget/euro/exchanging-national-currency_en"
+  },
+  {
+   "metin": "Fransa: kalan frank banknotlarından 526 milyon euro devlete gelir",
+   "url": "https://www.connexionfrance.com/news/francs-give-state-526m-windfall/606012"
+  }
+ ],
+ "almadiklarim": [
+  "Türkiye'deki evlerde ne kadar mark kaldığı: veri bulunamadı",
+  "Posta ile Türkiye'den nakit göndermenin PTT ve gümrük açısından mümkün olup olmadığı doğrulanmadı; çekimde 'postayla gönder' diye tavsiye etme"
+ ],
+ "satirlar": [
+  {
+   "bolum": "kanca",
+   "metin": "Dedenden kalan Alman markı bugün hâlâ para eder mi?"
+  },
+  {
+   "bolum": "kanca",
+   "metin": "O parayla 25 yıldır marketten bir şey alınmıyor, ama cevap evet."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Üstelik 12 milyar marklık eski para hâlâ bozdurulmayı bekliyor."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Markın yerini alan euro banknotlar, yarın tam 25 yaşına basıyor."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Almanya o gün markı kaldırdı, ama kapıyı kapatmadı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Almanya Merkez Bankası'nın şubesine götürürsen, bugün bile euroya çeviriyor."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Son tarih yok, bozdurma ücreti de yok."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Bak, bu yıl bile yaklaşık 50 milyon mark bozdurulmuş."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Kur da aynı kalmış: yaklaşık iki mark bir euro ediyor."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Çekmecendeki 100 mark, aşağı yukarı 51 euro eder."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Bu da bugün yaklaşık 2.800 lira demek."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Ama köşedeki bankaya gitme, Almanya'da normal bankalar bile artık almıyor."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Almanya'ya giden bir tanıdığın, parayı şubeye götürebilir."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Postayla da kabul ediyorlar, ama yolda kaybolursa zarar senin."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Doğu Almanya'dan kalma mark ise geçmiyor, onu karıştırma."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Peki her eski Avrupa parası böyle mi? Hayır."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Fransa, frank banknotlarını değiştirme kapısını 2012'de kapattı."
+  },
+  {
+   "bolum": "donus",
+   "metin": "O gün insanların elinde hâlâ 500 milyon eurodan fazla frank vardı."
+  },
+  {
+   "bolum": "donus",
+   "metin": "O para buhar olmadı, Fransız devletine gelir yazıldı."
+  },
+  {
+   "bolum": "donus",
+   "metin": "İtalyan liretinde de süre çoktan doldu."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Hollanda'nın eski parası guldende ise çoğu banknot için 2032'ye kadar vakit var."
+  },
+  {
+   "bolum": "final",
+   "metin": "Yani aynı çekmecedeki iki eski banknottan biri para, öteki sadece hatıra olabilir."
+  },
+  {
+   "bolum": "final",
+   "metin": "Farkı paranın yaşı değil, onu basan ülkenin kararı yaratıyor."
+  },
+  {
+   "bolum": "final",
+   "metin": "Almanya parasını unutanı hâlâ bekliyor. Fransa süreyi doldurup o parayı aldı."
+  }
+ ]
+}

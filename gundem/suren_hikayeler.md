@@ -1,4 +1,5 @@
 # Süren hikâyeler
+(Güncelleme: 31 Aralık 2026 sabah: dokuz fonda tasfiye ve dört fonda 250 bin TL altı kalan ödemeler için son gün bugün; X'te #OcaktaTumFonlariTamOde ~17 bin; S-400 için yeni resmî gelişme doğrulanamadı.)
 (Güncelleme: 30 Aralık 2026 akşam: S-400 sistemleri Türkiye'den ayrıldı (MSB), gidilen yer açıklanmadı; fon soruşturmasında 4 tahliye daha, toplam 15; X'te #PPFyi2027yeBirakmayin ve #OcaktaTumFonlariTamOde; yeni resmî ödeme duyurusu bulunamadı; BIST 100 11.517.)
 (Güncelleme: 30 Aralık 2026 sabah: SPK 29 Aralık kararı: 131 fonun 97'sinde tasfiye tamam, 12 fon 31 Aralık'ta son aşamaya geçiyor, kapalı 69 fonun 29'u yeniden açılacak; serbest fonlarda yoğunlaşma muafiyeti BIST 100'e genişletildi.)
 (Güncelleme: 29 Aralık 2026 akşam: fon etiketleri X'te üstte (#SpkPPFyeBuHaftaOdemeYap, #ReisFonzedeyeSesVerArtik ~11 bin), yeni resmî ödeme duyurusu bulunamadı; ocakta akaryakıt ÖTV otomatik artışının yapılmaması planlanıyor (resmî değil); BIST 100 yüzde 3,9 yükselişle 11.476.)
