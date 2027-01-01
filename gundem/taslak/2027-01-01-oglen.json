@@ -1,0 +1,152 @@
+{
+ "id": "bot_20270101_bir_gun_15_yil",
+ "baslik": "Bir gün geç sigortalı olan neden 15 yıl daha bekliyor?",
+ "tab": "Bot: bir gün 15 yıl",
+ "tez": "1999 Eylülünde bir gün arayla sigortalı olan iki kişi arasında emeklilik yaşında uçurum var; 2023'te eskilerin yaş şartı kalkınca basamaklar silindi. Tez: bütçe maliyeti, geçişi olmayan bir sınırı adil yapmaz.",
+ "kanca": "Sigortan bir gün geç başladıysa 15 yıl daha bekleyebilirsin.",
+ "lead_etiket": "BÜLTEN BOTU TASLAĞI",
+ "lead": "Mercek: korku + net cevap · kanca türü: korku/kayıp (kör kanca puanı 9/10; puanlanan cümle 'daha çalışıyorsun'du, doğruluk için 'bekleyebilirsin' yapıldı) · soğuk dinleyici 10/12 (1 tur; sonraki sadeleştirmeler yeniden puanlanmadı) · zayıf nokta: örnek varsayıma dayanıyor, emeklilik şartı kişiye göre değişir · hesap: SSK'lı erkek, 20 yaşında işe giriş, kesintisiz; 8 Eylül 1999 ve öncesi: yaş yok, 25 yıl, 5.000-5.975 gün (örnek 2024'te 45 yaş); 9 Eylül 1999-30 Nisan 2008: 60 yaş, 7.000 gün (kısmi: 25 yıl + 4.500 gün, yaş yine 60); 'yaklaşık bin gün' = 7.000-5.975 · tek kaynaklı: sonradan gelen kademeli tablo ayrıntısı (Karar köşe yazısı) · çekimden önce: 4-6 Ocak'ta emekli teklifiyle kademe konusunda yeni söz var mı · KANCA B: Aynı masa, aynı iş: biri 45'inde emekli, öteki 60'ında. (kör puan 8/10)",
+ "loop": {},
+ "bolum_basliklari": {
+  "kanca": "Kanca",
+  "iki_adam": "İki adam",
+  "neden": "Çizgi nereden çıktı",
+  "duvar": "Duvar",
+  "cevap": "Cevap",
+  "gorus": "Görüş",
+  "final": "Final"
+ },
+ "bolum_kaynaklari": {
+  "iki_adam": "NTV 28.02.2023; AA 3.03.2023; Milli Gazete 14.11.2026",
+  "neden": "Karar 30.12.2022",
+  "cevap": "AA (Haberler.com) ve DHA (Cumhuriyet), 31.12.2026"
+ },
+ "ek_kaynaklar": [
+  {
+   "metin": "EYT şartları: 20/25 yıl, 5.000-5.975 gün",
+   "url": "https://www.ntv.com.tr/turkiye/son-dakika-haberi-eytduzenlemesi-yasalasti,TzhlBA-_SECLyG2JNiDqHw"
+  },
+  {
+   "metin": "8 Eylül 1999 sınırı, yaş şartı yok",
+   "url": "https://www.aa.com.tr/tr/gundem/eyt-ile-ilgili-kanun-resmi-gazetede-yayimlandi/2835909"
+  },
+  {
+   "metin": "1999 sonrası 58/60 yaş, 7.000 gün",
+   "url": "https://www.milligazete.com.tr/1999-sonrasi-sigorta-girisi-olanlarin-emeklilik-sartlari-2026-yas-ve-prim-tablosu"
+  },
+  {
+   "metin": "1999 yaş şartı ve sonradan gelen kademeli tablo",
+   "url": "https://www.karar.com/yazarlar/eyup-sabri-demirci/emeklilikte-yas-meselesi-1595116"
+  },
+  {
+   "metin": "Güler: kademeli emeklilik gündemde yok",
+   "url": "https://www.haberler.com/guncel/ak-parti-tbmm-grup-baskani-guler-den-emekli-20581123-haberi/"
+  },
+  {
+   "metin": "Güler: aynı söz (DHA)",
+   "url": "https://cumhuriyet.com.tr/siyaset/tarih-verdi-akp-li-guler-den-emekli-zammi-aciklamasi-2569696"
+  }
+ ],
+ "almadiklarim": [
+  "Kademenin bütçe maliyeti için rakam (doğrulanmadı)",
+  "Kademe bekleyen kişi sayısı (doğrulanmadı)"
+ ],
+ "satirlar": [
+  {
+   "bolum": "kanca",
+   "metin": "Sigortan bir gün geç başladıysa 15 yıl daha bekleyebilirsin."
+  },
+  {
+   "bolum": "kanca",
+   "metin": "Aynı masadaki iki adamdan biri 45'inde emekli, öteki 60'ında."
+  },
+  {
+   "bolum": "iki_adam",
+   "metin": "İkisi de 20 yaşında, 1999 yılının eylül ayında işe başlamış olsun."
+  },
+  {
+   "bolum": "iki_adam",
+   "metin": "Biri ayın 8'inde sigortalı olmuş. Öteki 9'unda."
+  },
+  {
+   "bolum": "iki_adam",
+   "metin": "Kanundaki çizgi de tam bu iki günün arasından geçiyor."
+  },
+  {
+   "bolum": "iki_adam",
+   "metin": "Birincisinden yaş istenmiyor. Sigorta süresini ve primini doldurması yetiyor."
+  },
+  {
+   "bolum": "iki_adam",
+   "metin": "O süre 25 yıl. Adam bunu 45 yaşında tamamladı."
+  },
+  {
+   "bolum": "iki_adam",
+   "metin": "İkincisi ise 60 yaşını beklemek zorunda."
+  },
+  {
+   "bolum": "iki_adam",
+   "metin": "Biri emekli maaşı alırken öteki hâlâ sabah alarmı kuruyor."
+  },
+  {
+   "bolum": "iki_adam",
+   "metin": "Üstüne, tam emekli olmak için yaklaşık bin gün fazla prim ödüyor."
+  },
+  {
+   "bolum": "neden",
+   "metin": "Peki bu çizgi nereden çıktı?"
+  },
+  {
+   "bolum": "neden",
+   "metin": "1999'da devlet emekliliğe yeni bir yaş şartı getirdi."
+  },
+  {
+   "bolum": "neden",
+   "metin": "Zaten çalışanlar için ise sonradan basamak basamak bir yaş tablosu yapıldı."
+  },
+  {
+   "bolum": "neden",
+   "metin": "Sigortası ne kadar eskiyse, insan o kadar erken ayrılabiliyordu."
+  },
+  {
+   "bolum": "neden",
+   "metin": "2023'te emeklilikte yaşa takılanlar için yasa çıktı."
+  },
+  {
+   "bolum": "neden",
+   "metin": "Eskilerin yaş şartı tamamen kalktı. Basamaklar da onlarla birlikte gitti."
+  },
+  {
+   "bolum": "duvar",
+   "metin": "Yani basamak kalmadı, direkt duvar kaldı. Bir günlük farkın bedeli ağır."
+  },
+  {
+   "bolum": "duvar",
+   "metin": "Öbür tarafta kalanlar şimdi basamak istiyor. Adı da kademeli emeklilik."
+  },
+  {
+   "bolum": "cevap",
+   "metin": "İktidar partisinin grup başkanı Abdullah Güler 2026'nın son günü cevap verdi."
+  },
+  {
+   "bolum": "cevap",
+   "metin": "\"Kademeli emeklilikle ilgili bir çalışma gündemimizde yok\" dedi."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Basamak koymak bütçeye pahalıya gelir, orası açık."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Ama pahalı olması, bir güne 15 yıl yüklemeyi adil yapmıyor."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Devlet yaşı yükseltecekse, sınırda kalana bir ara yol vermek zorunda."
+  },
+  {
+   "bolum": "final",
+   "metin": "İkinci adam eksik çalışmadı. Takvimde bir yaprak geç kaldı."
+  }
+ ]
+}

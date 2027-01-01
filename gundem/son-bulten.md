@@ -1,59 +1,67 @@
-# 1 Ocak 2027 Cuma – sabah bülteni
+# 1 Ocak 2027 Cuma – Akşam bülteni (dosya adı: oglen)
 
-## Bugünün seçimi
-**Boğaz Köprüsü'nün parasını 30 yıl kim toplayacak?** (hafıza, 14/15). Neden: bugünkü zam kapıyı açıyor, 1983 sahnesini herkes duymuş, paranın izi net.
-Taslak: `gundem/taslak/2027-01-01-sabah.json` (231 kelime).
-Açılar: (a) satılan şey hep geçiş parasıydı (seçilen), (b) 2012'de az bulunan rakam bugün ölçü, (c) zamlı 75 lira kimin kasasına gidecek.
-Kancalar (aynı soğuk dinleyici): B "75 lira / 30 yıl" 9/10 (seçildi), A "satarım, sattırmam" 8/10, C "parasına ortak olmak" 6/10. (3 kanca puanlandı.)
-Metin puanı: 1. tur 7/12, 2. tur 10/12. Üç cümlelik anlatım hikâyeyle örtüştü.
+## Telegram metni
+PARA NE DİYOR? – 1 Ocak 2027 AKŞAM
+━━━━━━━━━━━━━━━━━━━━
 
-## 8 aday
-| # | Aday | Mercek | Puan (tanıdık/cep/taze/büyük/boşluk/açı) | Uzun |
-|---|---|---|---|---|
-|1|Boğaz Köprüsü: sattırmam'dan 30 yıla|hafıza|14 (3/2/2/3/2/2)|3|
-|2|Elektrik destek sınırı 3.000 kWh bugün başladı|gündem/cüzdan|12 (3/3/2/2/1/1)|1|
-|3|Bankada unutulan paralar|hafıza|10 (3/2/1/2/1/1)|2|
-|4|Emekli ve memur zammı 4 Ocak|korku+net cevap|10 (3/3/2/1/0/1)|1|
-|5|Devlet köprüsü yüzde 27, şirket işletmesindeki Osmangazi yüzde 10 zamlandı|ters bilinen|9 (3/2/2/1/0/1)|2|
-|6|Zamlı asgari ücret ne zaman yatacak|gündem/cüzdan|8 (3/2/2/1/0/0)|0|
-|7|Mevduat güvencesi 1,6 milyon bugün başladı|cüzdan|8 (2/2/2/1/0/1)|1|
-|8|Çorum'daki mermi fabrikası (rakipten uyarlama, doğrulanmadı)|sektör|9 (2/0/1/3/2/1)|2|
-Sektör radarı ve dünya aynası bu sabah zayıf kaldı (yeni tarihli, doğrulanmış aday çıkmadı).
+GÜN İÇİNDE KONUŞULAN
 
-### 1. Köprü
-Ne oldu: 1 Ocak'ta 15 Temmuz ve FSM otomobil geçişi 59→75 TL (doğrulandı). 1983'te Özal "satarım", Calp "sattırmam" dedi; 1984'te gelir ortaklığı senedi, 3 ve 5 yıl (doğrulandı). 2012'de 25 yıllık ihale 5,72 milyar dolar, iptal (doğrulandı). Eylül 2026 kararı 30 yıla kadar devir, ihale yok (doğrulandı). Yıllık gelir yaklaşık 600 milyon dolar, 300 milyonu bakım (Özelleştirme İdaresi, tek kaynak).
-Anlatılmayan taraf: satılan hep geleceğin geçiş parası. Dört soru: kazanan/kaybeden fiyata bağlı; paradoks "satış değil" ama 30 yıl gişe şirkette; hesap 30 = 5 yılın 6 katı; neden şimdi: zam ve açık kapı.
-Beş koltuk: editör: zam günü. Muhabir: rakamlar açılmış sayfadan. İzleyici: gişede ödüyorum. Kanca: 75 lira + 30 yıl. Şüpheci: 1984 ve 2012'yi aynı ipe dizen anlatım.
-Eleyen üç: bilgi değil bağlantı; her geçenin parası; "köprüden her gün geçen arkadaşıma". İzleyici sorusu: Köprü satılıyor mu?
-Kaynaklar: taslağın ek_kaynaklar listesi.
+1. Kademeli emeklilik: bir gün farkla 15 yıl (14/15, korku ve net cevap)
+AK Parti Grup Başkanı Güler "gündemimizde yok" dedi, X'te etiket oldu. Anlatılmayan: 8 Eylül 1999'da 20 yaşında sigortalanan erkek 45'inde, ertesi gün giren 60'ında emekli olabiliyor (hesap).
 
-### 2. Elektrik
-Yıllık sınır 4.000→3.000 kWh, 1 Ocak; aşana yeni tarife üçüncü ayın başında; 6,5 milyon abone (EPDK, basın). https://www.yenisafak.com/ekonomi/konutlarda-destekli-elektrik-siniri-yillik-3000-kwhye-indi-4886987 , https://haber.doviz.com/gundem-haberleri/elektrik-faturalarinda-yeni-donem-devlet-desteginden-yararlanma-siniri-degisti/946685
-Anlatılmayan: her evin geçiş tarihi farklı. Kazanan: bütçe; kaybeden: çok tüketen ev. Gönderilecek kişi: elektrikle ısınan komşu.
+2. GÜNCELLEME: Emekli ek zam teklifi pazartesi ya da salı Meclis'te (10/15, cüzdan)
+Güler'e göre enflasyon farkına ek bir ödeme üzerinde çalışılıyor. Oran ve tutar henüz belli değil.
 
-### 3. Unutulan para
-31 Aralık 2024 itibarıyla 732,1 milyon TL, 2.226.269 hesap, Haziran 2025'te fona; 10 yıl kuralı; liste şubatta, son gün 15 Haziran. https://www.aa.com.tr/tr/ekonomi/bankalarda-unutulan-yaklasik-732-1-milyon-lira-tmsfye-aktarildi/3665212
-Hesap başına yaklaşık 329 TL (hesap).
+3. Motorin 1,60 lira indi, benzine 10 kuruş zam (10/15, cüzdan)
+İstanbul Avrupa yakasında motorin 84,50, benzin 77,60 lira. Ocak-haziran arasında otomatik vergi artışı yok, ama petrol ve kur pompayı yine oynatır.
+━━━━━━━━━━━━━━━━━━━━
 
-### 4-8 kısa
-4: TÜİK 4 Ocak; tahminler bültene rakam olarak alınmadı. 5: 12 Aralık'taki "Hiç geçmediğin köprüye para ödüyorsun" videosuna yakın, o yüzden ana aday olmadı. 6-7: haber, soru yok. 8: rakip iddiası doğrulanmadı.
+YENİ TASLAK
+Bir gün geç sigortalı olan neden 15 yıl daha bekliyor? – Kanca: Sigortan bir gün geç başladıysa 15 yıl daha bekleyebilirsin. (kanca 9/10, metin 10/12). Arşivde.
 
-## Süren hikâyeler
-Fonlar: 31 Aralık süresi doldu; yeni resmî duyuru bulunamadı; X'te #YılBittiFONçilesiBitmedi ~14 bin.
+## Taslak
+Yazıldı: taslak/2027-01-01-oglen.json (215 kelime). Sabah seçimi (köprü 14/15) ile eşit puanlı, farklı konu.
+Açılar: (1) bir günlük sınır ve 15 yıl (seçilen); (2) 2023'te yaş şartı kalkınca basamaklar silindi (gövdeye girdi); (3) "kademe gelecek mi?" net cevap: gündemde yok (gövdeye girdi). Seçilen 1: tek hesap, herkes kendi giriş tarihine bakar.
+Kör kanca puanları (1 tur): "Sigortan bir gün geç başladıysa 15 yıl daha çalışıyorsun" 9 (seçilen, doğruluk için "bekleyebilirsin") · aynı masa 8 · bir gün sonra… olur musun 8 · 8 ve 9 Eylül 8 · "gelecek mi, gündemde yok" 4.
+Metin: 1 tur 10/12; sonraki sadeleştirmeler yeniden puanlanmadı.
+
+## Adaylar (puan: tanıdık, cebe, tazelik, büyük soru, boşluk, açı)
+
+### 1. Kademeli emeklilik: bir gün, 15 yıl — korku + net cevap, 3+3+2+3+1+2=14, uzun 3
+- Güler, 31 Aralık Sivas: "Kademeli emeklilikle ilgili bir çalışma gündemimizde yok." https://www.haberler.com/guncel/ak-parti-tbmm-grup-baskani-guler-den-emekli-20581123-haberi/ · https://cumhuriyet.com.tr/siyaset/tarih-verdi-akp-li-guler-den-emekli-zammi-aciklamasi-2569696
+- 8 Eylül 1999 ve öncesi: yaş yok, 20/25 yıl, 5.000-5.975 gün: https://www.ntv.com.tr/turkiye/son-dakika-haberi-eytduzenlemesi-yasalasti,TzhlBA-_SECLyG2JNiDqHw
+- 1999-2008 SSK: 58/60, 7.000 gün: https://www.milligazete.com.tr/1999-sonrasi-sigorta-girisi-olanlarin-emeklilik-sartlari-2026-yas-ve-prim-tablosu
+- Hesap: 20 yaşında giren erkek, 45'e karşı 60. Yöntem: eski kural 25 yıl, yeni kural 60 yaş; prim kesintisiz.
+- Anlatılmayan: eskiler için basamaklı yaş vardı; 2023'te kalkınca fark tek güne indi.
+- Dört soru: 1999 sonrası girenler kaybediyor / bir gün, 15 yıl / tek hesap / Güler'in sözü ve emekli teklifi haftası.
+- Koltuklar: Editör: X etiketi #NeDemekKademeYok. Muhabir: şartlar açılmış sayfadan. Avukat: "ben hangi taraftayım?" Kanca: bir gün. Şüpheci: tablo Google'da var; bizden iki adamlık hesap ve duruş.
+- Eleyen üç: hesap ve taraf var · birinin derdi · "1999 sonrası işe giren abime".
+
+### 2. GÜNCELLEME: Emekli ek zam teklifi — cüzdan, 3+3+2+1+0+1=10, uzun 1
+- Teklif 4 ya da 5 Ocak'ta Meclis'e; prim gününe göre ve 60-65 yaş üstünü gözeten ek ödeme çalışılıyor (DHA/Cumhuriyet, yukarıdaki link). Oran yok.
+- Şimşek yeni yıl mesajı (1 Ocak 17.20): 2027 hedefi enflasyon yüzde 21, emeklilere bütçeden kaynak: https://www.cumhuriyet.com.tr/ekonomi/mehmet-simsek-ten-emeklileri-ilgilendiren-aciklama-2569877
+- Dört soru: emekli / ek zam var, oran yok / hesap yok / 4-6 Ocak. Eleyen: büyük soru 1, video adayı değil.
+
+### 3. Akaryakıt: motorin -1,60, benzin +0,10 — cüzdan, 3+3+2+1+0+1=10, uzun 1
+- İstanbul Avrupa: benzin 77,60, motorin 84,50, LPG 46,50: https://www.cumhuriyet.com.tr/ekonomi/motorine-indirim-benzine-zam-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-1-ocak-2027-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2569723
+- Otomatik ÖTV artışı Ocak-Haziran yok (Karar 12186, 4 Ocak'ta yürürlükte): https://www.ekoturk.com/ekonomi-verileri/resmi-gazetede-dort-vergi-karari-otv-stopaj-ve-vergi-istisnasi-degisti
+- 31 Aralık indirimi kaynaklarda 3,10 / 3,26 TL: çelişkili, kullanılmadı.
+- Dört soru: sürücü / biri indi biri çıktı / depo hesabı yapılmadı / bugün.
+
+### 4. Sektör radarı: araç kiralama yeni kuralları — sektör, 2+2+2+1+1+1=9, uzun 1
+- 1-6 gün depozito en fazla 3 günlük kira, 7 günde iade; 6 yaş ve kilometre sınırı; mevcut işletmelere 1 Ocak 2028'e kadar süre: https://www.alomaliye.com/2026/08/15/motorlu-kara-tasitlarinin-kiralanmasi-hakkinda-yonetmelik/ (alt ajan açtı)
+- Anlatılmayan: yaş ve kilometre sınırı küçük kiralamacının filosunu etkiler (etki rakamı yok). Dört soru: kiracı kazanır, küçük firma zorlanır / yeni kural, süreli geçiş / hesap yok / 1 Ocak.
+
+### 5. Ar-Ge kargosunda 30 avro — korku + net cevap, 2+1+2+1+1+1=8, uzun 0
+- Yalnız Ar-Ge ürünü; kişisel alışverişe dönmedi: https://www.endeks24.com/yurt-disi-kargo-gumruk-2027-ar-ge-urunu-30-avro
 
 ## Rakip radarı
-YouTube radarı bu sabah çalışmadı (22 kanal HTTP 503; yalnız Melda Yücel: "dolar / S-400" 60 bin, 1,97 kat). IG verisi rakipler.md (07:35):
-- Teknik Medya, mermi fabrikası 478 bin (5,7 kat): isim kıyası. Boş açı: savaş biterse.
-- Abdülkadir Genç, zengin/fakir 708 bin (5,6 kat): geniş soru.
-- Çağla Şeker, elektrik sınırı 336 bin: kendi faturanı kontrol et. Boş açı: evin geçiş tarihi.
-Dalga: yeni yıl, maaş ve alım gücü; biz kopyalamadık.
+YouTube son 12 saat: oranı 1,5 üstü video yok. Bizim "Türkiye euroya geçse ne olur?" 1.111 (0,92 kat). IG için sabah dosyası geçerli. Telegram'da bölüm yazılmadı.
 
-## Haftalık karışım
-Son günler: altın karnesi, mark, altı sıfır, fiş iadesi. Altyapı/özelleştirme yoktu.
+## Bu akşam
+Saati belli karar ya da veri yok. 4 Ocak 10.00 aralık enflasyonu.
 
-## Takvim
-- 4 Ocak 10.00: aralık enflasyonu. Bakılacak: aylık ve 6 aylık oran (emekli zammı), memur farkı, 12 aylık ortalama (kira).
-- 21 Ocak 14.00: TCMB faiz kararı. 28 Ocak: toplantı özeti.
-
-## Yedek: haber şart değil
-"Sümerbank'a ne oldu?" (uzun havuzda, Reels'te işlenmedi).
+## Yarın sabah için
+1. Kademeli emeklilik (14/15): taslak hazır.
+2. Köprünün parası (14/15): sabah taslağı hazır.
+3. Elektrik destek sınırı (12/15): her evin geçiş tarihi farklı.

@@ -293,6 +293,8 @@
   - 22 Aralık 2026 – Motorine 3,19 TL zam pompaya yansıdı; İstanbul'da litre 89 TL üstü – https://www.birgun.net/haber/tabela-yeniden-degisti-motorin-fiyatlarinda-90-lira-esigi-asildi-753330
   - 24 Aralık 2026 – Benzine 2,40 TL zam; İstanbul benzin 77,40, motorin 89,20 TL – https://www.diken.com.tr/benzine-zam-geldi-guncel-akaryakit-fiyatlari-15/
 
+<!-- 1 Ocak 2027 akşam: Emekli zammı / kademe: AK Parti Grup Başkanı Güler (31 Aralık) kademeli emeklilik gündemde değil dedi; ek zam teklifi 4-5 Ocak'ta Meclis'e - https://www.haberler.com/guncel/ak-parti-tbmm-grup-baskani-guler-den-emekli-20581123-haberi/ · Akaryakıt: 1 Ocak motorin -1,60, benzin +0,10 TL. -->
+
 ## Kapananlar
 
 ## Enerji faturalarında destek eşikleri
