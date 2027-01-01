@@ -1,30 +1,28 @@
-# Rakipler: 2026-12-30 (IG, son 72 saat)
+# Rakipler: 2027-01-01 (IG, son 72 saat)
 
-20 Reels, 10 hesap tarandı, tarama hatası yok (teknikmedya01: pencerede Reels kaydı yok). Rakamlar tarama anındaki değerlerdir; 29 Aralık videoları henüz yeni. Rakip videolardaki iddialar doğrulanmadı. Kancalar özetlenmiştir; "açıklamadan" yazanların transkripti yok. "Neden tuttu" sütunu yorumdur.
+22 Reels, 10 hesap tarandı, tarama hatası yok (yerinde.tarih ve teknikmedya01: pencerede Reels kaydı yok). Rakamlar tarama anındaki değerlerdir; 31 Aralık videoları henüz yeni. Rakip videolardaki iddialar doğrulanmadı. Kancalar özetlenmiştir; "açıklamadan" yazanların transkripti yok. "Neden tuttu" sütunu yorumdur.
 
 ## TUTANLAR
 
 hesap | izlenme | medyanın X katı | kanca | neden tuttu | link
 --- | --- | --- | --- | --- | ---
-teknikmedya | 965 bin | 14,0 | Vekil maaşları konuşuluyor, peki Meclis'in bize toplam faturası ne | para sorusu + gündem: asgari ücretle kıyas, sonda fikir sorusu (4 binden fazla yorum) | https://www.instagram.com/reel/Dhfws5UgPwA/
-abdulkadrgenc | 1,06 milyon | 8,4 | 200 liralık latte'den kafeciye ne kalıyor (açıklamadan) | para sorusu: herkesin ödediği bir fiyatın içi açılıyor, seri formatı | https://www.instagram.com/reel/Dhdb-kCxZLC/
-tahirelkocaaaa | 206 bin | 5,5 | Altın satıp ev alanın nadir bir örneği (açıklamadan) | para sorusu + tanıdık karar: tek kişinin yatırım hamlesi, "kötü yatırım" incelemesi | https://www.instagram.com/reel/DhfbhJxoEA1/
-dantetahaurper | 441 bin | 5,2 | Yola devrilen binaya mühendis gözüyle bakış (açıklamadan) | gündem: herkesin gördüğü görüntüye uzmanlık açısı | https://www.instagram.com/reel/Dhis_1HxNJU/
-oguzhan.guzelkaralar | 2,14 milyon | 4,3 | Herkes borçtan kaçarken bazıları zenginleşecek (açıklamadan) | kanca: kazanan-kaybeden vaadi + 2027 faiz ve asgari ücret beklentisi | https://www.instagram.com/reel/DhfplY5MT-_/
-dantetahaurper | 268 bin | 3,2 | Küba saldırısında Türkiye'nin adı nereden çıktı | gündem + isim: izleyici sorusuyla açılıp üç perdede anlatım | https://www.instagram.com/reel/Dhf8pt7ybSr/
-yerinde.tarih | 758 bin | 1,05 (300 bin üstü) | Elon Musk'ın çocuğunun kodlu adı ile Mehmet Akif'in adı arasındaki bağ | isim: iki uzak kişi arasında köprü, ölüm yıl dönümü | https://www.instagram.com/reel/Dhc0egKoAW_/
-batugozdek | 717 bin | 1,5 (300 bin üstü) | Maaşından memnun maymun, yanındakinin aldığını görünce ne yaptı | kanca: deney hikâyesinden zam adaletine geçiş | https://www.instagram.com/reel/DhhtBnMofSg/
+dantetahaurper | 2,16 milyon | 25,3 | Esenyurt'ta yola devrilen binaya mühendis gözüyle bakış (açıklamadan) | gündem: herkesin gördüğü görüntüye uzmanlık açısı | https://www.instagram.com/reel/Dhis_1HxNJU/
+teknikmedya | 478 bin | 5,7 | Çorum'un ilçesindeki mermi fabrikası Baykar'ı geçti | isim: bilinen devi geçen bilinmeyen şirket, ardından "mermiyle bu para nasıl kazanıldı" | https://www.instagram.com/reel/Dhk3tC5RFYP/
+abdulkadrgenc | 708 bin | 5,6 | Zengin nasıl zenginleşiyor, fakir nasıl fakirleşiyor (açıklamadan) | para sorusu; aynı videonun diğer yüklemeleri çok düşük kaldı | https://www.instagram.com/reel/Dhk2dLZoKG9/
+teknikmedya | 377 bin | 4,5 | 200 lira 19 yaşına giriyor | para sorusu + gündem: banknotun "doğum günü" üzerinden alım gücü, sonda 500'lük sorusu | https://www.instagram.com/reel/DhkZ5hABzVk/
+batugozdek | 1,08 milyon | 2,2 | Maaşından memnun maymun, yanındakinin aldığını görünce ne yaptı | kanca: deney hikâyesinden zam adaletine geçiş | https://www.instagram.com/reel/DhhtBnMofSg/
+tahirelkocaaaa | 63 bin | 2,2 | Dünya karışıkken altın neden düşüyor (açıklamadan) | para sorusu: beklentiye ters hareket, 2008 ve 2020 kıyası (küçük tabanda) | https://www.instagram.com/reel/DhnxpunojWR/
+caglasekerc | 336 bin | 0,8 (300 bin üstü) | Elektrikteki devlet desteği bir şarta bağlı, sınır ocakta iniyor | para sorusu + tarih: izleyicinin faturasında kendi kontrol edebileceği eşik | https://www.instagram.com/reel/DhidDLFMkCg/
 
 ## DALGA
 
-- **Maaş ve zam kıyası:** teknikmedya (965 bin; vekil maaşı), batugozdek (717 bin; yan masanın zammı) ve oguzhan.guzelkaralar (2,14 milyon; asgari ücret açıklamada geçiyor). Üçünde de düz rakam yerine "kime göre, kim kazanıyor" açısı var.
-- **Küba saldırısı:** yerinde.tarih (741 bin; tarihi arka plan) ve dantetahaurper (268 bin; kaynak ve pazarlık iddiası).
-- **2027 ve faiz beklentisi:** aynı açı oguzhan.guzelkaralar'da üç yüklemeyle denendi (2,14 milyon, 55 bin, 53 bin); tek hesap, konu aynı olsa da sonucu açılış ve kurgu ayırmış olabilir.
+- **Yeni yıl, maaş ve paranın alım gücü:** teknikmedya (200 lira, 377 bin; ayrıca asgari ücret hesabı, henüz 19 bin), abdulkadrgenc (708 bin; zengin-fakir farkı, zam temalı ikinci video 4 bin) ve batugozdek (1,08 milyon; yan masanın zammı). Tutanlar rakamı bir nesne ya da hikâye üzerinden anlatmış.
+- **2027 beklentisi:** meldayucelkocaalp (60 bin ve 10 bin) ile oguzhan.guzelkaralar (39 bin ve 6 bin; yapay zekâ ve 2040) gelecek tahmini işledi; hiçbiri kendi medyanının dörtte birine ulaşmadı.
 
 ## BOŞ AÇI
 
-Zam konuşmaları hep maaşı alanın tarafında kaldı; aynı zammın kafe, berber, atölye gibi küçük işverene ocakta ne getirdiği anlatılmadı.
+Zam, banknot ve fatura ayrı ayrı anlatıldı; ocak zammından fatura ve vergiler düşünce evde fiilen ne kaldığını tek bir hanenin hesabıyla kimse göstermedi.
 
 ## UZUN ADAYI
 
-"Meclis bize kaça mal oluyor": kısa sürümü medyanın 14 katına çıktı ve yorum aldı. Maaş, kadro, bütçe, emeklilik ve ülke kıyasları ayrı bölümler olarak uzun formatı taşır. Rakamlar Meclis bütçesi ve resmî maaş katsayılarından doğrulanmalı.
+"Anadolu'nun ilçesinden dünya pazarına mermi": kısa sürümü medyanın 5,7 katına çıktı; kuruluş hikâyesi, savaşın yarattığı talep, yurt dışı yatırımı ve "savaş biterse ne olur" sorusu ayrı bölümler olarak uzun formatı taşır. İhracat ve kapasite rakamları resmî kaynaktan doğrulanmalı.
