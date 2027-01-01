@@ -1,0 +1,648 @@
+{
+ "id": "bot_20270101_kopru_dilim_uzun",
+ "tur": "uzun",
+ "baslik": "Köprüyü satarım, sattırmam: 40 yıl sonra ne satılıyor?",
+ "tab": "Bot uzun: köprü",
+ "tez": "Kavga 'köprü satıldı mı' üstünde dönüyor; oysa 1984'te gişenin küçük bir dilimi birkaç yıllığına gitti, şimdi tamamı 30 yıllığına masada.",
+ "kanca": "1983 yılında, televizyonda bir adam \"Köprüyü satarım\" dedi.",
+ "lead_etiket": "UZUN MASA TASLAĞI",
+ "lead": "Tür: gündem açıklama + hafıza. 810 kelime, tahmini 5-6 dakika (hedefin alt sınırının altında: 8 dakika dolmuyor). Kör puan 8/10 (1 tur; 1:45-2:00'de kopma riski işaret edilen yan anekdotlar çıkarıldı, sonrası yeniden puanlanmadı). Türkçe editör uygulandı. Zayıf noktalar: 1984 satış tutarı kaynaklarda çelişkili (10 milyar TL A tipi mi, toplam mı); metin 'ilk satış' diyor. Köprü maliyeti kaynağa göre 21,7-23,2 milyon dolar (nominal kıyas). Hesap olan: 7 milyar doların bugün yaklaşık 10 milyar etmesi (ABD tüketici fiyatları, 2012 ortalaması 229,6; Kasım 2026 için iki farklı endeks değeri görüldü, ikisiyle de sonuç yaklaşık 10). Çekimden önce tek kontrol: özelleştirme ihalesi ilan edildi mi. Bugünkü sabah Reels taslağı da köprü konusunda ('sattırmam'); ikisi art arda yayınlanacaksa açılışlar benzer. Gerçek arşiv görüntüsü: 1983 TRT açık oturumu, 1973 köprü açılışı, 1984 senet ilanı (Cumhuriyet arşivi), 2012 ihale salonu, Resmî Gazete 5 Eylül 2026. Kapak: Özal'ın yüzü + köprü, 'SATARIM'. Kısa türev (2012 hikâyesi, 201 kelime): soğuk dinleyici 9/12; ilk açılış 8/10, KANCA B 6/10; öneriler uygulandı.",
+ "loop": {},
+ "bolum_basliklari": {
+  "acilis": "Açılış",
+  "b1": "1983: satarım, sattırmam",
+  "b2": "Aslında ne satıldı?",
+  "b3": "2012: vatana ihanet",
+  "b4": "Yeni karar",
+  "b5": "Para kimin cebine?",
+  "b6": "Sana ne?",
+  "b7": "Asıl kavga"
+ },
+ "bolum_kaynaklari": {
+  "acilis": "Bigpara, Sözcü",
+  "b1": "Sözcü, Hürriyet",
+  "b2": "Milliyet (Uras), Bigpara",
+  "b3": "Cumhuriyet, soL; bugünkü değer hesap",
+  "b4": "Euronews, Türkiye Gazetesi",
+  "b5": "Cumhuriyet, NTV, Hürriyet",
+  "b6": "Karar, NTV, Türkiye Gazetesi, Euronews"
+ },
+ "ek_kaynaklar": [
+  {
+   "metin": "Bigpara 2003: 1983 tartışması, 3 Aralık 1984 ihracı, 10 milyar TL, 22 milyon dolar, 3 ve 5 yıl",
+   "url": "https://bigpara.hurriyet.com.tr/haberler/genel-haberler/koprulerin-satisi-20-yil-sonra-yine-gundemde_ID445833/"
+  },
+  {
+   "metin": "Sözcü: 'Sattırmam', masaya vurma, Halkçı Parti oyu",
+   "url": "https://www.sozcu.com.tr/iktidar-42-yil-sonra-turgut-ozal-in-izinde-p228331"
+  },
+  {
+   "metin": "Milliyet, Güngör Uras 2010: yüzde 18 ve 16 pay, mevduat yüzde 50, tahvil 43, zamanında ödendi",
+   "url": "https://www.milliyet.com.tr/yazarlar/gungor-uras/ozal-kopru-geliri-ile-odenecek-senet-satti-simdi-kopru-satiliyor-1304634"
+  },
+  {
+   "metin": "Hürriyet: köprü maliyeti, 10 lira geçiş, 1974 araç sayısı",
+   "url": "https://www.hurriyet.com.tr/ekonomi/bogazici-koprusunden-1-milyar-arac-gecti-39281244"
+  },
+  {
+   "metin": "Cumhuriyet: 2012 ihalesi, Şimşek hesabı, 2025 tahsilatı ve araç sayısı",
+   "url": "https://www.cumhuriyet.com.tr/ekonomi/kopru-ve-otoyol-ozellestirmeleri-netlesti-iste-5-maddede-2012-den-gunumuze-bogaz-in-satilisi-2535916"
+  },
+  {
+   "metin": "Cumhuriyet 22 Şubat 2013: ihale iptali",
+   "url": "https://www.cumhuriyet.com.tr/haber/kopru-ve-otoyol-ihalesi-iptal-edildi-405620"
+  },
+  {
+   "metin": "soL 26 Şubat 2013: Erdoğan'ın sözleri ve 7 milyar dolar",
+   "url": "https://haber.sol.org.tr/ekonomi/erdogana-gore-vatana-ihanetin-alt-siniri-7-milyar-dolar-haberi-68854"
+  },
+  {
+   "metin": "Euronews 5 Eylül 2026: 11750 sayılı karar, 30 yıl, yöntemler, kapsam, 2031",
+   "url": "https://tr.euronews.com/2026/09/05/2-bogaz-koprusu-ve-bazi-otoyollar-icin-30-yillik-ozellestirme-karari"
+  },
+  {
+   "metin": "NTV 5 Eylül 2026: Özelleştirme İdaresi açıklaması",
+   "url": "https://www.ntv.com.tr/turkiye/ozellestirme-idaresinden-kopru-ve-otoyol-aciklamasi-1740478"
+  },
+  {
+   "metin": "Türkiye Gazetesi 26 Kasım 2026: Uraloğlu, 10 milyar dolar, ücret politikası",
+   "url": "https://www.turkiyegazetesi.com.tr/ekonomi/bakan-uraloglundan-otoyol-ve-kopru-ozellestirme-aciklamasi-bugun-ihale-etsek-10-milya-1831750"
+  },
+  {
+   "metin": "Karar 1 Ocak 2027: 59'dan 75 TL'ye",
+   "url": "https://www.karar.com/ekonomi-haberleri/kopru-ve-otoyollara-yeni-yil-zammi-iste-2027-yili-gecis-ucretleri-2093955"
+  },
+  {
+   "metin": "Minneapolis Fed: ABD tüketici fiyat endeksi 1984, 2012",
+   "url": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-"
+  }
+ ],
+ "almadiklarim": [
+  "1984 senetlerinin 1-2 saatte tükendiği (yalnız arama özeti)",
+  "Yavuzyılmaz'ın köprü başına gelir ve kâr rakamları (muhalefet açıklaması, doğrulanmadı)",
+  "Senetlerin getirisinin yüzde 50'nin üstünde olduğu (ihraç tanıtımındaki tahmin)",
+  "İhalenin dört paket olacağı iddiası"
+ ],
+ "satirlar": [
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "1983 yılında, televizyonda bir adam \"Köprüyü satarım\" dedi."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Karşısındaki adam masaya vurdu: \"Sattırmam.\""
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "\"Satarım\" diyen Turgut Özal'dı. İki hafta sonra seçimi kazandı."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Ama köprüyü satmadı. Çok daha ilginç bir şey sattı."
+  },
+  {
+   "bolum": "acilis",
+   "mod": "dış ses",
+   "metin": "Aradan 40 yıldan fazla geçti, köprü yine masada. Bu kez 30 yıllığına."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Önce o geceye gidelim."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Seçime iki hafta var. Partiler televizyonda canlı yayında karşı karşıya."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Söz dönüp dolaşıp paraya geliyor. Vaatler güzel de, kaynak nerede?"
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Özal'ın aklında bir kaynak var: her gün gişeye akan köprü parası."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Köprü açılalı on yıl olmuştu, üstünden geçen araç sayısı katlanmıştı."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "1973'te otomobil için geçiş 10 liraydı."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Masaya vuran, Halkçı Parti lideri Necdet Calp."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Devletin malını sattırmayacağını söylüyor."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Calp'in partisi seçimde ikinci oldu, yüzde 30 civarında oy aldı."
+  },
+  {
+   "bolum": "b1",
+   "mod": "dış ses",
+   "metin": "Ama iktidar Özal'ındı. Köprünün kaderi artık onun elindeydi."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Peki Özal seçilince ne yaptı?"
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Aralık 1984'te İş Bankası şubelerinde bir kâğıt satışa çıktı. Adı gelir ortaklığı senediydi."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Mantığı basit. Devlete para veriyorsun, köprü gişesinden sana pay geliyor."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Bütün gişe de değil. İlk senetlere köprü gelirinin yüzde 18'i ayrıldı."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "O günlerde bankalar mevduata yüzde 50 civarında faiz veriyordu. Rakip ciddiydi."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Devlet ise yüzde 43 faizle bile zor borç buluyordu."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Yine de talep o kadar büyüdü ki ikinci bir senet daha çıkarıldı."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "İlk satışa 10 milyar liralık senet çıktı, yani yaklaşık 22 milyon dolar."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Köprüyü yapmak da aşağı yukarı bu kadara mal olmuştu."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Süre dolunca devlet parayı ödedi, köprünün geliri yine ona kaldı."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Demek ki satılan köprü değildi. Gişenin küçük bir dilimi, birkaç yıllığına satılmıştı."
+  },
+  {
+   "bolum": "b2",
+   "mod": "dış ses",
+   "metin": "Devlet yarının parasını bugünden aldı, karşılığında gelirden bir pay verdi."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Yaklaşık otuz yıl sonra iş büyüdü."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Aralık 2012'de devlet bu kez işletmenin tamamını ihaleye çıkardı."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Pakette iki Boğaz köprüsü ve yaklaşık 2 bin kilometre otoyol vardı."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Süre 25 yıldı."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "En yüksek teklif 5,7 milyar dolardı."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Teklifi veren ortaklıkta Koç, Malezyalı bir şirket ve Ülker grubu vardı."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Ama bu satış hiç gerçekleşmedi. Şubat 2013'te ihale iptal edildi."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Başbakan Erdoğan rakamı az bulmuştu."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Sözü aynen şu: \"Ben bunu verirsem vatana ihanet ederim.\""
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Ona göre bu iş en az 7 milyar dolar etmeliydi."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Oysa Maliye Bakanı Mehmet Şimşek'in hesabı farklı bir şey söylüyordu."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Bu yolların yıllık kârı yaklaşık 209 milyon dolardı."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Yani teklif, yaklaşık 27 yıllık kâr demekti."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Yollar ise 25 yıllığına veriliyordu."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Aynı hükümetin içinden, aynı teklife iki farklı gözle bakılabiliyordu."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Erdoğan'ın 7 milyar doları, bugünün parasıyla yaklaşık 10 milyar dolar ediyor."
+  },
+  {
+   "bolum": "b3",
+   "mod": "dış ses",
+   "metin": "Bunu aklında tut."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Gelelim bugüne."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Eylül 2026'da bir karar yayımlandı. Köprüler ve otoyollar yeniden özelleştirme listesinde."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Bu kez süre 30 yıl. Listeye 2012'de olmayan bazı yollar da eklendi."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Mülkiyet devlette kalıyor. Verilecek olan, yolu işletme ve parasını toplama hakkı."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Yöntem henüz kesinleşmedi. Kiralama da mümkün, gelir ortaklığı da."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Evet, 1984'teki o yöntem de hâlâ seçenekler arasında."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "İşletme hakkı tek pakette de verilebilir, parça parça da."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Osmangazi, Yavuz Sultan Selim ve Çanakkale köprüleri bu listede yok."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Onların geçişinde zaten başka sözleşmeler işliyor."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "İşlemlerin en geç 2031 sonunda bitmesi isteniyor."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Ulaştırma Bakanı kasım sonunda bir rakam söyledi."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "\"Bugün ihale etsek rakamların 10 milyar doların üzerinde olacağını öngörüyoruz.\""
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Henüz ihale açılmadı, son karar da verilmedi."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Ama rakamı 2012 ile yan yana koy."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Erdoğan'ın o gün istediği en düşük bedel de aynı düzeydeydi."
+  },
+  {
+   "bolum": "b4",
+   "mod": "dış ses",
+   "metin": "Üstelik o sefer süre beş yıl daha kısaydı ve liste daha dardı."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Peki devlet bu parayı neden şimdiden istiyor?"
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Resmî cevap bakım. Köprüler ve yollar eskiyor, yenilemek pahalı."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "2025'te bu köprü ve yollardan yaklaşık 27 milyar lira tahsil edildi."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Özelleştirme İdaresi, gelirin kabaca yarısının bakıma ve onarıma gittiğini söylüyor."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Bu, ciddi bir itiraz. Gişeye giren paranın hepsi kâr değil."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Ama kalan para her yıl geliyor. Üstelik köprüden geçmemek gittikçe zorlaşıyor."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "1974'te Boğaziçi Köprüsü'nden yaklaşık 12 milyon araç geçmişti."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "2025'te iki Boğaz köprüsünden geçen araç sayısı 161 milyondu."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Bugün parayı veren, 30 yıl boyunca bu akışı satın alıyor."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Devlet ise onlarca yıllık geliri tek seferde kasasına koyuyor."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Bunu, gelecek maaşlarını bugünden toptan alan birine benzetebilirsin."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Para bugün lazım, karşılığında yarının geliri gidiyor."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Bu her zaman kötü değildir. Yeter ki peşin almanın bedeli adil olsun."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Kazanan kim olacak? Cevap, bedelde ve şartlarda saklı."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Bedel düşük, trafik yüksek çıkarsa kazanan işletmeci olur."
+  },
+  {
+   "bolum": "b5",
+   "mod": "dış ses",
+   "metin": "Bedel yüksek, trafik beklenenden az olursa risk işletmecinin sırtına biner."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "İtirazını duyar gibiyim: Mülkiyet devlette kalıyorsa bana ne?"
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Sana ne olacağı gişede belli olacak."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "1 Ocak'ta otomobil geçişi 59 liradan 75 liraya çıktı."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Devir olursa sonraki zamları hangi kural belirleyecek?"
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Bakan, ücret politikasını değiştirmeyeceklerini söylüyor."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Ücretsiz yolların ücretli olmayacağını da ekliyor."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Özelleştirme İdaresi de ek bir zam kararı olmadığını açıkladı."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Bunlar önemli sözler, ama 30 yıl çok uzun bir süre."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Yayımlanan kararda ise geçiş ücreti formülü yok."
+  },
+  {
+   "bolum": "b6",
+   "mod": "dış ses",
+   "metin": "Bu formülün ihale şartlarında yazılması gerekiyor. Asıl bakılacak satırlar orada."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Kırk yıldır aynı kavgayı ediyoruz: Satıldı mı, satılmadı mı?"
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Bana kalırsa \"Tapu kimde?\" sorusu bizi yanıltıyor."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "1984'te gişenin küçük bir dilimi, birkaç yıllığına gitmişti."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Bugün masada gişenin tamamı var, 30 yıllığına."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Bugün doğan bir çocuk, süre dolduğunda 30 yaşını geçmiş olacak."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Adına ister satış de, ister devir. Otuz yılın parası şimdiden harcanacak."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "O yüzden fiyat kadar şartlar da herkesin önünde konuşulmalı."
+  },
+  {
+   "bolum": "b7",
+   "mod": "dış ses",
+   "metin": "Yoksa otuz yılın kuralını gişeye gelince öğreniriz."
+  }
+ ],
+ "reels_turevi": [
+  {
+   "bolum": "kanca",
+   "metin": "Bir devlet 5,7 milyar dolarlık teklifi neden geri çevirir?"
+  },
+  {
+   "bolum": "kanca",
+   "metin": "Üstelik ihale yapılmış, en yüksek teklif de gelmişti."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Aralık 2012. İki Boğaz köprüsü ve otoyollar, 25 yıllığına ihaleye çıkıyor."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Kazanan teklif Koç, Malezyalı bir şirket ve Ülker grubundan geliyor."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Ama Başbakan Erdoğan rakamı az buluyor ve ihale iptal ediliyor."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Hem de çok sert konuşuyor: \"Ben bunu verirsem vatana ihanet ederim.\""
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Ona göre bu iş en az 7 milyar dolar etmeliydi."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Maliye Bakanı Mehmet Şimşek'in hesabına bakınca ise iş değişiyor."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Teklif, bu yolların yaklaşık 27 yıllık kârı kadardı."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Satılan süre ise 25 yıldı. Yani teklif hiç de küçük değildi."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Şimdi devlet aynı köprüleri yine listeye aldı, bu kez 30 yıllığına."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Ulaştırma Bakanı, bugün ihale olsa 10 milyar doları aşar diyor."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Kulağa büyük bir artış gibi geliyor, değil mi?"
+  },
+  {
+   "bolum": "donus",
+   "metin": "Ama o günün 7 milyar doları, enflasyonla bugün 10 milyar dolar ediyor."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Üstelik bu kez süre beş yıl daha uzun, listede daha fazla yol var."
+  },
+  {
+   "bolum": "final",
+   "metin": "Demek ki 10 milyar dolar öyle çok yüksek bir rakam değil."
+  },
+  {
+   "bolum": "final",
+   "metin": "Aşağı yukarı, 2012'de en az istenen para."
+  },
+  {
+   "bolum": "final",
+   "metin": "İhale henüz açılmadı."
+  },
+  {
+   "bolum": "final",
+   "metin": "Mülkiyet devlette kalacak, ama işletme hakkı 30 yıllığına devredilecek."
+  },
+  {
+   "bolum": "final",
+   "metin": "Açıldığı gün rakamı duyunca, 2012'de ne istendiğini hatırla."
+  },
+  {
+   "bolum": "final",
+   "metin": "Bugünün parasıyla 10 milyar dolar, hem de daha kısa bir süre için."
+  }
+ ],
+ "kanca_b": [
+  "2012'de 5,7 milyar dolar, köprüler ve otoyollar için az bulunmuştu.",
+  "Bugün o ölçü 10 milyar dolar ediyor."
+ ]
+}
