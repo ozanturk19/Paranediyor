@@ -1,74 +1,59 @@
-# 31 Aralık 2026 Perşembe – Akşam bülteni (dosya adı: oglen)
+# 1 Ocak 2027 Cuma – sabah bülteni
 
-## Telegram metni
-PARA NE DİYOR? – 31 Aralık 2026 AKŞAM
-━━━━━━━━━━━━━━━━━━━━
+## Bugünün seçimi
+**Boğaz Köprüsü'nün parasını 30 yıl kim toplayacak?** (hafıza, 14/15). Neden: bugünkü zam kapıyı açıyor, 1983 sahnesini herkes duymuş, paranın izi net.
+Taslak: `gundem/taslak/2027-01-01-sabah.json` (231 kelime).
+Açılar: (a) satılan şey hep geçiş parasıydı (seçilen), (b) 2012'de az bulunan rakam bugün ölçü, (c) zamlı 75 lira kimin kasasına gidecek.
+Kancalar (aynı soğuk dinleyici): B "75 lira / 30 yıl" 9/10 (seçildi), A "satarım, sattırmam" 8/10, C "parasına ortak olmak" 6/10. (3 kanca puanlandı.)
+Metin puanı: 1. tur 7/12, 2. tur 10/12. Üç cümlelik anlatım hikâyeyle örtüştü.
 
-GÜN İÇİNDE KONUŞULAN
+## 8 aday
+| # | Aday | Mercek | Puan (tanıdık/cep/taze/büyük/boşluk/açı) | Uzun |
+|---|---|---|---|---|
+|1|Boğaz Köprüsü: sattırmam'dan 30 yıla|hafıza|14 (3/2/2/3/2/2)|3|
+|2|Elektrik destek sınırı 3.000 kWh bugün başladı|gündem/cüzdan|12 (3/3/2/2/1/1)|1|
+|3|Bankada unutulan paralar|hafıza|10 (3/2/1/2/1/1)|2|
+|4|Emekli ve memur zammı 4 Ocak|korku+net cevap|10 (3/3/2/1/0/1)|1|
+|5|Devlet köprüsü yüzde 27, şirket işletmesindeki Osmangazi yüzde 10 zamlandı|ters bilinen|9 (3/2/2/1/0/1)|2|
+|6|Zamlı asgari ücret ne zaman yatacak|gündem/cüzdan|8 (3/2/2/1/0/0)|0|
+|7|Mevduat güvencesi 1,6 milyon bugün başladı|cüzdan|8 (2/2/2/1/0/1)|1|
+|8|Çorum'daki mermi fabrikası (rakipten uyarlama, doğrulanmadı)|sektör|9 (2/0/1/3/2/1)|2|
+Sektör radarı ve dünya aynası bu sabah zayıf kaldı (yeni tarihli, doğrulanmış aday çıkmadı).
 
-1. 2026'nın karnesi: paran yerinde mi saydı? (13/15, cüzdan)
-Borsa yılı yüzde 4,5, dolar yaklaşık yüzde 21 artıda kapattı, gram altın neredeyse yerinde; enflasyon ise yüzde 30 civarında. Anlatılmayan taraf: altın dünyada yüzde 17 düştü, bunu dolardaki artış gizledi.
+### 1. Köprü
+Ne oldu: 1 Ocak'ta 15 Temmuz ve FSM otomobil geçişi 59→75 TL (doğrulandı). 1983'te Özal "satarım", Calp "sattırmam" dedi; 1984'te gelir ortaklığı senedi, 3 ve 5 yıl (doğrulandı). 2012'de 25 yıllık ihale 5,72 milyar dolar, iptal (doğrulandı). Eylül 2026 kararı 30 yıla kadar devir, ihale yok (doğrulandı). Yıllık gelir yaklaşık 600 milyon dolar, 300 milyonu bakım (Özelleştirme İdaresi, tek kaynak).
+Anlatılmayan taraf: satılan hep geleceğin geçiş parası. Dört soru: kazanan/kaybeden fiyata bağlı; paradoks "satış değil" ama 30 yıl gişe şirkette; hesap 30 = 5 yılın 6 katı; neden şimdi: zam ve açık kapı.
+Beş koltuk: editör: zam günü. Muhabir: rakamlar açılmış sayfadan. İzleyici: gişede ödüyorum. Kanca: 75 lira + 30 yıl. Şüpheci: 1984 ve 2012'yi aynı ipe dizen anlatım.
+Eleyen üç: bilgi değil bağlantı; her geçenin parası; "köprüden her gün geçen arkadaşıma". İzleyici sorusu: Köprü satılıyor mu?
+Kaynaklar: taslağın ek_kaynaklar listesi.
 
-2. Petrol gün içinde yüzde 5'ten fazla sıçradı (10/15, dünya)
-ABD'nin İran'a yeni saldırı düşündüğü haberi fiyatı yükseltti. Akaryakıtta otomatik vergi artışı durdu ama petrol pompayı yine etkileyebilir.
+### 2. Elektrik
+Yıllık sınır 4.000→3.000 kWh, 1 Ocak; aşana yeni tarife üçüncü ayın başında; 6,5 milyon abone (EPDK, basın). https://www.yenisafak.com/ekonomi/konutlarda-destekli-elektrik-siniri-yillik-3000-kwhye-indi-4886987 , https://haber.doviz.com/gundem-haberleri/elektrik-faturalarinda-yeni-donem-devlet-desteginden-yararlanma-siniri-degisti/946685
+Anlatılmayan: her evin geçiş tarihi farklı. Kazanan: bütçe; kaybeden: çok tüketen ev. Gönderilecek kişi: elektrikle ısınan komşu.
 
-3. GÜNCELLEME: S-400'lerin gittiği ülke açıklanmayacak (9/15, isim)
-Bakanlık, devredilen ülkeyi şu aşamada güvenlik gerekçesiyle söylemeyeceğini bildirdi. Bedel tarafı da açıklanmadı.
-━━━━━━━━━━━━━━━━━━━━
+### 3. Unutulan para
+31 Aralık 2024 itibarıyla 732,1 milyon TL, 2.226.269 hesap, Haziran 2025'te fona; 10 yıl kuralı; liste şubatta, son gün 15 Haziran. https://www.aa.com.tr/tr/ekonomi/bankalarda-unutulan-yaklasik-732-1-milyon-lira-tmsfye-aktarildi/3665212
+Hesap başına yaklaşık 329 TL (hesap).
 
-YENİ TASLAK
-Ocakta altına yatan 100 bin lira bugün ne oldu? – Kanca: Ocakta altın rekor kırarken yatırdığın 100 bin lira, bugün 77 bin. (kanca 9/10, metin 10/12). Arşivde.
-━━━━━━━━━━━━━━━━━━━━
+### 4-8 kısa
+4: TÜİK 4 Ocak; tahminler bültene rakam olarak alınmadı. 5: 12 Aralık'taki "Hiç geçmediğin köprüye para ödüyorsun" videosuna yakın, o yüzden ana aday olmadı. 6-7: haber, soru yok. 8: rakip iddiası doğrulanmadı.
 
-BU AKŞAM
-
-• 00.00 – Yeni asgari ücret ve 2027 düzenlemeleri başlıyor
-• Gece – 2027 motorlu taşıtlar vergisi ve harç tutarları bekleniyor; akşam henüz yayımlanmamıştı
-
-## Taslak
-Yazıldı: taslak/2026-12-31-oglen.json. Sabahın seçimi (Alman markı 11/15) geçildi.
-Açılar: (1) rekor gününde altın alanın bugünkü parası; (2) rakam aynı kaldı, alım gücü eridi; (3) altın dünyada düştü, kur gizledi. Seçilen 1+3 (somut an + görünmeyen mekanizma).
-Kör kanca puanları (1 tur): rekor günü 100 bin→77 bin 9 (seçilen) · yılbaşında altın, bugün yine 100 bin 8 · kazanan ne altın ne dolar 8 · altın/dolar/borsa hangisi korudu 7 · altın dünyada düştü kimse fark etmedi 6.
-Metin: 1. tur 9/12, 2. tur 10/12; 2. tur önerileri sonrası küçük eklemeler yeniden puanlanmadı. Not: Telegram, dosyaya son iki kelime eklenmeden hemen önce gitti; puan ve kanca aynı.
-Üç soru: Google'da getiri tablosu bulunur, alım gücü hesabı ve kur etkisi bizden · birikim derdi · "altın alan anneme".
-
-## Adaylar (puan: tanıdık, cebe, tazelik, büyük soru, boşluk, açı)
-
-### 1. 2026'nın karnesi — cüzdan, 3+3+2+3+1+1=13, uzun 2
-- BIST 100 11.762,39 (gün %2,13, yıl %4,45): https://www.borsagundem.com.tr/borsa-ve-viop-yilin-son-seansini-2yi-asan-artisla-kapatti · https://www.ekoturk.com/borsa/borsa-istanbul-yili-yukselisle-tamamladi
-- Dolar/TL 42,95 → 51,83 (+%20,7), ons 4.341 → 3.603 (-%17), euro/TL 50,60 → 54,83, gümüş ons 70 → 43 (Yahoo).
-- Gram altın 31.12: 5.981,59 (https://www.bloomberght.com/altin/gram-altin); 29.01 zirvesi 7.809 (https://turkinform.com.tr/gram-altin-rekordan-yuzde-24-dustu-dolar-kaybi-azaltti).
-- Mevduat yaklaşık %36 net (yalnız Haber7): https://ekonomi.haber7.com/ekonomi/haber/3688332-yatirimcinin-2026-karnesi-aciklandi-altin-dolar-borsa-ve-mevduat-yarisinda-kim-kazandi
-- Kasım yıllık TÜFE 30,08: https://www.forbes.com.tr/ekonomi/kasim-ayi-enflasyonu-yuzde-1-11-yillik-enflasyon-yuzde-30-08-oldu
-- Anlatılmayan: altındaki düşüşü kur gizledi. Dört soru: mevduat sahibi / rakam aynı, alım gücü az / 100 bin lira (hesap) / yılın son günü.
-- Koltuklar: Editör: bugün. Muhabir: mevduat tek kaynak. Avukat: birikimi olan. Kanca: rekor günü. Şüpheci: tablo her yerde, hesap ve kur bağlantısı bizde.
-
-### 2. Petrol gün içinde %5'ten fazla — dünya aynası, 3+2+2+1+1+1=10, uzun 1
-- ABD'nin İran'a yeni saldırıyı değerlendirdiği haberi: https://www.trthaber.com/haber/ekonomi/petrol-fiyatlari-orta-doguda-artan-arz-endiseleriyle-yuzde-5-yukseldi-968638.html · https://www.sabah.com.tr/ekonomi/irana-yeni-saldiri-iddiasi-petrolu-ucurdu-brent-ve-wtida-yuzde-6ya-yakin-yukselis-7733614
-- Kapanış kaynaklarda farklı (%3,3 ile %5,6); karar verilmiş değil. Anlatılmayan: ÖTV freni pompayı petrolden korumaz. Dört soru: sürücü / vergi durdu, petrol sıçradı / hesap yok / bugün.
-- Eleyen: bağlantı var · depo · arabası olan arkadaşa.
-
-### 3. GÜNCELLEME: S-400'ün gittiği ülke açıklanmayacak — isim (süren hikâye), 3+1+2+1+1+1=9, uzun 3 (havuzda)
-- https://www.hurriyet.com.tr/gundem/msbden-s-400-aciklamasi-devredilen-ulke-guvenlik-nedeniyle-aciklanmayacak-43433001 · https://www.cumhuriyet.com.tr/turkiye/msb-den-kritik-s-400-aciklamasi-devredildigi-ulke-aciklanmayacak-2569525
-- Dört soru: bütçe / 2,5 milyar dolarlık sistem gidiyor, alıcı yok / hesap yok / bugün. Eleyen: büyük soru puanı 1, video adayı değil.
-
-### 4. Emekli zammında yaş ölçütü (kulis) — cüzdan, 3+3+2+1+0+0=9, uzun 1
-- Yalnız basın haberi, resmî açıklama yok; 60 yaş ve 30 bin TL iddiaları doğrulanmadı. Telegram'a girmedi. 4 Ocak sonrasına bak.
-
-### 5. Sektör radarı: çiğ süt ve narenciye — sektör, 3+1+1+1+1+1=8, uzun 1
-- Yalnız arama özeti: süt tavsiye fiyatı 24,30, Konsey maliyeti 29,92; turunçgil üretici fiyatı yıllık -%57,83. Doğrulanmadı.
-
-## Gün içinde ayrıca (kanal / arşiv)
-- Dış ticaret açığı kasım 10,42 milyar dolar (+%30,1): https://www.endeks24.com/dis-ticaret-acigi-kasimda-yuzde-30-1-artarak-10-42-milyar-dolara-cikti
-- Resmî Gazete: 2027 bütçesi (1. mükerrer), ithalat rejimi ve gözetim tebliğleri (3. ve 4. mükerrer); Halkbank esnaf kredisi ve tarım kredisi kararları (12190-12192, metin ayrıntısı okunamadı); Karar 12193 yalnız Ar-Ge kargosu. 18.20 itibarıyla 2027 MTV/harç kararı yoktu.
+## Süren hikâyeler
+Fonlar: 31 Aralık süresi doldu; yeni resmî duyuru bulunamadı; X'te #YılBittiFONçilesiBitmedi ~14 bin.
 
 ## Rakip radarı
-YouTube son 12 saat: oranı 1,5 üstü video yok. Telegram'da bölüm yazılmadı.
+YouTube radarı bu sabah çalışmadı (22 kanal HTTP 503; yalnız Melda Yücel: "dolar / S-400" 60 bin, 1,97 kat). IG verisi rakipler.md (07:35):
+- Teknik Medya, mermi fabrikası 478 bin (5,7 kat): isim kıyası. Boş açı: savaş biterse.
+- Abdülkadir Genç, zengin/fakir 708 bin (5,6 kat): geniş soru.
+- Çağla Şeker, elektrik sınırı 336 bin: kendi faturanı kontrol et. Boş açı: evin geçiş tarihi.
+Dalga: yeni yıl, maaş ve alım gücü; biz kopyalamadık.
 
-## Bu akşam
-00.00 asgari ücret ve 2027 düzenlemeleri; MTV ve harç tutarları için Resmî Gazete beklemede.
+## Haftalık karışım
+Son günler: altın karnesi, mark, altı sıfır, fiş iadesi. Altyapı/özelleştirme yoktu.
 
-## Yarın sabah için
-1. MTV ve harç: gece kararı çıktıysa araç sahibine hesap (yeniden değerleme %27,83, karar farklı olabilir).
-2. 2026 karnesi (13/15): taslak hazır.
-3. Eski Alman markı (sabahın taslağı, 11/15): euro nakdin 25. yılı yarın.
+## Takvim
+- 4 Ocak 10.00: aralık enflasyonu. Bakılacak: aylık ve 6 aylık oran (emekli zammı), memur farkı, 12 aylık ortalama (kira).
+- 21 Ocak 14.00: TCMB faiz kararı. 28 Ocak: toplantı özeti.
+
+## Yedek: haber şart değil
+"Sümerbank'a ne oldu?" (uzun havuzda, Reels'te işlenmedi).

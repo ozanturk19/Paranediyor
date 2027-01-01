@@ -1,0 +1,178 @@
+{
+ "id": "bot_20270101_kopru_sattirmam",
+ "baslik": "Boğaz Köprüsü'nün parasını 30 yıl kim toplayacak?",
+ "tab": "Bot: sattırmam",
+ "tez": "1 Ocak zammı günü: devlet 1984'te köprünün birkaç yıllık parasını, 2012'de 25 yılını peşin satmayı denedi, şimdi 30 yılın kapısı açık. Tez: bu 'satış mı' tartışması değil, 30 yıllık geçiş parasının kaça verileceği kararı.",
+ "kanca": "Boğaz köprülerinden geçiş bugün 75 liraya çıktı.",
+ "lead_etiket": "BÜLTEN BOTU TASLAĞI",
+ "lead": "Hafıza merceği · rakam + sahne · soğuk dinleyici 10/12 (2 tur; ilk tur 7), açılış 9/10. Zayıf nokta: 'neden şimdi devrediliyor' yalnız devletin gerekçesiyle veriliyor. Tek kaynaklı: 600/300 milyon dolar (Özelleştirme İdaresi, bu köprü ve otoyol paketinin tamamı). 'Süre bitti, para devlete kaldı' senet vadesinden çıkarım. Satışın toplam lira tutarı kaynaklarda çeliştiği için girmedi. Çekimden önce tek kontrol: özelleştirme ihalesi ilan edildi mi. KANCA B: 1983'te televizyonda Turgut Özal \"satarım\" dedi. Karşısındaki \"sattırmam\" dedi. (8/10)",
+ "loop": {},
+ "bolum_basliklari": {
+  "kanca": "Kanca",
+  "gelisme": "Bugün",
+  "gecmis": "1983",
+  "donus": "Satılan neydi",
+  "ihale": "2012",
+  "bugun": "Yeni karar",
+  "gorus": "Görüş",
+  "final": "Final"
+ },
+ "bolum_kaynaklari": {
+  "kanca": "Karayolları tarifesi, 1 Ocak 2027",
+  "gecmis": "Bigpara, Sözcü",
+  "donus": "Bigpara",
+  "ihale": "NTV, 12punto",
+  "bugun": "Özelleştirme İdaresi, Eylül 2026",
+  "gorus": "Özelleştirme İdaresi"
+ },
+ "ek_kaynaklar": [
+  {
+   "metin": "Karar, 1 Ocak 2027: 15 Temmuz/FSM 59→75 TL",
+   "url": "https://www.karar.com/ekonomi-haberleri/kopru-ve-otoyollara-yeni-yil-zammi-iste-2027-yili-gecis-ucretleri-2093955"
+  },
+  {
+   "metin": "memurlar.net: yeni geçiş ücretleri",
+   "url": "https://www.memurlar.net/haber/1189106/otoyol-ve-kopru-gecis-ucretlerine-2027-zammi-geldi.html"
+  },
+  {
+   "metin": "Bigpara: 1983 Özal-Calp tartışması, 1984 gelir ortaklığı senedi, 3 ve 5 yıl vade",
+   "url": "https://bigpara.hurriyet.com.tr/haberler/genel-haberler/koprulerin-satisi-20-yil-sonra-yine-gundemde_ID445833/"
+  },
+  {
+   "metin": "Sözcü, 17 Eylül 2025: sattırmam sözü ve senet satışı",
+   "url": "https://www.sozcu.com.tr/iktidar-42-yil-sonra-turgut-ozal-in-izinde-p228331"
+  },
+  {
+   "metin": "NTV: 2012 ihalesi 5,72 milyar dolar, iptal, Erdoğan'ın sözü",
+   "url": "https://www.ntv.com.tr/ekonomi/kopru-ve-otoyol-ihalesi-iptal,h5UWYv4oYEGscXb0qIl0uw"
+  },
+  {
+   "metin": "12punto: 25 yıllık 2012 ihalesi, 4 Eylül 2026 tarihli 11750 sayılı karar, 30 yıl",
+   "url": "https://12punto.com.tr/ekonomi/2012de-iptal-edilen-kopru-ve-otoyol-ozellestirmesi-yeniden-gundemde-151622"
+  },
+  {
+   "metin": "Türkiye Gazetesi: Özelleştirme İdaresi açıklaması (satış değil, 600 milyon dolar gelir, 300 milyonu bakım)",
+   "url": "https://www.turkiyegazetesi.com.tr/ekonomi/kopru-ve-otoyollarin-ozellestirilme-karari-gundem-olmustu-bakanliktan-aciklama-geldi-1813965"
+  }
+ ],
+ "almadiklarim": [
+  "1984 senetlerinin 'bir saatte tükendiği' (yalnız arama özeti)",
+  "Senet alanların kazancı ya da zararı (doğrulanmadı)",
+  "Senet satışının toplam lira tutarı (10 ve 20 milyar çelişkisi)",
+  "Gelirin yüzde 18'i/16'sı senetlere (yalnız arama özeti)",
+  "2025'te 26,7 milyar TL tahsilat (tek kaynak)"
+ ],
+ "satirlar": [
+  {
+   "bolum": "kanca",
+   "metin": "Boğaz köprülerinden geçiş bugün 75 liraya çıktı."
+  },
+  {
+   "bolum": "kanca",
+   "metin": "Yakında bu parayı 30 yıla kadar bir şirket toplayabilir."
+  },
+  {
+   "bolum": "gelisme",
+   "metin": "Devlet, iki köprüyü ve bazı otoyolları devretmenin önünü açtı."
+  },
+  {
+   "bolum": "gecmis",
+   "metin": "Bu tartışma aslında eski."
+  },
+  {
+   "bolum": "gecmis",
+   "metin": "1983'te Turgut Özal televizyonda \"köprüyü satarım\" dedi."
+  },
+  {
+   "bolum": "gecmis",
+   "metin": "Rakip parti lideri Necdet Calp de \"sattırmam\" dedi."
+  },
+  {
+   "bolum": "gecmis",
+   "metin": "Seçimi Özal kazandı, ertesi yıl da satış başladı."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Ama satılan şey köprü değildi, geçenlerin ödeyeceği paraydı."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Vatandaş devlete peşin para verdi, karşılığında bir senet aldı."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Üç ya da beş yıl boyunca geçiş parasından pay aldı."
+  },
+  {
+   "bolum": "donus",
+   "metin": "Süre bitti, geçiş parası yine tamamen devlete kaldı."
+  },
+  {
+   "bolum": "ihale",
+   "metin": "Devlet 2012'de bunun çok daha büyüğünü denedi."
+  },
+  {
+   "bolum": "ihale",
+   "metin": "İki köprünün ve otoyolların parasını 25 yıllığına şirketlere verecekti."
+  },
+  {
+   "bolum": "ihale",
+   "metin": "En yüksek teklif 5 milyar 700 milyon dolardı."
+  },
+  {
+   "bolum": "ihale",
+   "metin": "Hükümet bunu az buldu ve ihaleyi iptal etti."
+  },
+  {
+   "bolum": "ihale",
+   "metin": "Başbakan Erdoğan, devletin buradan zaten ciddi para kazandığını söylüyordu."
+  },
+  {
+   "bolum": "bugun",
+   "metin": "Geçen eylülde çıkan karar, bu köprüleri 30 yıla kadar devretmeye izin veriyor."
+  },
+  {
+   "bolum": "bugun",
+   "metin": "Devlet bunun satış olmadığını, köprülerin kendisinde kalacağını söylüyor."
+  },
+  {
+   "bolum": "bugun",
+   "metin": "Bakımın hızlanacağını, hizmetin de iyileşeceğini anlatıyor."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Köprü bir yere gitmiyor, doğru."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Ama Özal'ın en uzun senedi beş yıldı, bu onun altı katı."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Bugün doğan çocuk ehliyet alıp yıllarca araba sürecek, süre hâlâ bitmemiş olacak."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Devlete göre bu köprü ve yollar yılda yaklaşık 600 milyon dolar getiriyor."
+  },
+  {
+   "bolum": "gorus",
+   "metin": "Bunun 300 milyon dolar kadarının bakıma gittiğini söylüyor."
+  },
+  {
+   "bolum": "final",
+   "metin": "İhale henüz yapılmadı, yani fiyat belli değil."
+  },
+  {
+   "bolum": "final",
+   "metin": "Asıl mesele, 30 yıllık paranın peşin kaça verileceği."
+  },
+  {
+   "bolum": "final",
+   "metin": "Kıyas da belli: 2012'de 25 yıl için 5 milyar 700 milyon dolar az bulunmuştu."
+  }
+ ],
+ "kanca_b": [
+  "1983'te televizyonda Turgut Özal \"satarım\" dedi. Karşısındaki \"sattırmam\" dedi."
+ ]
+}
