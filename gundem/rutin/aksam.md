@@ -42,7 +42,7 @@ Doğrulama rehber §11.
 
 ADIM 2 — ADAYLAR: Sabahtan sonra çıkan ya da büyüyen konulardan 2-5 aday (mercekler rehber §2; sektör radarından en az 1 aday ara). Her aday için dört soru, 13'lük puan, eleyen üç soru. Sabahki seçimi geçen (puanı daha yüksek ve eleyen soruların hepsinden geçen) bir aday var mı? Her adaya "uzun potansiyeli" 0-3 ver (rehber §15); 2-3 alanları gundem/uzun_havuz.md'ye ekle.
 
-ADIM 3 — TASLAK (YALNIZ ÇOK GÜÇLÜ YENİ KONUDA): Yeni bir aday 12/15 ve üstü aldıysa VE büyük soru testinden (rehber §2.0) ve eleyen üç sorudan geçtiyse VE sabahki seçimden farklı bir konuysa: sabah.md ADIM 3 — METİN aynen uygulanır (teslim kapısı dahil); taslak gundem/taslak/YYYY-MM-DD-oglen.json olarak yazılır. Bu şart yoksa taslak YAZMA; arşive "Öğleden sonra taslağı yok: [neden]" yaz.
+ADIM 3 — KONU DOSYASI (YALNIZ ÇOK GÜÇLÜ YENİ KONUDA): Metin YAZMA. Yeni bir aday 12/15 ve üstü aldıysa, büyük soru testinden (rehber §2.0) ve eleyen üç sorudan geçtiyse ve sabahki seçimden farklı bir konuysa sabah.md ADIM 3 — KONU DOSYASI uygulanır; dosya gundem/konu/YYYY-MM-DD-oglen.json. Bu şart yoksa dosya yazma; arşive nedenini tek cümleyle yaz.
 
 ADIM 4 — TELEGRAM METNİ (EN FAZLA 1800 karakter, emojisiz, tablo/markdown/link yok). Tam olarak bu düzen:
 
@@ -56,9 +56,9 @@ Ne oldu ve kimsenin anlatmadığı taraf: en fazla 2 cümle.
 (2-4 madde; sabahki konunun güncellemesiyse başlığın başına "GÜNCELLEME:" yaz)
 ━━━━━━━━━━━━━━━━━━━━
 
-YENİ TASLAK
-[Başlık] – Kanca: [kazanan kanca] (kanca [x]/10, metin [y]/12). Arşivde.
-(yalnız ADIM 3'te taslak yazıldıysa; yoksa bu bölümü ve üstündeki çizgiyi yazma)
+YENİ KONU DOSYASI
+[Başlık]: [hikâye, 1 cümle]. Arşivde.
+(yalnız ADIM 3'te dosya yazıldıysa; yoksa bu bölümü ve üstündeki çizgiyi yazma)
 ━━━━━━━━━━━━━━━━━━━━
 
 RAKİPTE BUGÜN
@@ -88,8 +88,8 @@ ADIM 5c — GÜN SONU HİKÂYESİ (rehber §16.5, her gün ZORUNLU): gundem/hika
 ADIM 6 — ARŞİV VE PUSH (her gün mutlaka; rehber §12):
 1) gundem/YYYY/MM/YYYY-MM-DD-oglen.md: ayrıntılı bülten (her aday: mercek, puan kırılımı, uzun potansiyeli, ne oldu, doğrulanmış rakamlar + linkler, kimsenin anlatmadığı taraf, dört soru, eleyen üç soru; taslak varsa açılar, 5 kanca, kör puan turları; rakip radarı; bu akşam). En sonda "Yarın sabah için": gün boyunca (sabah + öğleden sonra) en iyi 3 konu, her biri 1 cümle.
 2) gundem/son-bulten.md (üzerine yaz).
-3) Taslak yazıldıysa gundem/taslak/YYYY-MM-DD-oglen.json; gundem/secimler.csv'ye yalnız taslak yazıldıysa satır ekle.
+3) Konu dosyası yazıldıysa gundem/konu/YYYY-MM-DD-oglen.json; gundem/secimler.csv'ye yalnız konu dosyası yazıldıysa satır ekle.
 4) gundem/suren_hikayeler.md güncelle; gundem/konular.csv'ye her aday için satır ekle (bulten sütunu: oglen).
 5) Push (rehber §12). Push edilemezse sohbete "Arşive yazılamadı: [hata]" yaz.
 
-Son olarak sohbete kısaca yaz: Telegram durumu, taslak var mı, uzun havuza eklenenler, arşiv ve commit durumu.
+Son olarak sohbete kısaca yaz: Telegram durumu, konu dosyası var mı, uzun havuza eklenenler, arşiv ve commit durumu.

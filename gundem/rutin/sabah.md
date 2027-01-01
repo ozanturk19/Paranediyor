@@ -49,133 +49,24 @@ ADIM 2 — 8 ADAY, 3 KONU:
 1) 8 mercekten 8 aday çıkar (rehber §2; en az 2'si hafıza/merak kapısından, en az 3'ü gündemden). Her adayı metin_yontemi §1'deki üç soruyla ele; dört soru ve 15'lik puan yardımcıdır, hakem değildir.
 2) Ozan'ın önüne EN FAZLA 3 KONU çıkar; en az 1'i gündem dışı olsun. Zayıfsa 2 ya da 1 konu ver, sayı doldurma. Haftalık kota yok.
 3) Her konu için yaz: görünmeyen mekanizma (metin_yontemi §2), kazanan ve kaybeden, tezi, İLK İKİ CÜMLESİ, zayıf yanı. Haber başlığı konu değildir.
-4) En güçlü konuyu ADIM 3 ile taslağa çevir; nedenini 1 cümleyle yaz. Ona 3 farklı kanca yaz.
+4) En güçlü konu için ADIM 3'teki konu dosyasını yaz; nedenini 1 cümleyle yaz.
 5) Her adaya "uzun potansiyeli" 0-3 (rehber §15); 2-3 alanları ve rakiplerin u grubunda tutan konuları gundem/uzun_havuz.md'ye ekle.
 
-ADIM 3 — METİN (Reels taslağı; öğleden sonra rutini ve uzun masanın kısa türevi de bunu kullanır)
+ADIM 3 — KONU DOSYASI (1 Ocak 2027'den beri METİN YAZMA)
 
-Bu adımda gazeteci gibi değil, Ozan gibi yazarsın. Tarama bitti; artık notlarını bir kenara koy. Metin bir haber özeti değil, bir arkadaşa anlatılan tek bir hikâye. Ozan bu metni sesli okuyacak, izleyici bir kez duyacak ve geri saramayacak. Aşağıdakiler kalıp değil, muhakeme. Sert sınır yalnız §5'teki dört madde.
+Ozan bot metinlerini zayıf buldu: haber özeti gibi sıralanıyor, hikâye yok. Metni artık yerel ekip yazıyor ve denetliyor. Senin işin ona güçlü bir konu ve sağlam bilgi vermek. Satır satır metin, kısa türev ya da seslendirme metni yazma; gundem/taslak/ altına dosya koyma. Rehberin metin yazımı ve kör puanlama bölümleri bu adımda uygulanmaz.
 
-**§0 Kanal ne?** "Para Ne Diyor?", herkesin konuştuğu haberin arkasındaki parayı rakamla ve bir duruşla anlatır. Değeri iki şeyden gelir: "bunu bilmiyordum" bilgisi ve paranın izi. İzleyici çoğunlukla 25-44 yaşında, finansçı olmayan biri. Ozan'ın ölçüsü şu: "Sıradan bir vatandaş rahatça anlıyor mu, açılışta 'acaba ne anlatacak?' diyor mu?"
+Konu şu dört sorudan geçmeli; biri boşsa dosya yazma, bültene "Konu dosyası yazılmadı: [neden]" yaz:
+1. İzleyicinin kendi parasına ya da hayatına nereden dokunuyor? (Cüzdan, maaş, borç, ev, market; ya da herkesin tanıdığı bir kişi/marka.)
+2. Kim ne istedi, ne ters gitti, sonunda ne oldu? Üçü de yoksa bu haberdir, hikâye değildir.
+3. İzleyici ne sanıyor, gerçekte ne oluyor?
+4. Bir ay sonra da izlenir mi?
 
-**§1-§4 Yöntem: gundem/metin_yontemi.md.** Konu testi, açı, anlatım biçimi, kanca, ikinci cümle ve ölçü oradan gelir. Önce o dosyadaki 2. ve 3. adımı yap, hikâye cümlesini ve tezi JSON'daki `tez` alanına yaz, sonra metni tek seferde, bir arkadaşına anlatır gibi yaz. Aşağıdaki §5-§8 yazarken değil, metin bittikten sonra SON KONTROL için kullanılır.
-Ek notlar: Terim kullanılmadan önce sade dille kurulur. Petrol, akaryakıt ya da rafineri konusunda 2026 İran savaşı ve Hürmüz bağlamı atlanmaz. Eskiyen kalıplar kullanılmaz: "E kardeşim", "Şimdi biri diyecek ki", "Cevap tek bir hesapta", "Bunun adı X."
+Son 30 günde işlenen ya da yayın sırasındaki konuya yakın olanı seçme (gundem/konular.csv, secimler.csv). Aynı konudan iki ayrı dosya çıkarma.
 
-**§5 Görüş, taraf ve sert sınırlar.**
-- Metnin bir duruşu olur. Tez gövdede ve finalde net söylenir. Ölçülü ironi ve sert retorik soru serbest. "Panik yok ama rehavet de yok", "teknik olarak zam değil ama…", "adil olalım" gibi iki tarafı dengeleyen cümle yazılmaz. Karşı argüman varsa tezin içinde, onu çürüten bir olgu olarak geçer.
-- Görüş etiketle değil, cümlenin kendisiyle söylenir. "Benim görüşüm net", "Bence", "Görüşüm şu", "Mesele şu", "Bu benim hesabım", "Bu bir hesap", "Bu benim yorumum" yazılmaz. İstisna: metin başına en fazla bir kez, cümle onsuz olgu gibi okunacaksa. Kendi hesabın düz cümleyle ya da "yaklaşık", "kabaca" ile akar. Hesap olduğunu lead'e yaz, metne değil.
-- **Sert sınırlar (yalnız bunlar):**
-  1. Yatırım tavsiyesi, al/sat, fiyat tahmini yok.
-  2. Kanıtsız suç isnadı yok. Soruşturmadaki kişide yalnız olgu ve iddia kipi kullanılır ("tutuklu" ≠ "hapiste"). Sertlik kişiye suç yüklemekten değil, belgeli olgudan gelir.
-  3. Uydurma yok. Metne giren her rakam en az bir sayfa açılarak doğrulanır. Yalnız arama özetine dayanan rakam metne girmez, `almadiklarim`a yazılır.
-  4. Panik dili yok. Kayıp "kâğıt üstünde" gibi kipiyle verilir. Fiil rakamı çarpıtmaz (yüzde 13 düşüşe "çakıldı" denmez).
-
-**§6 Uzunluk ve satır.** metin_yontemi §5: 210-380 kelime, 80-150 saniye. Kısa ama TAM cümle; telgraf dili yok.
-
-**§7 Sesli okuma dili.** Test: Bunu bir arkadaşına sohbette böyle söyler miydin?
-- **Konuşma Türkçesi:** -mektedir → -iyor · ancak → ama · nedeniyle → yüzünden · itibarıyla → -dan beri / -da · ilgili → somut söyle · gerçekleşti → oldu · ifade etti → dedi · söz konusu → bu.
-- **Kesir yok:** üçte bir, dörtte üç, "yarıdan fazla" yok. Yüzde ya da düz sayı kullan. Tek istisna: "yarıya indi". "İki katına" serbest.
-- **Zor türemiş fiil yok:** pahalandı, pahalanmadı, pahalılaştı, kıtlaştı yerine "fiyatı arttı", "azaldı". "Pahalı" sıfatı serbest.
-- **Kısaltma tam adıyla:** SPK → Sermaye Piyasası Kurulu, TÜİK → Türkiye İstatistik Kurumu, ESK → Et ve Süt Kurumu, GYO → gayrimenkul şirketi. Halkın her gün söylediği ÖTV, KDV, BES gibileri kalabilir. Kurum adı, karar numarası ve künye konuşmaya değil, kaynak alanına gider.
-- **Yığılmış cümle yok:** Bir cümlede en fazla bir ölçü ya da kıyas olur. "Bu yıl her gün, geçen yıla göre 9 bin buzdolabı daha az gidiyor." yerine "Yurt dışına sattığımız buzdolabı azalıyor. Hem de günde 9 bin tane." Oran cümlesi ve iç içe sıfat-fiil yerine düz özne-yüklem.
-- **Eksik özne / nesne yok:** "40 milyar dolardan fazla çekildi" → "40 milyar dolardan fazla para çekildi". Kulak "ne? kim? neyin?" diye sormamalı. "Bu…" ya da "O…" ile başlayan satırın neyi gösterdiği bir önceki satırda açık olmalı.
-- **Zaman ekseni:** Geçmiş anlatıdan (-dı) şimdiye (-yor) yalnız "şimdi", "bugün", "hâlâ" gibi bir menteşe kelimeyle geçilir. Hitap tektir: "sen".
-- **Somut dil:** Soyut mecaz ve söz oyunu yok ("Masa bir yana eğiliyor"). Benzetme gündelik hayattan seçilir, tek olur ve sonuna kadar tutarlı kalır.
-- **Tekrar yok:** Aynı bağlaç ("Yani", "Oysa", "Üstelik") metinde en fazla iki kez geçer. Aynı içerik kelimesi üç satır içinde tekrar etmez.
-- **Yazım:** Virgülden sonra büyük harf yok. "hâlâ", "dükkân" gibi düzeltme işareti doğru. Standart -yor yazımı kullanılır (okunuşu ses aracı çevirir).
-
-**§8 Final.** Metin bir finalle biter; son satırı duyan "tamam" der, "eee?" demez. Finali metin belirler:
-- Hikâyenin vardığı düz sonuç.
-- Etiketsiz net görüş.
-- Yeni bir olgu ya da izlenecek bir tarih.
-- İki olgunun çarpışması.
-- Hikâyeden doğal çıkan bir ders cümlesi.
-Final şunlar OLMAZ: kancanın tekrarı, çağrı ("takip et", "sen de bak", "Sence?"), sırf aforizma olsun diye yazılmış zekice antitez, öğüt, havada kalan cümle ("Yarın kimin ödeyeceği sana kalmış"), yasal uyarı satırı. Bir önceki bot metniyle aynı kapanış kalıbını kullanma.
-
-**§9 Soğuk dinleyici (yardımcı, hakem değil).** Agent aracıyla YENİ bir alt ajan aç. Ona yalnız numaralı satırları ver; tez, kaynak ve puan verme. Şunu sor:
-
-> İstanbul'da yaşayan, 28 yaşında, finansçı olmayan birisin. Bir arkadaşın bu satırları sana kafede sesli anlatıyor; geri saramıyorsun.
-> 1) Başka bir arkadaşına 3 cümleyle anlat: ne oldu, neden, bana ne?
-> 2) Metin tek bir şeyi mi anlattı? Sapan satırı numarasıyla yaz.
-> 3) Anlamadığın kelime, cevapsız kalan "neden?", "ne/kim?" diye takıldığın eksik nerede?
-> 4) Hangi iki satır arasında "bu nereden çıktı?" dedin?
-> 5) Son satırda "tamam" mı dedin, "eee?" mi?
-> 6) Bir arkadaşın ağzından böyle çıkmayacak satırlar: eski → yeni.
-> 7) Puan, 12 üzerinden: kanca 0-2, tek konu 0-2, anlaşılırlık 0-2, sorulan soruya doyurucu cevap 0-2, konuşma dili 0-2, son satır 0-2.
-> Rakamlara, isimlere ve gerçek alıntılara dokunma. Çekince ya da "öte yandan" dengesi önerme.
-
-Değerlendirme:
-- 3 cümlelik yeniden anlatım senin §2 hikâye cümlenle örtüşmüyorsa sorun metindedir. Puan kaç olursa olsun yeniden yaz.
-- Satır önerilerinden anlamı, olguyu ya da tezi değiştirmeyenleri uygula. Tezi yumuşatan öneriyi reddet.
-- En fazla 2 tur. Kancalar için ayrı puanlama gerekiyorsa aynı ajana kancaları karışık sırayla ver, 10 üzerinden puanlasın.
-
-**§10 Teslim kapısı.** Taslak dosyası YALNIZ şu şartlar sağlanırsa yazılır:
-- Yeniden anlatım tuttu.
-- Metin puanı 9/12 ya da üstü.
-- §11 listesindeki her madde "evet".
-Sağlanmazsa JSON yazılmaz. Bültene ve arşive "Taslak yazılmadı: [tek cümle neden]" yazılır; `secimler.csv`'de metin_puani boş kalır. Zayıf bir metni "EŞİĞİ GEÇMEDİ" etiketiyle göndermek yasak: Ozan'ın önüne yalnız çekilebilir metin gider.
-
-**§11 Teslimden önce kendi denetimin (her biri evet olmalı):**
-- [ ] Konu testi üç cevabı (metin_yontemi §1) ve `tez` alanı yazıldı. Tez itiraz edilebilir bir yorum.
-- [ ] İlk iki satır konuyu açıkça söylüyor; tek manşet rakam var; soru kelimesi doğru yerde.
-- [ ] Metin kendi sorduğu soruyu doyurucu cevaplıyor (ne oldu, nasıl işliyor, kim ödüyor, sana ne).
-- [ ] Her satır tek hikâyeye bağlı; ikinci konu yok.
-- [ ] 210-380 kelime; hiçbir satır 16 kelimeyi geçmiyor.
-- [ ] İkinci ve üçüncü cümle olayı büyütüyor; tanım ya da arka plan vermiyor.
-- [ ] Açılış, itiraz ve kapanış son 3 taslaktakiyle aynı kalıpta değil.
-- [ ] Metin haber özeti gibi okunmuyor; görünmeyen bir mekanizma açıyor.
-- [ ] Konuşmada 4-7 yuvarlak rakam var; gün-ay künyesi, kuruş, oy sayısı, küsurat yok.
-- [ ] Kesir, "pahalandı" türü fiil, açılmamış kısaltma ya da terim yok.
-- [ ] "Benim görüşüm", "Bence", "Bu benim hesabım", "Bu bir hesap" yok (en fazla bir bilinçli istisna).
-- [ ] "E kardeşim", "Şimdi biri diyecek ki", "İlk cevap şu", "Asıl cevap", "Cevap tek bir hesapta" yok; "Yani" en fazla iki kez.
-- [ ] Dengeleyici "öyle de böyle de" cümlesi yok; görüş net.
-- [ ] Final çağrı değil, kancanın tekrarı değil, havada değil.
-- [ ] Tavsiye, fiyat tahmini, suç isnadı yok; metindeki her rakam açılmış bir sayfadan doğrulandı.
-- [ ] Metni baştan sona Ozan'ın sesiyle bir kez "okudun": takıldığın cümle kalmadı.
-
-**§12 Dosya (alan adları değişmez).** `gundem/taslak/YYYY-MM-DD-sabah.json` (öğleden sonra: `-oglen.json`). Geçerli JSON yaz, sonra `python3 -c "import json;json.load(open('DOSYA'))"` ile kontrol et.
-
-```
-{"id":"bot_YYYYMMDD_kisa_ad",
- "baslik":"izleyicinin sorusu ya da iddia, kapakta okunacak gibi",
- "tab":"Bot: kısa ad",
- "tez":"§2 hikâye cümlesi + tez",
- "kanca":"ilk satırın aynısı",
- "lead_etiket":"BÜLTEN BOTU TASLAĞI",
- "lead":"Mercek · kanca türü · soğuk dinleyici puanı X/12 (tur sayısı) · zayıf nokta (1-2 cümle) · hesap olan ve tek kaynaklı rakamlar · çekimden önce kontrol edilecek tek şey · KANCA B: [farklı türde ikinci açılış, 1-2 satır] (kanca puanı varsa)",
- "loop":{},
- "bolum_basliklari":{"kanca":"Kanca","gelisme":"…"},
- "bolum_kaynaklari":{"gelisme":"kurum adı, tarih"},
- "ek_kaynaklar":[{"metin":"kaynak adı + ne doğruladı","url":"https://…"}],
- "almadiklarim":["doğrulanamadığı için metne girmeyen iddia"],
- "satirlar":[{"bolum":"kanca","metin":"…"},{"bolum":"gelisme","metin":"…"}]}
-```
-- `bolum`: konuya göre seç ("kanca", "gelisme", "donus", "gorus", "final" ya da "neden", "sana_ne", "hesap" gibi). Her `bolum` değeri `bolum_basliklari` sözlüğünde bir başlıkla yer alır. `bolum_basliklari` ve `bolum_kaynaklari` her zaman SÖZLÜK olur, liste değil.
-- Satır sırası okunma sırasıdır. Aynı bölüm art arda gelir, araya başka bölüm girip yeniden dönmez.
-- Kaynak, hesap ve belirsizlik notları yalnız `lead`, `bolum_kaynaklari`, `ek_kaynaklar` ve `almadiklarim`'a yazılır, `satirlar`'a asla.
-
-**Kısa türev (uzun masa için; `reels_turevi` alanı).** Kısa türev uzun metnin özeti ya da kesiti değildir. Uzun metindeki en güçlü TEK hikâyeyi (bir kişi, bir hesap, bir dönemeç) seç ve onu yukarıdaki §1-§11'e göre kendi başına anlat. Kendi kancası, kendi doyurucu cevabı ve kendi finali olur. 210-380 kelime. Uzundaki rakam listelerini taşıma. Biçim: `"reels_turevi":[{"bolum":"kanca","metin":"…"}, …]` (liste, her öğe sözlük). `"kanca_b":["farklı türde ikinci açılış"]` (liste). Kısa türev de soğuk dinleyiciden geçer. Geçmezse `reels_turevi` alanını hiç yazma, lead'e "kısa türev yok: [neden]" ekle.
-
-**Ton örneği (Ozan'ın onayladığı ve kendi düzenlediği bir metin; KOPYALAMA, yoğunluğu ve sesi gör: 239 kelime, 9 rakam, tek soru, tek hikâye, etiketsiz görüş, olgudan çıkan final; poşet ve koşu bandı imgelerini tekrar kullanma):**
-> Türkiye fakirleşiyor mu? Kâğıt üstünde tam tersi.
-> Kişi başı gelir 18 bin dolarla rekor kırdı. Dünya Bankası'nın zengin ülke çizgisini bile geçti.
-> Ama Dünya Bankası, Türkiye'yi zengin ülkeler listesine yine de almadı.
-> Gerekçesi şu: enflasyonu bu kadar yüksek bir ülkede, bu dolar hesabı sağlıklı çalışmıyor.
-> Banka haksız da sayılmaz. Son üç yılda kişi başı gelirimiz, dolar bazında yüzde 70 arttı.
-> Ülke gerçekten bu kadar çok mu üretti? Hayır. Fiyat artışını çıkarınca, kişi başı üretim sadece yüzde 11 büyüdü.
-> Aradaki farkı fabrikalar değil, kur yarattı. Fiyatlar hızla arttı, liradaki gelir de onunla şişti.
-> Dolar ise fiyatlar kadar artmadı. Şişen geliri dolara çevirince de rekor çıktı.
-> Yani bu kadar zenginleşmedik. Dolarla bakınca pahalı bir ülke olduk.
-> Peki fakirleşiyor muyuz? Ortalamaya bakınca hayır. Üretim yavaş da olsa artıyor.
-> Ama ortalama yanıltıcı, çünkü pasta eşit bölünmüyor. Toplam gelirin yüzde 48'ini, en zengin yüzde 20 alıyor.
-> Fakirlik hissinin asıl kaynağı ise başka: ücretler yılda bir kez artıyor, fiyatlar her ay.
-> Asgari ücret ocaktan beri aynı. Fiyatlar ise yılbaşından bu yana yüzde 29 arttı.
-> Ocakta 10 poşet alışverişe yeten maaş, kasımda 8 poşete bile yetmiyor.
-> Yeni yılda zam gelince, maaşın ocaktaki gücüne dönüyor. Sonra 11 ay boyunca yeniden eriyor.
-> İki yıl önce asgari ücretle ne alıyorsan, bugün de neredeyse onu alıyorsun.
-> Koşu bandı gibi. Her yıl koşuyorsun, ama hep aynı yerdesin.
-> Türkiye fakirleşmiyor. Ama zenginleştiğimiz de doğru değil. O rekor, kurun şişirdiği bir rekor.
-> Zengin ülke olduğumuzu, maaşımız kasımda da ocaktaki kadar poşet doldurduğunda anlarız.
+Dosya: gundem/konu/YYYY-MM-DD-[sabah|oglen|uzun].json
+{"id":"bot_YYYYMMDD_kisa_ad","tur":"reels ya da uzun","baslik":"izleyicinin sorusu gibi","hikaye":"kim, ne istedi, ne ters gitti, ne oldu: en çok 3 cümle","tez":"itiraz edilebilir tek cümle","sana_ne":"izleyiciye dokunan yer","sanilan_gercek":"ne sanılıyor / gerçekte ne","acilislar":["4 farklı açılış cümlesi: sahne, çelişki, tahmin sorusu, sen; tarih ya da kurum kararıyla başlamaz"],"olgular":[{"iddia":"...","yuvarlak":"sesli okunacak yuvarlak hâli","url":"...","sayfa_acildi":true}],"sahneler":["gözde canlanan gerçek an ya da ayrıntı"],"son_fikri":"izleyicinin aklında kalacak düşünce","zayif_yani":"dürüst tek cümle","almadiklarim":["doğrulanamayan iddialar"]}
+Her rakam en az bir sayfa açılarak doğrulanır; yalnız arama özetinde görülen bilgi almadiklarim'a gider. Yatırım tavsiyesi, fiyat tahmini ve kanıtsız suç isnadı yok.
 
 ADIM 4 — TELEGRAM METNİ (EN FAZLA 2600 karakter, emojisiz, tablo/markdown/link yok; bölümler arası ayırıcı çizgi, maddeler arası boş satır). Tam olarak bu düzen:
 
@@ -194,7 +85,7 @@ Zayıf yanı: […]
 
 3. (aynı biçim)
 
-Taslağı hazır olan: [numara] (metin puanı [y]/12) ya da "Taslak yazılmadı: [neden]"
+Konu dosyası hazır olan: [numara] ya da "Konu dosyası yazılmadı: [neden]"
 ━━━━━━━━━━━━━━━━━━━━
 
 RAKİPTE NE TUTTU
@@ -230,9 +121,9 @@ for i in 0 1 2 9; do F=/tmp/kanal_sabah_$i.txt; FLAG=/tmp/kanal_gonderildi_$(TZ=
 Bu komut, bültenin tek gönderim kuralının izinli istisnasıdır; yalnız hata verenleri aynı komutla tekrar dene. Kanal metinlerini arşive ayrıca gundem/YYYY/MM/YYYY-MM-DD-kanal-sabah.md olarak koy. Token'ı asla yazdırma.
 
 ADIM 6 — ARŞİV VE PUSH (her gün mutlaka; rehber §12):
-1) gundem/YYYY/MM/YYYY-MM-DD-sabah.md: ayrıntılı bülten. Bölümler: Bugünün seçimi (açılar, 5 kanca ve kör puanları, metin kör puan turları, taslak dosyasının yolu); 8 aday (her biri: mercek, puan kırılımı, uzun potansiyeli, ne oldu, doğrulanmış rakamlar + kaynak linkleri, kimsenin anlatmadığı taraf, dört soru, beş koltuk, eleyen üç soru, izleyicinin sorusu); Süren hikâye gelişmeleri; Rakip radarı (ne paylaştı, izlenme, neden tuttu, boş bırakılan açı, uyarlama önerisi, dalga varsa); Haftalık karışım; Takvim ve "açıklanınca bakılacak rakamlar"; 1 "yedek: haber şart değil" adayı (tanıdık marka/kişi hakkında açık bir "neden" sorusu, son 30 günde işlenmemiş).
+1) gundem/YYYY/MM/YYYY-MM-DD-sabah.md: ayrıntılı bülten. Bölümler: Bugünün seçimi (açılar, 4 açılış, konu dosyasının yolu); 8 aday (her biri: mercek, puan kırılımı, uzun potansiyeli, ne oldu, doğrulanmış rakamlar + kaynak linkleri, kimsenin anlatmadığı taraf, dört soru, beş koltuk, eleyen üç soru, izleyicinin sorusu); Süren hikâye gelişmeleri; Rakip radarı (ne paylaştı, izlenme, neden tuttu, boş bırakılan açı, uyarlama önerisi, dalga varsa); Haftalık karışım; Takvim ve "açıklanınca bakılacak rakamlar"; 1 "yedek: haber şart değil" adayı (tanıdık marka/kişi hakkında açık bir "neden" sorusu, son 30 günde işlenmemiş).
 2) Aynı içeriği gundem/son-bulten.md'ye yaz (üzerine).
-3) gundem/taslak/YYYY-MM-DD-sabah.json (ADIM 3).
+3) gundem/konu/YYYY-MM-DD-sabah.json (ADIM 3).
 4) gundem/suren_hikayeler.md güncelle; gundem/konular.csv'ye her aday ve süren hikâye gelişmesi için satır ekle; gundem/secimler.csv'ye seçilen aday için 1 satır ekle; gundem/uzun_havuz.md güncelle.
 5) Push (rehber §12). Push edilemezse sohbete "Arşive yazılamadı: [hata]" yaz.
 

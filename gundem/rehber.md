@@ -1,5 +1,7 @@
 # Para Ne Diyor? — Gündem Rehberi (rutinlerin ortak kuralları)
 
+> **1 Ocak 2027, hepsinin önünde:** Rutinler artık METİN YAZMAZ; yalnız konu dosyası yazar (`gundem/konu/`, biçimi rutin/sabah.md ADIM 3). Bu rehberde `gundem/taslak/`, kısa türev, metin yazımı ve kör puanlama (§8, §9, §12, §14, §15) geçen yerler bu değişiklikten öncesine aittir. §16 (kanal ve hikâye) aynen sürer.
+
 Sabah (08:45) ve öğleden sonra (16:00) rutinleri işe başlamadan ÖNCE bu dosyanın tamamını okur. Kanal sahibi (Ozan) bir kuralı değiştirdiğinde yalnız bu dosya güncellenir.
 Son güncelleme: 13 Aralık 2026.
 
