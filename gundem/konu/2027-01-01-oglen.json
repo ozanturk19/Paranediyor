@@ -1,0 +1,51 @@
+{
+ "id": "bot_20270101_bir_gun_15_yil",
+ "tur": "reels",
+ "baslik": "Bir gün geç sigortalı olan neden 15 yıl daha bekliyor?",
+ "hikaye": "1999 sonrası sigortalananlar emeklilikte basamaklı bir yaş istiyor, çünkü 2023'te eskilerin yaş şartı kalkınca bir günlük fark 15 yıla çıkabiliyor. AK Parti Grup Başkanı Güler 31 Aralık'ta böyle bir çalışmanın gündemde olmadığını söyledi.",
+ "tez": "Bütçeye maliyeti olması, geçişi olmayan bir sınırı adil yapmaz.",
+ "sana_ne": "İlk sigorta giriş tarihin 8 Eylül 1999'un hangi tarafındaysa emeklilik yaşın ona göre değişiyor.",
+ "sanilan_gercek": "Bir gün fark küçük bir fark sanılıyor; 20 yaşında işe giren bir erkekte 45 ile 60 yaş arasındaki fark olabiliyor.",
+ "acilislar": [
+  "Aynı masadaki iki adamdan biri 45'inde emekli, öteki 60'ında.",
+  "Aynı işi aynı yıl öğrendiler; biri emekli, öteki hâlâ sabah alarmı kuruyor.",
+  "Bir gün geç sigortalı olmanın bedeli sence kaç yıl?",
+  "Sigortan bir gün geç başladıysa 15 yıl daha bekleyebilirsin."
+ ],
+ "olgular": [
+  {
+   "iddia": "Güler: kademeli emeklilikle ilgili bir çalışma gündemimizde yok (31 Aralık 2026)",
+   "yuvarlak": "gündemde yok",
+   "url": "https://www.haberler.com/guncel/ak-parti-tbmm-grup-baskani-guler-den-emekli-20581123-haberi/",
+   "sayfa_acildi": true
+  },
+  {
+   "iddia": "8 Eylül 1999 ve öncesi sigortalıda yaş şartı yok; erkek 25, kadın 20 yıl, 5.000-5.975 prim günü",
+   "yuvarlak": "erkekte 25 yıl, yaklaşık 6 bine kadar gün",
+   "url": "https://www.ntv.com.tr/turkiye/son-dakika-haberi-eytduzenlemesi-yasalasti,TzhlBA-_SECLyG2JNiDqHw",
+   "sayfa_acildi": true
+  },
+  {
+   "iddia": "9 Eylül 1999-30 Nisan 2008 arası SSK'lı: kadın 58, erkek 60 yaş, 7.000 gün (kısmi: 25 yıl + 4.500 gün, yaş aynı)",
+   "yuvarlak": "erkekte 60 yaş, 7 bin gün",
+   "url": "https://www.milligazete.com.tr/1999-sonrasi-sigorta-girisi-olanlarin-emeklilik-sartlari-2026-yas-ve-prim-tablosu",
+   "sayfa_acildi": true
+  },
+  {
+   "iddia": "1999'da yaş şartı geldi; Anayasa Mahkemesi geçiş hükümlerini iptal etti, 2002'de kademeli yaş (erkek 44-58, kadın 40-56) getirildi",
+   "yuvarlak": "2002'de basamaklı yaş",
+   "url": "https://www.karar.com/yazarlar/eyup-sabri-demirci/emeklilikte-yas-meselesi-1595116",
+   "sayfa_acildi": true
+  }
+ ],
+ "sahneler": [
+  "Aynı tezgâhta iki usta; sigorta kartlarındaki tarih bir gün farklı.",
+  "e-Devlet'te ilk işe giriş tarihine bakan biri."
+ ],
+ "son_fikri": "İkinci adam eksik çalışmadı, takvimde bir yaprak geç kaldı.",
+ "zayif_yani": "15 yıl yalnız belirli bir örnekte (SSK'lı erkek, 20 yaşında giriş, kesintisiz prim) geçerli; kademeli tablo ayrıntısı tek kaynak (köşe yazısı).",
+ "almadiklarim": [
+  "Kademeli emekliliğin bütçe maliyeti",
+  "Kademe bekleyen kişi sayısı"
+ ]
+}

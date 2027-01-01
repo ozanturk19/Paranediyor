@@ -19,11 +19,9 @@ Güler'e göre enflasyon farkına ek bir ödeme üzerinde çalışılıyor. Oran
 YENİ TASLAK
 Bir gün geç sigortalı olan neden 15 yıl daha bekliyor? – Kanca: Sigortan bir gün geç başladıysa 15 yıl daha bekleyebilirsin. (kanca 9/10, metin 10/12). Arşivde.
 
-## Taslak
-Yazıldı: taslak/2027-01-01-oglen.json (215 kelime). Sabah seçimi (köprü 14/15) ile eşit puanlı, farklı konu.
-Açılar: (1) bir günlük sınır ve 15 yıl (seçilen); (2) 2023'te yaş şartı kalkınca basamaklar silindi (gövdeye girdi); (3) "kademe gelecek mi?" net cevap: gündemde yok (gövdeye girdi). Seçilen 1: tek hesap, herkes kendi giriş tarihine bakar.
-Kör kanca puanları (1 tur): "Sigortan bir gün geç başladıysa 15 yıl daha çalışıyorsun" 9 (seçilen, doğruluk için "bekleyebilirsin") · aynı masa 8 · bir gün sonra… olur musun 8 · 8 ve 9 Eylül 8 · "gelecek mi, gündemde yok" 4.
-Metin: 1 tur 10/12; sonraki sadeleştirmeler yeniden puanlanmadı.
+## Konu dosyası
+Yazıldı: konu/2027-01-01-oglen.json. Sabah seçimi (köprü 14/15) ile eşit puanlı, farklı konu.
+Not: rutin talimatı çalışma başlarken (18.15) "metin yazma, konu dosyası yaz" diye değişti; değişiklik push sırasında görüldü. Eski talimatla yazılan taslak kaldırıldı. Gönderilmiş Telegram metninde "YENİ TASLAK" bölümü ve kör puanlar eski biçimde kaldı.
 
 ## Adaylar (puan: tanıdık, cebe, tazelik, büyük soru, boşluk, açı)
 
@@ -62,6 +60,6 @@ YouTube son 12 saat: oranı 1,5 üstü video yok. Bizim "Türkiye euroya geçse 
 Saati belli karar ya da veri yok. 4 Ocak 10.00 aralık enflasyonu.
 
 ## Yarın sabah için
-1. Kademeli emeklilik (14/15): taslak hazır.
+1. Kademeli emeklilik (14/15): konu dosyası hazır.
 2. Köprünün parası (14/15): sabah taslağı hazır.
 3. Elektrik destek sınırı (12/15): her evin geçiş tarihi farklı.
