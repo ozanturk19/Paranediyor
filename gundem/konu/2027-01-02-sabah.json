@@ -1,0 +1,71 @@
+{
+ "id": "bot_20270102_tansas_geri",
+ "tur": "reels",
+ "baslik": "Belediyenin ucuz et dükkânı Tansaş neden geri döndü?",
+ "hikaye": "İzmir belediyesi ucuz satış için Tanzim Satış'ı kurdu; bu dükkân düzeni Tansaş adlı büyük bir zincire dönüştü. Belediye elinden çıkardı, Doğuş da 2005'te Migros'a sattı ve 2016'da tabela kalktı. İsim şimdi Migros'un toptan mağazalarının üstünde geri döndü.",
+ "tez": "Bir marketi satın alan şirket rafları değiştirebilir ama insanların ucuzluk hatırasını sıfırdan kuramaz.",
+ "sana_ne": "Alışveriş yaptığın tabelanın arkasında kimin olduğu ve tanıdık bir ismin sana neden güven verdiği.",
+ "sanilan_gercek": "Tansaş'ın kapandığı ya da yeni bir rakip olarak döndüğü sanılabilir; gerçekte marka Migros'un ve dönen mağaza da Migros'un.",
+ "acilislar": [
+  "İzmir'de belediyenin ucuz et satsın diye açtığı dükkân, yıllar sonra yüz milyonlarca dolara el değiştirdi.",
+  "Tabelası indirilen bir market, neden aynı isimle geri asılır?",
+  "Sence bir şirket sildiği markayı neden yeniden diriltir?",
+  "Annen hâlâ 'Tansaş'a gidiyorum' diyorsa haklı çıktı."
+ ],
+ "olgular": [
+  {
+   "iddia": "1973'te İzmir'de Belediye Başkanı İhsan Alyanak döneminde et, sebze ve kömürü uygun fiyata satan Tanzim Satış olarak başladı",
+   "yuvarlak": "1973'te belediye dükkânı",
+   "url": "https://en.wikipedia.org/wiki/Tansa%C5%9F",
+   "sayfa_acildi": true
+  },
+  {
+   "iddia": "1999'da Doğuş Grubu'na geçti",
+   "yuvarlak": "1999'da belediyeden Doğuş'a",
+   "url": "https://www.ilhamipektas.com/tansas-market-zincirinin-hikayesi/",
+   "sayfa_acildi": true
+  },
+  {
+   "iddia": "Ağustos 2005'te Migros, yüzde 70,77 hisseyi 387,1 milyon dolara almak üzere anlaştı; Tansaş'ın 210, Migros'un 495 mağazası vardı",
+   "yuvarlak": "yaklaşık 390 milyon dolar, 200'den fazla mağaza",
+   "url": "https://www.cnnturk.com/ekonomi/sirketler/migrostan-tansasa-387-milyon-dolar-308665",
+   "sayfa_acildi": true
+  },
+  {
+   "iddia": "Doğuş Yönetim Kurulu Başkanı Ferit Şahenk: 'Ya büyüyecektik ya da satacaktık'",
+   "yuvarlak": "ya büyüyecektik ya satacaktık",
+   "url": "https://www.hurriyet.com.tr/yazarlar/vahap-munyar/kamyonundan-gofret-aldigi-tansas-i-migros-a-sattigi-icin-mutlu-345001",
+   "sayfa_acildi": true
+  },
+  {
+   "iddia": "2016'da Tansaş mağazaları Migros adına geçti",
+   "yuvarlak": "2016'da tabela indi",
+   "url": "https://www.ilhamipektas.com/tansas-market-zincirinin-hikayesi/",
+   "sayfa_acildi": true
+  },
+  {
+   "iddia": "19 Ocak 2024'te İstanbul Sultanbeyli'de ilk Tansaş Gross açıldı",
+   "yuvarlak": "2024'te toptan mağaza olarak döndü",
+   "url": "https://en.wikipedia.org/wiki/Tansa%C5%9F",
+   "sayfa_acildi": true
+  },
+  {
+   "iddia": "Aralık 2026'da İzmir Bornova'da 5.158 metrekarelik Tansaş Gross açıldı; Migros Genel Müdürü ismin çalışan ve müşteri talebiyle seçildiğini söyledi",
+   "yuvarlak": "5 bin metrekarelik mağaza",
+   "url": "https://www.aa.com.tr/tr/ekonomi/tansas-11-yil-sonra-izmire-gross-magazayla-geri-dondu/4163758",
+   "sayfa_acildi": true
+  }
+ ],
+ "sahneler": [
+  "Mahallede Migros kamyonundan gofret alan çocuk Ferit Şahenk; yıllar sonra Tansaş'ı Migros'a satıyor.",
+  "İndirilen 5M Migros tabelasının yerine Tansaş Gross yazısı (kaynak: yalnız arama özeti, görsel aranmalı)."
+ ],
+ "son_fikri": "Tabela iner, ama insanların o isme bağladığı ucuzluk duygusu kolay inmez.",
+ "zayif_yani": "Markanın neden döndüğüne dair rakamlı bir gerekçe yok; tek açıklama şirket yöneticisinin talep sözü.",
+ "almadiklarim": [
+  "1999 satış bedeli (bulunamadı)",
+  "2011'de Ege dışındaki mağazaların dönüştürülmesi (tek kaynak)",
+  "2008'de Migros'un yüzde 78 aldığı bilgisi (2005 haberiyle çelişiyor)",
+  "Güncel Tansaş Gross mağaza sayısı"
+ ]
+}

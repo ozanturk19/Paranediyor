@@ -1,4 +1,5 @@
 # Süren hikâyeler
+(Güncelleme: 2 Ocak 2027 sabah: fonlarda 31 Aralık sonrası için resmî duyuru bulunamadı, fon etiketleri X'te sürüyor (~15 bin); #NeDemekKademeYok ~43 bin; ABD ve İsrail İran'a yeniden saldırdı, akaryakıta etkisi 4 Ocak'tan sonra izlenecek.)
 (Güncelleme: 1 Ocak 2027 sabah: fonlarda 31 Aralık süresi doldu, sonuç için yeni resmî duyuru bulunamadı; X'te #YılBittiFONçilesiBitmedi ~14 bin.)
 (Güncelleme: 31 Aralık 2026 akşam: MSB S-400'lerin devredildiği ülkenin şu aşamada açıklanmayacağını söyledi; fon etiketleri (#OcaktaTumFonlarTamAnaParaTufe) X'te sürüyor, 31 Aralık süresinin sonucu için yeni resmî duyuru bulunamadı; BIST 100 11.762.)
 (Güncelleme: 31 Aralık 2026 sabah: dokuz fonda tasfiye ve dört fonda 250 bin TL altı kalan ödemeler için son gün bugün; X'te #OcaktaTumFonlariTamOde ~17 bin; S-400 için yeni resmî gelişme doğrulanamadı.)

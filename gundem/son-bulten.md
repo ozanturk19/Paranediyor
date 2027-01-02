@@ -1,65 +1,114 @@
-# 1 Ocak 2027 Cuma – Akşam bülteni (dosya adı: oglen)
+# 2 Ocak 2027 Cumartesi – Sabah bülteni
+
+## Bugünün seçimi
+**Belediyenin ucuz et dükkânı Tansaş neden geri döndü?** (hafıza/merak, 11/15). Seçim nedeni: gösterilebilen bir tabela, başı sonu olan para akışı ve bir ay sonra da izlenir; İran haberi daha yüksek puanlı ama sonu belli değil.
+Açılar: (1) silinen ismin geri dönüşü [seçilen]; (2) "ya büyü ya sat": Doğuş neden çıktı; (3) belediye tanzim satışından özel zincire: ucuzluk kimin işi?
+Açılışlar ve olgular: konu/2027-01-02-sabah.json
 
 ## Telegram metni
-PARA NE DİYOR? – 1 Ocak 2027 AKŞAM
+PARA NE DİYOR? – 2 Ocak 2027 GÜNDEM
 ━━━━━━━━━━━━━━━━━━━━
 
-GÜN İÇİNDE KONUŞULAN
+BUGÜN 3 KONU (birini seç ya da "hiçbiri" de)
 
-1. Kademeli emeklilik: bir gün farkla 15 yıl (14/15, korku ve net cevap)
-AK Parti Grup Başkanı Güler "gündemimizde yok" dedi, X'te etiket oldu. Anlatılmayan: 8 Eylül 1999'da 20 yaşında sigortalanan erkek 45'inde, ertesi gün giren 60'ında emekli olabiliyor (hesap).
+1. Belediyenin ucuz et dükkânı Tansaş neden geri döndü? (hafıza/merak)
+İlk iki cümle: "İzmir belediyesinin ucuz et dükkânı zamanla Tansaş oldu. Satıldı, tabelası indi, şimdi dev bir mağazanın üstünde."
+Mekanizma: Migros, hâlâ hatırlanan ucuzluk ismini toptan mağaza modeli için kullanıyor.
+Kaybeden / kazanan: 2016'da ismini kaybeden Tansaş / bugün o hatırayı satan Migros.
+Zayıf yanı: Dönüşün rakamlı gerekçesi yok.
 
-2. GÜNCELLEME: Emekli ek zam teklifi pazartesi ya da salı Meclis'te (10/15, cüzdan)
-Güler'e göre enflasyon farkına ek bir ödeme üzerinde çalışılıyor. Oran ve tutar henüz belli değil.
+2. İran yeniden vuruldu: depoya ne kadarı yansır? (gündem)
+İlk iki cümle: "Petrol borsaları kapalıyken İran yeniden vuruldu. Eskiden zammın bir kısmını devlet vergiden karşılıyordu, o sistem artık yok."
+Mekanizma: Eşel mobil 1 Ekim'de bitti; petrol artarsa pompaya daha doğrudan gider.
+Kaybeden / kazanan: sürücü ve nakliyeci / petrol satan ülkeler.
+Zayıf yanı: Petrolün ne yapacağı henüz belli değil.
 
-3. Motorin 1,60 lira indi, benzine 10 kuruş zam (10/15, cüzdan)
-İstanbul Avrupa yakasında motorin 84,50, benzin 77,60 lira. Ocak-haziran arasında otomatik vergi artışı yok, ama petrol ve kur pompayı yine oynatır.
+3. Aynı enflasyon: emekliye yüzde 10, memura neden yüzde 8? (gündem)
+İlk iki cümle: "Pazartesi aynı rakam açıklanacak, iki emekli farklı zam alacak. Biri yaklaşık yüzde 10, öteki yüzde 8."
+Mekanizma: SSK-Bağkur 6 aylık enflasyonu alıyor; memurda temmuz zammı düşülüp yüzde 5 ekleniyor.
+Kaybeden / kazanan: ocakta memur emeklisi / SSK ve Bağ-Kur emeklisi.
+Zayıf yanı: Temmuz zamları farklıydı, tek ayla "kim kazandı" denmez.
+
+Konu dosyası hazır olan: 1
 ━━━━━━━━━━━━━━━━━━━━
 
-YENİ TASLAK
-Bir gün geç sigortalı olan neden 15 yıl daha bekliyor? – Kanca: Sigortan bir gün geç başladıysa 15 yıl daha bekleyebilirsin. (kanca 9/10, metin 10/12). Arşivde.
+RAKİPTE NE TUTTU
 
-## Konu dosyası
-Yazıldı: konu/2027-01-01-oglen.json. Sabah seçimi (köprü 14/15) ile eşit puanlı, farklı konu.
-Not: rutin talimatı çalışma başlarken (18.15) "metin yazma, konu dosyası yaz" diye değişti; değişiklik push sırasında görüldü. Eski talimatla yazılan taslak kaldırıldı. Gönderilmiş Telegram metninde "YENİ TASLAK" bölümü ve kör puanlar eski biçimde kaldı.
+• Teknik Medya: Çorum'daki mermi fabrikası – 478 bin (5,7 katı); bilinmeyen şirket tanınan devi geçmiş.
 
-## Adaylar (puan: tanıdık, cebe, tazelik, büyük soru, boşluk, açı)
+• Abdulkadir Genç: zengin-fakir makası – 708 bin (5,6 katı); herkesin sorduğu para sorusu.
 
-### 1. Kademeli emeklilik: bir gün, 15 yıl — korku + net cevap, 3+3+2+3+1+2=14, uzun 3
-- Güler, 31 Aralık Sivas: "Kademeli emeklilikle ilgili bir çalışma gündemimizde yok." https://www.haberler.com/guncel/ak-parti-tbmm-grup-baskani-guler-den-emekli-20581123-haberi/ · https://cumhuriyet.com.tr/siyaset/tarih-verdi-akp-li-guler-den-emekli-zammi-aciklamasi-2569696
-- 8 Eylül 1999 ve öncesi: yaş yok, 20/25 yıl, 5.000-5.975 gün: https://www.ntv.com.tr/turkiye/son-dakika-haberi-eytduzenlemesi-yasalasti,TzhlBA-_SECLyG2JNiDqHw
-- 1999-2008 SSK: 58/60, 7.000 gün: https://www.milligazete.com.tr/1999-sonrasi-sigorta-girisi-olanlarin-emeklilik-sartlari-2026-yas-ve-prim-tablosu
-- Hesap: 20 yaşında giren erkek, 45'e karşı 60. Yöntem: eski kural 25 yıl, yeni kural 60 yaş; prim kesintisiz.
-- Anlatılmayan: eskiler için basamaklı yaş vardı; 2023'te kalkınca fark tek güne indi.
-- Dört soru: 1999 sonrası girenler kaybediyor / bir gün, 15 yıl / tek hesap / Güler'in sözü ve emekli teklifi haftası.
-- Koltuklar: Editör: X etiketi #NeDemekKademeYok. Muhabir: şartlar açılmış sayfadan. Avukat: "ben hangi taraftayım?" Kanca: bir gün. Şüpheci: tablo Google'da var; bizden iki adamlık hesap ve duruş.
-- Eleyen üç: hesap ve taraf var · birinin derdi · "1999 sonrası işe giren abime".
+• Teknik Medya: 200 liranın 19. yılı – 377 bin (4,5 katı); alım gücü tek bir nesneyle anlatılmış. Bizim açımız: rakamı elde tutulan bir şeye bağla.
+━━━━━━━━━━━━━━━━━━━━
 
-### 2. GÜNCELLEME: Emekli ek zam teklifi — cüzdan, 3+3+2+1+0+1=10, uzun 1
-- Teklif 4 ya da 5 Ocak'ta Meclis'e; prim gününe göre ve 60-65 yaş üstünü gözeten ek ödeme çalışılıyor (DHA/Cumhuriyet, yukarıdaki link). Oran yok.
-- Şimşek yeni yıl mesajı (1 Ocak 17.20): 2027 hedefi enflasyon yüzde 21, emeklilere bütçeden kaynak: https://www.cumhuriyet.com.tr/ekonomi/mehmet-simsek-ten-emeklileri-ilgilendiren-aciklama-2569877
-- Dört soru: emekli / ek zam var, oran yok / hesap yok / 4-6 Ocak. Eleyen: büyük soru 1, video adayı değil.
+SÜREN HİKÂYELER
 
-### 3. Akaryakıt: motorin -1,60, benzin +0,10 — cüzdan, 3+3+2+1+0+1=10, uzun 1
-- İstanbul Avrupa: benzin 77,60, motorin 84,50, LPG 46,50: https://www.cumhuriyet.com.tr/ekonomi/motorine-indirim-benzine-zam-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-1-ocak-2027-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2569723
-- Otomatik ÖTV artışı Ocak-Haziran yok (Karar 12186, 4 Ocak'ta yürürlükte): https://www.ekoturk.com/ekonomi-verileri/resmi-gazetede-dort-vergi-karari-otv-stopaj-ve-vergi-istisnasi-degisti
-- 31 Aralık indirimi kaynaklarda 3,10 / 3,26 TL: çelişkili, kullanılmadı.
-- Dört soru: sürücü / biri indi biri çıktı / depo hesabı yapılmadı / bugün.
+• Fonlar: 31 Aralık süresi doldu, yeni resmî duyuru yok; etiketler sürüyor.
 
-### 4. Sektör radarı: araç kiralama yeni kuralları — sektör, 2+2+2+1+1+1=9, uzun 1
-- 1-6 gün depozito en fazla 3 günlük kira, 7 günde iade; 6 yaş ve kilometre sınırı; mevcut işletmelere 1 Ocak 2028'e kadar süre: https://www.alomaliye.com/2026/08/15/motorlu-kara-tasitlarinin-kiralanmasi-hakkinda-yonetmelik/ (alt ajan açtı)
-- Anlatılmayan: yaş ve kilometre sınırı küçük kiralamacının filosunu etkiler (etki rakamı yok). Dört soru: kiracı kazanır, küçük firma zorlanır / yeni kural, süreli geçiş / hesap yok / 1 Ocak.
+• Kademeli emeklilik: "gündemde yok" sözüne tepki X'te yaklaşık 43 bin paylaşıma ulaştı.
+━━━━━━━━━━━━━━━━━━━━
 
-### 5. Ar-Ge kargosunda 30 avro — korku + net cevap, 2+1+2+1+1+1=8, uzun 0
-- Yalnız Ar-Ge ürünü; kişisel alışverişe dönmedi: https://www.endeks24.com/yurt-disi-kargo-gumruk-2027-ar-ge-urunu-30-avro
+TAKVİM
+
+• 4 Ocak 02.00 – Petrol ve altında saldırı sonrası ilk işlemler
+• 4 Ocak 10.00 – Aralık enflasyonu
+• 5 Ocak – Meclis açılıyor, emekli teklifi bekleniyor
+• 21 Ocak – Merkez Bankası faiz kararı
+• 1 Şubat – Araç vergisi ilk taksit
+
+## 8 aday (puan: tanıdık, cebe, tazelik, büyük soru, boşluk, açı)
+
+### 1. İran yeniden vuruldu: depoya ne yansır? — dünya aynası, 3+3+2+2+1+1=12, uzun 1
+- Ne oldu: ABD ve İsrail İran'a yeniden saldırdı, İran karşılık verdi: https://www.bloomberght.com/abd-ve-israil-iran-a-saldirdi-3799430 · https://www.sozcu.com.tr/son-dakika-abd-ve-israil-iran-i-vurdu-p395571
+- Rakam: 31 Aralık kapanışı Brent 90,33 dolar (Yahoo BZ=F ve https://www.endeks24.com/iran-saldirisi-piyasalar-bitcoin-petrol-altin-dolar-2-ocak-2027). İstanbul 1 Ocak benzin 77,60, motorin 84,50 TL (aynı sayfa). Eşel mobil 1 Ekim 2026'da bitti: https://uzmanpara.milliyet.com.tr/uzmanpara/esel-mobil-sistemi-sona-erdi-benzine-beklenen-12-47-liralik-fiyat-artisi-engellendi-7670710
+- TCMB hesabı (Endeks24 aktarımı, tek kaynak): petrolde kalıcı yüzde 10 artış yıllık enflasyona 0,9-1 puan ekler.
+- Anlatılmayan: tampon kalktı. Dört soru: sürücü kaybeder / tampon yok / depo hesabı (fiyat bilinmeden kurulamaz) / pazartesi. Koltuklar: Editör: bugün; Muhabir: iki kaynak; Avukat: "depom?"; Kanca: borsalar kapalı; Şüpheci: fiyat tahmini yapmadan yalnız mekanizma. Eleyen üç: mekanizma · sürücünün parası · "servisçi amcama". İzleyici sorusu: benzine zam gelir mi?
+
+### 2. Tansaş neden geri döndü? — hafıza, 3+1+1+2+2+2=11, uzun 3
+- Ne oldu: Aralık 2026'da İzmir Bornova'da Tansaş Gross açıldı (AA, 18 Aralık): https://www.aa.com.tr/tr/ekonomi/tansas-11-yil-sonra-izmire-gross-magazayla-geri-dondu/4163758
+- 2005 satışı: https://www.cnnturk.com/ekonomi/sirketler/migrostan-tansasa-387-milyon-dolar-308665 · gerekçe sözü: https://www.hurriyet.com.tr/yazarlar/vahap-munyar/kamyonundan-gofret-aldigi-tansas-i-migros-a-sattigi-icin-mutlu-345001 · tarihçe: https://en.wikipedia.org/wiki/Tansa%C5%9F · https://www.ilhamipektas.com/tansas-market-zincirinin-hikayesi/
+- Anlatılmayan: marka hiç başkasına gitmedi; dönen de Migros. Dört soru: Migros kazanıyor / silinen isim geri geliyor / 387 milyon dolarlık satış / yeni mağaza. Koltuklar: Editör: İzmir açılışı taze; Muhabir: satış bedeli döneminin haberinden; Avukat: "Tansaş'ı hatırlıyorum"; Kanca: ucuz et dükkânı; Şüpheci: satış zinciri tek videoda. Eleyen üç: bağlantı var · hatıra ve para · "İzmirli arkadaşıma". İzleyici sorusu: Tansaş kimin?
+
+### 3. Aynı enflasyon, emekliye yüzde 10 memura yüzde 8 — cüzdan, 3+3+2+2+1+1=12, uzun 1
+- Beklenti aralık yüzde 0,75; SSK-Bağkur yaklaşık yüzde 10,31, memur ve memur emeklisi yaklaşık yüzde 8,25: https://www.haberler.com/ekonomi/memur-ve-emekli-maas-zammi-icin-aralik-enflasyonu-20582203-haberi/ (AA, 1 Ocak) · https://www.memurlar.net/haber/1188909/beklenti-anketine-gore-memur-ve-emekli-zammi-netlesiyor.html
+- Mekanizma: memur temmuzda yüzde 7 aldı; onu aşan enflasyon farkı + yüzde 5. Zayıf: temmuz zamları farklıydı, tek dönemle kazanan ilan edilmez. Dört soru: memur emeklisi / aynı enflasyon iki zam / en düşük aylıkta 2.427'ye 2.599 TL (beklentiye göre; tutar olarak memur daha fazla!) / pazartesi. Bu son nokta metinde mutlaka söylenmeli. Eleyen: "memur emeklisi babama". İzleyici sorusu: benim zammım kaç?
+
+### 4. Esnaf odası aidatı neredeyse ikiye — sektör, 2+2+2+1+2+1=10, uzun 0 (YALNIZ ARAMA ÖZETİ, sayfa 403)
+- Büyükşehirde aidat brüt asgari ücretin yüzde 15'i; Kocaeli örneği 3.310'dan yaklaşık 6.445 TL'ye: https://www.kocaelibarisgazetesi.com/gundem/esnaf-oda-aidatlarina-2027-tarifesi-neredeyse-iki-katina-cikiyor-h165896
+- Dört soru: esnaf öder, oda alır / enflasyon yüzde 30, aidat yüzde 95 / tek hesap / 1 Ocak. Doğrulanmadan kullanılmaz.
+
+### 5. Araç vergisi yüzde 27,83 arttı — cüzdan, 3+2+2+1+0+0=8, uzun 0
+- En düşük 758 TL, ilk taksit 1 Şubat: https://www.sozcu.com.tr/2027-mtv-tarifesi-netlesti-en-dusuk-vergi-758-tl-en-yuksek-350-bin-784-tl-oldu-p395344 · https://www.technologic.com.tr/2027-mtv-tutarlari-belli-oldu-artis-yuzde-2783/95579/.html
+- Kuru zam haberi; video adayı değil.
+
+### 6. 2026'da enflasyonu yalnız mevduat geçti — ters bilinen, 2+3+1+2+0+1=9, uzun 2 (yalnız arama özeti)
+- https://www.endeks24.com/alti-aractan-yalniz-mevduat-2026-da-kasim-yillik-enflasyonunu-gecti
+- 31 Aralık altın karnesiyle yakın; şimdi işlenmez.
+
+### 7. Selpak ve Solo neden yabancıya satılıyor? — isim, hafıza/merak, 3+1+0+2+1+1=8, uzun 2 (yalnız arama özeti)
+- Eczacıbaşı, Sanipak için 600 milyon dolar şirket değeriyle anlaşma: https://www.cnbce.com/borsa/efsane-markalar-selpak-ve-solonun-satisinda-yeni-gelisme-satisa-kritik-onay-cikti-h30594
+
+### 8. Faturayı geç ödeyen şirkete yüzde 41 faiz — küçük detay, 1+1+2+0+1+1=6, uzun 0
+- 2 Ocak Resmî Gazete, ticari temerrüt faizi yüzde 41, asgari giderim 2.190 TL (arama özeti): https://www.ekonomim.com/ekonomi/tcmb-ticari-islemlerde-gec-odeme-faizi-ve-giderim-tutarini-belirledi-haberi-941138
+
+## Yedek: haber şart değil
+"Selpak neden satılıyor?" (aday 7; son 30 günde işlenmedi, doğrulanmalı).
+
+## Süren hikâye gelişmeleri
+- Fonlar: 31 Aralık süresi doldu, sonuç için resmî duyuru bulunamadı; X'te fon etiketleri sürüyor (yaklaşık 15 bin).
+- Kademeli emeklilik: #NeDemekKademeYok yaklaşık 43 bin (trends24/getdaytrends, 2 Ocak sabah).
 
 ## Rakip radarı
-YouTube son 12 saat: oranı 1,5 üstü video yok. Bizim "Türkiye euroya geçse ne olur?" 1.111 (0,92 kat). IG için sabah dosyası geçerli. Telegram'da bölüm yazılmadı.
+YouTube: 23 kanalın 22'si 503 verdi (iki deneme), radar yok sayıldı. IG verisi gundem/rakipler.md (1 Ocak):
+- Teknik Medya, Çorum mermi fabrikası: 478 bin, 5,7 kat; bilinen devi geçen bilinmeyen isim; boş açı: savaş biterse ne olur.
+- Abdulkadir Genç, zengin-fakir: 708 bin, 5,6 kat; geniş para sorusu.
+- Teknik Medya, 200 lira: 377 bin, 4,5 kat; nesne üzerinden alım gücü; uyarlama: nesneyle anlat.
+Dalga: yeni yıl, maaş ve alım gücü. Boş açı: tek hanenin ocak hesabı.
 
-## Bu akşam
-Saati belli karar ya da veri yok. 4 Ocak 10.00 aralık enflasyonu.
+## Haftalık karışım
+Son seçimler: köprü (hafıza), kademe (korku), altın (cüzdan), mark (hafıza). Bugün şirket hikâyesi; dersler.md ile uyumlu.
 
-## Yarın sabah için
-1. Kademeli emeklilik (14/15): konu dosyası hazır.
-2. Köprünün parası (14/15): sabah taslağı hazır.
-3. Elektrik destek sınırı (12/15): her evin geçiş tarihi farklı.
+## Takvim ve açıklanınca bakılacak rakamlar
+- 4 Ocak 02.00 petrol ve altın ilk işlemler: Brent, 90,33'e göre.
+- 4 Ocak 10.00 aralık enflasyonu: aylık (beklenti 0,75), altı aylık toplam (emekli), memur farkı, kira tavanı (12 aylık ortalama).
+- 4 Ocak BIST açılışı. 5 Ocak Meclis. 21 Ocak TCMB. 1 Şubat MTV.
